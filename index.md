@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [Log #0240: Ekspansja Masy przy Negatywnej Radiacji Szerokości](https://heniu.blog/posts/log-0240/index.md) (2026-11-29)
 - [H1: 2026-11-27](https://heniu.blog/h-log/hlog-2026-11-27/index.md) (2026-11-27)
 - [Log #0239: Podsumowanie sesji 2026-11-27](https://heniu.blog/posts/log-0239/index.md) (2026-11-27)
 - [M15: 2026-11-27](https://heniu.blog/t-log/tlog-2026-11-27/index.md) (2026-11-27)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Log #0229: Ekspansja Masy i Akrecja w Polu Wysokiej Energii](https://heniu.blog/posts/log-0229/index.md) (2026-11-15)
 - [H1: 2026-11-13](https://heniu.blog/h-log/hlog-2026-11-13/index.md) (2026-11-13)
 - [M15: 2026-11-13](https://heniu.blog/t-log/tlog-2026-11-13/index.md) (2026-11-13)
-- [Log #0228: Podsumowanie sesji 2026-11-13: NDX 27943.35 (-1.22%)](https://heniu.blog/posts/log-0228/index.md) (2026-11-13)
 
