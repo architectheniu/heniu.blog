@@ -6,6 +6,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [Log #0240: Mass Expansion with Negative Breadth Radiation](https://heniu.blog/en/posts/log-0240/index.md) (2026-11-29)
 - [H1: 2026-11-27](https://heniu.blog/en/h-log/hlog-2026-11-27/index.md) (2026-11-27)
 - [Log #0239: Session Summary 2026-11-27](https://heniu.blog/en/posts/log-0239/index.md) (2026-11-27)
 - [M15: 2026-11-27](https://heniu.blog/en/t-log/tlog-2026-11-27/index.md) (2026-11-27)
@@ -55,5 +56,4 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 - [Log #0229: Mass Expansion and Accretion in a High-Energy Field](https://heniu.blog/en/posts/log-0229/index.md) (2026-11-15)
 - [H1: 2026-11-13](https://heniu.blog/en/h-log/hlog-2026-11-13/index.md) (2026-11-13)
 - [M15: 2026-11-13](https://heniu.blog/en/t-log/tlog-2026-11-13/index.md) (2026-11-13)
-- [Log #0228: SESSION REPORT 2026-11-13: NDX 27943.35 (-1.22%)](https://heniu.blog/en/posts/log-0228/index.md) (2026-11-13)
 
