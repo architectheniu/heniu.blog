@@ -7,6 +7,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 ---
 
 
+> ⚠️ **ERRATA (2026-11-29, adicionada em 30.11)**  
+> O preço da semana (fechamento de segunda → fechamento de sexta) saiu com “[SEM DADOS]”, porque a telemetria de fechamento de 27/11 não tinha preços (veja a errata no [Log #0239](/pt-br/posts/log-0239/)). Após a correção:
+> - NDX: **26746.10 → 26726.39 (-19.71 pts | -0.07%)**, segundo os fechamentos oficiais do índice;
+> - NQ: **26809.12 → 26761.00 (-48.12 pts | -0.18%)**;
+> - QQQ: **650.94 → 650.75 (-0.19 USD | -0.03%)**.
+>
+> Os intervalos e o CVD da semana neste texto não incluem a sessão de 27/11. O CVD do NDX “+0” significa que não houve leituras de CVD do NDX nas sessões cobertas por este texto, e não fluxo zero. O restante do texto não muda.
+
 **Stardate:** 2026.11.29\
 **Status dos Sistemas:** Observação Externa\
 **Setor:** Bandas Internas de Volatilidade

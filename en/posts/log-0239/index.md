@@ -9,7 +9,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 **Session date:** 2026-11-27
 
-> *Session close 2026-11-27: NDX [NO DATA] [NO DATA], NQ [NO DATA] [NO DATA], QQQ [NO DATA] [NO DATA].*
+> *Session close 2026-11-27: NDX 26726.39 (+2.61%), NQ 26761.00 (+2.58%), QQQ 650.75 (+2.71%).*
 
 ---
 
@@ -27,22 +27,22 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ### Closing Telemetry
 
-* **Nasdaq-100 index (NDX):** close **[NO DATA] [NO DATA]**
-    * Cumulative flow (CVD): **[NO DATA]**
-    * Closing anomaly (MOC): **[NO DATA]**
-    * Average Daily Range (ADR) utilization: **[NO DATA]**
-    * Drawdown from Heniu's highest close: **[NO DATA]** (highest close: **[NO DATA]**, [NO DATA])
+* **Nasdaq-100 index (NDX):** close **26726.39 (+2.61%)**
+    * Cumulative flow (CVD): **87,05 M [market flare]**
+    * Closing anomaly (MOC): **+36,56 M**
+    * Average Daily Range (ADR) utilization: **81.46%**
+    * Drawdown from Heniu's highest close: **-14.41%** (highest close: **31226.82**, 2026-10-06)
 
-* **NQ futures contract:** close **[NO DATA] [NO DATA]**
-    * Cumulative flow (CVD): **[NO DATA]**
-    * Average Daily Range (ADR) utilization: **[NO DATA]**
+* **NQ futures contract:** close **26761.00 (+2.58%)**
+    * Cumulative flow (CVD): **17,36 K [accumulation]**
+    * Average Daily Range (ADR) utilization: **80.77%**
 
-* **QQQ ETF:** close **[NO DATA] [NO DATA]**
-    * Cumulative flow (CVD): **[NO DATA]**
-    * Average Daily Range (ADR) utilization: **[NO DATA]**
+* **QQQ ETF:** close **650.75 (+2.71%)**
+    * Cumulative flow (CVD): **341,4 K [demand test]**
+    * Average Daily Range (ADR) utilization: **80.07%**
 
-* **Market breadth (TICKQ):** closing reading **[NO DATA]**
-    * 200-reading average (SMA200): **[NO DATA]**
+* **Market breadth (TICKQ):** closing reading **809.00 [euphoria]**
+    * 200-reading average (SMA200): **-100.36 [market breakdown]**
 
 * **Options on QQQ:**
     * Implied volatility (IV): **29.99%**
@@ -53,6 +53,11 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
     * Share of companies above 1 trillion USD in basket capitalization: **68.99%** (change: **-0.19 pp**)
     * Average share price in the basket: **$270.95** (change: **+$7.65**)
     * Changes in the group of companies above 1 trillion USD: **unchanged**
+
+> ⚠️ **ERRATUM (2026-11-27, added 30.11)**  
+> The November 27 session ended early, at 13:00 ET (19:00 PL). A few minutes later Heniu saved the closing telemetry from a reading with no prices at all, so the entry was published with "[NO DATA]". We filled in the telemetry with the reading from 13:00:34 ET. The NDX close (26726.39, +2.61%) and the drawdown from the highest close (-14.41%) follow the official index close, because the NDX value in that reading was not yet the final close.
+>
+> The session overview was written without these data and stays unchanged.
 
 ---
 

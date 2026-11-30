@@ -7,6 +7,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ---
 
 
+> ⚠️ **ERRATUM (2026-11-29, added 30.11)**  
+> The weekly price (Monday close → Friday close) was published with "[NO DATA]", because the November 27 closing telemetry had no prices (see the erratum in [Log #0239](/en/posts/log-0239/)). After filling it in:
+> - NDX: **26746.10 → 26726.39 (-19.71 pts | -0.07%)**, based on the official index closes;
+> - NQ: **26809.12 → 26761.00 (-48.12 pts | -0.18%)**;
+> - QQQ: **650.94 → 650.75 (-0.19 USD | -0.03%)**.
+>
+> The weekly ranges and CVD in this entry do not include the November 27 session. NDX CVD "+0" means there were no NDX CVD readings in the sessions this entry covers, not zero flow. The rest of the entry stays the same.
+
 **Stardate:** 2026.11.29\
 **Systems Status:** External Observation\
 **Sector:** Inner Volatility Bands

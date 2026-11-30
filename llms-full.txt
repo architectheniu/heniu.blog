@@ -30,6 +30,14 @@ Data: 2026-11-29 09:01
 Adres: https://heniu.blog/posts/log-0240/
 
 
+> ⚠️ **ERRATUM (2026-11-29, dopisane 30.11)**  
+> Kurs tygodnia (zamknięcie poniedziałku → zamknięcie piątku) wyszedł z „[BRAK DANYCH]”, bo telemetria zamknięcia z 27.11 nie miała cen (errata w [Logu #0239](/posts/log-0239/)). Po uzupełnieniu:
+> - NDX: **26746.10 → 26726.39 (-19.71 pkt | -0.07%)**, według oficjalnych zamknięć indeksu;
+> - NQ: **26809.12 → 26761.00 (-48.12 pkt | -0.18%)**;
+> - QQQ: **650.94 → 650.75 (-0.19 USD | -0.03%)**.
+>
+> Zakresy i CVD tygodnia w tym wpisie nie obejmują sesji 27.11. CVD NDX „+0” oznacza, że w sesjach ujętych we wpisie nie było odczytów CVD NDX, a nie zerowy przepływ. Reszta wpisu się nie zmienia.
+
 **Stardate:** 2026.11.29\
 **Status Systemów:** Obserwacja Zewnętrzna\
 **Sektor:** Wewnętrzne Pasma Zmienności
@@ -119,7 +127,7 @@ Adres: https://heniu.blog/posts/log-0239/
 
 **Data sesji:** 2026-11-27
 
-> *Zamknięcie sesji 2026-11-27: NDX [BRAK DANYCH] [BRAK DANYCH], NQ [BRAK DANYCH] [BRAK DANYCH], QQQ [BRAK DANYCH] [BRAK DANYCH].*
+> *Zamknięcie sesji 2026-11-27: NDX 26726.39 (+2.61%), NQ 26761.00 (+2.58%), QQQ 650.75 (+2.71%).*
 
 ---
 
@@ -137,22 +145,22 @@ Adres: https://heniu.blog/posts/log-0239/
 
 ### Telemetria Zamknięcia
 
-* **Indeks Nasdaq-100 (NDX):** zamknięcie **[BRAK DANYCH] [BRAK DANYCH]**
-    * Przepływ skumulowany (CVD): **[BRAK DANYCH]**
-    * Anomalia na zamknięciu (MOC): **[BRAK DANYCH]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **[BRAK DANYCH]**
-    * Zejście od najwyższego zamknięcia zapisanego przez Henia: **[BRAK DANYCH]** (najwyższe zamknięcie: **[BRAK DANYCH]**, [BRAK DANYCH])
+* **Indeks Nasdaq-100 (NDX):** zamknięcie **26726.39 (+2.61%)**
+    * Przepływ skumulowany (CVD): **87,05 M [wystrzał rynku]**
+    * Anomalia na zamknięciu (MOC): **+36,56 M**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **81.46%**
+    * Zejście od najwyższego zamknięcia zapisanego przez Henia: **-14.41%** (najwyższe zamknięcie: **31226.82**, 2026-10-06)
 
-* **Kontrakt terminowy NQ:** zamknięcie **[BRAK DANYCH] [BRAK DANYCH]**
-    * Przepływ skumulowany (CVD): **[BRAK DANYCH]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **[BRAK DANYCH]**
+* **Kontrakt terminowy NQ:** zamknięcie **26761.00 (+2.58%)**
+    * Przepływ skumulowany (CVD): **17,36 K [akumulacja]**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **80.77%**
 
-* **ETF QQQ:** zamknięcie **[BRAK DANYCH] [BRAK DANYCH]**
-    * Przepływ skumulowany (CVD): **[BRAK DANYCH]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **[BRAK DANYCH]**
+* **ETF QQQ:** zamknięcie **650.75 (+2.71%)**
+    * Przepływ skumulowany (CVD): **341,4 K [test popytu]**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **80.07%**
 
-* **Szerokość rynku (TICKQ):** odczyt na zamknięciu **[BRAK DANYCH]**
-    * Średnia 200 odczytów (SMA200): **[BRAK DANYCH]**
+* **Szerokość rynku (TICKQ):** odczyt na zamknięciu **809.00 [euforia]**
+    * Średnia 200 odczytów (SMA200): **-100.36 [załamanie rynku]**
 
 * **Opcje na QQQ:**
     * Zmienność implikowana (IV): **29.99%**
@@ -163,6 +171,11 @@ Adres: https://heniu.blog/posts/log-0239/
     * Udział spółek powyżej 1 bln USD w kapitalizacji koszyka: **68.99%** (zmiana: **-0.19 pkt proc.**)
     * Średnia cena akcji w koszyku: **$270.95** (zmiana: **+$7.65**)
     * Zmiany w grupie spółek powyżej 1 bln USD: **bez zmian**
+
+> ⚠️ **ERRATUM (2026-11-27, dopisane 30.11)**  
+> Sesja 27.11 skończyła się wcześniej, o 13:00 ET (19:00 PL). Kilka minut później Heniu zapisał telemetrię zamknięcia z odczytu bez żadnych cen, dlatego wpis wyszedł z „[BRAK DANYCH]”. Telemetrię uzupełniliśmy odczytem z 13:00:34 ET. Zamknięcie NDX (26726.39, +2.61%) i zejście od najwyższego zamknięcia (-14.41%) podajemy według oficjalnego zamknięcia indeksu, bo wartość NDX w tym odczycie nie była jeszcze ostatecznym zamknięciem.
+>
+> Opis przebiegu sesji powstał bez tych danych i zostaje bez zmian.
 
 ---
 
