@@ -1,6 +1,6 @@
 # M15: 2026-11-30
 
-Data: 2026-11-30 16:29
+Data: 2026-11-30 16:44
 Adres: https://heniu.blog/t-log/tlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.11.30</h1>
+<h3>⏱️ [2026-11-30 16:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26974.32</strong> (+0.93%; od poprzedniego wpisu +51.61 pkt) · NQ <strong>27019.25</strong> (+0.95%; +59.00 pkt) · QQQ <strong>656.40 USD</strong> (+0.83%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX brak danych · CVD NQ <strong>-14.3 K</strong> [wyprzedaż] (od poprzedniego wpisu +1.66 K) · CVD QQQ <strong>-666.21 K</strong> [test podaży] · TICKQ <strong>1</strong> [test popytu] · średnia SMA200 <strong>-96.27</strong> [załamanie rynku] (+3.81) · wskaźnik kierunku <strong>-7</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>38.23 bln USD</strong> (od poprzedniego wpisu +0.12 bln USD) · udział spółek powyżej 1 bln USD <strong>68.8%</strong> (+0.0 pp) · średnia cena akcji <strong>273.35 USD</strong> (+0.38 USD) · opcje QQQ: zmienność implikowana <strong>28.21%</strong>, put/call <strong>1.11</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>26930–26950</strong> (0.09% niżej) · najbliższa powyżej ceny <strong>26980–27000</strong> (0.02% wyżej)</li>
+</ul>
+<p>Indeksy NDX i NQ odnotowały wzrosty względem poprzedniego wpisu, jednak ruch ten odbywa się przy słabnącym przepływie CVD w przypadku NQ i QQQ. Cena znajduje się obecnie wewnątrz obszaru między wsparciem a oporem.</p>
 <h3>⏱️ [2026-11-30 16:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26922.71</strong> (+0.73%; od poprzedniego wpisu +31.41 pkt) · NQ <strong>26960.25</strong> (+0.73%; +20.25 pkt) · QQQ <strong>655.01 USD</strong> (+0.61%)</li>

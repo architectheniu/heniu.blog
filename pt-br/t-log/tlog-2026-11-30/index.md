@@ -1,6 +1,6 @@
 # M15: 2026-11-30
 
-Data: 2026-11-30 16:29
+Data: 2026-11-30 16:44
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.11.30 [PT-BR]</h1>
+<h3>⏱️ [2026-11-30 16:44] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>26974.32</strong> (+0.93%; desde a entrada anterior +51.61 pts) · NQ <strong>27019.25</strong> (+0.95%; +59.00 pts) · QQQ <strong>656.40 USD</strong> (+0.83%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX sem dados · CVD NQ <strong>-14.3 K</strong> [sell-off] (desde a entrada anterior +1.66 K) · CVD QQQ <strong>-666.21 K</strong> [teste de oferta] · TICKQ <strong>1</strong> [teste de demanda] · média SMA200 <strong>-96.27</strong> [colapso do mercado] (+3.81) · indicador de direção <strong>-7</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>38.23 trilhões de USD</strong> (desde a entrada anterior +0.12 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>68.8%</strong> (+0.0 p.p.) · preço médio das ações <strong>273.35 USD</strong> (+0.38 USD) · opções sobre QQQ: volatilidade implícita <strong>28.21%</strong>, put/call <strong>1.11</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>26930–26950</strong> (0.09% abaixo) · mais próxima acima do preço <strong>26980–27000</strong> (0.02% acima)</li>
+</ul>
+<p>Os índices NDX e NQ registraram altas em relação à entrada anterior, no entanto, este movimento ocorre com um fluxo CVD enfraquecendo no caso de NQ e QQQ. O preço encontra-se atualmente dentro da área entre suporte e resistência.</p>
 <h3>⏱️ [2026-11-30 16:29] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>26922.71</strong> (+0.73%; desde a entrada anterior +31.41 pts) · NQ <strong>26960.25</strong> (+0.73%; +20.25 pts) · QQQ <strong>655.01 USD</strong> (+0.61%)</li>
