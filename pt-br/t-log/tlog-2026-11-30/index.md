@@ -1,6 +1,6 @@
 # M15: 2026-11-30
 
-Data: 2026-11-30 14:29
+Data: 2026-11-30 14:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.11.30 [PT-BR]</h1>
+<h3>⏱️ [2026-11-30 14:59] · Futuros (mercado à vista fechado)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>26909.00</strong> (+0.54%; desde a entrada anterior -54.25 pts, -0.20%) · parcela da amplitude média diária (ADR) utilizada <strong>37.36%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>4.54 K</strong> [teste de demanda] (desde a entrada anterior -1.67 K) · indicador de direção <strong>25</strong> (escala ±100; +0)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
+</ul>
+<p>Isso significa que o movimento de alta está ocorrendo com um fluxo enfraquecendo.</p>
 <h3>⏱️ [2026-11-30 14:29] · Futuros (mercado à vista fechado)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>26963.25</strong> (+0.74%; desde a entrada anterior -73.00 pts, -0.27%) · parcela da amplitude média diária (ADR) utilizada <strong>37.36%</strong></li>
