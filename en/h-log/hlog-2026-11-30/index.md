@@ -1,6 +1,6 @@
 # H1: 2026-11-30
 
-Date: 2026-11-30 17:08
+Date: 2026-11-30 18:07
 URL: https://heniu.blog/en/h-log/hlog-2026-11-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.11.30 [EN]</h1>
+<h3>📈 [2026-11-30 18:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Price situation and flows:</strong> The NDX index is currently at the swing high from 30.11 (27034.31), recording an increase of 1.15%. A divergence between price and flows was noted: despite index increases, NQ futures contracts (-2,96 K CVD) and QQQ ETF (-403,3 K CVD) show a supply test, suggesting distribution in derivatives and funds. The aggregate direction gauge of flows is -7, indicating a slight predominance of capital outflow.</li>
+<li><strong>Broad market:</strong> The TICKQ indicator is 428.00, which, given the SMA200 average at -87.38, indicates strong relative strength of the equity market in the current interval.</li>
+<li><strong>QQQ Options Analysis:</strong> The options market shows a moderate hedging sentiment; the Put-to-Call ratio (PCR) is 1.08, which with a volume of 3,444,574 indicates a slight predominance of Put positions. Implied volatility (IV) at 27.99% and the expected range of movement between 648.85 and 665.41 define the current volatility framework for the instrument.</li>
+<li><strong>Technical levels:</strong> The current drawdown is a standard drawdown (below the median and 80. percentile of historical corrections). Key volume zones are support in the 26980–27000 range (0.8% volume) and resistance in the 27060–27080 range (1.0% volume).</li>
+</ul>
+<p>H-Log Report: 2026-11-30 18:07</p>
 <h3>📈 [2026-11-30 17:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
