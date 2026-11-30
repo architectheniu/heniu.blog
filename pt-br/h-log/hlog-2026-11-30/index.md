@@ -1,6 +1,6 @@
 # H1: 2026-11-30
 
-Data: 2026-11-30 10:08
+Data: 2026-11-30 11:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.11.30 [PT-BR]</h1>
+<h3>📈 [2026-11-30 11:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong>. a sessão à vista (Spot) está atualmente fechada.</p>
+<ul>
+<li><strong>Status do mercado e contratos NQ:</strong> Os contratos NQ estão sendo negociados em 26966.25 (+0.75%), com o fluxo acumulado (CVD) em 7,08 mil ações, o que indica um teste de demanda no after-hours.</li>
+<li><strong>Análise de fluxo e sentimento:</strong> O indicador de direção de fluxo agregado é 35, o que significa uma vantagem moderada na entrada de capital. Na sessão à vista (Spot) encerrada, foi registrada acumulação no índice NDX (CVD: 28,97 M) e um teste de demanda no ETF QQQ (CVD: 343,94 K).</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 29.70%, e o Put/Call Ratio em 1.03 sugere uma leve vantagem em posições de hedge. O alcance de movimento esperado pelo mercado com base no volume de 5,659,363 contratos está na faixa de 640.90 a 661.08.</li>
+<li><strong>Níveis técnicos:</strong> A correção atual do índice NDX (-0.12% desde o pico de 27.11) é classificada como um recuo comum, com caráter mais raso do que as correções anteriores neste ciclo. O suporte mais próximo encontra-se na zona de volume 26690–26710, enquanto a resistência está localizada na faixa de 26890–26910.</li>
+</ul>
+<p>Relatório H-Log: 2026-11-30 11:07</p>
 <h3>📈 [2026-11-30 10:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>A sessão de futuros</strong></p>
