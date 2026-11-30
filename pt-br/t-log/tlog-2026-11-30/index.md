@@ -1,6 +1,6 @@
 # M15: 2026-11-30
 
-Data: 2026-11-30 17:44
+Data: 2026-11-30 17:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.11.30 [PT-BR]</h1>
+<h3>⏱️ [2026-11-30 17:59] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27025.22</strong> (+1.12%; desde a entrada anterior +76.46 pts) · NQ <strong>27068.75</strong> (+1.14%; +79.50 pts) · QQQ <strong>657.63 USD</strong> (+1.02%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX sem dados · CVD NQ <strong>-3.86 K</strong> [teste de oferta] (desde a entrada anterior +9.12 K) · CVD QQQ <strong>-439.85 K</strong> [teste de oferta] · TICKQ <strong>324</strong> [disparada do mercado] · média SMA200 <strong>-90.09</strong> [colapso do mercado] (+3.08) · indicador de direção <strong>-7</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>38.34 trilhões de USD</strong> (desde a entrada anterior +0.06 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>68.8%</strong> (+0.0 p.p.) · preço médio das ações <strong>273.79 USD</strong> (+0.71 USD) · opções sobre QQQ: volatilidade implícita <strong>28.08%</strong>, put/call <strong>1.08</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> preço dentro da zona <strong>27020–27040</strong> · mais próxima abaixo do preço <strong>26980–27000</strong> (0.09% abaixo) · mais próxima acima do preço <strong>27060–27080</strong> (0.13% acima)</li>
+</ul>
+<p>Os valores dos índices NDX, NQ e QQQ subiram em comparação com a entrada anterior. Embora o fluxo CVD para NQ permaneça negativo, houve uma melhora em relação à leitura anterior, o que significa que as altas de preços estão ocorrendo com um fluxo em melhora. O preço atual está próximo da resistência, sendo que o suporte mais próximo está mais distante dele do que a resistência mais próxima.</p>
 <h3>⏱️ [2026-11-30 17:44] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>26948.76</strong> (+0.83%; desde a entrada anterior -14.22 pts) · NQ <strong>26989.25</strong> (+0.84%; -18.00 pts) · QQQ <strong>655.78 USD</strong> (+0.74%)</li>
