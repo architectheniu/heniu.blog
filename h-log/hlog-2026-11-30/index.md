@@ -1,6 +1,6 @@
 # H1: 2026-11-30
 
-Data: 2026-11-30 17:07
+Data: 2026-11-30 18:07
 Adres: https://heniu.blog/h-log/hlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.11.30</h1>
+<h3>📈 [2026-11-30 18:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX znajduje się obecnie przy szczycie swingu z dnia 30.11 (27034.31), notując wzrost o 1.15%. Odnotowano rozbieżność między ceną a przepływami: mimo wzrostów indeksu, kontrakty NQ (-2,96 K CVD) oraz ETF QQQ (-403,3 K CVD) wykazują test podaży, co sugeruje dystrybucję w instrumentach pochodnych i funduszach. Zbiorczy wskaźnik kierunku przepływów wynosi -7, co wskazuje na lekką przewagę odpływu kapitału.</li>
+<li><strong>Szeroki rynek:</strong> Wskaźnik TICKQ wynosi 428.00, co przy średniej SMA200 na poziomie -87.38 wskazuje na silną siłę relatywną rynku akcji w bieżącym interwale.</li>
+<li><strong>Analiza opcji QQQ:</strong> Rynek opcji wykazuje umiarkowane nastawienie zabezpieczające; stosunek wolumenu Put do Call (PCR) wynosi 1.08, co przy wolumenie 3,444,574 wskazuje na lekką przewagę pozycji typu Put. Zmienność implikowana (IV) na poziomie 27.99% oraz oczekiwany zasięg ruchu w przedziale 648.85 do 665.41 definiują bieżące ramy zmienności dla instrumentu.</li>
+<li><strong>Poziomy techniczne:</strong> Bieżące cofnięcie ma charakter zwykłego cofnięcia (poniżej mediany i 80. percentyla historycznych korekt). Kluczowe strefy wolumenu to wsparcie w przedziale 26980–27000 (0.8% wolumenu) oraz opór w przedziale 27060–27080 (1.0% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-11-30 18:07</p>
 <h3>📈 [2026-11-30 17:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
