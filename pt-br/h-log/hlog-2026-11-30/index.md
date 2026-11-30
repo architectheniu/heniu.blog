@@ -1,6 +1,6 @@
 # H1: 2026-11-30
 
-Data: 2026-11-30 18:08
+Data: 2026-11-30 19:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.11.30 [PT-BR]</h1>
+<h3>📈 [2026-11-30 19:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> O Índice NDX encontra-se atualmente no topo do swing do dia 30.11, atingindo o nível 27138.85 (+1.55%). Foi registrado um forte influxo de capital no mercado à vista (CVD NDX = 87,55 M), o que também é confirmado pelos contratos NQ (CVD 3,64 K) e pelo ETF QQQ (CVD 17,66 K), indicando um teste de demanda. O indicador de direção de fluxos é 58, o que significa a predominância do influxo de capital. A Amplitude de mercado (TICKQ) apresenta o valor 440.00, o que é um resultado significativamente acima da média SMA200 (-77.40).</li>
+<li><strong>Análise de opções sobre QQQ:</strong> Com o volume de opções em 4,541,613, o Put/Call Ratio é de 1.05, o que sugere uma leve predominância de posições de hedge ou expectativa de maior volatilidade. A volatilidade implícita (IV) é de 27.24%, e o alcance esperado de movimento para o QQQ está na faixa de 648.09 a 664.23.</li>
+<li><strong>Contexto técnico e níveis:</strong> O recuo atual é classificado como um recuo comum (nível da mediana de correções históricas). A maior correção registrada neste período foi de -12.85%. A zona de suporte mais próxima (nó de volume) está na faixa de 27060–27080, enquanto a zona de resistência está acima do nível 27160–27180.</li>
+</ul>
+<p>Relatório H-Log: 2026-11-30 19:07</p>
 <h3>📈 [2026-11-30 18:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
