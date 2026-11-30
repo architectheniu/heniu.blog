@@ -1,6 +1,6 @@
 # H1: 2026-11-30
 
-Date: 2026-11-30 15:08
+Date: 2026-11-30 16:08
 URL: https://heniu.blog/en/h-log/hlog-2026-11-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,26 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.11.30 [EN]</h1>
+<h3>📈 [2026-11-30 16:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Price situation and flows:</strong> The NDX index is currently at the swing high from 30.11 at the level of 26948.01 (+0.83%). Despite the increase in the index price, cumulative flow (CVD) data indicates supply pressure: NQ futures contracts show CVD at −9,58 K, and the QQQ ETF records CVD at −376,72 K. The aggregate flow direction gauge is -7, which means a slight advantage in capital distribution. Market breadth (TICKQ) is 52.00, which, with a SMA200 average of -99.57, indicates current strength of the buying sides in the broad Nasdaq spectrum.</p>
+</li>
+<li>
+<p><strong>QQQ options analysis:</strong> The options market shows implied volatility (IV) at a level of 28.87% with a volume of 569,735 contracts. The Put/Call Volume Ratio is 1.04, suggesting a slight advantage of Put positions, which may indicate hedging by investors. The expected range of movement for QQQ is between 646.45 and 666.43 points.</p>
+</li>
+<li>
+<p><strong>Technical levels:</strong> The current correction is a simple pullback, being shallower than the previous 10 corrections recorded in memory (the largest was -12.85%). Key volume nodes (support and resistance zones) are located in the following ranges:</p>
+<ul>
+<li><strong>Support:</strong> Zone 26890–26910 (0.6% volume), last price contact 19.11.</li>
+<li><strong>Resistance:</strong> Zone 26980–27000 (0.8% volume), last price contact 19.11.</li>
+<li><strong>Near neutral zone:</strong> 26930–26950 (0.5% volume).</li>
+</ul>
+</li>
+</ul>
+<p>H-Log Report: 2026-11-30 16:07</p>
 <h3>📈 [2026-11-30 15:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
