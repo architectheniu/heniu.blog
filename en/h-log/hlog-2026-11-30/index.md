@@ -1,6 +1,6 @@
 # H1: 2026-11-30
 
-Date: 2026-11-30 12:08
+Date: 2026-11-30 13:07
 URL: https://heniu.blog/en/h-log/hlog-2026-11-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.11.30 [EN]</h1>
+<h3>📈 [2026-11-30 13:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status:</strong> the cash session (Spot) is currently closed. Analysis based on NQ futures contracts and data from the regular session close.</li>
+<li><strong>NQ contract situation:</strong> contract price is 26935.25 (+0.64%), with cumulative flow (CVD) at 6.57 K, indicating a demand test in current after-hours trading.</li>
+<li><strong>Level analysis:</strong> the NDX Star is in a phase of a regular drawdown from the peak of 27.11 (26757.20), currently amounting to -0.12% (-31 pts). The nearest support level (volume node) is in the 26690–26710 range, while resistance is located in the 26890–26910 zone.</li>
+<li><strong>Sentiment and options:</strong> the aggregate direction gauge is 25, indicating a moderate advantage in capital inflow. The QQQ ETF options market (volume 5,659,363) shows a Put/Call Ratio of 1.03, suggesting a slight advantage of hedging positions or anticipation of higher volatility, with implied volatility (IV) at 29.70% and an expected price range between 640.90 and 661.08.</li>
+</ul>
+<p>H-Log Report: 2026-11-30 13:07</p>
 <h3>📈 [2026-11-30 12:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
