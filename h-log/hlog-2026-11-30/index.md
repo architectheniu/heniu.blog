@@ -1,6 +1,6 @@
 # H1: 2026-11-30
 
-Data: 2026-11-30 18:07
+Data: 2026-11-30 19:07
 Adres: https://heniu.blog/h-log/hlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.11.30</h1>
+<h3>📈 [2026-11-30 19:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX znajduje się obecnie na szczycie swingu z dnia 30.11, osiągając poziom 27138.85 (+1.55%). Odnotowano silny napływ kapitału na rynku kasowym (CVD NDX = 87,55 M), co potwierdzają również kontrakty NQ (CVD 3,64 K) oraz ETF QQQ (CVD 17,66 K), wskazując na testowanie popytu. Wskaźnik kierunku przepływów wynosi 58, co oznacza przewagę napływu kapitału. Szeroki rynek Nasdaq (TICKQ) wykazuje wartość 440.00, co jest wynikiem znacznie powyżej średniej SMA200 (-77.40).</li>
+<li><strong>Analiza opcji QQQ:</strong> Przy wolumenie opcji na poziomie 4,541,613, wskaźnik Put/Call Ratio wynosi 1.05, co sugeruje lekką przewagę pozycji zabezpieczających (hedgingu) lub oczekiwania na większą zmienność. Zmienność implikowana (IV) wynosi 27.24%, a oczekiwany zasięg ruchu dla QQQ mieści się w przedziale od 648.09 do 664.23.</li>
+<li><strong>Kontekst techniczny i poziomy:</strong> Bieżące cofnięcie jest klasyfikowane jako zwykłe cofnięcie (poziom mediany historycznych korekt). Największa odnotowana korekta w tym okresie wynosiła -12.85%. Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27060–27080, natomiast strefa oporu znajduje się powyżej poziomu 27160–27180.</li>
+</ul>
+<p>Raport H-Log: 2026-11-30 19:07</p>
 <h3>📈 [2026-11-30 18:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
