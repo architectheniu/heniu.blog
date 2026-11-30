@@ -1,6 +1,6 @@
 # M15: 2026-11-30
 
-Data: 2026-11-30 10:00
+Data: 2026-11-30 10:29
 Adres: https://heniu.blog/t-log/tlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.11.30</h1>
+<h3>⏱️ [2026-11-30 10:29] · Kontrakty terminowe (rynek kasowy zamknięty)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>27004.00</strong> (+0.89%; od poprzedniego wpisu -48.50 pkt, -0.18%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>37.36%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>7.42 K</strong> [test popytu] (od poprzedniego wpisu -2.02 K) · wskaźnik kierunku <strong>35</strong> (skala ±100; +0)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej o 15:30 czasu polskiego.</li>
+</ul>
+<p>Cena kontraktu NQ spadła w porównaniu do poprzedniego wpisu, mimo że nadal utrzymuje się na wartości dodatniej. Wskaźnik kierunku nie wykazuje zgodności z przepływem CVD, ponieważ ten drugi zmierza w stronę testowania popytu, podczas gdy wskaźnik kierunku znajduje się w obszarze neutralnym.</p>
 <h3>⏱️ [2026-11-30 09:59] · Kontrakty terminowe (rynek kasowy zamknięty)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>27052.50</strong> (+1.07%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>37.36%</strong></li>
