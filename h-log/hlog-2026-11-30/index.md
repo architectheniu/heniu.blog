@@ -1,6 +1,6 @@
 # H1: 2026-11-30
 
-Data: 2026-11-30 15:07
+Data: 2026-11-30 16:07
 Adres: https://heniu.blog/h-log/hlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,26 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.11.30</h1>
+<h3>📈 [2026-11-30 16:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX znajduje się obecnie przy szczycie swingu z dnia 30.11 na poziomie 26948.01 (+0.83%). Mimo wzrostu ceny indeksu, dane dotyczące przepływów skumulowanych (CVD) wskazują na presję podażową: kontrakty NQ wykazują CVD na poziomie −9,58 K, a ETF QQQ odnotowuje CVD na poziomie −376,72 K. Zbiorczy wskaźnik kierunku przepływów wynosi -7, co oznacza lekką przewagę dystrybucji kapitału. Szeroki rynek (TICKQ) wynosi 52.00, co przy średniej SMA200 wynoszącej -99.57 wskazuje na obecną siłę stron kupujących w szerokim spektrum Nasdaq.</p>
+</li>
+<li>
+<p><strong>Analiza opcji QQQ:</strong> Rynek opcji wykazuje zmienność implikowaną (IV) na poziomie 28.87% przy wolumenie 569,735 kontraktów. Put/Call Volume Ratio wynosi 1.04, co sugeruje lekką przewagę pozycji typu Put, mogącą świadczyć o budowaniu zabezpieczeń (hedgingu) przez inwestorów. Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale od 646.45 do 666.43 punktów.</p>
+</li>
+<li>
+<p><strong>Poziomy techniczne:</strong> Bieżąca korekta ma charakter zwykłego cofnięcia, będąc płytszą niż 10 poprzednich korekt odnotowanych w pamięci (największa wyniosła -12.85%). Kluczowe węzły wolumenu (strefy wsparcia i oporu) znajdują się w następujących przedziałach:</p>
+<ul>
+<li><strong>Wsparcie:</strong> Strefa 26890–26910 (0.6% wolumenu), ostatni kontakt cenowy 19.11.</li>
+<li><strong>Opór:</strong> Strefa 26980–27000 (0.8% wolumenu), ostatni kontakt cenowy 19.11.</li>
+<li><strong>Bliska strefa neutralna:</strong> 26930–26950 (0.5% wolumenu).</li>
+</ul>
+</li>
+</ul>
+<p>Raport H-Log: 2026-11-30 16:07</p>
 <h3>📈 [2026-11-30 15:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
