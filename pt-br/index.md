@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [Fundamentos #0100: Transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-11-30-0100/index.md) (2026-11-30)
 - [H1: 2026-11-30](https://heniu.blog/pt-br/h-log/hlog-2026-11-30/index.md) (2026-11-30)
 - [M15: 2026-11-30](https://heniu.blog/pt-br/t-log/tlog-2026-11-30/index.md) (2026-11-30)
 - [Log #0240: Expansão de Massa com Radiação de Largura Negativa](https://heniu.blog/pt-br/posts/log-0240/index.md) (2026-11-29)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [M15: 2026-11-16](https://heniu.blog/pt-br/t-log/tlog-2026-11-16/index.md) (2026-11-16)
 - [Log #0230: Resumo da sessão 2026-11-16: NDX 27204.67 (-2.67%)](https://heniu.blog/pt-br/posts/log-0230/index.md) (2026-11-16)
 - [Fundamentos #0082: Relatórios de empresas: Booking, QUALCOMM, Moderna; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-11-16-0082/index.md) (2026-11-16)
-- [Log #0229: Expansão de Massa e Acreção em Campo de Alta Energia](https://heniu.blog/pt-br/posts/log-0229/index.md) (2026-11-15)
 

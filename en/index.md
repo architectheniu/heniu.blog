@@ -6,6 +6,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [Fundamentals #0100: Insider transactions](https://heniu.blog/en/f-log/flog-2026-11-30-0100/index.md) (2026-11-30)
 - [H1: 2026-11-30](https://heniu.blog/en/h-log/hlog-2026-11-30/index.md) (2026-11-30)
 - [M15: 2026-11-30](https://heniu.blog/en/t-log/tlog-2026-11-30/index.md) (2026-11-30)
 - [Log #0240: Mass Expansion with Negative Breadth Radiation](https://heniu.blog/en/posts/log-0240/index.md) (2026-11-29)
@@ -55,5 +56,4 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 - [M15: 2026-11-16](https://heniu.blog/en/t-log/tlog-2026-11-16/index.md) (2026-11-16)
 - [Log #0230: SESSION REPORT 2026-11-16: NDX 27204.67 (-2.67%)](https://heniu.blog/en/posts/log-0230/index.md) (2026-11-16)
 - [Fundamentals #0082: Company filings: Booking, QUALCOMM, Moderna; insider transactions](https://heniu.blog/en/f-log/flog-2026-11-16-0082/index.md) (2026-11-16)
-- [Log #0229: Mass Expansion and Accretion in a High-Energy Field](https://heniu.blog/en/posts/log-0229/index.md) (2026-11-15)
 

@@ -7,6 +7,23 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0100: Insider transactions
+
+Date: 2026-11-30 10:10
+URL: https://heniu.blog/en/f-log/flog-2026-11-30-0100/
+
+
+Insiders sold shares for 8.5 million USD, including 5.4 million USD from 10b5-1 plans; market purchases amounted to 0. The largest sale was reported by DoorDash (DASH) insiders: 3.4 million USD, and the second largest was 3.1 million USD in O'Reilly Automotive (ORLY).
+
+Ramon Parises Odems, senior vice president of operations and sales in northeastern stores at O'Reilly Automotive (ORLY), sold 30,000 shares worth 2.9 million USD.
+
+Prabir Adarkar, CEO and COO of DoorDash (DASH), sold 16,323 shares worth 2.6 million USD as part of a 10b5-1 plan.
+
+11 other transactions were also reported.
+
+
+---
+
 ## Log #0240: Mass Expansion with Negative Breadth Radiation
 
 Date: 2026-11-29 09:01
@@ -1285,92 +1302,5 @@ Booking (BKNG): 8-K: 1.01 material definitive agreement, 2.03 financial obligati
 QUALCOMM (QCOM): 8-K: 1.01 material definitive agreement, 8.01 other events (Document: 8-K 1.01,8.01,9.01; Filing date (US time): 13.11; 8-K 1.01 content (entry into a material definitive agreement): agreement: Material Definitive Agreement; quote (EN): „On November 12, 2026, QUALCOMM Incorporated (the Company) executed an Officers’ Certificate (the Officers’ Certificate), in accordance with Sections 2.02, 2.03, 10.04 and 10.05 of the Indenture dated May 20, 2015 (the Base Indenture and, together with the Officers’ Certificate, the Indenture) between the Company and…”; 8-K 8.01 content (other event): quote (EN): „On November 9, 2026, the Company entered into an underwriting agreement (the Underwriting Agreement) with BNP Paribas Securities Corp., BofA Securities, Inc., Deutsche Bank Securities Inc., J.P. Morgan Securities LLC and Morgan Stanley & Co. LLC, on behalf of the several Underwriters listed in Schedule I thereto (the…”; Source (SEC): https://www.sec.gov/Archives/edgar/data/804328/000110465926127163/0001104659-26-127163-index.htm).
 
 Moderna (MRNA): 8-K: 5.02 changes in management/board (Document: 8-K 5.02,9.01; Filing date (US time): 13.11; 8-K 5.02 content (change in management or board): position: Chief Legal Officer; type of change: retirement; date: 13.11.2026; successor: not specified; quote (EN): „On November 13, 2026 , Moderna, Inc. (the “Company”) entered into a Transitional Services and Retirement Agreement (the “Retirement Agreement”) with Shannon Thyme Klinger, the Company’s Chief Legal Officer, that sets forth the terms of Ms. Klinger’s retirement from the Company.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1682852/000168285226000205/0001682852-26-000205-index.htm).
-
-
----
-
-## Log #0229: Mass Expansion and Accretion in a High-Energy Field
-
-Date: 2026-11-15 09:00
-URL: https://heniu.blog/en/posts/log-0229/
-
-
-**Stardate:** 2026.11.15\
-**Systems Status:** External Observation\
-**Sector:** Inner Volatility Belts
-
----
-
-### Weekly Telemetry: Opening and Closing Balance
-
-> *The week was characterized by a rapid expansion of the mass trajectory of the NDX and QQQ, driven by a strong inflow of CVD fuel and an increase in total T-Mass by 0.90 trillion USD. The system entered a state of high density, confirmed by an increase in the Singularity's share within the Core structure.*
-
-* **Subspace Scanner (Weekly Mass Balance):**
-    * *System T-Mass (Open → Close):* **38.73 trillion USD → 39.63 trillion USD**
-    * *Weekly Mass Delta:* **+0.90 trillion USD (+2.32%)**
-    * *Core Density (Heavy Nine):* **66.89% → 68.68%** (Delta: **+1.79 pp**)
-    * *Average Action (Periphery Temperature):* **$276.96 → $288.76** (Delta: **+$11.80 | +4.26%**)
-    * *Core Composition Fluctuation (>1 trillion USD):* **Friday: above 1 trillion USD entered: WMT**
-
-* **the NDX Star (Sun — 5 Session Balance):**
-    * *Price (Previous Friday Close → Friday Close):* **26987.87 → 27943.35 (+955.48 pts | +3.54%)**
-    * *Weekly Range (Extremes):* **27465.64 — 28585.29 (Amplitude: 1119.65 pts)**
-    * *Cumulative energy flow (CVD Weekly):* **+64.53 M [market flare]**
-
-* **the NQ Probe (Mercury — 5 Session Balance):**
-    * *Price (Previous Friday Close → Friday Close):* **27083.70 → 27917.25 (+833.55 pts | +3.08%)**
-    * *Weekly Range (Extremes):* **26800.25 — 28686.50 (Amplitude: 1886.25 pts)**
-    * *Cumulative energy flow (CVD Weekly):* **+10.75 K [accumulation]**
-
-* **the Dyson Sphere (QQQ — 5 Session Balance):**
-    * *Price (Previous Friday Close → Friday Close):* **656.20 → 679.90 (+23.70 USD | +3.61%)**
-    * *Weekly Range (Extremes):* **668.06 — 695.31 (Amplitude: 27.25 USD)**
-    * *Cumulative Population Flow (CVD Weekly):* **+1.25 M [accumulation]**
-
-* **Background Radiation (TICKQ — Weekly Market Breadth):**
-    * *Weekly Average Radiation (TICKQ SMA200):* **+30.74 [accumulation]**
-    * *Weekly Radiation Range:* **Min -1.20 / Max +60.88**
-
-* **Gravitational Structure (Options — the Dyson Sphere):**
-    * *Implied Volatility (IV):* **25.14%** (Weekly Average: **24.99%** | Change from Monday: **+0.05 pp**)
-    * *Position Structure (Put/Call OI):* **1.13**
-
----
-
-### Logbook: Mass Expansion and Accretion in a High-Energy Field
-
-**1. Weekly Trajectory and Price Volatility (Monday–Friday Session overview)**
-The system passed through a cycle of strong expansion. the NDX Star evolved from the 26987.87 level to 27943.35, noting an increase of 955.48 pts (+3.54%) with a weekly fluctuation amplitude of 1119.65 pts (extremes: 27465.64 — 28585.29). the NQ Probe showed a greater movement amplitude (1886.25 pts), oscillating in the 26800.25 — 28686.50 range, ending the cycle at the 27917.25 level (+3.08%). the Dyson Sphere (QQQ) maintained consistency with the NDX movement, rising by 3.61% (from 656.20 to 679.90 USD) with an amplitude of 27.25 USD. The entire system exhibited an expansive movement character, striving toward new gravitational levels.
-
-**2. Energy Balance and Cumulative fuel (Weekly CVD and Volume)**
-The energy balance indicates the dominance of aggressive demand. The strongest signal comes from the Central Star (NDX), where cumulative CVD amounted to +64.53M, defining the state as a "market flare". the NQ Probe and the QQQ Dyson Sphere showed an accumulation profile, with +10.75K and +1.25M respectively in cumulative flow. Background Radiation (TICKQ SMA200) at the +30.74 level confirms the persistence of accumulation processes throughout the 5-session cycle.
-
-**3. Mass Evolution, Core Densification, and Option Shields**
-A significant increase in the system's total mass (T-Mass) occurred, which rose from 38.73 trillion USD to 39.63 trillion USD (+2.32%). Core Density was strengthened, rising from 66.89% to 68.68%. Within the Core composition (Singularities >1 trillion USD), a fluctuation was noted on Friday: WMT became a new Class 0 mass. The average action of all objects increased by 4.26% ($288.76). Option shields remain stable; Implied Volatility (IV) oscillates around 25.14% (marginal change of +0.05 pp from the beginning of the week), with a Put/Call OI ratio at the 1.13 level.
-
-**Quantum Verdict:**
-The system is in a phase of strong mass accretion and energy concentration in Singularities. The high CVD balance, combined with the simultaneous increase in Core density, indicates the stabilization of a new, higher gravitational orbit.
-
-**Status:** EXTERNAL OBSERVATION. Shields active.
-
-**End of log.**
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Quantum Market Cosmology: Logbook",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Algorithmic Trading, Order Flow Cosmology, Market Microstructure, macro, weekly-report"
-}
-</script>
 
 
