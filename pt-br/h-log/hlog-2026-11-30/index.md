@@ -1,6 +1,6 @@
 # H1: 2026-11-30
 
-Data: 2026-11-30 14:08
+Data: 2026-11-30 15:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.11.30 [PT-BR]</h1>
+<h3>📈 [2026-11-30 15:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li>A sessão à vista (Spot) está atualmente fechada; a análise baseia-se na atividade dos contratos futuros NQ e nos dados do fechamento da sessão regular. Os contratos NQ estão sendo negociados em 26915.00 (+0.57%), com um fluxo acumulado CVD de 3,65K, o que indica um teste de demanda no after-hours.</li>
+<li>O Índice NDX registrou um Recuo desde o pico do Heniu de 0.12% (-31 pts) em relação ao pico do dia 27.11 (26757.20). A correção atual é mais rasa do que todas as 10 correções históricas registradas na memória do sistema.</li>
+<li>Níveis técnicos cruciais: a zona de suporte mais próxima está no intervalo 26690–26710 (0.6% de volume), enquanto a resistência está localizada no intervalo 26890–26910 (0.6% de volume).</li>
+<li>O indicador de direção do fluxo é 30, o que sinaliza uma vantagem moderada na entrada de capital no mercado.</li>
+<li>Os dados do mercado de opções sobre QQQ (volume 31,226) mostram uma Put/Call Ratio de 1.24, o que sugere a dominância de posições de hedge ou a expectativa de maior pressão de venda. A volatilidade implícita (IV) é de 28.96%, e o alcance esperado do movimento dentro das opções está no intervalo de 637.64 a 664.34 pontos.</li>
+</ul>
+<p>Relatório H-Log: 2026-11-30 15:07</p>
 <h3>📈 [2026-11-30 14:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
