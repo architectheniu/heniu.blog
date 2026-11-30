@@ -1,6 +1,6 @@
 # H1: 2026-11-30
 
-Data: 2026-11-30 13:08
+Data: 2026-11-30 14:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-11-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.11.30 [PT-BR]</h1>
+<h3>📈 [2026-11-30 14:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Estado do mercado:</strong> a sessão à vista (Spot) está atualmente fechada. A negociação ocorre nos contratos futuros NQ, cujo preço é 27021.25 (+0.96%), com o fluxo acumulado (CVD) em 7,81 K, o que indica um teste de demanda na sessão de futuros.</li>
+<li><strong>Análise de fluxos:</strong> O indicador de direção de fluxos agregado é 25, o que significa uma vantagem moderada na entrada de capital.</li>
+<li><strong>Contexto técnico:</strong> O índice NDX está em uma fase de recuo comum desde o pico de 27.11 (26757.20), representando atualmente -0.12% (-31 pkt). Trata-se de uma correção de caráter superficial em comparação com os movimentos históricos. Os níveis de suporte mais próximos (nó de volume) encontram-se na faixa de 26690–26710, enquanto a resistência está na zona de 26890–26910.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 29.70%, e o Put/Call Volume Ratio está em 1.03, o que sugere uma leve vantagem de posições de proteção (put) sobre as posições compradas (call). O alcance esperado de movimento para a Esfera de Dyson (QQQ) situa-se na faixa de 640.90 a 661.08 com um volume de opções de 5,659,363.</li>
+</ul>
+<p>Relatório H-Log: 2026-11-30 14:07</p>
 <h3>📈 [2026-11-30 13:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
