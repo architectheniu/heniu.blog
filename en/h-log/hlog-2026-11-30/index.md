@@ -8,6 +8,9 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.11.30 [EN]</h1>
+<blockquote>
+<p>⚠️ <strong>Erratum 2026-12-01:</strong> the 26700 level and the 26690–26710 zone were removed; they were based on incorrect volume data.</p>
+</blockquote>
 <h3>📈 [2026-11-30 19:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
@@ -63,7 +66,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 <ul>
 <li>The cash session (Spot) is currently closed; analysis is based on NQ futures contract activity and data from the regular session close. NQ contracts are trading at 26915.00 (+0.57%), with a cumulative flow (CVD) of 3.65K, indicating a demand test in after-hours trading.</li>
 <li>The NDX index recorded a drawdown of 0.12% (-31 pts) from the peak on 27.11 (26757.20). The current correction is shallower than all 10 historical corrections recorded in the system memory.</li>
-<li>Key technical levels: the nearest support zone is located in the 26690–26710 range (0.6% volume), while resistance is located in the 26890–26910 range (0.6% volume).</li>
+<li>Key technical levels: resistance is located in the 26890–26910 range (0.6% volume).</li>
 <li>The direction gauge is 30, signaling a moderate advantage of capital inflow into the market.</li>
 <li>Data from the QQQ options market (volume 31,226) shows a Put/Call Ratio of 1.24, suggesting a dominance of hedging positions or expectations of greater selling pressure. Implied volatility (IV) is 28.96%, and the expected move range within options is between 637.64 to 664.34 points.</li>
 </ul>
@@ -74,7 +77,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 <ul>
 <li><strong>Market status:</strong> The cash session (Spot) is currently closed. Trading is taking place on the NQ futures contract, priced at 27021.25 (+0.96%), with cumulative flow (CVD) at 7.81 K, indicating a demand test in the futures session.</li>
 <li><strong>Flow analysis:</strong> The aggregate direction gauge is 25, which signifies a moderate advantage in capital inflow.</li>
-<li><strong>Technical context:</strong> The NDX index is in a phase of a standard drawdown from the peak of 27.11 (26757.20), currently amounting to -0.12% (-31 pts). This is a shallow correction in the context of historical movements. The nearest support levels (volume node) are located in the 26690–26710 range, while resistance is in the 26890–26910 zone.</li>
+<li><strong>Technical context:</strong> The NDX index is in a phase of a standard drawdown from the peak of 27.11 (26757.20), currently amounting to -0.12% (-31 pts). This is a shallow correction in the context of historical movements. The nearest resistance (volume node) is in the 26890–26910 zone.</li>
 <li><strong>Options market:</strong> Implied volatility (IV) is 29.70%, and the Put/Call Volume Ratio stands at 1.03, suggesting a slight advantage of hedging positions (put) over long positions (call). The expected range of movement for QQQ is between 640.90 and 661.08 with an options volume of 5,659,363.</li>
 </ul>
 <p>H-Log Report: 2026-11-30 14:07</p>
@@ -84,7 +87,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 <ul>
 <li><strong>Market status:</strong> the cash session (Spot) is currently closed. Analysis based on NQ futures contracts and data from the regular session close.</li>
 <li><strong>NQ contract situation:</strong> contract price is 26935.25 (+0.64%), with cumulative flow (CVD) at 6.57 K, indicating a demand test in current after-hours trading.</li>
-<li><strong>Level analysis:</strong> the NDX Star is in a phase of a regular drawdown from the peak of 27.11 (26757.20), currently amounting to -0.12% (-31 pts). The nearest support level (volume node) is in the 26690–26710 range, while resistance is located in the 26890–26910 zone.</li>
+<li><strong>Level analysis:</strong> the NDX Star is in a phase of a regular drawdown from the peak of 27.11 (26757.20), currently amounting to -0.12% (-31 pts). Resistance (volume node) is located in the 26890–26910 zone.</li>
 <li><strong>Sentiment and options:</strong> the aggregate direction gauge is 25, indicating a moderate advantage in capital inflow. The QQQ ETF options market (volume 5,659,363) shows a Put/Call Ratio of 1.03, suggesting a slight advantage of hedging positions or anticipation of higher volatility, with implied volatility (IV) at 29.70% and an expected price range between 640.90 and 661.08.</li>
 </ul>
 <p>H-Log Report: 2026-11-30 13:07</p>
@@ -94,7 +97,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 <ul>
 <li>The cash session (Spot) is currently closed. Analysis is based on active trading of the NQ futures contract, priced at 27058.25 (+1.10%), with a cumulative flow (CVD) at 9,24 K (demand test).</li>
 <li>The NDX index closed the cash session at 26726.39 (+2.61%), showing accumulation with CVD at 28,97 M. The current drawdown from Heniu's peak on 27.11 (26757.20) is -0.12% (-31 pts), which is classified as a regular pullback, significantly shallower than historical corrections.</li>
-<li>Key technical levels: the nearest support zone is in the 26690–26710 range (volume 0.6%), while resistance is located in the 26890–26910 range (volume 0.6%).</li>
+<li>Key technical levels: resistance is located in the 26890–26910 range (volume 0.6%).</li>
 <li>The direction gauge of flows is 35, indicating a moderate advantage of capital inflow into the market.</li>
 <li>The QQQ options market with a volume of 5,659,363 indicates a Put/Call Ratio of 1.03, suggesting a slight advantage of hedging positions or expectations for higher volatility. Implied volatility (IV) is 29.70%, and the market-expected range of movement lies between 640.90 and 661.08 points.</li>
 </ul>
@@ -106,7 +109,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 <li><strong>Market status and NQ contracts:</strong> NQ contracts are trading at 26966.25 (+0.75%), with cumulative CVD flow at 7.08k shares, indicating a demand test in the pre-market session.</li>
 <li><strong>Flow and sentiment analysis:</strong> The aggregate direction gauge is 35, indicating a moderate advantage of capital inflow. In the closed cash session, accumulation was recorded on the NDX index (CVD: 28.97 M) and a demand test on the QQQ ETF (CVD: 343.94 K).</li>
 <li><strong>QQQ options market:</strong> Implied volatility (IV) is 29.70%, and the Put/Call Ratio at 1.03 suggests a slight advantage of hedging positions. The market-expected move range based on a volume of 5,659,363 contracts falls between 640.90 and 661.08.</li>
-<li><strong>Technical levels:</strong> The current NDX index drawdown (-0.12% from the peak on 27.11) is classified as a standard pullback, shallower in nature than previous corrections in this cycle. The nearest support is located in the 26690–26710 volume zone, while resistance is located in the 26890–26910 range.</li>
+<li><strong>Technical levels:</strong> The current NDX index drawdown (-0.12% from the peak on 27.11) is classified as a standard pullback, shallower in nature than previous corrections in this cycle. Resistance is located in the 26890–26910 range.</li>
 </ul>
 <p>H-Log Report: 2026-11-30 11:07</p>
 <h3>📈 [2026-11-30 10:07]</h3>
@@ -115,7 +118,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 <ul>
 <li>The cash session (Spot) is currently closed. Trading is taking place on NQ futures contracts, priced at 27031.00 (+0.99%), with a cumulative flow (CVD) of 8.45 thousand [demand test].</li>
 <li>The NDX index closed the cash session at 26726.39 (+2.61%), showing accumulation with CVD of 28.97 M. The current drawdown from Heniu's peak on 27.11 (26757.20) is -0.12% (-31 pts), classifying the move as a standard pullback, significantly shallower than previous corrections.</li>
-<li>Key technical levels: the nearest support is located in the volume node zone 26690–26710, while resistance is defined by the 26890–26910 zone.</li>
+<li>Key technical levels: resistance is defined by the 26890–26910 zone.</li>
 <li>The direction gauge of flows is 35, indicating a moderate advantage of capital inflow into the market.</li>
 <li>Options on QQQ data (volume 5,659,363; IV 29.70%) indicate a Put/Call Ratio of 1.03, suggesting a slight advantage of hedging positions or anticipation of higher volatility. The market-expected range of movement is between 640.90 and 661.08 points.</li>
 </ul>

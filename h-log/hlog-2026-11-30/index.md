@@ -8,6 +8,9 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.11.30</h1>
+<blockquote>
+<p>⚠️ <strong>Errata 1.12.2026:</strong> usunięto poziom 26700 i strefę 26690–26710; opierały się na błędnych danych o wolumenie.</p>
+</blockquote>
 <h3>📈 [2026-11-30 19:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
@@ -63,7 +66,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 <ul>
 <li>Rynek kasowy (Spot) jest obecnie zamknięty; analiza opiera się na aktywności kontraktów terminowych NQ oraz danych z zamknięcia sesji regularnej. Kontrakty NQ notowane są na poziomie 26915.00 (+0.57%), przy skumulowanym przepływie CVD wynoszącym 3,65K, co wskazuje na testowanie popytu w handlu poza sesją.</li>
 <li>Indeks NDX odnotował cofnięcie o 0.12% (-31 pkt) od szczytu z dnia 27.11 (26757.20). Obecna korekta jest płytsza niż wszystkie 10 historycznych korekt zarejestrowanych w pamięci systemu.</li>
-<li>Kluczowe poziomy techniczne: najbliższa strefa wsparcia znajduje się w przedziale 26690–26710 (0.6% wolumenu), natomiast opór zlokalizowany jest w przedziale 26890–26910 (0.6% wolumenu).</li>
+<li>Kluczowe poziomy techniczne: opór zlokalizowany jest w przedziale 26890–26910 (0.6% wolumenu).</li>
 <li>Wskaźnik kierunku przepływów wynosi 30, co sygnalizuje umiarkowaną przewagę napływu kapitału do rynku.</li>
 <li>Dane z rynku opcji QQQ (wolumen 31,226) wykazują Put/Call Ratio na poziomie 1.24, co sugeruje dominację pozycji zabezpieczających (hedging) lub oczekiwania na większą presję sprzedażową. Zmienność implikowana (IV) wynosi 28.96%, a oczekiwany zasięg ruchu w ramach opcji mieści się w przedziale 637.64 do 664.34 punktów.</li>
 </ul>
@@ -74,7 +77,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 <ul>
 <li><strong>Stan rynku:</strong> Rynek kasowy (Spot) jest obecnie zamknięty. Handel odbywa się na kontraktach terminowych NQ, których cena wynosi 27021.25 (+0.96%), przy skumulowanym przepływie (CVD) na poziomie 7,81 K, co wskazuje na testowanie popytu w sesji futures.</li>
 <li><strong>Analiza przepływów:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi 25, co oznacza umiarkowaną przewagę napływu kapitału.</li>
-<li><strong>Kontekst techniczny:</strong> Indeks NDX znajduje się w fazie zwykłego cofnięcia od szczytu z dnia 27.11 (26757.20), wynoszącego obecnie -0.12% (-31 pkt). Jest to korekta o charakterze płytkim na tle historycznych ruchów. Najbliższe poziomy wsparcia (węzeł wolumenu) znajdują się w przedziale 26690–26710, natomiast opór w strefie 26890–26910.</li>
+<li><strong>Kontekst techniczny:</strong> Indeks NDX znajduje się w fazie zwykłego cofnięcia od szczytu z dnia 27.11 (26757.20), wynoszącego obecnie -0.12% (-31 pkt). Jest to korekta o charakterze płytkim na tle historycznych ruchów. Najbliższy opór (węzeł wolumenu) znajduje się w strefie 26890–26910.</li>
 <li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 29.70%, a wskaźnik Put/Call Volume Ratio kształtuje się na poziomie 1.03, co sugeruje lekką przewagę pozycji zabezpieczających (put) nad długimi (call). Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale od 640.90 do 661.08 przy wolumenie opcji wynoszącym 5,659,363.</li>
 </ul>
 <p>Raport H-Log: 2026-11-30 14:07</p>
@@ -84,7 +87,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 <ul>
 <li><strong>Status rynku:</strong> Rynek kasowy (Spot) jest obecnie zamknięty. Analiza oparta na kontraktach terminowych NQ oraz danych z zamknięcia sesji regularnej.</li>
 <li><strong>Sytuacja na kontraktach NQ:</strong> Cena kontraktów wynosi 26935.25 (+0.64%), przy skumulowanym przepływie CVD na poziomie 6,57 K, co wskazuje na testowanie popytu w bieżącym handlu pozagiełdowym.</li>
-<li><strong>Analiza poziomów:</strong> Indeks NDX znajduje się w fazie zwykłego cofnięcia od szczytu z dnia 27.11 (26757.20), wynoszącego obecnie -0.12% (-31 pkt). Najbliższy poziom wsparcia (węzeł wolumenu) znajduje się w przedziale 26690–26710, natomiast opór zlokalizowany jest w strefie 26890–26910.</li>
+<li><strong>Analiza poziomów:</strong> Indeks NDX znajduje się w fazie zwykłego cofnięcia od szczytu z dnia 27.11 (26757.20), wynoszącego obecnie -0.12% (-31 pkt). Opór (węzeł wolumenu) zlokalizowany jest w strefie 26890–26910.</li>
 <li><strong>Sentyment i opcje:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi 25, co wskazuje na umiarkowaną przewagę napływu kapitału. Rynek opcji QQQ (wolumen 5,659,363) wykazuje Put/Call Ratio na poziomie 1.03, co sugeruje lekką przewagę pozycji zabezpieczających (hedgingu) lub oczekiwanie na większą zmienność, przy implikowanej zmienności (IV) wynoszącej 29.70% i oczekiwanym zasięgu ruchu w przedziale 640.90 do 661.08.</li>
 </ul>
 <p>Raport H-Log: 2026-11-30 13:07</p>
@@ -94,7 +97,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 <ul>
 <li>Rynek kasowy (Spot) jest obecnie zamknięty. Analiza opiera się na aktywnym handlu kontraktami terminowymi NQ, których cena wynosi 27058.25 (+1.10%), przy skumulowanym przepływie CVD na poziomie 9,24 K (test popytu).</li>
 <li>Indeks NDX zamknął sesję kasową na poziomie 26726.39 (+2.61%), wykazując akumulację przy CVD wynoszącym 28,97 M. Bieżące cofnięcie od szczytu z 27.11 (26757.20) wynosi -0.12% (-31 pkt), co klasyfikuje się jako zwykłe cofnięcie, znacznie płytsze od historycznych korekt.</li>
-<li>Kluczowe poziomy techniczne: najbliższa strefa wsparcia znajduje się w przedziale 26690–26710 (wolumen 0.6%), natomiast opór zlokalizowany jest w przedziale 26890–26910 (wolumen 0.6%).</li>
+<li>Kluczowe poziomy techniczne: opór zlokalizowany jest w przedziale 26890–26910 (wolumen 0.6%).</li>
 <li>Wskaźnik kierunku przepływów wynosi 35, co wskazuje na umiarkowaną przewagę napływu kapitału do rynku.</li>
 <li>Rynek opcji QQQ przy wolumenie 5,659,363 wskazuje na Put/Call Ratio na poziomie 1.03, co sugeruje lekką przewagę pozycji zabezpieczających (hedging) lub oczekiwania na większą zmienność. Implikowana zmienność (IV) wynosi 29.70%, a oczekiwany przez rynek zasięg ruchu mieści się w przedziale od 640.90 do 661.08 punktów.</li>
 </ul>
@@ -106,7 +109,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 <li><strong>Status rynku i kontrakty NQ:</strong> Kontrakty NQ notowane są na poziomie 26966.25 (+0.75%), przy skumulowanym przepływie CVD na poziomie 7,08 tys. akcji, co wskazuje na testowanie popytu w sesji poza sesją regularną.</li>
 <li><strong>Analiza przepływów i sentymentu:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi 35, co oznacza umiarkowaną przewagę napływu kapitału. Na zamkniętej sesji kasowej odnotowano akumulację na indeksie NDX (CVD: 28,97 M) oraz test popytu na ETF QQQ (CVD: 343,94 K).</li>
 <li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 29.70%, a wskaźnik Put/Call Ratio na poziomie 1.03 sugeruje lekką przewagę pozycji zabezpieczających (hedgingu). Oczekiwany przez rynek zasięg ruchu w oparciu o wolumen 5,659,363 kontraktów mieści się w przedziale 640.90 do 661.08.</li>
-<li><strong>Poziomy techniczne:</strong> Obecna korekta indeksu NDX (-0.12% od szczytu z 27.11) jest klasyfikowana jako zwykłe cofnięcie, o charakterze płytszym niż dotychczasowe korekty w tym cyklu. Najbliższe wsparcie znajduje się w strefie węzła wolumenu 26690–26710, natomiast opór zlokalizowany jest w przedziale 26890–26910.</li>
+<li><strong>Poziomy techniczne:</strong> Obecna korekta indeksu NDX (-0.12% od szczytu z 27.11) jest klasyfikowana jako zwykłe cofnięcie, o charakterze płytszym niż dotychczasowe korekty w tym cyklu. Opór zlokalizowany jest w przedziale 26890–26910.</li>
 </ul>
 <p>Raport H-Log: 2026-11-30 11:07</p>
 <h3>📈 [2026-11-30 10:07]</h3>
@@ -115,7 +118,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 <ul>
 <li>Rynek kasowy (Spot) jest obecnie zamknięty. Handel odbywa się na kontraktach terminowych NQ, których cena wynosi 27031.00 (+0.99%), przy skumulowanym przepływie CVD na poziomie 8,45 tys. [test popytu].</li>
 <li>Indeks NDX zamknął sesję kasową na poziomie 26726.39 (+2.61%), wykazując akumulację z CVD wynoszącym 28,97 M. Obecne cofnięcie od szczytu z dnia 27.11 (26757.20) wynosi -0.12% (-31 pkt), co klasyfikuje ruch jako zwykłe cofnięcie, znacznie płytsze niż dotychczasowe korekty.</li>
-<li>Kluczowe poziomy techniczne: najbliższe wsparcie znajduje się w strefie węzła wolumenu 26690–26710, natomiast opór wyznaczony jest przez strefę 26890–26910.</li>
+<li>Kluczowe poziomy techniczne: opór wyznaczony jest przez strefę 26890–26910.</li>
 <li>Wskaźnik kierunku przepływów wynosi 35, co wskazuje na umiarkowaną przewagę napływu kapitału do rynku.</li>
 <li>Dane opcyjne na QQQ (wolumen 5,659,363; IV 29.70%) wskazują na Put/Call Ratio na poziomie 1.03, co sugeruje lekką przewagę pozycji zabezpieczających (hedgingu) lub oczekiwanie na większą zmienność. Oczekiwany przez rynek zasięg ruchu mieści się w przedziale 640.90 do 661.08 punktów.</li>
 </ul>

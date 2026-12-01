@@ -8,6 +8,9 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.11.30</h1>
+<blockquote>
+<p>⚠️ <strong>Errata 1.12.2026:</strong> usunięto poziom 26700 i strefę 26690–26710; opierały się na błędnych danych o wolumenie.</p>
+</blockquote>
 <h3>⏱️ [2026-11-30 19:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27156.00</strong> (+1.61%; od poprzedniego wpisu +45.67 pkt) · NQ <strong>27201.75</strong> (+1.63%; +52.75 pkt) · QQQ <strong>660.84 USD</strong> (+1.51%)</li>
@@ -118,7 +121,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 <li><strong>Rynek:</strong> NDX <strong>26891.30</strong> (+0.62%; od poprzedniego wpisu -41.25 pkt) · NQ <strong>26940.00</strong> (+0.65%; -31.25 pkt) · QQQ <strong>654.51 USD</strong> (+0.54%)</li>
 <li><strong>Przepływy i szerokość rynku:</strong> CVD NDX brak danych · CVD NQ <strong>-13.66 K</strong> [wyprzedaż] (od poprzedniego wpisu +4.38 K) · CVD QQQ <strong>-589.41 K</strong> [test podaży] · TICKQ <strong>-252</strong> [załamanie rynku] · średnia SMA200 <strong>-101.09</strong> [załamanie rynku] (-1.67) · wskaźnik kierunku <strong>-7</strong> (skala ±100; +0)</li>
 <li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>38.21 bln USD</strong> (od poprzedniego wpisu +0.28 bln USD) · udział spółek powyżej 1 bln USD <strong>68.8%</strong> (-0.1 pp) · średnia cena akcji <strong>272.78 USD</strong> (-0.33 USD) · opcje QQQ: zmienność implikowana <strong>28.45%</strong>, put/call <strong>1.02</strong></li>
-<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>26890–26910</strong> · najbliższa poniżej ceny <strong>26690–26710</strong> (0.67% niżej) · najbliższa powyżej ceny <strong>26930–26950</strong> (0.14% wyżej)</li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>26890–26910</strong> · najbliższa powyżej ceny <strong>26930–26950</strong> (0.14% wyżej)</li>
 </ul>
 <p>Od ostatniego wpisu nastąpił spadek wartości indeksów NDX i NQ. Obecnie cena znajduje się wewnątrz strefy wolumenu, a najbliższy opór i wsparcie są zlokalizowane powyżej i poniżej aktualnych notowań.</p>
 <h3>⏱️ [2026-11-30 15:59] · Sesja kasowa</h3>
@@ -136,7 +139,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 <li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.94 bln USD</strong> · udział spółek powyżej 1 bln USD <strong>68.9%</strong> · średnia cena akcji <strong>273.02 USD</strong> · opcje QQQ: zmienność implikowana <strong>28.72%</strong>, put/call <strong>1.43</strong></li>
 <li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>26930–26950</strong> · najbliższa poniżej ceny <strong>26890–26910</strong> (0.10% niżej) · najbliższa powyżej ceny <strong>26980–27000</strong> (0.16% wyżej)</li>
 </ul>
-<p>W międzyczasie doszło do przebicia wsparcia i oporu na poziomie 26700, co wywołało nagłe przepływy w obu kierunkach. Obecnie cena znajduje się w strefie wolumenu, a najbliższy opór oraz wsparcie znajdują się odpowiednio powyżej i poniżej aktualnych notowań.</p>
+<p>Obecnie cena znajduje się w strefie wolumenu, a najbliższy opór oraz wsparcie znajdują się odpowiednio powyżej i poniżej aktualnych notowań.</p>
 <p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 15:30 nagły przepływ NQ w dół; zapłon przepływu NQ; 15:35 nagły przepływ NQ w górę; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-11-30 15:29] · Kontrakty terminowe (rynek kasowy zamknięty)</h3>
 <ul>

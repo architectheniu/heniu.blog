@@ -8,6 +8,9 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.11.30 [PT-BR]</h1>
+<blockquote>
+<p>⚠️ <strong>Errata 2026-12-01:</strong> foram removidos o nível 26700 e a zona 26690–26710; baseavam-se em dados de volume incorretos.</p>
+</blockquote>
 <h3>⏱️ [2026-11-30 19:29] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27156.00</strong> (+1.61%; desde a entrada anterior +45.67 pts) · NQ <strong>27201.75</strong> (+1.63%; +52.75 pts) · QQQ <strong>660.84 USD</strong> (+1.51%)</li>
@@ -118,7 +121,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 <li><strong>Mercado:</strong> NDX <strong>26891.30</strong> (+0.62%; desde a entrada anterior -41.25 pts) · NQ <strong>26940.00</strong> (+0.65%; -31.25 pts) · QQQ <strong>654.51 USD</strong> (+0.54%)</li>
 <li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX sem dados · CVD NQ <strong>-13.66 K</strong> [sell-off] (desde a entrada anterior +4.38 K) · CVD QQQ <strong>-589.41 K</strong> [teste de oferta] · TICKQ <strong>-252</strong> [colapso do mercado] · média SMA200 <strong>-101.09</strong> [colapso do mercado] (-1.67) · indicador de direção <strong>-7</strong> (escala ±100; +0)</li>
 <li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>38.21 trilhões de USD</strong> (desde a entrada anterior +0.28 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>68.8%</strong> (-0.1 p.p.) · preço médio das ações <strong>272.78 USD</strong> (-0.33 USD) · opções sobre QQQ: volatilidade implícita <strong>28.45%</strong>, put/call <strong>1.02</strong></li>
-<li><strong>Zonas de volume dos perfis de sessão:</strong> preço dentro da zona <strong>26890–26910</strong> · mais próxima abaixo do preço <strong>26690–26710</strong> (0.67% abaixo) · mais próxima acima do preço <strong>26930–26950</strong> (0.14% acima)</li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> preço dentro da zona <strong>26890–26910</strong> · mais próxima acima do preço <strong>26930–26950</strong> (0.14% acima)</li>
 </ul>
 <p>Desde a entrada anterior, houve uma queda nos valores dos índices NDX e NQ. Atualmente, o preço está dentro de uma zona de volume, e a resistência e o suporte mais próximos estão localizados acima e abaixo das cotações atuais.</p>
 <h3>⏱️ [2026-11-30 15:59] · Sessão à vista</h3>
@@ -136,7 +139,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 <li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>37.94 trilhões de USD</strong> · participação das empresas acima de 1 trilhão de USD <strong>68.9%</strong> · preço médio das ações <strong>273.02 USD</strong> · opções sobre QQQ: volatilidade implícita <strong>28.72%</strong>, put/call <strong>1.43</strong></li>
 <li><strong>Zonas de volume dos perfis de sessão:</strong> preço dentro da zona <strong>26930–26950</strong> · mais próxima abaixo do preço <strong>26890–26910</strong> (0.10% abaixo) · mais próxima acima do preço <strong>26980–27000</strong> (0.16% acima)</li>
 </ul>
-<p>Nesse ínterim, ocorreu o rompimento do suporte e da resistência no nível de 26700, o que desencadeou fluxos repentinos em ambas as direções. Atualmente, o preço encontra-se em uma zona de volume, e a resistência e o suporte mais próximos estão, respectivamente, acima e abaixo das cotações atuais.</p>
+<p>Atualmente, o preço encontra-se em uma zona de volume, e a resistência e o suporte mais próximos estão, respectivamente, acima e abaixo das cotações atuais.</p>
 <p><strong>Alarmes de fluxo desde a entrada anterior:</strong> 15:30 fluxo repentino de NQ para baixo; ignição de fluxo NQ; 15:35 fluxo repentino de NQ para cima; ignição de fluxo NQ.</p>
 <h3>⏱️ [2026-11-30 15:29] · Futuros (mercado à vista fechado)</h3>
 <ul>

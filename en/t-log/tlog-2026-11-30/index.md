@@ -8,6 +8,9 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.11.30 [EN]</h1>
+<blockquote>
+<p>⚠️ <strong>Erratum 2026-12-01:</strong> the 26700 level and the 26690–26710 zone were removed; they were based on incorrect volume data.</p>
+</blockquote>
 <h3>⏱️ [2026-11-30 19:29] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27156.00</strong> (+1.61%; since the previous entry +45.67 pts) · NQ <strong>27201.75</strong> (+1.63%; +52.75 pts) · QQQ <strong>660.84 USD</strong> (+1.51%)</li>
@@ -118,7 +121,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 <li><strong>Market:</strong> NDX <strong>26891.30</strong> (+0.62%; since the previous entry -41.25 pts) · NQ <strong>26940.00</strong> (+0.65%; -31.25 pts) · QQQ <strong>654.51 USD</strong> (+0.54%)</li>
 <li><strong>Flows and market breadth:</strong> CVD NDX no data · CVD NQ <strong>-13.66 K</strong> [sell-off] (since the previous entry +4.38 K) · CVD QQQ <strong>-589.41 K</strong> [supply test] · TICKQ <strong>-252</strong> [market breakdown] · SMA200 average <strong>-101.09</strong> [market breakdown] (-1.67) · direction gauge <strong>-7</strong> (±100 scale; +0)</li>
 <li><strong>Basket and options:</strong> total market capitalization <strong>38.21 trillion USD</strong> (since the previous entry +0.28 trillion USD) · share of companies above 1 trillion USD <strong>68.8%</strong> (-0.1 pp) · average share price <strong>272.78 USD</strong> (-0.33 USD) · QQQ options: implied volatility <strong>28.45%</strong>, put/call <strong>1.02</strong></li>
-<li><strong>Volume zones from session profiles:</strong> price inside the zone <strong>26890–26910</strong> · nearest below the price <strong>26690–26710</strong> (0.67% lower) · nearest above the price <strong>26930–26950</strong> (0.14% higher)</li>
+<li><strong>Volume zones from session profiles:</strong> price inside the zone <strong>26890–26910</strong> · nearest above the price <strong>26930–26950</strong> (0.14% higher)</li>
 </ul>
 <p>Since the previous entry, the values of the NDX and NQ indices have decreased. Currently, the price is within a volume zone, and the nearest resistance and support are located above and below the current quotes.</p>
 <h3>⏱️ [2026-11-30 15:59] · Cash session</h3>
@@ -136,7 +139,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 <li><strong>Basket and options:</strong> total market capitalization <strong>37.94 trillion USD</strong> · share of companies above 1 trillion USD <strong>68.9%</strong> · average share price <strong>273.02 USD</strong> · QQQ options: implied volatility <strong>28.72%</strong>, put/call <strong>1.43</strong></li>
 <li><strong>Volume zones from session profiles:</strong> price inside the zone <strong>26930–26950</strong> · nearest below the price <strong>26890–26910</strong> (0.10% lower) · nearest above the price <strong>26980–27000</strong> (0.16% higher)</li>
 </ul>
-<p>In the meantime, a break of support and resistance occurred at the 26700 level, which triggered sudden flows in both directions. Currently, the price is in a volume zone, and the nearest resistance and support are located above and below current quotes, respectively.</p>
+<p>Currently, the price is in a volume zone, and the nearest resistance and support are located above and below current quotes, respectively.</p>
 <p><strong>Flow alarms since the previous Log:</strong> 15:30 sudden NQ flow down; NQ flow ignition; 15:35 sudden NQ flow up; NQ flow ignition.</p>
 <h3>⏱️ [2026-11-30 15:29] · Futures (cash market closed)</h3>
 <ul>
