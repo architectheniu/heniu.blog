@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Data: 2026-12-01 16:08
+Data: 2026-12-01 17:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.01 [PT-BR]</h1>
+<h3>📈 [2026-12-01 17:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de preço e fluxos:</strong> O Índice NDX encontra-se atualmente no topo do swing do dia 01.12 no nível 27434.71 (+1.37%). Foi observada uma divergência entre o mercado à vista e o de futuros: apesar do aumento do preço do NDX, o fluxo acumulado (CVD) para o índice é de −40,38 M (sell-off), enquanto os contratos NQ mostram acumulação no nível de 21,72 K ao preço de 27478.25 (+1.39%). O ETF QQQ mostra um teste de demanda com CVD no nível de 275,48 K e preço de 667.68 (+1.45%). O indicador de direção de fluxos é de -42, o que significa uma predominância de distribuição de capital em termos agregados.</li>
+<li><strong>Amplitude de mercado:</strong> O indicador TICKQ é de 423.00, o que, com a média SMA200 no nível de -52.42, indica uma forte presença de oferta/demanda na amplitude de mercado Nasdaq.</li>
+<li><strong>Análise de opções sobre QQQ:</strong> A volatilidade implícita (IV) é de 24.57%, e a relação de volume Put/Call (PCR) está no nível de 0.94 com um volume total de opções de 2,559,144. Esses dados sugerem uma estrutura de hedge neutra-bullish, com um alcance de movimento esperado na faixa de 657.99 a 674.37.</li>
+<li><strong>Contexto técnico:</strong> O recuo atual é classificado como um recuo comum (mais raso do que as correções anteriores, dentro da mediana e do percentil 80). A resistência mais próxima está na zona de nó de volume 27560–27580 (0.4% de volume acima do preço), enquanto o suporte mais próximo é a zona 27160–27180 (1.0% de volume abaixo do preço).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-01 17:07</p>
 <h3>📈 [2026-12-01 16:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
