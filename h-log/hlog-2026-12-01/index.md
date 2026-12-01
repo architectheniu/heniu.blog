@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Data: 2026-12-01 10:07
+Data: 2026-12-01 11:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.01</h1>
+<h3>📈 [2026-12-01 11:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Stan rynku:</strong> Rynek kasowy (Spot) jest obecnie zamknięty. Analiza opiera się na kontraktach terminowych NQ, które notowane są po cenie 27241.00 (+0.52%), przy skumulowanym przepływie CVD na poziomie 1,45 K (test popytu).</li>
+<li><strong>Analiza przepływów i sentymentu:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi -10, co wskazuje na przewagę dystrybucji kapitału. Mimo wzrostu cen w kontraktach futures, dane z zamkniętej sesji kasowej wykazują silną presję sprzedażową: indeks NDX odnotował spadki CVD na poziomie −319,78 M, a ETF QQQ zanotował −3,17 M, co sugeruje załamanie rynku w trakcie sesji regularnej.</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 26.83%, a wskaźnik Put/Call Ratio to 1.08, co przy wolumenie 8,018,340 wskazuje na lekką przewagę pozycji zabezpieczających (hedging) lub oczekiwania na spadki. Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 647.88 – 668.42.</li>
+<li><strong>Poziomy techniczne:</strong> Bieżąca cena NDX (27063.99) znajduje się w strefie węzła wolumenu 27060–27080. Najbliższe wsparcie znajduje się w strefie 27020–27040 (0.7% wolumenu), natomiast opór w strefie 27160–27180 (1.0% wolumenu). Obecne cofnięcie od szczytu z dnia 30.11 (27186.51) wynosi -0.45% (-123 pkt), co przy ATR na poziomie 786 pkt stanowi zwykłe cofnięcie, płytsze niż historyczne korekty.</li>
+</ul>
+<p>Raport H-Log: 2026-12-01 11:07</p>
 <h3>📈 [2026-12-01 10:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
