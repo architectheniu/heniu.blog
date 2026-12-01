@@ -8,6 +8,9 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.01 [EN]</h1>
+<blockquote>
+<p>⚠️ <strong>Erratum 2026-12-02:</strong> the 08:29 sentence about a new volume node was removed; it was based on incorrect volume data.</p>
+</blockquote>
 <h3>⏱️ [2026-12-01 22:59] · Futures (cash market closed)</h3>
 <ul>
 <li><strong>NQ contract:</strong> <strong>27536.00</strong> (+1.61%; since the previous entry -13.00 pts, -0.05%) · share of the average daily range (ADR) used <strong>57.62%</strong></li>
@@ -352,5 +355,5 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 <li><strong>NQ flow:</strong> CVD <strong>-2.19 K</strong> [supply test] · direction gauge <strong>-30</strong> (±100 scale)</li>
 <li>NDX, QQQ, market breadth and the company basket return with the opening of the cash session at 15:30 Polish time.</li>
 </ul>
-<p>The NQ contract price fell, and the CVD indicator recorded a negative value, indicating the emergence of supply. A new volume zone was created above the current price level, which serves as resistance.</p>
+<p>The NQ contract price fell, and the CVD indicator recorded a negative value, indicating the emergence of supply.</p>
 

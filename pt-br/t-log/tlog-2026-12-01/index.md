@@ -8,6 +8,9 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.01 [PT-BR]</h1>
+<blockquote>
+<p>⚠️ <strong>Errata 2026-12-02:</strong> foi removida a frase das 08:29 sobre um novo nó de volume; baseava-se em dados de volume incorretos.</p>
+</blockquote>
 <h3>⏱️ [2026-12-01 22:59] · Futuros (mercado à vista fechado)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>27536.00</strong> (+1.61%; desde a entrada anterior -13.00 pts, -0.05%) · parcela da amplitude média diária (ADR) utilizada <strong>57.62%</strong></li>
@@ -352,5 +355,5 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 <li><strong>Fluxo NQ:</strong> CVD <strong>-2.19 K</strong> [teste de oferta] · indicador de direção <strong>-30</strong> (escala ±100)</li>
 <li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
 </ul>
-<p>O preço do contrato NQ caiu, e o indicador CVD registrou um valor negativo, o que indica o surgimento de oferta. Um novo nó de volume foi criado acima do nível de preço atual, que atua como resistência.</p>
+<p>O preço do contrato NQ caiu, e o indicador CVD registrou um valor negativo, o que indica o surgimento de oferta.</p>
 
