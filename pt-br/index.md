@@ -6,8 +6,8 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
-- [M15: 2026-12-01](https://heniu.blog/pt-br/t-log/tlog-2026-12-01/index.md) (2026-12-01)
 - [H1: 2026-12-01](https://heniu.blog/pt-br/h-log/hlog-2026-12-01/index.md) (2026-12-01)
+- [M15: 2026-12-01](https://heniu.blog/pt-br/t-log/tlog-2026-12-01/index.md) (2026-12-01)
 - [M15: 2026-11-30](https://heniu.blog/pt-br/t-log/tlog-2026-11-30/index.md) (2026-11-30)
 - [H1: 2026-11-30](https://heniu.blog/pt-br/h-log/hlog-2026-11-30/index.md) (2026-11-30)
 - [Fundamentos #0100: Transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-11-30-0100/index.md) (2026-11-30)
