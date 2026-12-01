@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Date: 2026-12-01 19:08
+Date: 2026-12-01 20:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-01/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.01 [EN]</h1>
+<h3>📈 [2026-12-01 20:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Price situation and flows:</strong> The NDX index reached the level of 27487.96 (+1.56%), being at the swing high from 01.12. Despite the price increase, distribution was recorded in the cash market – the cumulative flow (CVD) for NDX is −54.43 M, and for QQQ, a supply test is visible with CVD at the level of −15.29 K. In contrast to the cash market, NQ futures contracts show slight accumulation (CVD 18.3 K) at a price of 27528.25 (+1.58%). The aggregate direction gauge of flows is -32, indicating a predominance of capital outflow.</li>
+<li><strong>Broad market:</strong> The TICKQ indicator is 123.00, which, with an SMA200 average at the level of -27.84, indicates a strong presence of buying entities in the broad equity market.</li>
+<li><strong>Options analysis:</strong> The QQQ options market with a volume of 6,101,197 indicates moderate hedging; the Put/Call Ratio at the level of 1.09 suggests a slight advantage of Put positions. Implied volatility (IV) is 24.10%, and the expected range of movement for QQQ is within the range of 661.86 to 674.64.</li>
+<li><strong>Technical levels:</strong> The current situation is classified as a regular pullback, being shallower than previous corrections. The nearest resistance (volume node) is located in the 27560–27580 zone (0.4% volume), while the nearest support is the 27160–27180 zone (1.0% volume).</li>
+</ul>
+<p>H-Log Report: 2026-12-01 20:07</p>
 <h3>📈 [2026-12-01 19:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>

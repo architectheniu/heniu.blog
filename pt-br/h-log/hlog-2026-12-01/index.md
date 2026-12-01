@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Data: 2026-12-01 19:08
+Data: 2026-12-01 20:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.01 [PT-BR]</h1>
+<h3>📈 [2026-12-01 20:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de preços e fluxos:</strong> O índice NDX atingiu o nível 27487.96 (+1.56%), situando-se no pico do swing do dia 01.12. Apesar do aumento de preço, foi observada distribuição no mercado à vista – o fluxo acumulado (CVD) para NDX é de −54,43 M, e para o QQQ é visível um teste de oferta com o CVD no nível de −15,29 K. Em contraste com o mercado à vista, os contratos NQ mostram uma leve acumulação (CVD 18,3 K) ao preço de 27528.25 (+1.58%). O indicador de direção de fluxos agregado é de -32, o que indica a predominância de saída de capital.</li>
+<li><strong>Amplitude de mercado:</strong> O indicador TICKQ é de 123.00, o que, com a média SMA200 no nível de -27.84, indica uma forte presença de entidades compradoras no mercado amplo de ações.</li>
+<li><strong>Análise de opções:</strong> O mercado de opções QQQ com volume de 6,101,197 indica proteções moderadas; o Put/Call Ratio no nível de 1.09 sugere uma leve predominância de posições do tipo Put. A volatilidade implícita (IV) é de 24.10%, e o alcance esperado de movimento para o QQQ situa-se no intervalo de 661.86 a 674.64.</li>
+<li><strong>Níveis técnicos:</strong> A situação atual é classificada como um recuo comum, sendo mais raso do que as correções anteriores. A resistência mais próxima (nó de volume) encontra-se na zona de 27560–27580 (0.4% de volume), enquanto o suporte mais próximo é a zona de 27160–27180 (1.0% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-01 20:07</p>
 <h3>📈 [2026-12-01 19:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
