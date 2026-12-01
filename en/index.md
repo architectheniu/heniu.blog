@@ -6,10 +6,10 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [H1: 2026-12-01](https://heniu.blog/en/h-log/hlog-2026-12-01/index.md) (2026-12-01)
 - [M15: 2026-12-01](https://heniu.blog/en/t-log/tlog-2026-12-01/index.md) (2026-12-01)
 - [Log #0241: Session summary 2026-11-30: NDX 27065.43 (+1.27%)](https://heniu.blog/en/posts/log-0241/index.md) (2026-12-01)
 - [Fundamentals #0101: Company filings: Honeywell International, Walmart, Baker Hughes and others; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-01-0101/index.md) (2026-12-01)
-- [H1: 2026-12-01](https://heniu.blog/en/h-log/hlog-2026-12-01/index.md) (2026-12-01)
 - [M15: 2026-11-30](https://heniu.blog/en/t-log/tlog-2026-11-30/index.md) (2026-11-30)
 - [H1: 2026-11-30](https://heniu.blog/en/h-log/hlog-2026-11-30/index.md) (2026-11-30)
 - [Fundamentals #0100: Insider transactions](https://heniu.blog/en/f-log/flog-2026-11-30-0100/index.md) (2026-11-30)
