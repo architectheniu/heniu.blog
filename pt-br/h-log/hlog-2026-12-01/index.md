@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Data: 2026-12-01 20:08
+Data: 2026-12-01 21:09
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.01 [PT-BR]</h1>
+<h3>📈 [2026-12-01 21:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de preços e fluxos:</strong> O Índice NDX encontra-se atualmente no topo do swing do dia 01.12 no nível 27514.54 (+1.66%). Apesar da alta de preço, foi observada uma divergência nos fluxos: o volume de venda acumulado (CVD) para o NDX é de −58,42 M, o que indica distribuição, enquanto os contratos NQ (27553.50, +1.67%) mostram uma leve acumulação (CVD 18,04 K). O ETF QQQ (669.56, +1.73%) mostra um teste de demanda com CVD no nível de 52,91 K. O indicador de direção de fluxo agregado é de -32, o que significa uma predominância de saída de capital do mercado.</li>
+<li><strong>Amplitude de mercado e sentimento:</strong> O indicador TICKQ é de 71.00, o que, com a média SMA200 no nível de -18.46, indica uma forte força compradora atual na amplitude de mercado de ações da Nasdaq.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 23.97%, com volume de opções no nível de 7,082,691. O Put/Call Ratio é de 1.11, o que sugere maior atividade em opções de venda, podendo servir como proteção (hedging) para posições compradas diante das altas atuais. O alcance de movimento esperado para o QQQ está na faixa de 662.79 a 675.43.</li>
+<li><strong>Níveis técnicos:</strong> A resistência mais próxima (nó de volume) encontra-se na zona de 27560–27580 (0.4% de volume acima do preço atual). O suporte mais próximo encontra-se na zona de 27160–27180 (1.0% de volume abaixo do preço atual). O recuo de preço atual deve ser classificado como um recuo comum, com características mais rasas do que as correções anteriores.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-01 21:07</p>
 <h3>📈 [2026-12-01 20:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
