@@ -1,6 +1,6 @@
 # M15: 2026-12-01
 
-Data: 2026-12-01 16:44
+Data: 2026-12-01 16:59
 Adres: https://heniu.blog/t-log/tlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.01</h1>
+<h3>⏱️ [2026-12-01 16:59] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27427.07</strong> (+1.33%; od poprzedniego wpisu +90.24 pkt) · NQ <strong>27467.50</strong> (+1.34%; +93.25 pkt) · QQQ <strong>667.38 USD</strong> (+1.40%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-39.46 M</strong> [wyprzedaż] · CVD NQ <strong>22.56 K</strong> [akumulacja] (od poprzedniego wpisu +3.74 K) · CVD QQQ <strong>416.69 K</strong> [test popytu] · TICKQ <strong>179</strong> [akumulacja] · średnia SMA200 <strong>-52.92</strong> [załamanie rynku] (+1.88) · wskaźnik kierunku <strong>-42</strong> (skala ±100; -10)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>38.69 bln USD</strong> (od poprzedniego wpisu +0.00 bln USD) · udział spółek powyżej 1 bln USD <strong>68.9%</strong> (+0.0 pp) · średnia cena akcji <strong>277.60 USD</strong> (+1.15 USD) · opcje QQQ: zmienność implikowana <strong>24.85%</strong>, put/call <strong>0.95</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27160–27180</strong> (0.90% niżej) · najbliższa powyżej ceny <strong>27560–27580</strong> (0.48% wyżej)</li>
+</ul>
+<p>Cena NQ wzrosła, co nastąpiło po serii nagłych zmian przepływu w obu kierunkach. Na rynku utworzył się nowy węzeł wolumenowy poniżej obecnych poziomów, co wyznacza nowe wsparcie, podczas gdy opór znajduje się powyżej aktualnej wyceny. Przepływ CVD dla NQ wykazał akumulację, mimo że wskaźnik CVD dla NDX wskazuje na wyprzedaż.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 16:45 nagły przepływ NQ w górę; zapłon przepływu NQ; 16:50 nagły przepływ NQ w dół; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-01 16:44] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27336.83</strong> (+1.00%; od poprzedniego wpisu +156.41 pkt) · NQ <strong>27374.25</strong> (+1.01%; +156.00 pkt) · QQQ <strong>665.17 USD</strong> (+1.07%)</li>
