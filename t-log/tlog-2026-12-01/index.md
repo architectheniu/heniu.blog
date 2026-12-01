@@ -1,6 +1,6 @@
 # M15: 2026-12-01
 
-Data: 2026-12-01 20:59
+Data: 2026-12-01 21:14
 Adres: https://heniu.blog/t-log/tlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.01</h1>
+<h3>⏱️ [2026-12-01 21:14] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27522.14</strong> (+1.69%; od poprzedniego wpisu +4.19 pkt) · NQ <strong>27563.25</strong> (+1.71%; +2.25 pkt) · QQQ <strong>669.82 USD</strong> (+1.77%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-55.96 M</strong> [wyprzedaż] · CVD NQ <strong>18.52 K</strong> [akumulacja] (od poprzedniego wpisu -1.38 K) · CVD QQQ <strong>70.39 K</strong> [test popytu] · TICKQ <strong>254</strong> [wystrzał rynku] · średnia SMA200 <strong>-17.55</strong> [test podaży] (+2.93) · wskaźnik kierunku <strong>-32</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>38.96 bln USD</strong> (od poprzedniego wpisu -0.01 bln USD) · udział spółek powyżej 1 bln USD <strong>68.6%</strong> (+0.0 pp) · średnia cena akcji <strong>279.18 USD</strong> (+0.01 USD) · opcje QQQ: zmienność implikowana <strong>23.93%</strong>, put/call <strong>1.12</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27160–27180</strong> (1.24% niżej) · najbliższa powyżej ceny <strong>27560–27580</strong> (0.14% wyżej)</li>
+</ul>
+<p>Cena NQ odzyskała poziom wsparcia HVN po wcześniejszym jego przebiciu, co nastąpiło krótko po wystąpieniu alarmów nagłego przepływu w dół. Wskaźnik CVD dla NQ wskazuje obecnie na akumulację, a dla QQQ na test popytu. Najbliższy opór znajduje się blisko obecnej ceny, natomiast wsparcie jest położone niżej.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 21:08 nagły przepływ NQ w dół; rozjazd NQ i NDX; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-01 20:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27517.95</strong> (+1.67%; od poprzedniego wpisu +10.79 pkt) · NQ <strong>27561.00</strong> (+1.70%; +14.00 pkt) · QQQ <strong>669.73 USD</strong> (+1.76%)</li>
