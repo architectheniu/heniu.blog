@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [Fundamenty #0101: Zgłoszenia spółek: Honeywell International, Walmart, Baker Hughes i inne; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-01-0101/index.md) (2026-12-01)
 - [H1: 2026-12-01](https://heniu.blog/h-log/hlog-2026-12-01/index.md) (2026-12-01)
 - [M15: 2026-12-01](https://heniu.blog/t-log/tlog-2026-12-01/index.md) (2026-12-01)
 - [M15: 2026-11-30](https://heniu.blog/t-log/tlog-2026-11-30/index.md) (2026-11-30)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Log #0231: Podsumowanie sesji 2026-11-17: NDX 27002.40 (-0.72%)](https://heniu.blog/posts/log-0231/index.md) (2026-11-17)
 - [Fundamenty #0083: Zgłoszenia spółek: Walmart, Moderna, Western Digital; transakcje insiderów](https://heniu.blog/f-log/flog-2026-11-17-0083/index.md) (2026-11-17)
 - [H1: 2026-11-16](https://heniu.blog/h-log/hlog-2026-11-16/index.md) (2026-11-16)
-- [M15: 2026-11-16](https://heniu.blog/t-log/tlog-2026-11-16/index.md) (2026-11-16)
 
