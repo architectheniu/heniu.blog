@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Data: 2026-12-01 20:07
+Data: 2026-12-01 21:08
 Adres: https://heniu.blog/h-log/hlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.01</h1>
+<h3>📈 [2026-12-01 21:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX znajduje się obecnie przy szczycie swingu z dnia 01.12 na poziomie 27514.54 (+1.66%). Mimo wzrostu ceny, odnotowano rozbieżność w przepływach: skumulowany wolumen sprzedaży (CVD) dla NDX wynosi −58,42 M, co wskazuje na dystrybucję, podczas gdy kontrakty NQ (27553.50, +1.67%) wykazują lekką akumulację (CVD 18,04 K). ETF QQQ (669.56, +1.73%) wykazuje test popytu z CVD na poziomie 52,91 K. Zbiorczy wskaźnik kierunku przepływów wynosi -32, co oznacza przewagę odpływu kapitału z rynku.</li>
+<li><strong>Szeroki rynek i sentyment:</strong> Wskaźnik TICKQ wynosi 71.00, co przy średniej SMA200 na poziomie -18.46 wskazuje na silną, bieżącą siłę nabywcą w szerokim rynku akcji Nasdaq.</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 23.97%, przy wolumenie opcji na poziomie 7,082,691. Wskaźnik Put/Call Ratio wynosi 1.11, co sugeruje większą aktywność w opcjach sprzedaży, mogącą służyć jako zabezpieczenie (hedging) pozycji długich w obliczu obecnych wzrostów. Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 662.79 do 675.43.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższy opór (węzeł wolumenu) znajduje się w strefie 27560–27580 (0.4% wolumenu powyżej obecnej ceny). Najbliższe wsparcie znajduje się w strefie 27160–27180 (1.0% wolumenu poniżej obecnej ceny). Bieżące cofnięcie cenowe należy klasyfikować jako zwykłe cofnięcie, o charakterystyce płytszej niż dotychczasowe korekty.</li>
+</ul>
+<p>Raport H-Log: 2026-12-01 21:07</p>
 <h3>📈 [2026-12-01 20:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
