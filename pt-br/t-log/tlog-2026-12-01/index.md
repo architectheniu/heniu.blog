@@ -1,6 +1,6 @@
 # M15: 2026-12-01
 
-Data: 2026-12-01 18:44
+Data: 2026-12-01 18:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.01 [PT-BR]</h1>
+<h3>⏱️ [2026-12-01 18:59] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27441.11</strong> (+1.39%; desde a entrada anterior -2.06 pts) · NQ <strong>27482.75</strong> (+1.40%; +1.50 pts) · QQQ <strong>667.77 USD</strong> (+1.46%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>-54.46 M</strong> [sell-off] · CVD NQ <strong>11.48 K</strong> [acumulação] (desde a entrada anterior -3.11 K) · CVD QQQ <strong>-595.74 K</strong> [teste de oferta] · TICKQ <strong>-225</strong> [colapso do mercado] · média SMA200 <strong>-39.35</strong> [sell-off] (+2.31) · indicador de direção <strong>-32</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>38.79 trilhões de USD</strong> (desde a entrada anterior -0.02 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>68.7%</strong> (+0.0 p.p.) · preço médio das ações <strong>278.36 USD</strong> (-0.02 USD) · opções sobre QQQ: volatilidade implícita <strong>24.36%</strong>, put/call <strong>1.05</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>27160–27180</strong> (0.95% abaixo) · mais próxima acima do preço <strong>27560–27580</strong> (0.43% acima)</li>
+</ul>
+<p>Existe uma divergência entre a direção das mudanças do índice e a amplitude de mercado. Novo suporte encontra-se abaixo do preço atual, enquanto a resistência foi localizada acima.</p>
 <h3>⏱️ [2026-12-01 18:44] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27443.17</strong> (+1.39%; desde a entrada anterior +34.53 pts) · NQ <strong>27481.25</strong> (+1.41%; +33.25 pts) · QQQ <strong>667.81 USD</strong> (+1.47%)</li>
