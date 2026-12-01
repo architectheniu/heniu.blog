@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Data: 2026-12-01 15:07
+Data: 2026-12-01 16:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.01</h1>
+<h3>📈 [2026-12-01 16:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX znajduje się obecnie przy szczycie swingu z dnia 01.12 na poziomie 27267.96 (+0.75%). Mimo wzrostu ceny, odnotowano silną dystrybucję na rynku kasowym – skumulowany przepływ (CVD) dla NDX wynosi −58,96 M, a dla ETF QQQ wynosi −200,91 K. Występuje tu rozbieżność (divergence) między wzrostem ceny a ujemnym przepływem kapitału, co sugeruje presję podażową. Kontrakty NQ wykazują lekką tendencję popytową (CVD: 8,21 K), jednak zbiorczy wskaźnik kierunku przepływów wynosi -35, co potwierdza przewagę odpływu kapitału z rynku.</li>
+<li><strong>Rynek szeroki i opcje:</strong> Wskaźnik TICKQ wynosi 75.00, co przy średniej SMA200 na poziomie -59.45 wskazuje na silne, doraźne przesunięcie w stronę kupujących. Na rynku opcji QQQ (wolumen: 482,898) widoczna jest budowa pozycji zabezpieczających lub oczekiwanie na ruch w dół, o czym świadczy Put/Call Ratio na poziomie 1.27. Zmienność implikowana (IV) wynosi 25.72%, a oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 651.67 do 668.45.</li>
+<li><strong>Analiza techniczna i poziomy:</strong> Bieżąca korekta jest klasyfikowana jako zwykłe cofnięcie (w granicach mediany historycznych korekt). Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27160–27180 (1.0% wolumenu), a strefa oporu powyżej ceny to 27560–27580 (0.4% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-01 16:07</p>
 <h3>📈 [2026-12-01 15:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
