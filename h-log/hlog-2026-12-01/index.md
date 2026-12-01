@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Data: 2026-12-01 21:08
+Data: 2026-12-01 23:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,10 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.01</h1>
+<h3>📈 [2026-12-01 zamknięcie]</h3>
+<p><strong>H-LOG: Podsumowanie sesji kasowej</strong></p>
+<p>Jest to podsumowanie sesji kasowej (Spot) z 2026-12-01. Indeks NDX zamknął się na poziomie 27524.84, co stanowi wzrost o 1.69%, przy CVD na poziomie −177,54 M i zużyciu zasięgu ADR wynoszącym 66.47%. Kontrakt NQ zakończył sesję na poziomie 27576.00 (+1.75%) z CVD wynoszącym 33,15 K oraz ADR na poziomie 57.62%. ETF QQQ osiągnął zamknięcie 670.01, co oznacza zmianę o 1.82%, przy CVD 1,37 M i zużyciu zasięgu 65.07%. Wskaźnik TICKQ zamknął się na poziomie -302.00, podczas gdy TICKQ SMA200 wynosił -17.98.</p>
+<p>Raport H-Log: podsumowanie sesji 2026-12-01</p>
 <h3>📈 [2026-12-01 21:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
