@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Data: 2026-12-01 11:08
+Data: 2026-12-01 12:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.01 [PT-BR]</h1>
+<h3>📈 [2026-12-01 12:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> a sessão à vista (Spot) está atualmente fechada. A análise baseia-se nos contratos futuros NQ e nos dados do fechamento da sessão regular.</li>
+<li><strong>Situação nos contratos NQ:</strong> Os contratos NQ estão sendo negociados no nível 27315.00 (+0.79%), com um fluxo acumulado (CVD) positivo de 3,4 K, o que indica um teste de demanda na sessão fora do horário regular.</li>
+<li><strong>Contexto da sessão à vista e anomalias:</strong> Apesar do aumento do preço do índice NDX de +1.27% (27063.99), foi registrada uma forte distribuição no mercado à vista (CVD NDX: −319,78 M) e um colapso no ETF QQQ (CVD: −3,17 M). O indicador de direção de fluxos é de -10, o que confirma a predominância da saída de capital.</li>
+<li><strong>Análise de opções sobre QQQ:</strong> A volatilidade implícita (IV) é de 26.83%, e o Put/Call Ratio no nível de 1.08 sugere uma leve vantagem de posições de hedge ou expectativa de pressão de oferta. A faixa de movimento esperada pelo mercado situa-se entre 647.88 e 668.42 pontos.</li>
+<li><strong>Níveis técnicos:</strong> O Recuo desde o pico do Heniu de 30.11 (27186.51) é de -0.45% (-123 pts), o que representa um recuo raso em comparação com correções históricas. Nós de volume cruciais: o suporte mais próximo está na zona 27020–27040 (0.7% de volume), enquanto a resistência está na zona 27160–27180 (1.0% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-01 12:07</p>
 <h3>📈 [2026-12-01 11:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
