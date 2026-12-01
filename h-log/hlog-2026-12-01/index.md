@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Data: 2026-12-01 16:07
+Data: 2026-12-01 17:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.01</h1>
+<h3>📈 [2026-12-01 17:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX znajduje się obecnie na szczycie swingu z dnia 01.12 na poziomie 27434.71 (+1.37%). Odnotowano rozbieżność między rynkiem kasowym a terminowym: mimo wzrostu ceny NDX, skumulowany przepływ (CVD) dla indeksu wynosi −40,38 M (wyprzedaż), podczas gdy kontrakty NQ wykazują akumulację na poziomie 21,72 K przy cenie 27478.25 (+1.39%). ETF QQQ wykazuje test popytu z CVD na poziomie 275,48 K i ceną 667.68 (+1.45%). Wskaźnik kierunku przepływów wynosi -42, co oznacza przewagę dystrybucji kapitału w ujęciu zbiorczym.</li>
+<li><strong>Szeroki rynek:</strong> Wskaźnik TICKQ wynosi 423.00, co przy średniej SMA200 na poziomie -52.42 wskazuje na silną obecność podaży/popytu w szerokim rynku Nasdaq.</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 24.57%, a stosunek wolumenu Put/Call (PCR) kształtuje się na poziomie 0.94 przy całkowitym wolumenie opcji 2,559,144. Dane te sugerują neutralno-byczą strukturę zabezpieczeń, przy oczekiwanym zasięgu ruchu w przedziale od 657.99 do 674.37.</li>
+<li><strong>Kontekst techniczny:</strong> Bieżące cofnięcie jest klasyfikowane jako zwykłe cofnięcie (płytsze niż dotychczasowe korekty, w granicach mediany i 80. percentyla). Najbliższy opór znajduje się w strefie węzła wolumenu 27560–27580 (0.4% wolumenu powyżej ceny), natomiast najbliższe wsparcie to strefa 27160–27180 (1.0% wolumenu poniżej ceny).</li>
+</ul>
+<p>Raport H-Log: 2026-12-01 17:07</p>
 <h3>📈 [2026-12-01 16:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
