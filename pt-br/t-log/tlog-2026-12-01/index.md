@@ -1,6 +1,6 @@
 # M15: 2026-12-01
 
-Data: 2026-12-01 17:29
+Data: 2026-12-01 17:44
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.01 [PT-BR]</h1>
+<h3>⏱️ [2026-12-01 17:44] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27404.12</strong> (+1.25%; desde a entrada anterior -17.49 pts) · NQ <strong>27444.25</strong> (+1.27%; -18.00 pts) · QQQ <strong>666.91 USD</strong> (+1.33%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>-50.85 M</strong> [sell-off] · CVD NQ <strong>13.37 K</strong> [acumulação] (desde a entrada anterior -5.75 K) · CVD QQQ <strong>-253.88 K</strong> [teste de oferta] · TICKQ <strong>410</strong> [disparada do mercado] · média SMA200 <strong>-45.98</strong> [sell-off] (+1.99) · indicador de direção <strong>-52</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>38.81 trilhões de USD</strong> (desde a entrada anterior -0.03 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>68.8%</strong> (+0.0 p.p.) · preço médio das ações <strong>277.77 USD</strong> (+0.03 USD) · opções sobre QQQ: volatilidade implícita <strong>24.69%</strong>, put/call <strong>0.97</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>27160–27180</strong> (0.82% abaixo) · mais próxima acima do preço <strong>27560–27580</strong> (0.57% acima)</li>
+</ul>
+<p>Um novo nó de volume foi criado em um nível inferior, que desempenha a função de suporte.</p>
 <h3>⏱️ [2026-12-01 17:29] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27421.61</strong> (+1.32%; desde a entrada anterior -9.92 pts) · NQ <strong>27462.25</strong> (+1.33%; -11.75 pts) · QQQ <strong>667.35 USD</strong> (+1.40%)</li>
