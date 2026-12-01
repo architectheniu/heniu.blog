@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [M15: 2026-12-02](https://heniu.blog/t-log/tlog-2026-12-02/index.md) (2026-12-02)
 - [H1: 2026-12-02](https://heniu.blog/h-log/hlog-2026-12-02/index.md) (2026-12-02)
 - [H1: 2026-12-01](https://heniu.blog/h-log/hlog-2026-12-01/index.md) (2026-12-01)
 - [M15: 2026-12-01](https://heniu.blog/t-log/tlog-2026-12-01/index.md) (2026-12-01)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Fundamenty #0085: Zgłoszenie spółki CSX; transakcje insiderów](https://heniu.blog/f-log/flog-2026-11-18-0085/index.md) (2026-11-18)
 - [Fundamenty #0084: NVIDIA: wyniki za 3Q2027](https://heniu.blog/f-log/flog-2026-11-18-0084/index.md) (2026-11-18)
 - [H1: 2026-11-17](https://heniu.blog/h-log/hlog-2026-11-17/index.md) (2026-11-17)
-- [M15: 2026-11-17](https://heniu.blog/t-log/tlog-2026-11-17/index.md) (2026-11-17)
 
