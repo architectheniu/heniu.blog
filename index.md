@@ -6,8 +6,8 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
-- [M15: 2026-12-01](https://heniu.blog/t-log/tlog-2026-12-01/index.md) (2026-12-01)
 - [H1: 2026-12-01](https://heniu.blog/h-log/hlog-2026-12-01/index.md) (2026-12-01)
+- [M15: 2026-12-01](https://heniu.blog/t-log/tlog-2026-12-01/index.md) (2026-12-01)
 - [Log #0241: Podsumowanie sesji 2026-11-30: NDX 27065.43 (+1.27%)](https://heniu.blog/posts/log-0241/index.md) (2026-12-01)
 - [Fundamenty #0101: Zgłoszenia spółek: Honeywell International, Walmart, Baker Hughes i inne; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-01-0101/index.md) (2026-12-01)
 - [M15: 2026-11-30](https://heniu.blog/t-log/tlog-2026-11-30/index.md) (2026-11-30)
