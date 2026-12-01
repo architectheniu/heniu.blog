@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Data: 2026-12-01 13:07
+Data: 2026-12-01 14:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.01</h1>
+<h3>📈 [2026-12-01 14:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Rynek kasowy (Spot) jest obecnie zamknięty; analiza opiera się na aktywnym handlu kontraktami terminowymi NQ oraz danych z zamknięcia sesji regularnej.</li>
+<li><strong>Analiza kontraktów i przepływów:</strong> Kontrakty NQ notowane są na poziomie 27302.75 (+0.75%) z dodatnim skumulowanym przepływem (CVD) wynoszącym 2,4 tys., co wskazuje na testowanie popytu. Zbiorczy wskaźnik kierunku przepływów wynosi -10, co sygnalizuje lekką przewagę dystrybucji kapitału w ujęciu ogólnym.</li>
+<li><strong>Kontekst sesji kasowej i anomalie:</strong> Mimo wzrostu ceny indeksu NDX o 1.27% (27063.99), odnotowano silną presję sprzedażową na rynku kasowym (CVD NDX: -319,78 M), co przy jednoczesnym spadku CVD dla ETF QQQ (-3,17 M) sugeruje występowanie rozbieżności między ceną a realnym przepływem kapitału.</li>
+<li><strong>Poziomy techniczne:</strong> Obecna korekta od szczytu z dnia 30.11 (27186.51) wynosi -0.45% (-123 pkt), co przy ATR na poziomie 786 pkt stanowi płytkie cofnięcie. Najbliższe wsparcie (węzeł wolumenu) znajduje się w strefie 27020–27040, natomiast opór w strefie 27160–27180.</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 26.83%, a wskaźnik Put/Call Volume Ratio na poziomie 1.08 sugeruje umiarkowaną przewagę pozycji zabezpieczających (hedging) lub nastawienie na spadki. Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 647.88 do 668.42.</li>
+</ul>
+<p>Raport H-Log: 2026-12-01 14:07</p>
 <h3>📈 [2026-12-01 13:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
