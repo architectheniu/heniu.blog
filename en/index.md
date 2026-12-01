@@ -6,6 +6,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [Log #0242: Session summary 2026-12-01: NDX 27524.84 (+1.69%)](https://heniu.blog/en/posts/log-0242/index.md) (2026-12-01)
 - [M15: 2026-12-01](https://heniu.blog/en/t-log/tlog-2026-12-01/index.md) (2026-12-01)
 - [H1: 2026-12-01](https://heniu.blog/en/h-log/hlog-2026-12-01/index.md) (2026-12-01)
 - [Log #0241: Session summary 2026-11-30: NDX 27065.43 (+1.27%)](https://heniu.blog/en/posts/log-0241/index.md) (2026-12-01)
@@ -55,5 +56,4 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 - [H1: 2026-11-17](https://heniu.blog/en/h-log/hlog-2026-11-17/index.md) (2026-11-17)
 - [M15: 2026-11-17](https://heniu.blog/en/t-log/tlog-2026-11-17/index.md) (2026-11-17)
 - [Log #0231: Session summary 2026-11-17: NDX 27002.40 (-0.72%)](https://heniu.blog/en/posts/log-0231/index.md) (2026-11-17)
-- [Fundamentals #0083: Company filings: Walmart, Moderna, Western Digital; insider transactions](https://heniu.blog/en/f-log/flog-2026-11-17-0083/index.md) (2026-11-17)
 
