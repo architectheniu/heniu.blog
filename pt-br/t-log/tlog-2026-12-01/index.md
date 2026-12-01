@@ -1,6 +1,6 @@
 # M15: 2026-12-01
 
-Data: 2026-12-01 19:14
+Data: 2026-12-01 19:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.01 [PT-BR]</h1>
+<h3>⏱️ [2026-12-01 19:29] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27426.01</strong> (+1.33%; desde a entrada anterior -1.25 pts) · NQ <strong>27464.25</strong> (+1.34%; -4.00 pts) · QQQ <strong>667.38 USD</strong> (+1.40%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>-63.3 M</strong> [colapso do mercado] · CVD NQ <strong>11.4 K</strong> [acumulação] (desde a entrada anterior -0.88 K) · CVD QQQ <strong>-403.56 K</strong> [teste de oferta] · TICKQ <strong>-98</strong> [sell-off] · média SMA200 <strong>-36.35</strong> [sell-off] (+1.31) · indicador de direção <strong>-37</strong> (escala ±100; -5)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>38.86 trilhões de USD</strong> (desde a entrada anterior +0.01 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>68.7%</strong> (+0.0 p.p.) · preço médio das ações <strong>278.29 USD</strong> (+0.06 USD) · opções sobre QQQ: volatilidade implícita <strong>24.21%</strong>, put/call <strong>1.06</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>27160–27180</strong> (0.90% abaixo) · mais próxima acima do preço <strong>27560–27580</strong> (0.49% acima)</li>
+</ul>
+<p>O preço do NQ rompeu para baixo a zona de volume que servia como suporte, e os fluxos CVD para este instrumento entraram em estado de acumulação. Novas zonas de volume agora definem suporte abaixo do nível atual e resistência acima.</p>
 <h3>⏱️ [2026-12-01 19:14] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27427.26</strong> (+1.34%; desde a entrada anterior -13.85 pts) · NQ <strong>27468.25</strong> (+1.36%; -14.50 pts) · QQQ <strong>667.44 USD</strong> (+1.41%)</li>

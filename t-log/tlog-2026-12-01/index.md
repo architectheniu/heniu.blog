@@ -1,6 +1,6 @@
 # M15: 2026-12-01
 
-Data: 2026-12-01 19:14
+Data: 2026-12-01 19:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.01</h1>
+<h3>⏱️ [2026-12-01 19:29] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27426.01</strong> (+1.33%; od poprzedniego wpisu -1.25 pkt) · NQ <strong>27464.25</strong> (+1.34%; -4.00 pkt) · QQQ <strong>667.38 USD</strong> (+1.40%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-63.3 M</strong> [załamanie rynku] · CVD NQ <strong>11.4 K</strong> [akumulacja] (od poprzedniego wpisu -0.88 K) · CVD QQQ <strong>-403.56 K</strong> [test podaży] · TICKQ <strong>-98</strong> [wyprzedaż] · średnia SMA200 <strong>-36.35</strong> [wyprzedaż] (+1.31) · wskaźnik kierunku <strong>-37</strong> (skala ±100; -5)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>38.86 bln USD</strong> (od poprzedniego wpisu +0.01 bln USD) · udział spółek powyżej 1 bln USD <strong>68.7%</strong> (+0.0 pp) · średnia cena akcji <strong>278.29 USD</strong> (+0.06 USD) · opcje QQQ: zmienność implikowana <strong>24.21%</strong>, put/call <strong>1.06</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27160–27180</strong> (0.90% niżej) · najbliższa powyżej ceny <strong>27560–27580</strong> (0.49% wyżej)</li>
+</ul>
+<p>Cena NQ przebiła w dół węzeł wolumenowy, który stanowił wsparcie, a przepływy CVD dla tego instrumentu przeszły w stan akumulacji. Nowe strefy wolumenu wyznaczają teraz wsparcie poniżej obecnego poziomu oraz opór powyżej.</p>
 <h3>⏱️ [2026-12-01 19:14] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27427.26</strong> (+1.34%; od poprzedniego wpisu -13.85 pkt) · NQ <strong>27468.25</strong> (+1.36%; -14.50 pkt) · QQQ <strong>667.44 USD</strong> (+1.41%)</li>
