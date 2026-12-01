@@ -1,6 +1,6 @@
 # H1: 2026-12-01
 
-Data: 2026-12-01 14:07
+Data: 2026-12-01 15:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.01</h1>
+<h3>📈 [2026-12-01 15:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li>Rynek kasowy (Spot) jest obecnie zamknięty. Analiza opiera się na aktywnym handlu kontraktami terminowymi NQ, które notowane są po cenie 27213.25 (+0.42%), przy dodatnim przepływie skumulowanym (CVD) na poziomie 2,4 K, co wskazuje na testowanie popytu.</li>
+<li>Obserwuje się rozbieżność między kontraktami a zamkniętym rynkiem kasowym: mimo wzrostu indeksu NDX o 1.27% (cena 27063.99), skumulowany przepływ na rynku kasowym (CVD NDX) wykazuje silną presję sprzedażową na poziomie −319,78 M akcji, co sugeruje dystrybucję kapitału przy rosnących cenach. Wskaźnik kierunku przepływów wynosi -10, co oznacza przewagę odpływu kapitału.</li>
+<li>Dane z rynku opcji QQQ (wolumen 35,774, Put/Call Ratio 1.19) wskazują na przewagę pozycji typu Put, co sugeruje budowanie zabezpieczeń (hedgingu) przez inwestorów. Zmienność implikowana (IV) wynosi 25.94%, a oczekiwany przez rynek zasięg ruchu dla QQQ mieści się w przedziale 647.88 do 668.42.</li>
+<li>Cena NDX znajduje się obecnie w strefie wsparcia 27060–27080 (1.0% wolumenu). Kolejny istotny poziom wsparcia znajduje się w przedziale 27020–27040 (0.7% wolumenu). Opór zidentyfikowano w strefie 27160–27180 (1.0% wolumenu), która stanowiła szczyt sesji z dnia 30.11.</li>
+<li>Bieżące cofnięcie indeksu NDX od szczytu (27186.51) wynosi -0.45% (-123 pkt), co klasyfikuje się jako zwykłe cofnięcie, będące płytkie w porównaniu do historycznych korekt (największa odnotowana: -12.85%).</li>
+</ul>
+<p>Raport H-Log: 2026-12-01 15:07</p>
 <h3>📈 [2026-12-01 14:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
