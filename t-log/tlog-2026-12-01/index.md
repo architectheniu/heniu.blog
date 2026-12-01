@@ -1,6 +1,6 @@
 # M15: 2026-12-01
 
-Data: 2026-12-01 15:29
+Data: 2026-12-01 15:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-01/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.01</h1>
+<h3>⏱️ [2026-12-01 15:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27196.57</strong> (+0.49%) · NQ <strong>27233.25</strong> (+0.49%; od poprzedniego wpisu +5.50 pkt) · QQQ <strong>661.76 USD</strong> (+0.54%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-72.96 M</strong> [załamanie rynku] · CVD NQ <strong>3.64 K</strong> [test popytu] (od poprzedniego wpisu -0.12 K) · CVD QQQ <strong>-442.17 K</strong> [test podaży] · TICKQ <strong>352</strong> [wystrzał rynku] · średnia SMA200 <strong>-57.63</strong> [załamanie rynku] · wskaźnik kierunku <strong>-37</strong> (skala ±100; -27)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>38.45 bln USD</strong> · udział spółek powyżej 1 bln USD <strong>69.0%</strong> · średnia cena akcji <strong>274.70 USD</strong> · opcje QQQ: zmienność implikowana <strong>26.27%</strong>, put/call <strong>1.20</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27160–27180</strong> (0.06% niżej) · najbliższa powyżej ceny <strong>27560–27580</strong> (1.34% wyżej)</li>
+</ul>
+<p>Po serii nagłych przepływów w dół i przebiciu kilku poziomów wsparcia, cena NQ odzyskała wcześniejsze zapory i wróciła do wzrostów. Mimo wcześniejszych alarmów, obecny test popytu na NQ nastąpił przy jednoczesnym spadku wartości CVD dla indeksów NDX oraz QQQ.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 15:30 nagły przepływ NQ w dół; zapłon przepływu NQ; 15:37 nagły przepływ NQ w dół; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-01 15:29] · Kontrakty terminowe (rynek kasowy zamknięty)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>27227.75</strong> (+0.47%; od poprzedniego wpisu +28.50 pkt, +0.10%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>38.48%</strong></li>
