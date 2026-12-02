@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 20:08
+Data: 2026-12-02 21:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.02 [PT-BR]</h1>
+<h3>📈 [2026-12-02 21:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de preço e fluxos:</strong> O Índice NDX encontra-se atualmente no nível 27477.38 (-0.17%), o que representa um Recuo desde o pico de 01.12 (27570.37) de 93 pts (-0.34%). Apesar da queda de preço, foi observada uma alta atividade no mercado à vista – o fluxo acumulado (CVD) para NDX é de 80,14 M, o que, com a queda simultânea do índice, pode sugerir uma absorção passiva de oferta. Os contratos NQ mostram um teste de oferta no preço de 27519.00 (CVD: -2,11 K), enquanto o ETF QQQ testa a demanda no nível de 668.78 (CVD: 719,26 K). O indicador de direção de fluxos é 65, o que indica uma clara vantagem na entrada de capital.</li>
+<li><strong>Mercado de ações e amplitude de mercado:</strong> O indicador TICKQ é 416.00, o que, com a média SMA200 no nível de 47.70, indica uma pressão de compra muito forte e extremamente positiva na amplitude de mercado Nasdaq.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 23.30%, com volume de opções no nível de 6,970,634. O Put/Call Ratio é de 0.93, o que sugere um equilíbrio próximo entre a demanda por proteção e por exposição de compra. O alcance de movimento esperado para QQQ situa-se no intervalo de 660.97 a 673.49.</li>
+<li><strong>Níveis técnicos:</strong> A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 27430–27450. A zona de resistência encontra-se acima, no intervalo 27510–27530. O recuo atual é classificado como um recuo comum, sendo um movimento mais raso do que as correções históricas no período analisado.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-02 21:07</p>
 <h3>📈 [2026-12-02 20:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
