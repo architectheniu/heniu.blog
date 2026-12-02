@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 04:07
+Data: 2026-12-02 05:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.02</h1>
+<h3>📈 [2026-12-02 05:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong>. Rynek kasowy (Spot) jest obecnie zamknięty.</p>
+<ul>
+<li><strong>Status kontraktów NQ:</strong> Kontrakty terminowe NQ notowane są po cenie 27368.75 (-0.71%), co stanowi test podaży przy skumulowanym przepływie CVD na poziomie -4,25 K.</li>
+<li><strong>Analiza rynku kasowego (zamknięty):</strong> Na zamknięciu sesji regularnej indeks NDX odnotował wzrost (+1.69%) do poziomu 27524.84, mimo silnej presji sprzedażowej w przepływach skumulowanych (CVD NDX = -177,54 M). ETF QQQ zamknął się na poziomie 670.01 (+1.80%) z widoczną akumulacją (CVD QQQ = 1,37 M). Wskaźnik kierunku przepływów wynosi -20, co wskazuje na przewagę dystrybucji kapitału.</li>
+<li><strong>Poziomy techniczne i wolumen:</strong> Cena NDX znajduje się w strefie węzła wolumenu 27510–27530. Najbliższe wsparcie znajduje się w strefie 27430–27450 (0.7% wolumenu), natomiast opór w strefie 27640–27660 (0.6% wolumenu). Obecne cofnięcie od szczytu z 01.12 (27570.37) wynosi -0.17% (-46 pkt), co klasyfikuje ruch jako zwykłe cofnięcie, płytsze niż historyczne korekty.</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 24.40%, a stosunek wolumenu Put/Call (PCR) na poziomie 1.17 sugeruje zwiększone zainteresowanie zabezpieczeniami (hedgingiem) lub pozycjami krótkimi. Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 661.05 do 678.97 przy wolumenie opcji 8,728,286.</li>
+</ul>
+<p>Raport H-Log: 2026-12-02 05:07</p>
 <h3>📈 [2026-12-02 04:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
