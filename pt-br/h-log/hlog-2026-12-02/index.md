@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 04:08
+Data: 2026-12-02 05:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.02 [PT-BR]</h1>
+<h3>📈 [2026-12-02 05:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong>. a sessão à vista (Spot) está atualmente fechada.</p>
+<ul>
+<li><strong>Status do contrato NQ:</strong> O contrato futuro NQ está sendo negociado a 27368.75 (-0.71%), o que representa um teste de oferta com o fluxo acumulado (CVD) em -4,25 K.</li>
+<li><strong>Análise do mercado à vista (fechado):</strong> No fechamento da sessão regular, o índice NDX registrou uma alta (+1.69%) para o nível 27524.84, apesar da forte pressão de venda nos fluxos acumulados (CVD NDX = -177,54 M). O ETF QQQ fechou em 670.01 (+1.80%) com acumulação visível (CVD QQQ = 1,37 M). O indicador de direção dos fluxos é de -20, o que indica predominância de distribuição de capital.</li>
+<li><strong>Níveis técnicos e volume:</strong> O preço do NDX encontra-se na zona de volume 27510–27530. O suporte mais próximo está na zona 27430–27450 (0.7% de volume), enquanto a resistência está na zona 27640–27660 (0.6% de volume). O recuo atual desde o pico de 01.12 (27570.37) é de -0.17% (-46 pts), o que classifica o movimento como um recuo comum, mais raso do que correções históricas.</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 24.40%, e a relação Put/Call (PCR) de volume em 1.17 sugere maior interesse em proteção (hedging) ou posições vendidas. O alcance esperado de movimento para o QQQ está na faixa de 661.05 a 678.97 com volume de opções de 8,728,286.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-02 05:07</p>
 <h3>📈 [2026-12-02 04:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
