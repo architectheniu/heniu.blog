@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 15:07
+Data: 2026-12-02 16:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.02</h1>
+<h3>📈 [2026-12-02 16:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX znajduje się obecnie na poziomie 27389.74 (-0.49%), co stanowi cofnięcie od szczytu z dnia 01.12 (27570.37) o 0.66% (181 pkt). Mimo spadku ceny, skumulowany przepływ na rynku kasowym (CVD NDX) wynosi 48,98 M, co wskazuje na proces akumulacji. W kontraktach NQ cena wynosi 27425.75 (-0.49%) przy CVD na poziomie -2,2 K (test podaży), natomiast ETF QQQ notowany jest po 666.54 (-0.52%) z CVD 607,17 K (test popytu). Wskaźnik kierunku przepływów wynosi 63, co potwierdza dodatni sentyment rynkowy.</li>
+<li><strong>Szeroki rynek i sentyment:</strong> Wskaźnik TICKQ wynosi -155.00, co przy średniej SMA200 na poziomie -13.31 wskazuje na silną presję sprzedażową w szerokim rynku akcji Nasdaq.</li>
+<li><strong>Analiza opcji:</strong> Zmienność implikowana (IV) dla QQQ wynosi 24.67%, a stosunek wolumenu opcji Put do Call (PCR) uplasował się na poziomie 1.37. Przy wolumenie opcji 510,236, wysoki wskaźnik PCR sugeruje budowę pozycji zabezpieczających (hedging) lub przewagę oczekiwań spadkowych. Oczekiwany zasięg ruchu wynosi od 661.40 do 678.46.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27280–27300. Najbliższa strefa oporu to 27430–27450. Obecne cofnięcie jest klasyfikowane jako zwykłe cofnięcie, będące płytszym odchyleniem niż 10 historycznych korekt analizowanych w pamięci systemu.</li>
+</ul>
+<p>Raport H-Log: 2026-12-02 16:07</p>
 <h3>📈 [2026-12-02 15:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
