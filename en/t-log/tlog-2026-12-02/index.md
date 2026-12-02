@@ -1,6 +1,6 @@
 # M15: 2026-12-02
 
-Date: 2026-12-02 21:59
+Date: 2026-12-02 22:29
 URL: https://heniu.blog/en/t-log/tlog-2026-12-02/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.02 [EN]</h1>
+<h3>⏱️ [2026-12-02 22:29] · Futures (cash market closed)</h3>
+<ul>
+<li><strong>NQ contract:</strong> <strong>27368.75</strong> (-0.71%; since the previous entry -52.25 pts, -0.19%) · share of the average daily range (ADR) used <strong>31.94%</strong></li>
+<li><strong>NQ flow:</strong> CVD <strong>-31.77 K</strong> [sell-off] (since the previous entry -19.68 K) · direction gauge <strong>-40</strong> (±100 scale; -50)</li>
+<li>NDX, QQQ, market breadth and the company basket return with the opening of the cash session on Thursday at 15:30 Polish time.</li>
+</ul>
+<p>Recently, a sudden sell-off flow was observed on the NQ contracts, which resulted in a decrease in their value. Cumulative sell volume has deepened, and a new volume node has appeared in the ecosystem above the current price, which now constitutes a resistance level.</p>
+<p><strong>Flow alarms since the previous Log:</strong> 22:00 sudden NQ flow downwards; NQ flow ignition.</p>
 <h3>⏱️ [2026-12-02 21:59] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27377.35</strong> (-0.53%; since the previous entry -77.91 pts) · NQ <strong>27421.00</strong> (-0.51%; -77.50 pts) · QQQ <strong>666.39 USD</strong> (-0.54%)</li>

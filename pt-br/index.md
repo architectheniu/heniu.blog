@@ -6,8 +6,8 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
-- [Log #0243: Resumo da sessão 2026-12-02: NDX 27367.31 (-0.57%)](https://heniu.blog/pt-br/posts/log-0243/index.md) (2026-12-02)
 - [M15: 2026-12-02](https://heniu.blog/pt-br/t-log/tlog-2026-12-02/index.md) (2026-12-02)
+- [Log #0243: Resumo da sessão 2026-12-02: NDX 27367.31 (-0.57%)](https://heniu.blog/pt-br/posts/log-0243/index.md) (2026-12-02)
 - [H1: 2026-12-02](https://heniu.blog/pt-br/h-log/hlog-2026-12-02/index.md) (2026-12-02)
 - [Fundamentos #0103: Marvell Technology: resultados do 3Q2027](https://heniu.blog/pt-br/f-log/flog-2026-12-02-0103/index.md) (2026-12-02)
 - [Fundamentos #0102: Relatórios de empresas: Linde, Marvell Technology; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-02-0102/index.md) (2026-12-02)
