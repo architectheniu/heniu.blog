@@ -1,6 +1,6 @@
 # M15: 2026-12-02
 
-Data: 2026-12-02 03:29
+Data: 2026-12-02 03:59
 Adres: https://heniu.blog/t-log/tlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.02</h1>
+<h3>⏱️ [2026-12-02 03:59] · Kontrakty terminowe (rynek kasowy zamknięty)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>27349.50</strong> (-0.78%; od poprzedniego wpisu -52.50 pkt, -0.19%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>19.84%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>-4.02 K</strong> [test podaży] (od poprzedniego wpisu -2.91 K) · wskaźnik kierunku <strong>-20</strong> (skala ±100; +0)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej o 15:30 czasu polskiego.</li>
+</ul>
+<p>Cena kontraktu NQ spadła, co potwierdza ujemny kierunek ruchu.</p>
 <h3>⏱️ [2026-12-02 03:29] · Kontrakty terminowe (rynek kasowy zamknięty)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>27402.00</strong> (-0.59%; od poprzedniego wpisu -56.00 pkt, -0.20%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>14.53%</strong></li>
