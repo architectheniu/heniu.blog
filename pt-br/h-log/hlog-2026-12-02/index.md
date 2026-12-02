@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 08:08
+Data: 2026-12-02 09:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,18 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.02 [PT-BR]</h1>
+<h3>📈 [2026-12-02 09:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li>a sessão à vista (Spot) está atualmente fechada. A análise baseia-se na negociação ativa de contratos futuros NQ e nos dados do fechamento da sessão regular.</li>
+<li>Os contratos NQ estão sendo negociados em 27338.25 (-0.82%), o que, com o fluxo acumulado (CVD) em -3,79 K, indica um teste de oferta.</li>
+<li>O indicador de direção agregado dos fluxos é -20, o que significa uma predominância de distribuição de capital no cenário atual.</li>
+<li>No mercado de opções sobre QQQ, foi registrado um volume de 8,728,286 com uma Put/Call Ratio de 1.17, o que sugere a dominância de posições de hedge ou a expectativa de quedas. A volatilidade implícita (IV) é de 24.40%, e o alcance esperado de movimento para o QQQ está na faixa de 661.05 a 678.97.</li>
+<li>No contexto dos níveis técnicos: a zona de suporte mais próxima (nó de volume) encontra-se na faixa de 27430–27450, enquanto a resistência técnica está localizada na zona de 27640–27660.</li>
+<li>O Recuo desde o pico do Heniu do índice NDX desde o dia 01.12 (27570.37) é de -0.17% (-46 pts), o que classifica esse movimento como um recuo comum, sendo mais raso do que as correções históricas no período analisado.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-02 09:07</p>
 <h3>📈 [2026-12-02 08:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
