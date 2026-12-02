@@ -1,6 +1,6 @@
 # M15: 2026-12-02
 
-Data: 2026-12-02 05:29
+Data: 2026-12-02 05:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.02 [PT-BR]</h1>
+<h3>⏱️ [2026-12-02 05:59] · Futuros (mercado à vista fechado)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>27319.50</strong> (-0.88%; desde a entrada anterior -43.50 pts, -0.16%) · parcela da amplitude média diária (ADR) utilizada <strong>27.09%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>-4.86 K</strong> [teste de oferta] (desde a entrada anterior -0.85 K) · indicador de direção <strong>-20</strong> (escala ±100; +0)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
+</ul>
+<p>O preço do contrato NQ caiu desde a entrada anterior. O valor do CVD piorou e o indicador de direção apresenta um valor negativo, o que é consistente com a direção do fluxo de ordens.</p>
 <h3>⏱️ [2026-12-02 05:29] · Futuros (mercado à vista fechado)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>27363.00</strong> (-0.73%; desde a entrada anterior +10.25 pts, +0.04%) · parcela da amplitude média diária (ADR) utilizada <strong>27.09%</strong></li>
