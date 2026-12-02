@@ -7,6 +7,29 @@ Seções: M15 (antes T-Log, /t-log/), H1 (antes H-Log, /h-log/), Fundamentos (an
 
 ---
 
+## Fundamentos #0103: Marvell Technology: resultados do 3Q2027
+
+Data: 2026-12-02 13:48
+Endereço: https://heniu.blog/pt-br/f-log/flog-2026-12-02-0103/
+
+
+A receita da Marvell Technology (MRVL) aumentou no terceiro trimestre do ano fiscal 2027 em 52,1% ano a ano para 3,16 bi USD, enquanto o lucro líquido caiu 63,5% ano a ano para 693,10 mi USD.
+
+### Resultados do trimestre
+
+O lucro operacional foi de 643,90 mi USD contra 357,80 mi USD no ano anterior (+80,0% ano a ano). O lucro por ação foi de 0,75 USD contra 2,20 USD no ano anterior (−65,9% ano a ano), e o lucro por ação ajustado foi de 1,11 USD contra 0,76 USD no ano anterior (+46,1% ano a ano). No segmento Data center, a receita foi de 2,65 bi USD contra 1,52 bi USD no ano anterior (+74,6% ano a ano), enquanto no segmento Communications and other foi de 504,80 mi USD contra 556,60 mi USD no ano anterior (−9,3% ano a ano).
+
+### Projeção da empresa
+
+A empresa projeta para o quarto trimestre do ano fiscal 2027 uma receita na faixa de 3,705 bi USD – 4,095 bi USD e um lucro por ação ajustado no nível de 1,38–1,56 USD. A empresa também espera que o lucro por ação (GAAP) seja de 0,80–0,98 USD, a margem bruta (GAAP) se estabeleça na faixa de 55,3% – 56,3%, e a margem bruta ajustada seja de 59,0% – 60,0%.
+
+### O que diz a administração
+
+A administração enfatizou que a conectividade é um fator crucial para a melhoria do desempenho da IA, do qual a empresa está bem preparada para tirar proveito. Segundo a administração, a demanda por soluções de interconexão e comutação acelerou, especialmente em aplicações de scale-up, onde os maiores clientes estão migrando para arquiteturas baseadas em Ethernet. A administração observou que, apesar das preocupações sobre a sustentabilidade da demanda por IA, vê o fenômeno oposto, o que se manifesta na elevação dos planos. Segundo a administração, os clientes e parceiros apoiam a fusão planejada com a Lumentum, e a confiança de que os benefícios dessa fusão serão alcançados aumentou. A administração também afirmou que, com base nos contratos obtidos e na confiança na demanda sustentável, a empresa está garantindo intensamente capacidades de produção adicionais.
+
+
+---
+
 ## Fundamentos #0102: Relatórios de empresas: Linde, Marvell Technology; transações de insiders
 
 Data: 2026-12-02 10:11
@@ -1282,28 +1305,5 @@ CSX (CSX) apresentou um relatório sobre a celebração de um contrato relevante
 Insiders venderam ações por 54,1 mi USD, incluindo 49,7 mi USD de planos 10b5-1; compras no mercado foram 0. A maior venda foi relatada por insiders da Cisco Systems (CSCO): 18,2 mi USD; a segunda: insiders da Booking (BKNG): 8,1 mi USD.
 
 CSX: 8-K: 1.01 contrato relevante, 1.02 rescisão de contrato, 2.03 compromisso financeiro (Documento: 8-K 1.01,1.02,2.03,9.01; Data de submissão (hora EUA): 17.11; Conteúdo 8-K 1.01 (celebração de um contrato relevante): contrato: Material Definitive Agreement; citação (EN): „On November 17, 2026, CSX Corporation (“CSX”) entered into a new $1.2 billion five-year senior unsecured revolving credit agreement (the “Credit Agreement”) by and among CSX, as borrower, the lenders party thereto (the “Lenders”), and JPMorgan Chase Bank, N.A., as administrative agent.”; Conteúdo 8-K 1.02 (rescisão de um contrato relevante): contrato: Material Definitive Agreement; citação (EN): „Effective November 17, 2026, CSX terminated its $1.2 billion senior unsecured revolving credit agreement, dated as of February 28, 2023, among CSX as borrower, the lenders party thereto, and JPMorgan Chase Bank, N.A., as administrative agent (as amended, the “Prior Credit Agreement”).”; Conteúdo 8-K 2.03 (novo compromisso financeiro): citação (EN): „The information set forth in.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/277948/000095010326017684/0000950103-26-017684-index.htm).
-
-
----
-
-## Fundamentos #0084: NVIDIA: resultados do 3Q2027
-
-Data: 2026-11-18 01:04
-Endereço: https://heniu.blog/pt-br/f-log/flog-2026-11-18-0084/
-
-
-A receita da NVIDIA (NVDA) cresceu no terceiro trimestre do ano fiscal 2027 em 103,2% ano a ano para 115,84 bi USD, e o lucro por ação cresceu 107,7% ano a ano para 2,70 USD.
-
-### Resultados do trimestre
-
-A margem bruta foi de 74,8% contra 73,4% no ano anterior (+1,4 p.p. ano a ano). O lucro operacional atingiu 77,52 bi USD contra 36,01 bi USD no ano anterior (+115,3% ano a ano), e o lucro líquido foi de 65,29 bi USD contra 31,91 bi USD no ano anterior (+104,6% ano a ano). O lucro por ação ajustado foi de 2,68 USD contra 1,27 USD no ano anterior (+111,0% ano a ano). A receita no segmento Compute & Networking foi de 106,0 bi USD contra 50,9 bi USD no ano anterior (+108% ano a ano). A receita no segmento Graphics foi de 9,8 bi USD contra 6,1 bi USD no ano anterior (+62% ano a ano).
-
-### Projeção da empresa
-
-A empresa espera uma receita no quarto trimestre do ano fiscal 2027 na faixa de 126,10 bi USD – 133,90 bi USD. A empresa projeta uma margem bruta ajustada no nível de 71,0% – 72,0% no quarto trimestre do ano fiscal 2027.
-
-### O que diz a diretoria
-
-A diretoria enfatizou que o ímpeto da empresa é real e que a demanda está acelerando simultaneamente ao aumento da oferta. Segundo a diretoria, a empresa garantiu o fornecimento de memória e o empacotamento avançado de chips. A diretoria também enfatizou que, na alocação de suprimentos limitados, todos os clientes recebem os mesmos preços.
 
 

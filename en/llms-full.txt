@@ -7,6 +7,29 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0103: Marvell Technology: 3Q2027 results
+
+Date: 2026-12-02 13:48
+URL: https://heniu.blog/en/f-log/flog-2026-12-02-0103/
+
+
+Marvell Technology (MRVL) revenue increased by 52.1% year over year in the third quarter of fiscal year 2027 to 3.16 billion USD, while net income fell by 63.5% year over year to 693.10 million USD.
+
+### Quarterly results
+
+Operating income was 643.90 million USD compared to 357.80 million USD a year earlier (+80.0% year over year). Earnings per share was 0.75 USD compared to 2.20 USD a year earlier (−65.9% year over year), and adjusted earnings per share was 1.11 USD compared to 0.76 USD a year earlier (+46.1% year over year). In the Data center segment, revenue was 2.65 billion USD compared to 1.52 billion USD a year earlier (+74.6% year over year), while in the Communications and other segment, it was 504.80 million USD compared to 556.60 million USD a year earlier (−9.3% year over year).
+
+### Company guidance
+
+The company forecasts revenue in the range of 3.705 billion USD – 4.095 billion USD and adjusted earnings per share at the level of 1.38–1.56 USD in the fourth quarter of fiscal year 2027. The company also expects earnings per share (GAAP) to be 0.80–0.98 USD, gross margin (GAAP) to be in the range of 55.3% – 56.3%, and adjusted gross margin to be 59.0% – 60.0%.
+
+### Management commentary
+
+Management emphasized that connectivity is a key factor in improving AI performance, from which the company is well-positioned to benefit. According to management, demand for interconnect and switching solutions has accelerated, especially in scale-up applications, where the largest customers are migrating to Ethernet-based architectures. Management noted that despite concerns regarding the sustainability of AI demand, they see the opposite phenomenon, which is reflected in the upward revision of plans. According to management, customers and partners support the planned merger with Lumentum, and confidence in achieving the benefits of this merger has increased. Management also stated that based on secured contracts and confidence in sustained demand, the company is intensively securing additional manufacturing capacity.
+
+
+---
+
 ## Fundamentals #0102: Company filings: Linde, Marvell Technology; insider transactions
 
 Date: 2026-12-02 10:10
@@ -1282,28 +1305,5 @@ CSX (CSX) filed a report on entering into a material definitive agreement, termi
 Insiders sold shares for 54.1 million USD, including 49.7 million USD from 10b5-1 plans; market purchases amounted to 0. The largest sale was reported by Cisco Systems (CSCO) insiders: 18.2 million USD; second: Booking (BKNG) insiders: 8.1 million USD.
 
 CSX: 8-K: 1.01 material definitive agreement, 1.02 termination of agreement, 2.03 financial obligation (Document: 8-K 1.01,1.02,2.03,9.01; Filing date (US time): 17.11; 8-K Content 1.01 (entering into a material definitive agreement): agreement: Material Definitive Agreement; quote (EN): „On November 17, 2026, CSX Corporation (“CSX”) entered into a new $1.2 billion five-year senior unsecured revolving credit agreement (the “Credit Agreement”) by and among CSX, as borrower, the lenders party thereto (the “Lenders”), and JPMorgan Chase Bank, N.A., as administrative agent.”; 8-K Content 1.02 (termination of a material definitive agreement): agreement: Material Definitive Agreement; quote (EN): „Effective November 17, 2026, CSX terminated its $1.2 billion senior unsecured revolving credit agreement, dated as of February 28, 2023, among CSX as borrower, the lenders party thereto, and JPMorgan Chase Bank, N.A., as administrative agent (as amended, the “Prior Credit Agreement”).”; 8-K Content 2.03 (new financial obligation): quote (EN): „The information set forth in.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/277948/000095010326017684/0000950103-26-017684-index.htm).
-
-
----
-
-## Fundamentals #0084: NVIDIA: 3Q2027 results
-
-Date: 2026-11-18 01:03
-URL: https://heniu.blog/en/f-log/flog-2026-11-18-0084/
-
-
-NVIDIA (NVDA) revenue grew by 103.2% year over year in the third quarter of fiscal year 2027 to 115.84 billion USD, and earnings per share grew by 107.7% year over year to 2.70 USD.
-
-### Quarterly results
-
-Gross margin was 74.8% compared to 73.4% a year earlier (+1.4 pp year over year). Operating income reached 77.52 billion USD compared to 36.01 billion USD a year earlier (+115.3% year over year), and net income was 65.29 billion USD compared to 31.91 billion USD a year earlier (+104.6% year over year). Adjusted earnings per share was 2.68 USD compared to 1.27 USD a year earlier (+111.0% year over year). Revenue in the Compute & Networking segment was 106.0 billion USD compared to 50.9 billion USD a year earlier (+108% year over year). Revenue in the Graphics segment was 9.8 billion USD compared to 6.1 billion USD a year earlier (+62% year over year).
-
-### Company guidance
-
-The company expects revenue in the fourth quarter of fiscal year 2027 in the range of 126.10 billion USD – 133.90 billion USD. The company forecasts adjusted gross margin at a level of 71.0% – 72.0% in the fourth quarter of fiscal year 2027.
-
-### Management commentary
-
-Management emphasized that the company's momentum is real, and demand is accelerating while supply is simultaneously increasing. According to management, the company has secured supplies of memory and advanced chip packaging. Management also emphasized that in the allocation of limited supplies, all customers receive the same prices.
 
 
