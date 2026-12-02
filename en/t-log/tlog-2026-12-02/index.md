@@ -1,6 +1,6 @@
 # M15: 2026-12-02
 
-Date: 2026-12-02 17:44
+Date: 2026-12-02 17:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-02/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.02 [EN]</h1>
+<h3>⏱️ [2026-12-02 17:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27370.99</strong> (-0.56%; since the previous entry +33.32 pts) · NQ <strong>27412.50</strong> (-0.55%; +33.00 pts) · QQQ <strong>666.18 USD</strong> (-0.57%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>78.79 M</strong> [market surge] · CVD NQ <strong>-410</strong> [supply test] (since the previous entry +334.00) · CVD QQQ <strong>1.16 M</strong> [accumulation] · TICKQ <strong>325</strong> [market surge] · SMA200 average <strong>3.40</strong> [demand test] (+3.28) · direction gauge <strong>65</strong> (±100 scale; +0)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>38.71 trillion USD</strong> (since the previous entry +0.01 trillion USD) · share of companies above 1 trillion USD <strong>68.5%</strong> (+0.0 pp) · average share price <strong>278.29 USD</strong> (+0.29 USD) · QQQ options: implied volatility <strong>23.68%</strong>, put/call <strong>0.96</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27280–27300</strong> (0.26% lower) · nearest above the price <strong>27430–27450</strong> (0.22% higher)</li>
+</ul>
+<p>Since the previous entry, there has been an improvement in CVD values for NQ, which suggests a supply test. The nearest support is located below the current price, and resistance is above it.</p>
 <h3>⏱️ [2026-12-02 17:44] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27337.67</strong> (-0.68%; since the previous entry +25.08 pts) · NQ <strong>27379.50</strong> (-0.68%; +24.75 pts) · QQQ <strong>665.38 USD</strong> (-0.69%)</li>
