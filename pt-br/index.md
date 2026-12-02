@@ -6,8 +6,8 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
-- [M15: 2026-12-02](https://heniu.blog/pt-br/t-log/tlog-2026-12-02/index.md) (2026-12-02)
 - [H1: 2026-12-02](https://heniu.blog/pt-br/h-log/hlog-2026-12-02/index.md) (2026-12-02)
+- [M15: 2026-12-02](https://heniu.blog/pt-br/t-log/tlog-2026-12-02/index.md) (2026-12-02)
 - [H1: 2026-12-01](https://heniu.blog/pt-br/h-log/hlog-2026-12-01/index.md) (2026-12-01)
 - [M15: 2026-12-01](https://heniu.blog/pt-br/t-log/tlog-2026-12-01/index.md) (2026-12-01)
 - [Log #0242: Resumo da sessão 2026-12-01: NDX 27524.84 (+1.69%)](https://heniu.blog/pt-br/posts/log-0242/index.md) (2026-12-01)

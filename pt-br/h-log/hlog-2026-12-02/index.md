@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 03:08
+Data: 2026-12-02 04:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.02 [PT-BR]</h1>
+<h3>📈 [2026-12-02 04:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Estado do mercado:</strong> a sessão à vista (Spot) está atualmente fechada. A negociação ocorre nos contratos futuros NQ, cujo preço é 27354.50 (-0.75%), com o fluxo acumulado (CVD) em -4,43 K, o que indica um teste de oferta.</li>
+<li><strong>Contexto da sessão à vista (Spot):</strong> o Índice NDX fechou a sessão em 27524.84 (+1.69%), mostrando um Recuo desde o pico do Heniu de 46 pts (-0.17%) em relação ao pico do dia 01.12 (27570.37). A correção atual é mais rasa do que as 10 anteriores na memória do sistema. O indicador de direção de fluxos é -20, o que significa predominância de distribuição de capital.</li>
+<li><strong>Níveis técnicos (Nós de volume):</strong><ul>
+<li><strong>Suporte:</strong> A zona de suporte mais próxima encontra-se no intervalo 27430–27450 (0.7% de volume).</li>
+<li><strong>Resistência:</strong> A zona de resistência mais próxima encontra-se no intervalo 27640–27660 (0.6% de volume).</li>
+<li>O preço atual do NDX (27524.84) encontra-se na zona de alta atividade 27510–27530.</li>
+</ul>
+</li>
+<li><strong>Análise de opções sobre QQQ:</strong> A volatilidade implícita (IV) é de 24.40%. O Put/Call Volume Ratio em 1.17 sugere a predominância de posições do tipo Put, o que indica a construção de hedge ou a expectativa de maior volatilidade. O alcance esperado de movimento para o QQQ está no intervalo de 661.05 a 678.97 com volume de opções de 8,728,286.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-02 04:07</p>
 <h3>📈 [2026-12-02 03:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong><br />
