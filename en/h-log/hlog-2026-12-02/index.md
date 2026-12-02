@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Date: 2026-12-02 16:08
+Date: 2026-12-02 17:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-02/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.02 [EN]</h1>
+<h3>📈 [2026-12-02 17:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation and flows:</strong> The NDX index is currently in a phase of drawdown from the peak of 01.12 (27570.37) by -0.88% (-242 pts). Despite a price drop of -0.71%, a cumulative flow (CVD) for NDX was recorded at 78.67 M, which, combined with simultaneous accumulation in the QQQ ETF (CVD 1.49 M), suggests the presence of supply alongside capital inflow. The direction gauge is 58, indicating positive market sentiment and a dominance of capital inflow.</li>
+<li><strong>Instrument analysis:</strong> NQ futures contracts show a demand test with a decrease of -0.70% (CVD 4.29 K). Market breadth (TICKQ) is 324.00, which, with the SMA200 average at -3.71, indicates strong relative strength of the index components.</li>
+<li><strong>QQQ options market:</strong> Implied volatility (IV) is 24.40%, and the Put/Call Volume Ratio stands at 1.01, which, with a volume of 2,619,411, indicates a neutral hedge setup with a slight advantage for put options. The market-expected range of movement is between 658.27 and 673.61.</li>
+<li><strong>Technical levels:</strong> The nearest support zone (volume zone) is in the 27280–27300 range. The nearest resistance zone is in the 27430–27450 range. The current drawdown is classified as a regular drawdown, being a shallower move than previous corrections in the analyzed period.</li>
+</ul>
+<p>H-Log Report: 2026-12-02 17:07</p>
 <h3>📈 [2026-12-02 16:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>

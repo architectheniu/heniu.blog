@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 16:09
+Data: 2026-12-02 17:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.02 [PT-BR]</h1>
+<h3>📈 [2026-12-02 17:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> O Índice NDX encontra-se atualmente em uma fase de Recuo desde o pico do Heniu do dia 01.12 (27570.37) de -0.88% (-242 pts). Apesar da queda de preço de -0.71%, foi registrado o fluxo acumulado (CVD) para o NDX no nível de 78,67 M, o que, junto com a acumulação simultânea no ETF QQQ (CVD 1,49 M), sugere a presença de oferta com a entrada simultânea de capital. O indicador de direção dos fluxos é 58, o que indica um sentimento de mercado positivo e a predominância da entrada de capital.</li>
+<li><strong>Análise de instrumentos:</strong> Os contratos NQ mostram um teste de demanda com queda de -0.70% (CVD 4,29 K). A Amplitude de mercado (TICKQ) é de 324.00, o que, com a média SMA200 no nível de -3.71, indica uma forte força relativa dos componentes do índice.</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 24.40%, e o Put/Call Volume Ratio está no nível de 1.01, o que, com o volume de 2,619,411, indica uma configuração de hedge neutra com uma leve vantagem para as opções de venda. O alcance de movimento esperado pelo mercado está na faixa de 658.27 a 673.61.</li>
+<li><strong>Níveis técnicos:</strong> A zona de suporte mais próxima (zona de volume) está na faixa de 27280–27300. A zona de resistência mais próxima está na faixa de 27430–27450. O recuo atual é classificado como um recuo comum, sendo um movimento mais raso do que as correções anteriores no período analisado.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-02 17:07</p>
 <h3>📈 [2026-12-02 16:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
