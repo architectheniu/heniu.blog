@@ -1,6 +1,6 @@
 # M15: 2026-12-02
 
-Date: 2026-12-02 16:29
+Date: 2026-12-02 16:44
 URL: https://heniu.blog/en/t-log/tlog-2026-12-02/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.02 [EN]</h1>
+<h3>⏱️ [2026-12-02 16:44] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27271.15</strong> (-0.92%; since the previous entry +17.54 pts) · NQ <strong>27313.75</strong> (-0.91%; +19.25 pts) · QQQ <strong>663.73 USD</strong> (-0.94%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>57.84 M</strong> [accumulation] · CVD NQ <strong>-1.46 K</strong> [supply test] (since the previous entry +3.64 K) · CVD QQQ <strong>790.52 K</strong> [demand test] · TICKQ <strong>-55</strong> [sell-off] · SMA200 average <strong>-8.00</strong> [supply test] (+3.49) · direction gauge <strong>68</strong> (±100 scale; +0)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>38.66 trillion USD</strong> (since the previous entry +0.00 trillion USD) · share of companies above 1 trillion USD <strong>68.4%</strong> (+0.0 pp) · average share price <strong>277.39 USD</strong> (+0.34 USD) · QQQ options: implied volatility <strong>24.31%</strong>, put/call <strong>1.07</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27160–27180</strong> (0.33% lower) · nearest above the price <strong>27280–27300</strong> (0.03% higher)</li>
+</ul>
+<p>NQ price broke through a new volume node upwards, however, a decline in value followed this event. The nearest resistance is located slightly above the current price, and support is located below.</p>
 <h3>⏱️ [2026-12-02 16:29] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27253.61</strong> (-0.99%; since the previous entry -116.15 pts) · NQ <strong>27294.50</strong> (-0.97%; -117.75 pts) · QQQ <strong>663.33 USD</strong> (-1.00%)</li>
