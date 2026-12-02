@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 13:08
+Data: 2026-12-02 14:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.02 [PT-BR]</h1>
+<h3>📈 [2026-12-02 14:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> a sessão à vista (Spot) está atualmente fechada. A análise baseia-se nos contratos futuros NQ e nos dados do fechamento da sessão regular.</li>
+<li><strong>Situação nos contratos NQ:</strong> O preço dos contratos é 27378.50 (-0.67%), com o fluxo acumulado (CVD) em -4,63 K, o que indica um teste de oferta. O indicador de direção dos fluxos é -20, o que significa uma predominância de distribuição de capital.</li>
+<li><strong>Análise dos níveis NDX e QQQ:</strong> O índice NDX (27524.84, +1.69%) e o ETF QQQ (670.01, +1.80%) registraram mudanças positivas antes do fechamento da sessão à vista (Spot), porém, com um forte CVD negativo para o NDX (-177,54 M), isso sugere pressão de venda na sessão à vista (Spot).</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 24.40%. O Put/Call Volume Ratio no nível de 1.17 indica maior atividade em opções de venda, o que pode evidenciar a construção de hedge contra quedas. O alcance de movimento esperado pelo mercado para o QQQ é o intervalo de 661.05 a 678.97.</li>
+<li><strong>Níveis técnicos:</strong> O preço encontra-se na zona de suporte 27510–27530 (0.6% de volume). O nível de suporte importante mais próximo encontra-se no intervalo 27430–27450 (0.7% de volume). A resistência foi identificada na zona 27640–27660 (0.6% de volume). O Recuo desde o pico do Heniu de 01.12 (27570.37) é de -0.17% e é classificado como um recuo comum.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-02 14:07</p>
 <h3>📈 [2026-12-02 13:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
