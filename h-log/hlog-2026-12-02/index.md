@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 16:07
+Data: 2026-12-02 17:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.02</h1>
+<h3>📈 [2026-12-02 17:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX znajduje się obecnie w fazie cofnięcia od szczytu z dnia 01.12 (27570.37) o -0.88% (-242 pkt). Mimo spadku ceny o -0.71%, odnotowano skumulowany przepływ (CVD) dla NDX na poziomie 78,67 M, co przy jednoczesnej akumulacji w ETF QQQ (CVD 1,49 M) sugeruje obecność podaży przy jednoczesnym napływie kapitału. Wskaźnik kierunku przepływów wynosi 58, co wskazuje na dodatni sentyment rynkowy i przewagę napływu kapitału.</li>
+<li><strong>Analiza instrumentów:</strong> Kontrakty NQ wykazują testowanie popytu przy spadku o -0.70% (CVD 4,29 K). Szeroki rynek (TICKQ) wynosi 324.00, co przy średniej SMA200 na poziomie -3.71 wskazuje na silną siłę relatywną komponentów indeksu.</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 24.40%, a wskaźnik Put/Call Volume Ratio kształtuje się na poziomie 1.01, co przy wolumenie 2,619,411 wskazuje na neutralny układ zabezpieczeń z lekką przewagą opcji sprzedaży. Oczekiwany przez rynek zasięg ruchu mieści się w przedziale 658.27 do 673.61.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27280–27300. Najbliższa strefa oporu znajduje się w przedziale 27430–27450. Obecne cofnięcie jest klasyfikowane jako zwykłe cofnięcie, będące płytszym ruchem niż dotychczasowe korekty w analizowanym okresie.</li>
+</ul>
+<p>Raport H-Log: 2026-12-02 17:07</p>
 <h3>📈 [2026-12-02 16:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
