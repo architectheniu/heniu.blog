@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Date: 2026-12-02 05:08
+Date: 2026-12-02 06:07
 URL: https://heniu.blog/en/h-log/hlog-2026-12-02/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.02 [EN]</h1>
+<h3>📈 [2026-12-02 06:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status and the cash session (Spot):</strong> The cash session (Spot) is currently closed. Analysis is based on active trading of the NQ futures contract, which is trading at 27323.00 (-0.87%), indicating a supply test.</li>
+<li><strong>Capital flows:</strong> The aggregate direction gauge of flows is -20, meaning capital distribution dominance. At the close of the cash session (Spot), a significant divergence was noted: despite the NDX Star increasing by +1.69%, the cumulative flow (CVD) was -177.54 million shares, suggesting selling pressure in the cash session (Spot).</li>
+<li><strong>QQQ ETF Options Analysis:</strong> The options market shows a Put/Call Ratio of 1.17 with a volume of 8,728,286, indicating increased activity in the hedging area or anticipation of a downward move. Implied volatility (IV) is 24.40%, and the expected range of movement for the QQQ ETF is the 661.05 – 678.97 interval.</li>
+<li><strong>Technical levels:</strong> The NDX Star is currently in a phase of a regular drawdown from the peak of 01.12 (27570.37), amounting to -0.17%. The nearest support zones (volume nodes) are in the 27430–27450 range, while resistance is in the 27640–27660 zone.</li>
+</ul>
+<p>H-Log Report: 2026-12-02 06:07</p>
 <h3>📈 [2026-12-02 05:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>The futures session</strong>. The cash session (Spot) is currently closed.</p>
