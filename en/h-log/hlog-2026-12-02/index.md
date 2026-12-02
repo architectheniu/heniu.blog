@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Date: 2026-12-02 17:08
+Date: 2026-12-02 18:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-02/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.02 [EN]</h1>
+<h3>📈 [2026-12-02 18:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation and flows:</strong> The NDX index is currently in a phase of drawdown from the peak of 01.12 (27570.37) by -0.78% (-215 pts). Despite a price drop of -0.61%, a strong anomaly in flows was recorded in the cash market – the cumulative CVD volume for NDX is 75.34 M, indicating significant buying pressure. The direction gauge of flows is 65, confirming the dominance of capital inflow. A divergence exists between the NDX index and NQ contracts (CVD: -4.14 K), suggesting a supply test in the futures market while simultaneous accumulation occurs in the cash market (QQQ CVD: 1.12 M).</li>
+<li><strong>Broad market:</strong> The TICKQ indicator is 272.00, which, with an SMA200 average at 5.21, indicates very high buyer activity across the broad spectrum of the Nasdaq market.</li>
+<li><strong>QQQ Options Analysis:</strong> Implied volatility (IV) is 23.63%, and the Put/Call Volume Ratio is at 0.95, indicating a move toward neutral sentiment with a slight Call position advantage. The market-expected range of movement based on options volume (3,908,944) falls within the 658.24 to 671.84 range.</li>
+<li><strong>Technical levels:</strong> The current drawdown is shallower than all 10 most recent corrections recorded in the database. The nearest support zone (volume node) is in the 27280–27300 range. The resistance zone is above, in the 27430–27450 range.</li>
+</ul>
+<p>H-Log Report: 2026-12-02 18:07</p>
 <h3>📈 [2026-12-02 17:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
