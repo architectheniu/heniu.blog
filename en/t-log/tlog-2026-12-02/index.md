@@ -1,6 +1,6 @@
 # M15: 2026-12-02
 
-Date: 2026-12-02 15:44
+Date: 2026-12-02 15:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-02/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.02 [EN]</h1>
+<h3>⏱️ [2026-12-02 15:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27411.69</strong> (-0.41%; since the previous entry +106.48 pts) · NQ <strong>27449.50</strong> (-0.40%; +103.25 pts) · QQQ <strong>667.13 USD</strong> (-0.43%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>64.11 M</strong> [market surge] · CVD NQ <strong>3.65 K</strong> [demand test] (since the previous entry +20.52 K) · CVD QQQ <strong>882.79 K</strong> [demand test] · TICKQ <strong>38</strong> [demand test] · SMA200 average <strong>-15.20</strong> [supply test] (+0.10) · direction gauge <strong>63</strong> (±100 scale; +35)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>38.96 trillion USD</strong> (since the previous entry +0.00 trillion USD) · share of companies above 1 trillion USD <strong>68.6%</strong> (+0.0 pp) · average share price <strong>279.04 USD</strong> (+1.38 USD) · QQQ options: implied volatility <strong>24.79%</strong>, put/call <strong>1.26</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27280–27300</strong> (0.41% lower) · nearest above the price <strong>27430–27450</strong> (0.07% higher)</li>
+</ul>
+<p>NQ price, after previously breaking through resistances at volume node levels, lost support and fell down. The nearest support is located below the current price, and resistance occurs above.</p>
 <h3>⏱️ [2026-12-02 15:44] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27305.21</strong> (-0.79%) · NQ <strong>27346.25</strong> (-0.78%; since the previous entry -31.00 pts) · QQQ <strong>664.59 USD</strong> (-0.82%)</li>
