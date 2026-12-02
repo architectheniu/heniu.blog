@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 07:07
+Data: 2026-12-02 08:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.02</h1>
+<h3>📈 [2026-12-02 08:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Rynek kasowy (Spot) jest obecnie zamknięty. Analiza opiera się na handlu kontraktami terminowymi NQ oraz danych z zamknięcia sesji regularnej.</li>
+<li><strong>Sytuacja na kontraktach NQ:</strong> Cena kontraktów wynosi 27283.75 (-1.01%), przy skumulowanym przepływie (CVD) na poziomie -5.24K, co wskazuje na testowanie podaży. Zbiorczy wskaźnik kierunku przepływów wynosi -20, co oznacza przewagę dystrybucji kapitału.</li>
+<li><strong>Analiza rynku kasowego (zamknięty):</strong> Indeks NDX zamknął się na poziomie 27524.84 (+1.69%), jednak odnotowano silny odpływ kapitału (CVD NDX: -177.54M). Występuje rozbieżność między wzrostem ceny a ujemnym przepływem, co może sugerować słabość wzrostów. Na ETF QQQ odnotowano akumulację (CVD: 1.37M) przy cenie 670.01 (+1.80%).</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 24.40%, a wskaźnik Put/Call Ratio to 1.17, co wskazuje na zwiększone zainteresowanie zabezpieczeniami (hedgingiem) lub przewagę pozycji krótkich. Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 661.05 – 678.97 przy wolumenie 8,728,286.</li>
+<li><strong>Poziomy techniczne:</strong> Bieżące cofnięcie NDX od szczytu (27570.37) wynosi -0.17% i jest klasyfikowane jako zwykłe cofnięcie. Kluczowe węzły wolumenu: najbliższe wsparcie w strefie 27430–27450 oraz opór w strefie 27640–27660.</li>
+</ul>
+<p>Raport H-Log: 2026-12-02 08:07</p>
 <h3>📈 [2026-12-02 07:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
