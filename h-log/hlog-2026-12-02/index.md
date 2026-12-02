@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 06:07
+Data: 2026-12-02 07:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.02</h1>
+<h3>📈 [2026-12-02 07:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Rynek kasowy (Spot) jest obecnie zamknięty. Analiza opiera się na handlu kontraktami terminowymi NQ oraz danych z zamknięcia sesji regularnej.</li>
+<li><strong>Sytuacja na kontraktach NQ:</strong> Cena kontraktów NQ wynosi 27307.50 (-0.93%), co przy skumulowanym przepływie CVD na poziomie -5.18 K wskazuje na testowanie podaży. Zbiorczy wskaźnik kierunku przepływów wynosi -20, co oznacza przewagę dystrybucji kapitału.</li>
+<li><strong>Analiza rynku kasowego (zamknięcie):</strong> Indeks NDX zamknął sesję na poziomie 27524.84 (+1.69%), jednak od szczytu z dnia 01.12 (27570.37) odnotowano cofnięcie o -0.17% (-46 pkt). Mimo wzrostu ceny, skumulowany przepływ NDX (CVD) wyniósł -177.54 M, co wskazuje na presję sprzedażową w trakcie sesji. Na funduszu QQQ odnotowano akumulację (CVD +1.37 M) przy cenie 670.01 (+1.80%).</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 24.40%, a wskaźnik Put/Call Volume Ratio na poziomie 1.17 sugeruje przewagę pozycji zabezpieczających (hedging) lub oczekiwanie na ruch spadkowy. Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 661.05 do 678.97 przy wolumenie 8,728,286.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższe wsparcie w strefie węzłów wolumenu znajduje się w przedziale 27430–27450 (0.7% wolumenu). Opór znajduje się powyżej, w strefie 27640–27660 (0.6% wolumenu). Bieżące cofnięcie indeksu jest klasyfikowane jako zwykłe cofnięcie, będące płytszym odchyleniem niż historyczne korekty.</li>
+</ul>
+<p>Raport H-Log: 2026-12-02 07:07</p>
 <h3>📈 [2026-12-02 06:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
