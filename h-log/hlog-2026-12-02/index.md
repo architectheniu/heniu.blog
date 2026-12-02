@@ -1,6 +1,6 @@
 # H1: 2026-12-02
 
-Data: 2026-12-02 19:07
+Data: 2026-12-02 20:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-02/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.02</h1>
+<h3>📈 [2026-12-02 20:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Status rynku i przepływy:</strong> Indeks NDX znajduje się obecnie na poziomie 27467.31 (-0.21%), co stanowi cofnięcie od szczytu z 01.12 (27570.37) o 103 pkt (-0.37%). Mimo spadku ceny, odnotowano silną anomalię w przepływach: skumulowany wolumen CVD dla NDX wynosi 82,02 M, co przy jednoczesnym teście popytu na kontraktach NQ (CVD 802) oraz ETF QQQ (CVD 787,89 K) sugeruje aktywną absorpcję podaży. Zbiorczy wskaźnik kierunku przepływów wynosi 60, co wskazuje na przewagę napływu kapitału.</li>
+<li><strong>Szeroki rynek:</strong> Wskaźnik TICKQ wynosi 354.00, co przy średniej SMA200 na poziomie 36.40 wskazuje na bardzo silną siłę relatywną komponentów rynku Nasdaq.</li>
+<li><strong>Analiza opcji:</strong> Rynek opcji QQQ wykazuje wolumen na poziomie 6,144,121 przy współczynniku Put/Call Ratio wynoszącym 0.94, co sugeruje zbliżoną równowagę między zabezpieczeniami a pozycjami wzrostowymi. Zmienność implikowana (IV) wynosi 23.29%, a oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 662.02 do 674.48.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27430–27450. Strefa oporu znajduje się powyżej, w przedziale 27510–27530. Obecne cofnięcie jest klasyfikowane jako zwykłe, o charakterze płytszym niż dotychczasowe korekty w analizowanym okresie.</li>
+</ul>
+<p>Raport H-Log: 2026-12-02 20:07</p>
 <h3>📈 [2026-12-02 19:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
