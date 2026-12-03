@@ -1,6 +1,6 @@
 # M15: 2026-12-03
 
-Date: 2026-12-03 18:44
+Date: 2026-12-03 18:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-03/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.03 [EN]</h1>
+<h3>⏱️ [2026-12-03 18:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27693.98</strong> (+1.19%; since the previous entry -0.26 pts) · NQ <strong>27731.50</strong> (+1.15%; -8.50 pts) · QQQ <strong>674.02 USD</strong> (+1.16%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>170.82 M</strong> [euphoria] · CVD NQ <strong>48.89 K</strong> [market surge] (since the previous entry -2.08 K) · CVD QQQ <strong>2.22 M</strong> [market surge] · TICKQ <strong>-134</strong> [sell-off] · SMA200 average <strong>93.78</strong> [market surge] (+2.20) · direction gauge <strong>60</strong> (±100 scale; -10)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>38.81 trillion USD</strong> (since the previous entry -0.03 trillion USD) · share of companies above 1 trillion USD <strong>65.2%</strong> (+0.0 pp) · average share price <strong>281.81 USD</strong> (+0.14 USD) · QQQ options: implied volatility <strong>23.35%</strong>, put/call <strong>1.04</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27640–27660</strong> (0.12% lower) · nearest above the price <strong>27700–27720</strong> (0.02% higher)</li>
+</ul>
+<p>The current price is above the nearest support and below the nearest resistance.</p>
+<p><strong>Flow alarms since the previous Log:</strong> 18:51 sudden NQ flow downward; NQ flow ignition.</p>
 <h3>⏱️ [2026-12-03 18:44] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27694.24</strong> (+1.19%; since the previous entry +21.17 pts) · NQ <strong>27740.00</strong> (+1.18%; +23.75 pts) · QQQ <strong>674.19 USD</strong> (+1.19%)</li>
