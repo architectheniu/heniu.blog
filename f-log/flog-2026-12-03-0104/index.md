@@ -7,5 +7,5 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ---
 
 
-Insiderzy Palo Alto Networks (PANW) oraz Gilead Sciences (GILD) przeprowadzili sprzedaż akcji o łącznej wartości 118,0 mln USD, w tym 78,6 mln USD z planów 10b5-1; zakupy na rynku wyniosły 0. Największą sprzedaż zgłosili insiderzy Palo Alto Networks (PANW) w wysokości 38,2 mln USD, a druga największa sprzedaż dotyczyła insiderów Gilead Sciences (GILD) i wyniosła 35,5 mln USD.
+Insiderzy spółek z Nasdaq-100 sprzedali akcje za 118,0 mln USD, w tym 78,6 mln USD z planów 10b5-1; zakupy na rynku wyniosły 0. Największą sprzedaż zgłosili insiderzy Palo Alto Networks (PANW) w wysokości 38,2 mln USD, a druga największa sprzedaż dotyczyła insiderów Gilead Sciences (GILD) i wyniosła 35,5 mln USD.
 
