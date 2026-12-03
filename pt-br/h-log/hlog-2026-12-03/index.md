@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 17:08
+Data: 2026-12-03 18:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.03 [PT-BR]</h1>
+<h3>📈 [2026-12-03 18:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Situação de mercado e fluxos:</strong> O Índice NDX encontra-se atualmente no topo do swing do dia 03.12 no nível 27678.12 (+1.13%). Foi registrado um forte influxo de capital: o fluxo acumulado (CVD) para o NDX é de 165,6 M, para os contratos NQ 45,87 K, e para o ETF QQQ 2,05 M. O indicador de direção de fluxos agregado é de 70, o que indica uma clara vantagem de influxo de capital para o mercado. A Amplitude de mercado (TICKQ) apresenta o valor de 114.00, o que, com a média SMA200 de 85.54, confirma a alta força da tendência de alta.</p>
+</li>
+<li>
+<p><strong>Análise de opções QQQ:</strong> O volume de opções é de 4,032,100 com a volatilidade implícita (IV) no nível de 23.70%. O Put/Call Volume Ratio é de 1.02, o que sugere uma aproximação da neutralidade com uma leve vantagem de opções de venda, o que pode indicar a construção de proteções (hedging) nos níveis de preço atuais. O alcance de movimento esperado pelo mercado situa-se no intervalo de 666.11 a 681.13.</p>
+</li>
+<li>
+<p><strong>Níveis técnicos:</strong> A correção atual é classificada como um recuo comum, de caráter mais raso do que as correções anteriores no período analisado. A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 27640–27660 (0.5% do volume). A zona de resistência mais próxima encontra-se acima do preço, no intervalo 27700–27720 (0.6% do volume).</p>
+</li>
+</ul>
+<p>Relatório H-Log: 2026-12-03 18:07</p>
 <h3>📈 [2026-12-03 17:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
