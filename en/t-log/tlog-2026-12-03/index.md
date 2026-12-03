@@ -1,6 +1,6 @@
 # M15: 2026-12-03
 
-Date: 2026-12-03 17:59
+Date: 2026-12-03 18:14
 URL: https://heniu.blog/en/t-log/tlog-2026-12-03/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.03 [EN]</h1>
+<h3>⏱️ [2026-12-03 18:14] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27663.69</strong> (+1.09%; since the previous entry -8.84 pts) · NQ <strong>27707.25</strong> (+1.07%; -4.00 pts) · QQQ <strong>673.45 USD</strong> (+1.08%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>172.29 M</strong> [euphoria] · CVD NQ <strong>48.08 K</strong> [market surge] (since the previous entry +0.30 K) · CVD QQQ <strong>2.19 M</strong> [market surge] · TICKQ <strong>243</strong> [market surge] · SMA200 average <strong>86.19</strong> [market surge] (+6.72) · direction gauge <strong>70</strong> (±100 scale; +0)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>38.82 trillion USD</strong> (since the previous entry +0.12 trillion USD) · share of companies above 1 trillion USD <strong>65.2%</strong> (-0.1 pp) · average share price <strong>281.12 USD</strong> (-0.62 USD) · QQQ options: implied volatility <strong>23.66%</strong>, put/call <strong>1.02</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27640–27660</strong> (0.01% lower) · nearest above the price <strong>27700–27720</strong> (0.13% higher)</li>
+</ul>
+<p>There is a discrepancy between the direction of the NDX index change and the TICKQ value, which indicates a strong upward movement. The current price is above support and below resistance.</p>
 <h3>⏱️ [2026-12-03 17:59] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27672.53</strong> (+1.11%; since the previous entry +3.28 pts) · NQ <strong>27711.25</strong> (+1.07%; -7.50 pts) · QQQ <strong>673.47 USD</strong> (+1.08%)</li>
