@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 01:08
+Data: 2026-12-03 02:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.03 [PT-BR]</h1>
+<h3>📈 [2026-12-03 02:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> a sessão à vista (Spot) está atualmente fechada; a análise baseia-se na negociação ativa de contratos futuros NQ e nos dados do fechamento da sessão regular.</li>
+<li><strong>Situação nos contratos:</strong> os contratos NQ estão sendo negociados no nível 27334.25 (-0.29%), o que, com o fluxo acumulado (CVD) de -3,36 K, indica um teste de oferta. O indicador de direção de fluxo agregado é de -40, o que confirma a predominância da distribuição de capital no ambiente atual.</li>
+<li><strong>Análise de nível e correção:</strong> o Índice Nasdaq-100 (NDX) encontra-se em uma fase de recuo comum desde o pico do dia 01.12 (27570.37), representando atualmente -0.72% (-200 pts). Trata-se de uma correção de caráter raso em relação aos movimentos históricos. A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 27270–27290, enquanto a resistência está localizada no nível 27380–27400.</li>
+<li><strong>Mercado de opções QQQ:</strong> a volatilidade implícita (IV) é de 23.29%, com volume de opções no nível 8,292,503. O Put/Call Volume Ratio é de 0.95, o que sugere uma aproximação do equilíbrio entre a demanda por proteção e posições direcionais. O alcance esperado do movimento dentro dos parâmetros atuais situa-se no intervalo de 657.43 a 675.09 pontos.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-03 02:07</p>
 <h3>📈 [2026-12-03 01:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
