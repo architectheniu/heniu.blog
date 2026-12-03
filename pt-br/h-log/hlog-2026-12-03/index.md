@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 06:08
+Data: 2026-12-03 07:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.03 [PT-BR]</h1>
+<h3>📈 [2026-12-03 07:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> a sessão à vista (Spot) está atualmente fechada. A análise baseia-se na negociação ativa de contratos futuros NQ e nos dados do fechamento da sessão regular.</li>
+<li><strong>Situação nos contratos NQ:</strong> O preço dos contratos NQ é 27450.00 (+0.14%), com o fluxo acumulado (CVD) em -704, o que indica um teste de oferta. O Índice Nasdaq-100 (NDX) fechou a sessão à vista (Spot) em 27370.83 (-0.57%), o que, com um fluxo acumulado (CVD) de -120,11 mi de ações, registrou uma forte pressão de venda (pânico) na sessão à vista (Spot).</li>
+<li><strong>Sentimento e opções:</strong> O indicador de direção de fluxos é -40, o que significa uma predominância de distribuição de capital. Dados de Opções sobre QQQ (IV: 23.29%, PCR: 0.95, volume: 8,292,503) indicam um equilíbrio iminente entre a demanda por opções de compra e venda, com um alcance de movimento esperado na faixa de 657.43 a 675.09 pontos.</li>
+<li><strong>Análise técnica e níveis:</strong> O Recuo desde o pico do Heniu (27570.37) é de -0.72% (-200 pts), o que classifica o movimento como um recuo comum, significativamente mais raso do que as correções históricas. A zona de suporte mais próxima encontra-se na faixa de 27270–27290, enquanto a resistência técnica mais próxima está localizada no nível de 27380–27400.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-03 07:07</p>
 <h3>📈 [2026-12-03 06:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
