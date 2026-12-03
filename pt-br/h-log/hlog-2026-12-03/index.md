@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 09:08
+Data: 2026-12-03 13:09
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.03 [PT-BR]</h1>
+<h3>📈 [2026-12-03 13:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> a sessão à vista (Spot) está atualmente fechada. A análise baseia-se na negociação de contratos futuros NQ e nos dados da sessão regular encerrada.</li>
+<li><strong>Fluxos e preço:</strong> o contrato NQ está sendo negociado no nível 27122.75 (-1.07%), o que, com o fluxo acumulado (CVD) no nível -5,46 K, indica um teste de oferta. O indicador de direção de fluxos agregado é de -40, o que significa uma predominância de distribuição de capital. Na sessão à vista (Spot), foi observada uma forte pressão de venda (CVD NDX: -120,28 M).</li>
+<li><strong>Análise de opções QQQ:</strong> a volatilidade implícita (IV) é de 23.29%, com volume de opções de 8,292,503. O Put/Call Volume Ratio no nível de 0.95 sugere um equilíbrio próximo entre a demanda por proteção e as posições de alta. O alcance esperado do movimento situa-se no intervalo de 657.43 a 675.09 pontos.</li>
+<li><strong>Níveis técnicos:</strong> o Recuo desde o pico do Heniu de 01.12 (27570.37) é de -0.74% (-203 pkt). Trata-se de um recuo clássico e raso. A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 27270–27290, enquanto a zona de resistência é 27380–27400.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-03 13:07</p>
 <h3>📈 [2026-12-03 09:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
