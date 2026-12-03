@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 07:08
+Data: 2026-12-03 08:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.03 [PT-BR]</h1>
+<h3>📈 [2026-12-03 08:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> a sessão à vista (Spot) está atualmente fechada. A análise baseia-se na negociação ativa de contratos futuros NQ e nos dados do fechamento da sessão regular.</li>
+<li><strong>Situação nos contratos NQ:</strong> Os contratos NQ estão sendo negociados no nível 27492.50 (+0.28%), o que indica um teste de demanda com o fluxo acumulado (CVD) no nível 579.</li>
+<li><strong>Análise de fluxos e sentimento:</strong> O indicador de direção de fluxos é -20, o que significa uma predominância de distribuição de capital. No fechamento da sessão à vista (Spot), foi observada uma forte pressão de venda no índice NDX (CVD: -120,11 M) e um teste de oferta no ETF QQQ (CVD: -876,01 K).</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 23.29%, com um volume de opções no nível 8,292,503. O Put/Call Volume Ratio é de 0.95, o que sugere um equilíbrio próximo entre a demanda por proteção e as posições compradas. O alcance de movimento esperado pelo mercado é de 657.43 a 675.09 pontos.</li>
+<li><strong>Níveis técnicos:</strong> O índice NDX encontra-se em uma fase de recuo comum desde o pico do Heniu (27570.37), totalizando atualmente -0.72% (-200 pkt). A zona de suporte mais próxima (nó de volume) está no intervalo 27270–27290, enquanto a zona de resistência é 27380–27400.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-03 08:07</p>
 <h3>📈 [2026-12-03 07:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
