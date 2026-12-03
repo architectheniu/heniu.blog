@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 05:08
+Data: 2026-12-03 06:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.03 [PT-BR]</h1>
+<h3>📈 [2026-12-03 06:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> a sessão à vista (Spot) está atualmente fechada. A análise baseia-se na negociação ativa de contratos futuros NQ e nos dados de fechamento da sessão regular.</li>
+<li><strong>Situação nos contratos e no índice:</strong> os contratos NQ mostram uma leve vantagem dos compradores (+0.55%) com o CVD em 1,79 K [teste de demanda]. Simultaneamente, o índice NDX fechou a sessão à vista com uma queda de -0.57% (preço 27370.83), com um fluxo acumulado (CVD) de -120,11 mi [pânico]. O indicador de direção agregado dos fluxos é de -20, o que significa uma predominância de distribuição de capital no último ciclo.</li>
+<li><strong>Análise técnica e níveis:</strong> o Recuo desde o pico de 01.12 (27570.37) é de -0.72% (-200 pts), o que, com um ATR de 773 pts, classifica o movimento como um recuo comum, mais profundo do que a mediana das correções históricas. A resistência mais próxima encontra-se na zona de volume 27380–27400 (0.8% de volume), enquanto o suporte mais próximo é a zona 27270–27290 (0.7% de volume).</li>
+<li><strong>Mercado de opções QQQ:</strong> a volatilidade implícita (IV) é de 23.29%, e o Put/Call Ratio em 0.95 sugere um equilíbrio próximo entre proteções e posições de alta. Com um volume de opções de 8,292,503, o mercado precifica o alcance esperado do movimento na faixa de 657.43 a 675.09 pontos.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-03 06:07</p>
 <h3>📈 [2026-12-03 05:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
