@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [Fundamenty #0104: Transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-03-0104/index.md) (2026-12-03)
 - [M15: 2026-12-03](https://heniu.blog/t-log/tlog-2026-12-03/index.md) (2026-12-03)
 - [H1: 2026-12-03](https://heniu.blog/h-log/hlog-2026-12-03/index.md) (2026-12-03)
 - [H1: 2026-12-02](https://heniu.blog/h-log/hlog-2026-12-02/index.md) (2026-12-02)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Fundamenty #0088: Walmart: wyniki za 3Q2027](https://heniu.blog/f-log/flog-2026-11-19-0088/index.md) (2026-11-19)
 - [Fundamenty #0087: Transakcje insiderów](https://heniu.blog/f-log/flog-2026-11-19-0087/index.md) (2026-11-19)
 - [Fundamenty #0086: Palo Alto Networks: wyniki za 1Q2027](https://heniu.blog/f-log/flog-2026-11-19-0086/index.md) (2026-11-19)
-- [H1: 2026-11-18](https://heniu.blog/h-log/hlog-2026-11-18/index.md) (2026-11-18)
 
