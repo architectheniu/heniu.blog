@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 18:08
+Data: 2026-12-03 19:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.03 [PT-BR]</h1>
+<h3>📈 [2026-12-03 19:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> O Índice NDX atingiu o nível 27664.71 (+1.09%), encontrando-se atualmente próximo ao pico do swing do dia 03.12. Foi registrado um forte influxo de capital no mercado à vista (CVD NDX: 170,09 M), o que, com a alta do índice, indica uma alta atividade de compradores. O indicador de direção dos fluxos é 60, o que confirma a predominância do influxo de capital. O contrato NQ (27706.50) e o ETF QQQ (673.39) mostram uma convergência de alta com um forte volume de CVD.</li>
+<li><strong>Análise de amplitude de mercado e opções:</strong> A amplitude de mercado (TICKQ) é de -58.00 (abaixo da média SMA200 de 95.65), o que sugere uma fraqueza interna do mercado amplo apesar das altas do índice. No mercado de opções sobre QQQ, o volume foi de 4,950,713 com um Put/Call Ratio de 1.04, o que indica uma leve predominância de posições de hedge ou expectativa de maior volatilidade. A volatilidade implícita (IV) é de 23.31%, e o alcance esperado de movimento está na faixa de 666.09 a 680.75.</li>
+<li><strong>Níveis técnicos:</strong> O recuo atual tem caráter de uma correção comum (dentro da faixa da mediana e do percentil 80 de correções históricas). A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 27640–27660 (0.5% do volume). A zona de resistência encontra-se acima do nível 27700–27720 (0.6% do volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-03 19:07</p>
 <h3>📈 [2026-12-03 18:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
