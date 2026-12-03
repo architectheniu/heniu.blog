@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 09:07
+Data: 2026-12-03 13:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.03</h1>
+<h3>📈 [2026-12-03 13:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Rynek kasowy (Spot) jest obecnie zamknięty. Analiza opiera się na handlu kontraktami terminowymi NQ oraz danych z zamkniętej sesji regularnej.</li>
+<li><strong>Przepływy i cena:</strong> Kontrakty NQ notowane są na poziomie 27122.75 (-1.07%), co przy skumulowanym przepływie CVD na poziomie -5,46 K wskazuje na testowanie podaży. Zbiorczy wskaźnik kierunku przepływów wynosi -40, co oznacza przewagę dystrybucji kapitału. Na rynku kasowym odnotowano silną presję sprzedażową (CVD NDX: -120,28 M).</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 23.29%, przy wolumenie opcji 8,292,503. Wskaźnik Put/Call Volume Ratio na poziomie 0.95 sugeruje zbliżoną równowagę między popytem na zabezpieczenia a pozycjami wzrostowymi. Oczekiwany zasięg ruchu mieści się w przedziale 657.43 do 675.09 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Bieżące cofnięcie od szczytu z 01.12 (27570.37) wynosi -0.74% (-203 pkt). Jest to klasyczne, płytkie cofnięcie. Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27270–27290, natomiast strefa oporu to 27380–27400.</li>
+</ul>
+<p>Raport H-Log: 2026-12-03 13:07</p>
 <h3>📈 [2026-12-03 09:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
