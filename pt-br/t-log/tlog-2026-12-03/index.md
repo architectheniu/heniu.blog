@@ -1,6 +1,6 @@
 # M15: 2026-12-03
 
-Data: 2026-12-03 16:14
+Data: 2026-12-03 16:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.03 [PT-BR]</h1>
+<h3>⏱️ [2026-12-03 16:29] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27485.93</strong> (+0.43%; desde a entrada anterior +66.01 pts) · NQ <strong>27525.25</strong> (+0.40%; +71.75 pts) · QQQ <strong>668.96 USD</strong> (+0.41%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>154.33 M</strong> [euforia] · CVD NQ <strong>24.17 K</strong> [acumulação] (desde a entrada anterior -1.59 K) · CVD QQQ <strong>1.52 M</strong> [acumulação] · TICKQ <strong>300</strong> [disparada do mercado] · média SMA200 <strong>63.84</strong> [disparada do mercado] (+5.36) · indicador de direção <strong>70</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>38.60 trilhões de USD</strong> (desde a entrada anterior -0.10 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>65.3%</strong> (-3.2 p.p.) · preço médio das ações <strong>279.53 USD</strong> (+0.62 USD) · opções sobre QQQ: volatilidade implícita <strong>24.38%</strong>, put/call <strong>1.03</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>27440–27460</strong> (0.09% abaixo) · mais próxima acima do preço <strong>27510–27530</strong> (0.09% acima)</li>
+</ul>
+<p>O preço do NQ ultrapassou anteriormente os níveis de suporte e barreiras de volume rompidos, o que levou ao seu aumento. Simultaneamente, foi registrado um declínio no valor do CVD para o NQ, o que significa uma redução na escala de acumulação. Atualmente, o instrumento encontra-se no intervalo entre o suporte mais próximo e a resistência.</p>
 <h3>⏱️ [2026-12-03 16:14] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27419.92</strong> (+0.19%; desde a entrada anterior -26.20 pts) · NQ <strong>27453.50</strong> (+0.12%; -32.50 pts) · QQQ <strong>667.16 USD</strong> (+0.14%)</li>
