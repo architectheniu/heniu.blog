@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 13:07
+Data: 2026-12-03 14:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.03</h1>
+<h3>📈 [2026-12-03 14:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Rynek kasowy (Spot) jest obecnie zamknięty. Analiza opiera się na aktywnym handlu kontraktami terminowymi NQ oraz danych z zamknięcia sesji regularnej.</li>
+<li><strong>Sytuacja na kontraktach NQ:</strong> Kontrakty NQ notowane są na poziomie 27168.50 (-0.90%). Skumulowany przepływ (CVD) wynosi -8,3 K, co wskazuje na testowanie podaży w obecnym ruchu.</li>
+<li><strong>Przepływy i sentyment:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi -40, co oznacza wyraźną przewagę dystrybucji kapitału. Mimo to, na zamkniętym rynku kasowym odnotowano silną presję sprzedażową w indeksie NDX (CVD: -120,28 M).</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 23.29%, a wskaźnik Put/Call Ratio na poziomie 0.95 sugeruje bliski balans między zabezpieczeniami a oczekiwaniami na wzrosty. Oczekiwany przez rynek zasięg ruchu mieści się w przedziale 657.43 do 675.09 punktów przy wolumenie opcji 8,292,503.</li>
+<li><strong>Poziomy techniczne:</strong> Indeks NDX znajduje się w fazie cofnięcia od szczytu z dnia 01.12 (27570.37), wynoszącego obecnie -0.74% (-203 pkt). Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27270–27290, natomiast opór w zakresie 27380–27400.</li>
+</ul>
+<p>Raport H-Log: 2026-12-03 14:07</p>
 <h3>📈 [2026-12-03 13:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
