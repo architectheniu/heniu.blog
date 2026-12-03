@@ -1,6 +1,6 @@
 # M15: 2026-12-03
 
-Date: 2026-12-03 15:44
+Date: 2026-12-03 15:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-03/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.03 [EN]</h1>
+<h3>⏱️ [2026-12-03 15:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27446.12</strong> (+0.29%; since the previous entry +32.68 pts) · NQ <strong>27486.00</strong> (+0.26%; +32.00 pts) · QQQ <strong>667.91 USD</strong> (+0.25%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>169.93 M</strong> [euphoria] · CVD NQ <strong>30.71 K</strong> [accumulation] (since the previous entry +9.55 K) · CVD QQQ <strong>1.78 M</strong> [accumulation] · TICKQ <strong>-264</strong> [market breakdown] · SMA200 average <strong>56.47</strong> [market surge] (+1.31) · direction gauge <strong>60</strong> (±100 scale; -7)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>38.70 trillion USD</strong> (since the previous entry +0.04 trillion USD) · share of companies above 1 trillion USD <strong>68.6%</strong> (+0.0 pp) · average share price <strong>279.39 USD</strong> (+0.84 USD) · QQQ options: implied volatility <strong>24.08%</strong>, put/call <strong>0.93</strong></li>
+<li><strong>Volume zones from session profiles:</strong> price inside the zone <strong>27440–27460</strong> · nearest below the price <strong>27380–27400</strong> (0.17% lower) · nearest above the price <strong>27510–27530</strong> (0.23% higher)</li>
+</ul>
+<p>NQ price rose after breaking through volume barriers and a sudden upward flow alarm occurred. The CVD value for NQ increased, confirming ongoing accumulation. Currently, the price is in a volume zone, and the nearest resistance and support are fractions of a percent away from it.</p>
+<p><strong>Flow alarms since the previous Log:</strong> 15:47 sudden NQ flow upward; NQ flow ignition.</p>
 <h3>⏱️ [2026-12-03 15:44] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27413.44</strong> (+0.17%) · NQ <strong>27454.00</strong> (+0.14%; since the previous entry +145.00 pts) · QQQ <strong>667.24 USD</strong> (+0.15%)</li>
