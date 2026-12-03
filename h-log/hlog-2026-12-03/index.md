@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 18:07
+Data: 2026-12-03 19:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.03</h1>
+<h3>📈 [2026-12-03 19:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX osiągnął poziom 27664.71 (+1.09%), znajdując się obecnie przy szczycie swingu z dnia 03.12. Odnotowano silny napływ kapitału na rynku kasowym (CVD NDX: 170,09 M), co przy wzroście indeksu wskazuje na wysoką aktywność kupujących. Wskaźnik kierunku przepływów wynosi 60, co potwierdza przewagę napływu kapitału. Kontrakty NQ (27706.50) oraz ETF QQQ (673.39) wykazują zbieżność wzrostową z silnym wolumenem CVD.</li>
+<li><strong>Analiza szerokiego rynku i opcji:</strong> Wskaźnik TICKQ wynosi -58.00 (poniżej średniej SMA200 wynoszącej 95.65), co sugeruje wewnętrzną słabość szerokiego rynku mimo wzrostów indeksu. Na rynku opcji QQQ wolumen wyniósł 4,950,713 przy Put/Call Ratio na poziomie 1.04, co wskazuje na lekką przewagę pozycji zabezpieczających (hedging) lub oczekiwanie na większą zmienność. Implikowana zmienność (IV) wynosi 23.31%, a oczekiwany zasięg ruchu mieści się w przedziale 666.09 do 680.75.</li>
+<li><strong>Poziomy techniczne:</strong> Bieżące cofnięcie ma charakter zwykłego korekty (w przedziale mediany i 80. percentyla historycznych korekt). Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27640–27660 (0.5% wolumenu). Strefa oporu znajduje się powyżej poziomu 27700–27720 (0.6% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-03 19:07</p>
 <h3>📈 [2026-12-03 18:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
