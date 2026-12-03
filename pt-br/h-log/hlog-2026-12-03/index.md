@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 15:08
+Data: 2026-12-03 16:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.03 [PT-BR]</h1>
+<h3>📈 [2026-12-03 16:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Situação de mercado e fluxos:</strong> O Índice NDX está no nível 27432.86 (+0.24%), com o fluxo acumulado (CVD) em 154,54 M, o que indica alta atividade de compra. Os contratos NQ (27475.75, +0.22%) e o ETF QQQ (667.79, +0.23%) mostram um processo de acumulação. O indicador de direção de fluxo agregado é 60, o que confirma a predominância da entrada de capital no mercado. A Amplitude de mercado (TICKQ) registra o valor -58.00, o que, com a média SMA200 no nível 58.60, indica uma pressão de oferta momentânea dentro da sessão.</p>
+</li>
+<li>
+<p><strong>Análise de opções QQQ:</strong> O volume de opções é de 565,916 com a volatilidade implícita (IV) no nível 23.99%. O Put/Call Volume Ratio é de 0.99, o que sugere um sentimento equilibrado entre compradores e aqueles que protegem posições. O alcance de movimento esperado pelo mercado situa-se no intervalo de 657.72 a 675.52.</p>
+</li>
+<li>
+<p><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico do Heniu do índice NDX em relação ao pico do dia 01.12 (27570.37) é de -0.50% (-138 pts). Trata-se de uma correção de caráter comum, mais rasa do que os 10 desvios anteriores. A resistência mais próxima encontra-se no nó de volume na zona 27440–27460 (1.2% de volume), enquanto o suporte está localizado na zona 27380–27400 (0.8% de volume).</p>
+</li>
+</ul>
+<p>Relatório H-Log: 2026-12-03 16:07</p>
 <h3>📈 [2026-12-03 15:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
