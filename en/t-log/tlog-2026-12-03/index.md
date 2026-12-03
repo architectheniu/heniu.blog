@@ -1,6 +1,6 @@
 # M15: 2026-12-03
 
-Date: 2026-12-03 19:44
+Date: 2026-12-03 19:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-03/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.03 [EN]</h1>
+<h3>⏱️ [2026-12-03 19:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27563.51</strong> (+0.72%; since the previous entry -6.45 pts) · NQ <strong>27606.50</strong> (+0.70%; -1.25 pts) · QQQ <strong>670.97 USD</strong> (+0.71%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>154.88 M</strong> [euphoria] · CVD NQ <strong>43.84 K</strong> [market surge] (since the previous entry +3.90 K) · CVD QQQ <strong>2.08 M</strong> [market surge] · TICKQ <strong>38</strong> [demand test] · SMA200 average <strong>104.43</strong> [market surge] (+1.87) · direction gauge <strong>60</strong> (±100 scale; +0)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>38.83 trillion USD</strong> (since the previous entry +0.05 trillion USD) · share of companies above 1 trillion USD <strong>65.2%</strong> (+0.0 pp) · average share price <strong>280.79 USD</strong> (-0.03 USD) · QQQ options: implied volatility <strong>23.87%</strong>, put/call <strong>1.07</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27510–27530</strong> (0.12% lower) · nearest above the price <strong>27640–27660</strong> (0.28% higher)</li>
+</ul>
+<p>NQ CVD flow increased since the previous entry, and the direction gauge remained unchanged. The NQ price is following the same direction as the recorded increases in flows.</p>
 <h3>⏱️ [2026-12-03 19:44] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27569.96</strong> (+0.74%; since the previous entry -31.58 pts) · NQ <strong>27607.75</strong> (+0.70%; -31.00 pts) · QQQ <strong>670.95 USD</strong> (+0.70%)</li>
