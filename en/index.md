@@ -6,6 +6,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [Log #0244: SESSION REPORT 2026-12-03: NDX 27618.89 (+0.89%)](https://heniu.blog/en/posts/log-0244/index.md) (2026-12-03)
 - [M15: 2026-12-03](https://heniu.blog/en/t-log/tlog-2026-12-03/index.md) (2026-12-03)
 - [H1: 2026-12-03](https://heniu.blog/en/h-log/hlog-2026-12-03/index.md) (2026-12-03)
 - [Fundamentals #0104: Insider transactions](https://heniu.blog/en/f-log/flog-2026-12-03-0104/index.md) (2026-12-03)
@@ -55,5 +56,4 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 - [Log #0233: Session summary 2026-11-19: NDX 26517.02 (-2.22%)](https://heniu.blog/en/posts/log-0233/index.md) (2026-11-19)
 - [Fundamentals #0088: Walmart: 3Q2027 results](https://heniu.blog/en/f-log/flog-2026-11-19-0088/index.md) (2026-11-19)
 - [Fundamentals #0087: Insider transactions](https://heniu.blog/en/f-log/flog-2026-11-19-0087/index.md) (2026-11-19)
-- [Fundamentals #0086: Palo Alto Networks: 1Q2027 results](https://heniu.blog/en/f-log/flog-2026-11-19-0086/index.md) (2026-11-19)
 
