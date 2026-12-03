@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 02:07
+Data: 2026-12-03 03:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.03</h1>
+<h3>📈 [2026-12-03 03:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Rynek kasowy (Spot) jest obecnie zamknięty. Analiza opiera się na aktywnym handlu kontraktami terminowymi NQ oraz danych z zamknięcia sesji regularnej.</li>
+<li><strong>Sytuacja na kontraktach NQ:</strong> Kontrakty NQ notowane są na poziomie 27517.50 (+0.38%), co wskazuje na test popytu w sesji poza sesją główną. Przepływ skumulowany (CVD) dla NQ wynosi 1,43 tys. akcji.</li>
+<li><strong>Kontekst indeksu NDX:</strong> Indeks zamknął sesję kasową na poziomie 27370.83 (-0.57%). Od szczytu z dnia 01.12 (27570.37) odnotowano cofnięcie o -0.72% (-200 pkt). Jest to zwykłe cofnięcie, o charakterze płytkim w porównaniu do historycznych korekt. Najbliższe poziomy wsparcia to strefa węzła wolumenu 27270–27290, natomiast opór znajduje się w strefie 27380–27400.</li>
+<li><strong>Przepływy i sentyment:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi -20, co oznacza przewagę dystrybucji kapitału. Na rynku kasowym (NDX) odnotowano silną presję sprzedażową (CVD = -120,11 M), podczas gdy ETF QQQ wykazuje test podaży (CVD = -876,01 K).</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 23.29%, a stosunek Put/Call Volume to 0.95, co sugeruje zbliżoną równowagę między zabezpieczeniami a pozycjami wzrostowymi. Oczekiwany zasięg ruchu dla instrumentu mieści się w przedziale od 657.43 do 675.09 punktów przy wolumenie opcji na poziomie 8,292,503.</li>
+</ul>
+<p>Raport H-Log: 2026-12-03 03:07</p>
 <h3>📈 [2026-12-03 02:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
