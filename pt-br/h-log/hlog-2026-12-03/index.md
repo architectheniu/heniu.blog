@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 04:08
+Data: 2026-12-03 05:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.03 [PT-BR]</h1>
+<h3>📈 [2026-12-03 05:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li>a sessão à vista (Spot) está atualmente fechada. A análise baseia-se na atividade dos contratos futuros NQ e nos dados do fechamento da sessão regular.</li>
+<li>Os contratos NQ mostram uma leve vantagem dos compradores ao preço de 27570.00 (+0.57%), o que, com o fluxo acumulado CVD no nível de 1,4 K, indica um teste de demanda na sessão fora do horário regular.</li>
+<li>O Índice NDX fechou a sessão à vista (Spot) no nível de 27370.83 (-0.57%), o que, com o fluxo acumulado CVD de −120,11 M de ações, indica uma forte pressão de venda e pânico nos fluxos no mercado à vista. O indicador de direção de fluxo agregado é de -20, o que confirma a predominância da distribuição de capital.</li>
+<li>O Recuo desde o pico de 01.12 (27570.37) atual é de -0.72% (-200 pts), o que classifica o movimento como um recuo comum, com caráter mais raso do que as correções históricas. As zonas de suporte e resistência mais próximas são nós de volume: suporte no intervalo 27270–27290 e resistência no intervalo 27380–27400.</li>
+<li>O mercado de opções sobre QQQ com volume de 8,292,503 indica expectativas moderadas de volatilidade (IV: 23.29%). O Put/Call Ratio no nível de 0.95 sugere um equilíbrio próximo entre proteção (hedging) e posições de alta, com o alcance esperado do movimento no intervalo de 657.43 a 675.09 pontos.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-03 05:07</p>
 <h3>📈 [2026-12-03 04:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
