@@ -1,6 +1,6 @@
 # M15: 2026-12-03
 
-Date: 2026-12-03 04:59
+Date: 2026-12-03 05:29
 URL: https://heniu.blog/en/t-log/tlog-2026-12-03/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.03 [EN]</h1>
+<h3>⏱️ [2026-12-03 05:29] · Futures (cash market closed)</h3>
+<ul>
+<li><strong>NQ contract:</strong> <strong>27575.75</strong> (+0.59%; since the previous entry +16.50 pts, +0.06%) · share of the average daily range (ADR) used <strong>41.47%</strong></li>
+<li><strong>NQ flow:</strong> CVD <strong>2.13 K</strong> [demand test] (since the previous entry +1.03 K) · direction gauge <strong>-20</strong> (±100 scale; +0)</li>
+<li>NDX, QQQ, market breadth and the company basket return with the opening of the cash session at 15:30 Polish time.</li>
+</ul>
+<p>The NQ contract price increased, despite multiple breaches of the HVN level in both directions. At the same time, an increase in CVD value was noted, indicating a demand test.</p>
 <h3>⏱️ [2026-12-03 04:59] · Futures (cash market closed)</h3>
 <ul>
 <li><strong>NQ contract:</strong> <strong>27559.25</strong> (+0.53%; since the previous entry +55.75 pts, +0.20%) · share of the average daily range (ADR) used <strong>40.53%</strong></li>
