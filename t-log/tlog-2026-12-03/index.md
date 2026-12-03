@@ -1,6 +1,6 @@
 # M15: 2026-12-03
 
-Data: 2026-12-03 19:29
+Data: 2026-12-03 19:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.03</h1>
+<h3>⏱️ [2026-12-03 19:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27569.96</strong> (+0.74%; od poprzedniego wpisu -31.58 pkt) · NQ <strong>27607.75</strong> (+0.70%; -31.00 pkt) · QQQ <strong>670.95 USD</strong> (+0.70%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>146.39 M</strong> [euforia] · CVD NQ <strong>39.94 K</strong> [akumulacja] (od poprzedniego wpisu -3.54 K) · CVD QQQ <strong>1.87 M</strong> [akumulacja] · TICKQ <strong>116</strong> [akumulacja] · średnia SMA200 <strong>102.56</strong> [wystrzał rynku] (+1.71) · wskaźnik kierunku <strong>60</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>38.79 bln USD</strong> (od poprzedniego wpisu +0.00 bln USD) · udział spółek powyżej 1 bln USD <strong>65.3%</strong> (+0.0 pp) · średnia cena akcji <strong>280.82 USD</strong> (-0.61 USD) · opcje QQQ: zmienność implikowana <strong>23.64%</strong>, put/call <strong>1.07</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27510–27530</strong> (0.14% niżej) · najbliższa powyżej ceny <strong>27640–27660</strong> (0.25% wyżej)</li>
+</ul>
+<p>Wystąpił rozjazd między kierunkiem zmiany indeksu NDX a kierunkiem zmiany szerokości rynku, ponieważ cena rosła, podczas gdy wskaźnik TICKQ wskazuje na akumulację. Obecnie cena znajduje się pomiędzy wsparciem a oporem.</p>
 <h3>⏱️ [2026-12-03 19:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27601.54</strong> (+0.85%; od poprzedniego wpisu -39.43 pkt) · NQ <strong>27638.75</strong> (+0.82%; -43.25 pkt) · QQQ <strong>671.84 USD</strong> (+0.84%)</li>
