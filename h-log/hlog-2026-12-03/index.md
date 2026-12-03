@@ -1,6 +1,6 @@
 # H1: 2026-12-03
 
-Data: 2026-12-03 16:07
+Data: 2026-12-03 17:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.03</h1>
+<h3>📈 [2026-12-03 17:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX znajduje się obecnie na szczycie swingu z dnia 03.12, przy cenie 27691.49 (+1.18%). Odnotowano silny napływ kapitału na rynku kasowym (CVD NDX: 185,83 M), co przy jednoczesnym wzroście kontraktów NQ (+1.17%) oraz ETF QQQ (+1.17%) potwierdza silną presję zakupową. Wskaźnik kierunku przepływów wynosi 60, co wskazuje na wyraźną przewagę napływu kapitału. Szeroki rynek Nasdaq (TICKQ) przy wartości 91.00 znajduje się znacznie powyżej średniej SMA200 (67.25), co sygnalizuje wysoką siłę trendu wzrostowego.</p>
+</li>
+<li>
+<p><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 24.30%, przy wolumenie opcji na poziomie 2,387,199. Put/Call Volume Ratio wynosi 1.02, co sugeruje zbliżoną równowagę między popytem na opcje kupna i sprzedaży, z lekką przewagą opcji sprzedaży, co może wskazywać na budowanie zabezpieczeń (hedging) przy obecnych poziomach cenowych. Oczekiwany zasięg ruchu mieści się w przedziale 658.18 do 675.50.</p>
+</li>
+<li>
+<p><strong>Poziomy techniczne:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27640–27660. Strefa oporu znajduje się powyżej, w przedziale 27700–27720. Bieżąca korekta jest klasyfikowana jako zwykłe cofnięcie, o charakterystyce płytszej niż historyczne korekty w analizowanym okresie.</p>
+</li>
+</ul>
+<p>Raport H-Log: 2026-12-03 17:07</p>
 <h3>📈 [2026-12-03 16:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
