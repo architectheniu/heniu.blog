@@ -1,6 +1,6 @@
 # M15: 2026-12-03
 
-Data: 2026-12-03 16:29
+Data: 2026-12-03 16:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-03/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.03</h1>
+<h3>⏱️ [2026-12-03 16:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27501.87</strong> (+0.49%; od poprzedniego wpisu +15.94 pkt) · NQ <strong>27542.75</strong> (+0.47%; +17.50 pkt) · QQQ <strong>669.38 USD</strong> (+0.47%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>153.41 M</strong> [euforia] · CVD NQ <strong>26.15 K</strong> [akumulacja] (od poprzedniego wpisu +1.98 K) · CVD QQQ <strong>1.57 M</strong> [akumulacja] · TICKQ <strong>-41</strong> [test podaży] · średnia SMA200 <strong>62.77</strong> [wystrzał rynku] (-1.07) · wskaźnik kierunku <strong>70</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>38.56 bln USD</strong> (od poprzedniego wpisu -0.04 bln USD) · udział spółek powyżej 1 bln USD <strong>65.4%</strong> (+0.0 pp) · średnia cena akcji <strong>279.70 USD</strong> (+0.17 USD) · opcje QQQ: zmienność implikowana <strong>24.54%</strong>, put/call <strong>1.04</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27440–27460</strong> (0.15% niżej) · najbliższa powyżej ceny <strong>27510–27530</strong> (0.03% wyżej)</li>
+</ul>
+<p>Cena NQ przebiła barierę wolumenową na poziomie 27450, co wywołało wzrost kursu. Odnotowano przy tym zwiększenie skali akumulacji w przepływach dla NQ. Obecnie instrument porusza się w obszarze między najbliższym wsparciem a oporem.</p>
 <h3>⏱️ [2026-12-03 16:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27485.93</strong> (+0.43%; od poprzedniego wpisu +66.01 pkt) · NQ <strong>27525.25</strong> (+0.40%; +71.75 pkt) · QQQ <strong>668.96 USD</strong> (+0.41%)</li>
