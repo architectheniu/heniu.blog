@@ -1,6 +1,6 @@
 # M15: 2026-12-04
 
-Data: 2026-12-04 19:14
+Data: 2026-12-04 19:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.04</h1>
+<h3>⏱️ [2026-12-04 19:29] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26948.62</strong> (-2.40%; od poprzedniego wpisu +50.46 pkt) · NQ <strong>26982.00</strong> (-2.43%; +54.00 pkt) · QQQ <strong>656.07 USD</strong> (-2.39%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>138.29 M</strong> [euforia] · CVD NQ <strong>-5.98 K</strong> [test podaży] (od poprzedniego wpisu +3.52 K) · CVD QQQ <strong>1.88 M</strong> [akumulacja] · TICKQ <strong>-163</strong> [wyprzedaż] · średnia SMA200 <strong>85.58</strong> [wystrzał rynku] (-1.14) · wskaźnik kierunku <strong>57</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.62 bln USD</strong> (od poprzedniego wpisu +0.00 bln USD) · udział spółek powyżej 1 bln USD <strong>67.6%</strong> (+0.0 pp) · średnia cena akcji <strong>276.50 USD</strong> (+0.73 USD) · opcje QQQ: zmienność implikowana <strong>26.90%</strong>, put/call <strong>1.00</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>26930–26950</strong> · najbliższa poniżej ceny <strong>26890–26910</strong> (0.14% niżej) · najbliższa powyżej ceny <strong>26980–27000</strong> (0.12% wyżej)</li>
+</ul>
+<p>Wzrost kursu NQ od ostatniego wpisu odbywa się przy jednoczesnym pogorszeniu przepływu CVD, co wskazuje na słabnący popyt. Obecna cena znajduje się pomiędzy najbliższym wsparciem a oporem.</p>
 <h3>⏱️ [2026-12-04 19:14] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26898.16</strong> (-2.58%; od poprzedniego wpisu -29.84 pkt) · NQ <strong>26928.00</strong> (-2.64%; -34.25 pkt) · QQQ <strong>654.74 USD</strong> (-2.59%)</li>
