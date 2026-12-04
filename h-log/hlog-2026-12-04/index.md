@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Data: 2026-12-04 15:07
+Data: 2026-12-04 16:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,26 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.04</h1>
+<h3>📈 [2026-12-04 16:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX odnotowuje spadek o -2.48% (cena 26932.67), jednak występuje silna dywergencja względem kontraktów terminowych NQ, które spadają o -2.55% (cena 26950.25). Mimo spadku ceny NDX, skumulowany przepływ (CVD) na rynku kasowym wynosi 74,6 M, podczas gdy kontrakty NQ wykazują załamanie z CVD na poziomie -40,36 K. ETF QQQ potwierdza presję podaży (cena 655.26, spadek -2.52%, CVD -393,05 K). Szeroki rynek (TICKQ) znajduje się w silnej fazie spadkowej przy wartości -425.00 (średnia SMA200 = 94.39). Zbiorczy wskaźnik kierunku przepływów wynosi 67, co wskazuje na silną przewagę napływu kapitału.</p>
+</li>
+<li>
+<p><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 25.11%, przy wolumenie opcji na poziomie 591,714. Wskaźnik Put/Call Volume Ratio wynosi 1.16, co sugeruje zwiększoną aktywność w zakresie budowania zabezpieczeń (hedgingu) lub przewagę pozycji krótkich. Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 651.26 do 670.13.</p>
+</li>
+<li>
+<p><strong>Kontekst techniczny i poziomy:</strong> Obecne cofnięcie od szczytu z 03.12 (27745.91) wynosi -2.93% (-813 pkt), co stanowi 1.1 średniego zakresu dnia (ATR 20 sesji: 739 pkt). Jest to korekta o charakterze zwykłym, płytsza niż 10 poprzednich odnotowanych w pamięci.</p>
+<ul>
+<li><strong>Wsparcie:</strong> Najbliższa strefa węzła wolumenu znajduje się w przedziale 26890–26910 (0.6% wolumenu).</li>
+<li><strong>Opór:</strong> Najbliższa strefa oporu znajduje się w przedziale 26980–27000 (0.8% wolumenu).</li>
+<li>Obecna cena (NDX 26932.67) znajduje się w strefie węzła wolumenu 26930–26950 (0.5% wolumenu).</li>
+</ul>
+</li>
+</ul>
+<p>Raport H-Log: 2026-12-04 16:07</p>
 <h3>📈 [2026-12-04 15:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
