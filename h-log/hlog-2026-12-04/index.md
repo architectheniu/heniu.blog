@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Data: 2026-12-04 18:07
+Data: 2026-12-04 19:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.04</h1>
+<h3>📈 [2026-12-04 19:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX znajduje się obecnie na poziomie 26861.29 (-2.71%), co stanowi cofnięcie o 885 pkt od szczytu z dnia 03.12 (27745.91). Mimo spadku ceny, odnotowano silną anomalię w przepływach na rynku kasowym – skumulowany wolumen CVD dla NDX wynosi 123,43 M, co wskazuje na intensywną aktywność kupujących (euforia), podczas gdy kontrakty NQ wykazują wyprzedaż (CVD: -14,03 K) przy cenie 26893.75 (-2.76%). ETF QQQ wykazuje akumulację z CVD na poziomie 1,38 M przy cenie 653.88 (-2.72%).</li>
+<li><strong>Sentyment i szeroki rynek:</strong> Wskaźnik kierunku przepływów wynosi 67, co oznacza wyraźną przewagę napływu kapitału do systemu. Szeroki rynek (TICKQ) znajduje się w silnej strefie negatywnej na poziomie -540.00, znacznie poniżej średniej SMA200 (84.60).</li>
+<li><strong>Analiza opcji:</strong> Zmienność implikowana (IV) wynosi 26.26%, a stosunek wolumenu Put/Call (PCR) wynosi 1.00, co wskazuje na neutralne nastawienie rynku przy wolumenie opcji 5,548,360. Oczekiwany przez rynek zasięg ruchu dla QQQ mieści się w przedziale 650.65 do 667.71.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 26550–26570 (0.5% wolumenu). Najbliższa strefa oporu znajduje się w przedziale 26890–26910 (0.6% wolumenu). Bieżące cofnięcie jest klasyfikowane jako zwykłe cofnięcie, nie przekraczające progów ekstremalnych korekt z pamięci danych.</li>
+</ul>
+<p>Raport H-Log: 2026-12-04 19:07</p>
 <h3>📈 [2026-12-04 18:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
