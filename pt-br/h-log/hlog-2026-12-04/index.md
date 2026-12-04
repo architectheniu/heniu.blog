@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Data: 2026-12-04 18:08
+Data: 2026-12-04 19:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.04 [PT-BR]</h1>
+<h3>📈 [2026-12-04 19:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de preços e fluxos:</strong> O Índice NDX encontra-se atualmente no nível 26861.29 (-2.71%), o que representa um Recuo desde o pico do Heniu de 885 pts em relação ao pico do dia 03.12 (27745.91). Apesar da queda de preço, foi registrada uma forte anomalia nos fluxos no mercado à vista – o volume acumulado CVD para o NDX é de 123,43 M, o que indica atividade intensa de compradores (euforia), enquanto os contratos NQ mostram um sell-off (CVD: -14,03 K) ao preço de 26893.75 (-2.76%). O ETF QQQ mostra acumulação com CVD no nível de 1,38 M ao preço de 653.88 (-2.72%).</li>
+<li><strong>Sentimento e amplitude de mercado:</strong> O indicador de direção de fluxos é 67, o que significa uma vantagem clara de entrada de capital no sistema. A Amplitude de mercado (TICKQ) encontra-se em uma forte zona negativa no nível de -540.00, significativamente abaixo da média SMA200 (84.60).</li>
+<li><strong>Análise de opções:</strong> A volatilidade implícita (IV) é de 26.26%, e a relação Put/Call (PCR) é de 1.00, o que indica uma atitude neutra do mercado com um volume de opções de 5,548,360. O intervalo de movimento esperado pelo mercado para o QQQ está entre 650.65 e 667.71.</li>
+<li><strong>Níveis técnicos:</strong> A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 26550–26570 (0.5% de volume). A zona de resistência mais próxima encontra-se no intervalo 26890–26910 (0.6% de volume). O recuo atual é classificado como um recuo comum, não ultrapassando os limites de correções extremas da memória de dados.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-04 19:07</p>
 <h3>📈 [2026-12-04 18:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
