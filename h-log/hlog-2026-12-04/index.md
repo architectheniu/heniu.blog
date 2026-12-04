@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Data: 2026-12-04 10:07
+Data: 2026-12-04 11:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.04</h1>
+<h3>📈 [2026-12-04 11:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li>Rynek kasowy (Spot) jest obecnie zamknięty. Główny handel kontraktami terminowymi NQ odbywa się przy cenie 27076.00, co stanowi spadek o 2.10%, przy ujemnym przepływie skumulowanym (CVD) na poziomie -24,46 K.</li>
+<li>Wskaźnik kierunku przepływów wynosi 30, co wskazuje na umiarkowaną przewagę napływu kapitału w ujęciu zbiorczym.</li>
+<li>Na rynku opcji QQQ odnotowano wolumen 9,042,997 przy zmienności implikowanej (IV) na poziomie 23.45%. Put/Call Volume Ratio wynosi 1.09, co sugeruje lekką przewagę pozycji zabezpieczających (hedgingu) lub oczekiwanie na większą zmienność. Oczekiwany zasięg ruchu oscyluje w granicach 662.56 do 681.76 punktów.</li>
+<li>Analiza techniczna NDX wykazuje cofnięcie od szczytu z dnia 03.12 (27745.91) o 0.48% (-134 pkt). Jest to korekta o charakterze zwykłym, płytsza niż dotychczasowe ruchy w bieżącym cyklu.</li>
+<li>Kluczowe poziomy techniczne: najbliższe wsparcie znajduje się w strefie węzła wolumenu 27540–27560 (0.9% wolumenu), natomiast opór znajduje się w strefie 27640–27660 (0.7% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-04 11:07</p>
 <h3>📈 [2026-12-04 10:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
