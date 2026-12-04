@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [Fundamenty #0105: Zgłoszenia spółek: Alnylam Pharmaceuticals, Cintas; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-04-0105/index.md) (2026-12-04)
 - [H1: 2026-12-04](https://heniu.blog/h-log/hlog-2026-12-04/index.md) (2026-12-04)
 - [M15: 2026-12-04](https://heniu.blog/t-log/tlog-2026-12-04/index.md) (2026-12-04)
 - [H1: 2026-12-03](https://heniu.blog/h-log/hlog-2026-12-03/index.md) (2026-12-03)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Fundamenty #0089: Intuit: wyniki za 1Q2027](https://heniu.blog/f-log/flog-2026-11-20-0089/index.md) (2026-11-20)
 - [H1: 2026-11-19](https://heniu.blog/h-log/hlog-2026-11-19/index.md) (2026-11-19)
 - [M15: 2026-11-19](https://heniu.blog/t-log/tlog-2026-11-19/index.md) (2026-11-19)
-- [Log #0233: Podsumowanie sesji 2026-11-19: NDX 26517.02 (-2.22%)](https://heniu.blog/posts/log-0233/index.md) (2026-11-19)
 

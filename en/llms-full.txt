@@ -7,6 +7,21 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0105: Company filings: Alnylam Pharmaceuticals, Cintas; insider transactions
+
+Date: 2026-12-04 10:10
+URL: https://heniu.blog/en/f-log/flog-2026-12-04-0105/
+
+
+Alnylam Pharmaceuticals (ALNY): 8-K: 5.02 changes in management/board (Document: 8-K 5.02; Filing date (USA time): 3.12; 8-K 5.02 content (change in management or board): position: President; type of change: departure (resignation); date: 14.12.2026; persons: Alisha A. Alaimo; successor: not specified; quote (EN): „Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers On December 3, 2026, Alnylam Pharmaceuticals, Inc. (the “Company”) announced that the Board of Directors of the Company appointed Alisha A. Alaimo as Executive Vice…”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1178670/000117867026000095/0001178670-26-000095-index.htm).
+
+Cintas (CTAS): 8-K: 5.02 changes in management/board (Document: 8-K 5.02; Filing date (USA time): 3.12; 8-K 5.02 content (change in management or board): position: member of the board of directors; type of change: departure (resignation); date: 1.12.2026; persons: Matthew Flannery; successor: specified in the document; quote (EN): „On December 1, 2026, the Board of Directors (the Board) of Cintas Corporation (the Company or Cintas), upon the recommendation of the Nominating and Corporate Governance Committee of the Board, expanded the Board from eight members to nine members and appointed Matthew Flannery to the Board, effective immediately.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/723254/000095010326018810/0000950103-26-018810-index.htm).
+
+Insiders sold $127.8 million in shares on 3.12, including $127.1 million from 10b5-1 plans; market purchases were 0. The largest sale was reported by Airbnb (ABNB) insiders: $44.2 million, second: Astera Labs (ALAB): $41.5 million.
+
+
+---
+
 ## Log #0244: SESSION REPORT 2026-12-03: NDX 27618.89 (+0.89%)
 
 Date: 2026-12-03 22:04
@@ -1339,20 +1354,5 @@ The company expects net sales growth at constant exchange rates in fiscal year 2
 ### Management commentary
 
 Management emphasized that e-commerce was the main driver for the quarter and that the company continues to gain market share. According to management, AI agents are starting to play an increasing role in shopping, and the company is well-prepared for new ways of buying. Management emphasized that results for the combined membership package are encouraging and the company's goal is to build the most essential membership in the United States. According to management, the growth of e-commerce is driving the growth of profitable services, such as advertising, the seller platform, or membership. Management emphasized that the customer remains stable and resilient, and operating income will grow faster than sales next year.
-
-
----
-
-## Fundamentals #0087: Insider transactions
-
-Date: 2026-11-19 10:10
-URL: https://heniu.blog/en/f-log/flog-2026-11-19-0087/
-
-
-Insiders sold shares for 163.1 million USD, including 86.3 million USD from 10b5-1 plans; market purchases were 0.
-
-Astera Labs (ALAB) insiders sold shares for 40.6 million USD.
-
-Advanced Micro Devices (AMD) insiders sold shares for 35.5 million USD.
 
 
