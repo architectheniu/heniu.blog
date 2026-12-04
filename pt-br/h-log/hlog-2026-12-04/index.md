@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Data: 2026-12-04 12:08
+Data: 2026-12-04 13:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.04 [PT-BR]</h1>
+<h3>📈 [2026-12-04 13:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>A sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> A sessão à vista (Spot) está atualmente fechada. A análise baseia-se na negociação ativa de contratos futuros NQ e nos dados do fechamento da sessão regular.</li>
+<li><strong>Situação nos contratos:</strong> Os contratos NQ apresentam pressão de venda, caindo 1.76% para o nível 27170.25, com um fluxo acumulado (CVD) negativo no nível -22,37 K. O indicador de direção de fluxos é 30, o que indica uma vantagem moderada do influxo de capital em termos agregados.</li>
+<li><strong>Contexto do índice NDX:</strong> O índice NDX fechou a sessão à vista no nível 27611.97 (+0.89%), com um forte fluxo acumulado (CVD) de 305,3 M. Desde o pico do dia 03.12 (27745.91), registrou-se um recuo de 0.48% (134 pts). Esta é uma correção rasa em relação aos movimentos históricos (a maior foi de -12.85%).</li>
+<li><strong>Níveis técnicos:</strong> O preço atual encontra-se em um nó de volume na zona 27600–27620. O suporte mais próximo está na zona 27540–27560 (0.9% de volume), enquanto a resistência está na zona 27640–27660 (0.7% de volume).</li>
+<li><strong>Mercado de opções QQQ:</strong> Com um volume de 9,042,997 e volatilidade implícita (IV) no nível de 23.45%, o mercado precifica o alcance esperado do movimento no intervalo de 662.56 a 681.76. O Put/Call Ratio é de 1.09, o que sugere uma leve vantagem de posições de proteção (hedging) ou expectativas de queda em relação às posições longas.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-04 13:07</p>
 <h3>📈 [2026-12-04 12:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong><br />
