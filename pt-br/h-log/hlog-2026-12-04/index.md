@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Data: 2026-12-04 15:08
+Data: 2026-12-04 16:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,26 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.04 [PT-BR]</h1>
+<h3>📈 [2026-12-04 16:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Situação do mercado e fluxos:</strong> O índice NDX registra uma queda de -2.48% (preço 26932.67), no entanto, ocorre uma forte divergência em relação aos contratos futuros NQ, que caem -2.55% (preço 26950.25). Apesar da queda do preço do NDX, o fluxo acumulado (CVD) no mercado à vista é de 74,6 M, enquanto os contratos NQ mostram um colapso com CVD no nível de -40,36 K. O ETF QQQ confirma a pressão de oferta (preço 655.26, queda -2.52%, CVD -393,05 K). A amplitude de mercado (TICKQ) encontra-se em uma forte fase de queda com o valor de -425.00 (média SMA200 = 94.39). O indicador de direção de fluxo agregado é 67, o que indica uma forte vantagem de entrada de capital.</p>
+</li>
+<li>
+<p><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 25.11%, com volume de opções no nível de 591,714. O Put/Call Volume Ratio é de 1.16, o que sugere uma atividade aumentada no âmbito da construção de proteções (hedging) ou uma vantagem de posições vendidas. O alcance esperado de movimento para o QQQ está na faixa de 651.26 a 670.13.</p>
+</li>
+<li>
+<p><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico de 03.12 (27745.91) é de -2.93% (-813 pts), o que representa 1.1 da amplitude média do dia (ATR 20 sessões: 739 pts). Trata-se de uma correção de caráter comum, mais rasa que as 10 anteriores registradas na memória.</p>
+<ul>
+<li><strong>Suporte:</strong> A zona de volume mais próxima encontra-se na faixa de 26890–26910 (0.6% de volume).</li>
+<li><strong>Resistência:</strong> A zona de resistência mais próxima encontra-se na faixa de 26980–27000 (0.8% de volume).</li>
+<li>O preço atual (NDX 26932.67) encontra-se na zona de volume 26930–26950 (0.5% de volume).</li>
+</ul>
+</li>
+</ul>
+<p>Relatório H-Log: 2026-12-04 16:07</p>
 <h3>📈 [2026-12-04 15:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>

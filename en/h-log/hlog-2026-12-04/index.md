@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Date: 2026-12-04 15:07
+Date: 2026-12-04 16:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-04/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,26 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.04 [EN]</h1>
+<h3>📈 [2026-12-04 16:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Market situation and flows:</strong> The NDX index records a decline of -2.48% (price 26932.67), however, there is a strong divergence relative to the NQ futures contracts, which are falling by -2.55% (price 26950.25). Despite the decline in the NDX price, the cumulative flow (CVD) in the cash market is 74.6 M, while NQ contracts show a breakdown with CVD at a level of -40.36 K. The QQQ ETF confirms supply pressure (price 655.26, decline -2.52%, CVD -393.05 K). Market breadth (TICKQ) is in a strong downward phase at a value of -425.00 (SMA200 average = 94.39). The aggregate flow direction gauge is 67, indicating a strong advantage of capital inflow.</p>
+</li>
+<li>
+<p><strong>QQQ options analysis:</strong> Implied volatility (IV) is 25.11%, with options volume at 591,714. The Put/Call Volume Ratio is 1.16, suggesting increased activity in terms of hedging or an advantage of short positions. The expected movement range for QQQ lies within the interval of 651.26 to 670.13.</p>
+</li>
+<li>
+<p><strong>Technical context and levels:</strong> The current drawdown from the peak of 03.12 (27745.91) is -2.93% (-813 pts), which constitutes 1.1 of the average daily range (20-session ATR: 739 pts). This is a standard correction, shallower than the previous 10 recorded in memory.</p>
+<ul>
+<li><strong>Support:</strong> The nearest volume node zone is located in the 26890–26910 range (0.6% volume).</li>
+<li><strong>Resistance:</strong> The nearest resistance zone is located in the 26980–27000 range (0.8% volume).</li>
+<li>The current price (NDX 26932.67) is located in the volume node zone of 26930–26950 (0.5% volume).</li>
+</ul>
+</li>
+</ul>
+<p>H-Log Report: 2026-12-04 16:07</p>
 <h3>📈 [2026-12-04 15:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
