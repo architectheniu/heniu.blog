@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Date: 2026-12-04 09:08
+Date: 2026-12-04 10:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-04/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.04 [EN]</h1>
+<h3>📈 [2026-12-04 10:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li>The cash session (Spot) is currently closed. Analysis is based on NQ futures contracts and data from the regular session close.</li>
+<li>NQ futures contracts show strong selling pressure, at a price of 27083.25 (-2.07%) and negative cumulative flow (CVD) at -24,01 K. The direction gauge is 30, indicating a moderate advantage of capital inflow in aggregate terms.</li>
+<li>The NDX index closed the cash session at 27611.97 (+0.89%) with a high cumulative flow (CVD) of 305,3 M. Despite the current sell-off on futures contracts, the cash market showed strong accumulation before the close.</li>
+<li>Analysis of QQQ options at a volume of 9,042,997 indicates a Put/Call Ratio at 1.09, suggesting increased interest in hedging or building short positions. Implied volatility (IV) is 23.45%, and the expected range of movement oscillates between 662.56 and 681.76 points.</li>
+<li>The current drawdown from Heniu's peak on 03.12 (27745.91) is -0.48% (-134 pts), which constitutes a shallow correction on a historical scale. Key technical levels: the nearest support in the volume zone is located in the 27540–27560 zone, while resistance is in the 27640–27660 zone.</li>
+</ul>
+<p>H-Log Report: 2026-12-04 10:07</p>
 <h3>📈 [2026-12-04 09:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
