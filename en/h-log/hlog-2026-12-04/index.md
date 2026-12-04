@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Date: 2026-12-04 20:08
+Date: 2026-12-04 21:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-04/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.04 [EN]</h1>
+<h3>📈 [2026-12-04 21:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Price situation and flows:</strong> The NDX index recorded a decrease of 2.74% to the level of 26853.16, which represents a drawdown of 3.22% (-893 pts) from the peak on 03.12 (27745.91). Despite the price decrease, the cumulative flow (CVD) for NDX is 129.31 M, indicating strong buying pressure and passive absorption of supply in the cash market. NQ futures contracts show a correlation with the decrease (-2.77%) with a negative CVD (-8.83 K), suggesting a supply test in derivatives. The QQQ ETF shows accumulation (CVD 1.8 M) with a price decrease of 2.74% (653.76).</li>
+<li><strong>Broad market and sentiment:</strong> The TICKQ indicator is -236.00, which, with the SMA200 average at the level of 85.92, indicates strong selling dominance in the Nasdaq broad market. The aggregate flow direction gauge is 65, which means a positive inflow of capital into the system.</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 25.44%, and options volume is 7,538,106. The Put/Call Volume Ratio at 0.99 indicates balanced demand for hedging and directional positions. The expected movement range for QQQ is within the range of 647.53 to 664.49.</li>
+<li><strong>Technical levels:</strong> The nearest resistance is located in the 26890–26910 zone (0.6% volume above price). Key support was identified in the 26550–26570 zone (0.5% volume below price). The current correction falls within the class of a regular drawdown.</li>
+</ul>
+<p>H-Log Report: 2026-12-04 21:07</p>
 <h3>📈 [2026-12-04 20:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
