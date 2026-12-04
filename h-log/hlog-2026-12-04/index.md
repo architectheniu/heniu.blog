@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Data: 2026-12-04 00:07
+Data: 2026-12-04 01:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,18 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.04</h1>
+<h3>📈 [2026-12-04 01:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong><br />
+Rynek kasowy (Spot) jest obecnie zamknięty. Analiza oparta na kontraktach terminowych NQ oraz danych z zamknięcia sesji regularnej.</p>
+<ul>
+<li><strong>Sytuacja na kontraktach NQ:</strong> Cena kontraktów wynosi 27599.25 (-0.21%), przy ujemnym przepływie skumulowanym (CVD) na poziomie -919, co wskazuje na testowanie podaży w bieżącym handlu poza sesją.</li>
+<li><strong>Kontekst sesji kasowej:</strong> Indeks NDX zamknął sesję na poziomie 27618.89 (+0.89%) z wysokim napływem kapitału (CVD 305,3 M). Od szczytu z dnia 03.12 (27745.91) odnotowano cofnięcie o 0.46% (-127 pkt), co przy ATR wynoszącym 796 pkt stanowi płytką korektę, o mniejszej skali niż historyczne ruchy korygujące.</li>
+<li><strong>Poziomy techniczne:</strong> Kluczowe wsparcie znajduje się w strefie 27540–27560 (wolumen 0.9%), natomiast opór zlokalizowany jest w strefie 27640–27660 (wolumen 0.7%). Obecna cena znajduje się w strefie węzła wolumenu 27600–27620.</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 23.45%, a wskaźnik Put/Call Volume Ratio na poziomie 1.09 sugeruje lekką przewagę pozycji zabezpieczających (hedgingu) lub oczekiwanie na większą zmiwność. Oczekiwany przez rynek zasięg ruchu mieści się w przedziale 662.56 do 681.76 punktów.</li>
+<li><strong>Sentyment:</strong> Wskaźnik kierunku przepływów wynosi 30, co oznacza umiarkowaną przewagę napływu kapitału do rynku.</li>
+</ul>
+<p>Raport H-Log: 2026-12-04 01:07</p>
 <h3>📈 [2026-12-04 00:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
