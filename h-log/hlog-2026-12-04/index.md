@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Data: 2026-12-04 14:07
+Data: 2026-12-04 15:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.04</h1>
+<h3>📈 [2026-12-04 15:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li>Rynek kasowy (Spot) jest obecnie zamknięty. Analiza koncentruje się na kontraktach terminowych NQ, których cena wynosi 27210.25 (-1.61%), przy ujemnym przepływie skumulowanym (CVD) na poziomie -23,01 K, co wskazuje na presję wyprzedażową w handlu poza sesją regularną.</li>
+<li>Indeks NDX zamknął sesję kasową na poziomie 27611.97 (+0.89%), przy skumulowanym napływie kapitału (CVD) wynoszącym 305,3 M. Zbiorczy wskaźnik kierunku przepływów wynosi 30, co oznacza umiarkowaną przewagę napływu kapitału do rynku.</li>
+<li>Na rynku opcji QQQ odnotowano wolumen 62,850 przy Put/Call Ratio na poziomie 1.07, co sugeruje lekką przewagę pozycji zabezpieczających (hedgingu) lub oczekiwanie na większą zmienność. Zmienność implikowana (IV) wynosi 25.20%, a rynek wycenia oczekiwany zasięg ruchu w przedziale od 662.56 do 681.76 punktów.</li>
+<li>Aktualna cena indeksu NDX znajduje się w strefie węzła wolumenu 27600–27620. Najbliższe istotne wsparcie znajduje się w przedziale 27540–27560 (0.9% wolumenu), natomiast opór w strefie 27640–27660 (0.7% wolumenu).</li>
+<li>Obecne cofnięcie od szczytu z dnia 03.12 (27745.91) wynosi -0.48% (-134 pkt), co stanowi zwykłe cofnięcie o charakterze płytkim w porównaniu do historycznych korekt.</li>
+</ul>
+<p>Raport H-Log: 2026-12-04 15:07</p>
 <h3>📈 [2026-12-04 14:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
