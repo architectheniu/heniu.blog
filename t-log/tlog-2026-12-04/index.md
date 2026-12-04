@@ -1,6 +1,6 @@
 # M15: 2026-12-04
 
-Data: 2026-12-04 22:29
+Data: 2026-12-04 22:59
 Adres: https://heniu.blog/t-log/tlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.04</h1>
+<h3>⏱️ [2026-12-04 22:59] · Kontrakty terminowe (rynek kasowy zamknięty)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>26924.50</strong> (-2.65%; od poprzedniego wpisu +31.25 pkt, +0.12%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>94.50%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>-33.38 K</strong> [wyprzedaż] (od poprzedniego wpisu -0.71 K) · wskaźnik kierunku <strong>-10</strong> (skala ±100; +0)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej w poniedziałek o 15:30 czasu polskiego.</li>
+</ul>
+<p>Cena kontraktu NQ wzrosła w stosunku do poprzedniego wpisu, choć utrzymuje się na spadkowym poziomie. Ruch ten wykorzystał niemal cały średni dzienny zasięg ceny. Jednocześnie odnotowano dalszy spadek wartości skumulowanego przepływu CVD, co potwierdza pogłębienie wyprzedaży.</p>
 <h3>⏱️ [2026-12-04 22:29] · Kontrakty terminowe (rynek kasowy zamknięty)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>26893.25</strong> (-2.76%; od poprzedniego wpisu -52.75 pkt, -0.20%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>94.50%</strong></li>
