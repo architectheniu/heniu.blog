@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Date: 2026-12-04 16:08
+Date: 2026-12-04 17:07
 URL: https://heniu.blog/en/h-log/hlog-2026-12-04/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.04 [EN]</h1>
+<h3>📈 [2026-12-04 17:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation and flows:</strong> The NDX index records a decline of -2.45% (price 26933.80), representing a pullback of 812 pts from the peak on 03.12.2026 (27745.91). Despite the price decline, a strong divergence exists in the cash market: the cumulative flow CVD for NDX is 109,03 M [euphoria], while NQ contracts show a sell-off at a level of -14,17 K. The flow direction gauge is 67, indicating a clear advantage of capital inflow into the system.</li>
+<li><strong>Broad market and instrument analysis:</strong> The TICKQ indicator is 57.00, placing it below the SMA200 average (91.86). The QQQ ETF shows accumulation with CVD at a level of 1,13 M at a price of 655.65 (-2.46%).</li>
+<li><strong>QQQ options market:</strong> Implied volatility (IV) is 26.62%, and the Put/Call ratio (PCR) stands at 1.14, suggesting increased activity in the hedging area on the put option side. The market-expected movement range lies between 643.77 and 664.79 points. Total options volume is 3,091,447 contracts.</li>
+<li><strong>Technical levels:</strong> The current price is in the 26930–26950 volume node zone. The nearest support is located in the 26890–26910 zone (0.6% volume), while resistance is located in the 26980–27000 range (0.8% volume). The current correction is shallower than the previous 10, suggesting it has not yet reached a deep correction level.</li>
+</ul>
+<p>H-Log Report: 2026-12-04 17:07</p>
 <h3>📈 [2026-12-04 16:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
