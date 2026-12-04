@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Data: 2026-12-04 17:07
+Data: 2026-12-04 18:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.04</h1>
+<h3>📈 [2026-12-04 18:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Indeks NDX znajduje się obecnie na poziomie 27062.31 (-1.99%), co stanowi cofnięcie o 684 pkt od szczytu z dnia 03.12 (27745.91). Jest to korekta o charakterze zwykłym, płytka w porównaniu do historycznych ruchów (największa odnotowana to -12.85%). Wskaźnik kierunku przepływów wynosi 75, co wskazuje na silną przewagę napływu kapitału na rynku.</li>
+<li><strong>Analiza przepływów (CVD):</strong> Mimo spadku ceny indeksu, na rynku kasowym występuje istotna dywergencja – skumulowany przepływ (CVD) dla NDX wynosi 149,33 M, co sugeruje aktywną akumulację. Potwierdza to ETF QQQ (CVD 1,73 M), podczas gdy kontrakty terminowe NQ wykazują test podaży przy CVD na poziomie -3,99 K. Szeroki rynek (TICKQ) wynosi 84.00, co jest wartością poniżej średniej SMA200 (95.40).</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 25.80%, a wolumen opcji to 4,186,740. Put/Call Ratio na poziomie 1.03 wskazuje na lekką przewagę pozycji zabezpieczających (hedgingu) lub oczekiwania na dalszą zmienność. Oczekiwany przez rynek zasięg ruchu dla QQQ mieści się w przedziale 646.37 do 665.07.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższe wsparcie znajduje się w strefie wolumenu 27020–27040 (0.6% wolumenu), natomiast opór zlokalizowany jest w strefie 27160–27180 (1.0% wolumenu). Obecna cena znajduje się w strefie 27050–27070, która charakteryzuje się wolumenem 0.9%.</li>
+</ul>
+<p>Raport H-Log: 2026-12-04 18:07</p>
 <h3>📈 [2026-12-04 17:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
