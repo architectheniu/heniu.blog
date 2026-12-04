@@ -1,6 +1,6 @@
 # M15: 2026-12-04
 
-Data: 2026-12-04 21:44
+Data: 2026-12-04 21:59
 Adres: https://heniu.blog/t-log/tlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.04</h1>
+<h3>⏱️ [2026-12-04 21:59] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26907.82</strong> (-2.55%; od poprzedniego wpisu +31.70 pkt) · NQ <strong>26946.00</strong> (-2.57%; +32.00 pkt) · QQQ <strong>655.07 USD</strong> (-2.54%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>147.31 M</strong> [euforia] · CVD NQ <strong>-12.36 K</strong> [wyprzedaż] (od poprzedniego wpisu +2.39 K) · CVD QQQ <strong>1.37 M</strong> [akumulacja] · TICKQ <strong>-77</strong> [wyprzedaż] · średnia SMA200 <strong>83.33</strong> [wystrzał rynku] (-4.56) · wskaźnik kierunku <strong>55</strong> (skala ±100; -10)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.62 bln USD</strong> (od poprzedniego wpisu +0.00 bln USD) · udział spółek powyżej 1 bln USD <strong>67.6%</strong> (+0.0 pp) · średnia cena akcji <strong>275.71 USD</strong> (+0.25 USD) · opcje QQQ: zmienność implikowana <strong>27.24%</strong>, put/call <strong>1.02</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>26890–26910</strong> · najbliższa poniżej ceny <strong>26550–26570</strong> (1.26% niżej) · najbliższa powyżej ceny <strong>26930–26950</strong> (0.08% wyżej)</li>
+</ul>
+<p>Indeks NDX zanotował wzrost względem poprzedniego wpisu, mimo spadku jego wartości procentowej. Występuje rozbieżność między kierunkiem indeksu a szerokością rynku, gdyż TICKQ wskazuje na wyprzedaż. Najbliższy opór znajduje się tuż powyżej obecnej ceny, a wsparcie położone jest niżej.</p>
 <h3>⏱️ [2026-12-04 21:44] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26876.12</strong> (-2.66%; od poprzedniego wpisu +45.41 pkt) · NQ <strong>26914.00</strong> (-2.68%; +44.75 pkt) · QQQ <strong>654.31 USD</strong> (-2.66%)</li>
