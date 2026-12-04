@@ -1,6 +1,6 @@
 # M15: 2026-12-04
 
-Data: 2026-12-04 10:59
+Data: 2026-12-04 11:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.04 [PT-BR]</h1>
+<h3>⏱️ [2026-12-04 11:29] · Futuros (mercado à vista fechado)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>27155.75</strong> (-1.81%; desde a entrada anterior +113.50 pts, +0.42%) · parcela da amplitude média diária (ADR) utilizada <strong>82.92%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>-22.22 K</strong> [sell-off] (desde a entrada anterior +2.60 K) · indicador de direção <strong>30</strong> (escala ±100; +0)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
+</ul>
+<p>O preço do contrato NQ subiu em comparação ao relatório anterior, embora o valor geral do instrumento permaneça mais baixo. Foi registrado um aumento súbito no fluxo para cima, o que esteve relacionado com a ignição anterior do fluxo NQ.</p>
+<p><strong>Alarmes de fluxo desde o Log anterior:</strong> 11:15 fluxo repentino de NQ para cima; ignição de fluxo NQ.</p>
 <h3>⏱️ [2026-12-04 10:59] · Futuros (mercado à vista fechado)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>27042.25</strong> (-2.23%; desde a entrada anterior -18.50 pts, -0.07%) · parcela da amplitude média diária (ADR) utilizada <strong>82.92%</strong></li>
