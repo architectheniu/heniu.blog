@@ -1,6 +1,6 @@
 # H1: 2026-12-04
 
-Data: 2026-12-04 12:07
+Data: 2026-12-04 13:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-04/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.04</h1>
+<h3>📈 [2026-12-04 13:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Rynek kasowy (Spot) jest obecnie zamknięty. Analiza opiera się na aktywnym handlu kontraktami terminowymi NQ oraz danych z zamknięcia sesji regularnej.</li>
+<li><strong>Sytuacja na kontraktach:</strong> Kontrakty NQ wykazują presję sprzedażową, spadając o 1.76% do poziomu 27170.25, przy ujemnym przepływie skumulowanym (CVD) na poziomie -22,37 K. Wskaźnik kierunku przepływów wynosi 30, co wskazuje na umiarkowaną przewagę napływu kapitału w ujęciu zbiorczym.</li>
+<li><strong>Kontekst indeksu NDX:</strong> Indeks NDX zamknął sesję kasową na poziomie 27611.97 (+0.89%), przy silnym przepływie skumulowanym (CVD) wynoszącym 305,3 M. Od szczytu z dnia 03.12 (27745.91) odnotowano cofnięcie o 0.48% (134 pkt). Jest to korekta płytka w stosunku do historycznych ruchów (największa wyniosła -12.85%).</li>
+<li><strong>Poziomy techniczne:</strong> Bieżąca cena znajduje się w węźle wolumenu w strefie 27600–27620. Najbliższe wsparcie znajduje się w strefie 27540–27560 (0.9% wolumenu), natomiast opór w strefie 27640–27660 (0.7% wolumenu).</li>
+<li><strong>Rynek opcji QQQ:</strong> Przy wolumenie 9,042,997 i zmienności implikowanej (IV) na poziomie 23.45%, rynek wycenia oczekiwany zasięg ruchu w przedziale 662.56 do 681.76. Wskaźnik Put/Call Ratio wynosi 1.09, co sugeruje lekką przewagę pozycji zabezpieczających (hedgingu) lub oczekiwań na spadki względem pozycji długich.</li>
+</ul>
+<p>Raport H-Log: 2026-12-04 13:07</p>
 <h3>📈 [2026-12-04 12:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong><br />
