@@ -7,6 +7,93 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Log #0246: Mass Reduction and Core Density Fluctuation
+
+Date: 2026-12-06 09:01
+URL: https://heniu.blog/en/posts/log-0246/
+
+
+**Stardate:** 2026.12.06\
+**Systems Status:** External Observation\
+**Sector:** Inner Volatility Belts
+
+---
+
+### Weekly Telemetry: Opening and Closing Balance
+
+> *The week was characterized by volatility expansion and a negative T-Mass balance, while simultaneously undergoing a reconfiguration of the Singularity composition. The system entered a price compression phase despite inconsistent energy flow signals in the NQ Probe and the QQQ Dyson Sphere.*
+
+* **Subspace Scanner (Weekly Mass Balance):**
+    * *System T-Mass (Open → Close):* **38.68 trillion USD → 37.60 trillion USD**
+    * *Weekly Mass Delta:* **-1.08 trillion USD (-2.80%)**
+    * *Core Density (Heavy Nine):* **68.98% → 67.54%** (Delta: **-1.45 pp**)
+    * *Average Action (Periphery Temperature):* **$273.45 → $275.29** (Delta: **+$1.84 | +0.67%**)
+    * *Core Composition Fluctuation (>1 trillion USD):* **Thursday: fell below 1 trillion USD: WMT | Friday: entered above 1 trillion USD: WMT | [NO DATA] for: Monday**
+
+* **the NDX Star (Sun — 5 Session Balance):**
+    * *Price (Monday Close → Friday Close):* **27067.40 → 26895.92 (-171.48 pts | -0.63%)**
+    * *Weekly Range (Extremes):* **26830.71 — 27694.24 (Amplitude: 863.53 pts)**
+    * *Cumulative Energy Flow (Weekly CVD):* **−3.28 M [supply test]**
+
+* **the NQ Probe (Mercury — 5 Session Balance):**
+    * *Price (Monday Close → Friday Close):* **27101.72 → 26897.50 (-204.22 pts | -0.75%)**
+    * *Weekly Range (Extremes):* **26869.25 — 27740.00 (Amplitude: 870.75 pts)**
+    * *Cumulative Energy Flow (Weekly CVD):* **+40.50 K [market flare]**
+
+* **the Dyson Sphere (QQQ — 5 Session Balance):**
+    * *Price (Monday Close → Friday Close):* **658.03 → 654.56 (-3.47 USD | -0.53%)**
+    * *Weekly Range (Extremes):* **653.26 — 674.19 (Amplitude: 20.93 USD)**
+    * *Cumulative Population Flow (Weekly CVD):* **+4.26 M [market flare]**
+
+* **Background Radiation (TICKQ — Weekly Market Breadth):**
+    * *Weekly Average Radiation (TICKQ SMA200):* **+21.53 [accumulation]**
+    * *Weekly Radiation Range:* **Min -101.09 / Max +108.19**
+
+* **Gravitational Structure (Options — the Dyson Sphere):**
+    * *Implied Volatility (IV):* **27.26%** (Weekly Average: **25.00%** | Change from Tuesday: **+3.11 pp**)
+    * *Position Structure (Put/Call OI):* **1.18**
+
+---
+
+### Logbook: Mass Reduction and Core Density Fluctuation
+
+**1. Weekly Trajectory and Price Volatility (Session overview Monday–Friday)**
+The system entered a phase of compression and weakening. the NDX Star recorded a decline of 171.48 pts (-0.63%), moving within a wide amplitude band of 863.53 pts (from a minimum of 26830.71 to a maximum of 27694.24). the NQ Probe showed greater trajectory degradation, losing 204.22 pts (-0.75%) with an amplitude of 870.75 pts. the QQQ Dyson Sphere, correlated with the center of mass, closed the cycle with a deficit of 3.47 USD (-0.53%), operating in the range of 653.26 — 674.19 USD. The entire system exhibits a downward trend with high amplitude of fluctuations within the cycle.
+
+**2. Energy Balance and Cumulative Fuel (Weekly CVD and Volume)**
+A strong divergence in energy flows is observed. the NDX Star shows a negative CVD balance at the level of -3.28 M, representing a supply test. Simultaneously, the NQ Probe (+40.50 K) and the QQQ Dyson Sphere (+4.26 M) registered positive "market flare" signals, indicating inconsistency between aggressive volume on contracts/ETFs and the final price trajectory of the main Alpha object. The TICKQ SMA200 average radiation was +21.53, suggesting accumulation processes within the background of volatility noise.
+
+**3. Mass Evolution, Core Concentration, and Option Shields**
+A significant reduction in the system's T-Mass occurred from 38.68 trillion USD to 37.60 trillion USD (Delta: -1.08 trillion USD | -2.80%). Core density underwent dilution, falling from 68.98% to 67.54%. Fluctuations were noted in the Core composition (>1 trillion USD): no data on Monday, on Thursday WMT fell below 1 trillion USD, while on Friday WMT entered above 1 trillion USD. Average action increased by 0.67% ($275.29). Implied Volatility (IV) dynamics strengthened, reaching a level of 27.26% (an increase of 3.11 pp from Tuesday), with a Put/Call OI indicator at 1.18.
+
+**Quantum Verdict:**
+The system is in a phase of mass decrease and increased uncertainty (IV increase). Despite local energy flares in QQQ and NQ, the dominant flow on NDX and the drop in T-Mass indicate the dominance of dispersing forces.
+
+**Status:** EXTERNAL OBSERVATION. Shields active.
+
+**End of log.**
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Quantum Market Cosmology: Logbook",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Algorithmic Trading, Order Flow Cosmology, Market Microstructure, macro, weekly-report"
+}
+</script>
+
+
+---
+
 ## Log #0245: SESSION REPORT 2026-12-04: NDX 26895.92 (-2.59%)
 
 Date: 2026-12-04 22:04
@@ -1329,85 +1416,5 @@ The company forecasts revenue for fiscal year 2027 at 23.081 billion USD – 23.
 ### Management commentary
 
 Management emphasized confidence regarding the execution of margin plans and full-year commitments. According to management, a strategy based on an AI-powered platform is key to winning in the market. Management indicated that experience with TurboTax and QuickBooks will improve Credit Karma's visibility over time. Management also announced that upon closing the transaction, all cash from the sale of Mailchimp will be used for share buybacks.
-
-
----
-
-## Log #0233: Session summary 2026-11-19: NDX 26517.02 (-2.22%)
-
-Date: 2026-11-19 22:04
-URL: https://heniu.blog/en/posts/log-0233/
-
-
-**Session date:** 2026-11-19
-
-> *Session close 2026-11-19: NDX 26517.02 (-2.22%), NQ 26523.25 (-2.44%), QQQ 645.10 (-2.19%).*
-
----
-
-### Session overview
-
-**Opening and main move of the day.** The session started at 9:30 ET (15:30 PL) at NDX levels of 27557.57 and NQ 27660.00. In the first 30 minutes until 10:00 ET (16:00 PL), NDX rose by 41.16 pts (+0.15%) to 27598.73, and NQ rose by 24.00 pts (+0.09%) to 27684.00. The NDX session maximum reached 27740.18 at 9:36 ET (15:36 PL), and the minimum occurred at 15:11 ET (21:11 PL) at the level of 26484.92. The close at 26517.02 lies 1223.16 pts below the maximum and 32.10 pts above the minimum.
-
-**Flows and market breadth.** The cumulative flow (CVD) direction was divergent, as NDX recorded a positive value of 70,82 M [market flare], while NQ was -104,95 K [panic], and QQQ was -5,82 M [panic]. The TICKQ market breadth at close was -762.00 [panic], with a SMA200 average at -145.13 [market collapse]. The share of companies above 1 trillion USD in the basket capitalization was 66.24%.
-
-**End of session, options, and companies.** In the last hour of the session, NDX fell by 84.30 pts (-0.32%) to the close. The MOC Anomaly at close was +30,66 M. Implied volatility (IV) for options on QQQ was 32.13%, and the put/call ratio was 1.04. In the group of companies above 1 trillion USD, the value of WMT fell.
-
-**Day's balance.** The Nasdaq-100 index closed with a decrease of 2.22% at 26517.02.
-
----
-
-### Closing Telemetry
-
-* **Nasdaq-100 index (NDX):** close **26517.02 (-2.22%)**
-    * Cumulative flow (CVD): **70,82 M [market flare]**
-    * MOC Anomaly: **+30,66 M**
-    * Average Daily Range (ADR) utilization: **202.29%**
-    * Drawdown from Heniu's highest close: **-15.08%** (highest close: **31226.82**, 2026-10-06)
-
-* **NQ futures contract:** close **26523.25 (-2.44%)**
-    * Cumulative flow (CVD): **−104,95 K [panic]**
-    * Average Daily Range (ADR) utilization: **135.79%**
-
-* **QQQ ETF:** close **645.10 (-2.19%)**
-    * Cumulative flow (CVD): **−5,82 M [panic]**
-    * Average Daily Range (ADR) utilization: **207.55%**
-
-* **Market breadth (TICKQ):** reading at close **-762.00 [panic]**
-    * 200 reading average (SMA200): **-145.13 [market collapse]**
-
-* **Options on QQQ:**
-    * Implied volatility (IV): **32.13%**
-    * Put/call ratio (open interest, OI): **1.04**
-
-* **Nasdaq-100 basket:**
-    * Total capitalization: **37.70 trillion USD** (change from previous close: **-0.87 trillion USD**)
-    * Share of companies above 1 trillion USD in the basket capitalization: **66.24%** (change: **-2.80 pp**)
-    * Average stock price in the basket: **$272.02** (change: **$-6.17**)
-    * Changes in the group of companies above 1 trillion USD: **below 1 trillion USD fell: WMT**
-
-* **Session data health:** readings for 100.0% of the cash session; no gaps longer than a minute; NDX unchanged for longer than 2 min in 0.1% of readings; stale readings rejected: 38
-
----
-
-[See this day as a Cosmic Tale →](/en/kosmiczna-opowiesc/opowiesc-0233/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Nasdaq-100 session summary 2026-11-19",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 

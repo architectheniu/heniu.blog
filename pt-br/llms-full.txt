@@ -7,6 +7,93 @@ Seções: M15 (antes T-Log, /t-log/), H1 (antes H-Log, /h-log/), Fundamentos (an
 
 ---
 
+## Log #0246: Redução de Massa e Flutuação de Densidade do Núcleo
+
+Data: 2026-12-06 09:01
+Endereço: https://heniu.blog/pt-br/posts/log-0246/
+
+
+**Stardate:** 2026.12.06\
+**Status dos Sistemas:** Observação Externa\
+**Setor:** Bandas Internas de Volatilidade
+
+---
+
+### Telemetria da Semana: Balanço de Abertura e Fechamento
+
+> *A semana foi caracterizada pela expansão da volatilidade e um balanço negativo de T-Mass, com uma reconfiguração simultânea da composição da Singularidade. O sistema entrou em uma fase de compressão de preços, apesar de sinais inconsistentes de fluxo de energia na Sonda NQ e na Esfera de Dyson (QQQ).*
+
+* **Scanner Subespacial (Balanço de Massa da Semana):**
+    * *T-Mass do Sistema (Abertura → Fechamento):* **38.68 tri USD → 37.60 tri USD**
+    * *Delta Semanal de Massa:* **-1.08 tri USD (-2.80%)**
+    * *Densidade do Núcleo (Heavy Nine):* **68.98% → 67.54%** (Delta: **-1.45 p.p.**)
+    * *Ação Média (Temperatura da Periferia):* **$273.45 → $275.29** (Delta: **+$1.84 | +0.67%**)
+    * *Flutuação da Composição do Núcleo (>1 tri USD):* **Quinta-feira: abaixo de 1 tri USD caíram: WMT | Sexta-feira: acima de 1 tri USD entraram: WMT | [SEM DADOS] para: segunda-feira**
+
+* **a Estrela NDX (Sol — Balanço de 5 Sessões):**
+    * *Preço (Fechamento de segunda → Fechamento de sexta):* **27067.40 → 26895.92 (-171.48 pts | -0.63%)**
+    * *Intervalo Semanal (Extremos):* **26830.71 — 27694.24 (Amplitude: 863.53 pts)**
+    * *Fluxo de Energia Acumulado (CVD da Semana):* **−3.28 M [teste de oferta]**
+
+* **a Sonda NQ (Mercúrio — Balanço de 5 Sessões):**
+    * *Preço (Fechamento de segunda → Fechamento de sexta):* **27101.72 → 26897.50 (-204.22 pts | -0.75%)**
+    * *Intervalo Semanal (Extremos):* **26869.25 — 27740.00 (Amplitude: 870.75 pts)**
+    * *Fluxo de Energia Acumulado (CVD da Semana):* **+40.50 K [erupção do mercado]**
+
+* **a Esfera de Dyson (QQQ — Balanço de 5 Sessões):**
+    * *Preço (Fechamento de segunda → Fechamento de sexta):* **658.03 → 654.56 (-3.47 USD | -0.53%)**
+    * *Intervalo Semanal (Extremos):* **653.26 — 674.19 (Amplitude: 20.93 USD)**
+    * *Fluxo de População Acumulado (CVD da Semana):* **+4.26 M [erupção do mercado]**
+
+* **a Radiação de Fundo (TICKQ — Amplitude de Mercado na Semana):**
+    * *Radiação Média Semanal (TICKQ SMA200):* **+21.53 [acumulação]**
+    * *Intervalo de Radiação na Semana:* **Min -101.09 / Max +108.19**
+
+* **Estrutura Gravitacional (Opções — Esfera de Dyson):**
+    * *Implied Volatility (IV):* **27.26%** (Média Semanal: **25.00%** | Mudança desde terça: **+3.11 p.p.**)
+    * *Estrutura de Posição (Put/Call OI):* **1.18**
+
+---
+
+### Diário de Bordo: Redução de Massa e Flutuação da Densidade do Núcleo
+
+**1. Trajetória Semanal e Volatilidade de Preços (Visão Geral da Sessão de Segunda a Sexta)**
+O sistema entrou em uma fase de compressão e enfraquecimento. a Estrela NDX registrou uma queda de 171.48 pts (-0.63%), movendo-se em uma ampla amplitude de 863.53 pts (do mínimo de 26830.71 ao máximo de 27694.24). a Sonda NQ mostrou uma maior degradação da trajetória, perdendo 204.22 pts (-0.75%) com uma amplitude de 870.75 pts. a Esfera de Dyson QQQ, correlacionada com o centro de massa, fechou o ciclo com um déficit de 3.47 USD (-0.53%), operando no intervalo de 653.26 — 674.19 USD. O sistema como um todo mostra uma tendência de baixa com alta amplitude de oscilação dentro do ciclo.
+
+**2. Balanço de Energia e Combustível Acumulado (CVD Semanal e Volume)**
+Observa-se uma forte divergência nos fluxos de energia. a Estrela NDX apresenta um balanço de CVD negativo no nível de -3.28 M, o que representa um teste de oferta. Simultaneamente, a Sonda NQ (+40.50 K) e a Esfera de Dyson QQQ (+4.26 M) registraram sinais positivos do tipo “erupção do mercado”, o que indica uma inconsistência entre o volume agressivo em contratos/ETF e a trajetória final do preço do objeto principal Alfa. A radiação média TICKQ SMA200 foi de +21.53, sugerindo processos de acumulação no fundo do ruído de volatilidade.
+
+**3. Evolução da Massa, Densidade do Núcleo e Escudos de Opções**
+Houve uma redução significativa na T-Mass do sistema de 38.68 tri USD para 37.60 tri USD (Delta: -1.08 tri USD | -2.80%). A densidade do Núcleo sofreu rarefação, caindo de 68.98% para 67.54%. Na composição do Núcleo (>1 tri USD), foram observadas flutuações: na segunda-feira [SEM DADOS], na quinta-feira a empresa WMT caiu para abaixo de 1 tri USD, enquanto na sexta-feira a empresa WMT entrou para acima de 1 tri USD. A ação média subiu 0.67% ($275.29). A dinâmica da volatilidade implícita (IV) foi fortalecida, atingindo o nível de 27.26% (aumento de 3.11 p.p. desde terça-feira), com o indicador Put/Call OI em 1.18.
+
+**Veredito Quântico:**
+O sistema encontra-se em uma fase de decréscimo de massa e aumento de incerteza (aumento de IV). Apesar de erupções locais de energia em QQQ e NQ, o fluxo dominante em NDX e a queda da T-Mass indicam a predominância de forças de dispersão.
+
+**Status:** OBSERVAÇÃO EXTERNA. Escudos ativos.
+
+**Fim do registro.**
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Cosmologia Quântica do Mercado: Diário de Bordo",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Algorithmic Trading, Order Flow Cosmology, Market Microstructure, macro, weekly-report"
+}
+</script>
+
+
+---
+
 ## Log #0245: Resumo da sessão 2026-12-04: NDX 26895.92 (-2.59%)
 
 Data: 2026-12-04 22:04
@@ -1329,85 +1416,5 @@ A empresa projeta a receita no ano fiscal 2027 em um nível de 23,081 bi USD –
 ### O que diz a administração
 
 A administração enfatizou a confiança na execução dos planos relativos à margem e às obrigações em escala anual. Segundo a administração, a estratégia baseada em uma plataforma apoiada por inteligência artificial é crucial para vencer no mercado. A administração indicou que as experiências com TurboTax e QuickBooks devem, com o tempo, melhorar a visibilidade da Credit Karma. A administração também anunciou que, após o fechamento da transação, todo o caixa da venda da Mailchimp será destinado à recompra de ações próprias.
-
-
----
-
-## Log #0233: Resumo da sessão 2026-11-19: NDX 26517.02 (-2.22%)
-
-Data: 2026-11-19 22:04
-Endereço: https://heniu.blog/pt-br/posts/log-0233/
-
-
-**Data da sessão:** 2026-11-19
-
-> *Fechamento da sessão 2026-11-19: NDX 26517.02 (-2.22%), NQ 26523.25 (-2.44%), QQQ 645.10 (-2.19%).*
-
----
-
-### Visão geral da sessão
-
-**Abertura e movimento principal do dia.** A sessão começou às 9:30 ET (15:30 PL) nos níveis NDX 27557.57 e NQ 27660.00. Nos primeiros 30 minutos até 10:00 ET (16:00 PL), o NDX subiu 41.16 pts (+0.15%) para 27598.73, e o NQ subiu 24.00 pts (+0.09%) para 27684.00. O máximo da sessão do NDX atingiu 27740.18 às 9:36 ET (15:36 PL), e o mínimo ocorreu às 15:11 ET (21:11 PL) no nível 26484.92. O fechamento no nível 26517.02 está 1223.16 pts abaixo do máximo e 32.10 pts acima do mínimo.
-
-**Fluxos e amplitude de mercado.** A direção do fluxo acumulado (CVD) foi divergente, pois o NDX registrou um valor positivo de 70,82 M [wystrzał rynku], enquanto o NQ foi de -104,95 K [panica], e o QQQ foi de -5,82 M [panica]. A amplitude de mercado (TICKQ) no fechamento foi de -762.00 [panica], com a média SMA200 no nível de -145.13 [załamanie rynku]. A participação de empresas acima de 1 trilhão de USD na capitalização da cesta foi de 66.24%.
-
-**Final da sessão, opções e empresas.** Na última hora da sessão, o NDX caiu 84.30 pts (-0.32%) até o fechamento. A Anomalia MOC no fechamento foi de +30,66 M. A volatilidade implícita (IV) para as opções sobre QQQ foi de 32.13%, e a relação put/call foi de 1.04. No grupo de empresas acima de 1 trilhão de USD, o valor de WMT caiu.
-
-**Balanço do dia.** O Índice Nasdaq-100 fechou com uma queda de 2.22% no nível 26517.02.
-
----
-
-### Telemetria de Fechamento
-
-* **Índice Nasdaq-100 (NDX):** fechamento **26517.02 (-2.22%)**
-    * Fluxo acumulado (CVD): **70,82 M [wystrzał rynku]**
-    * Anomalia MOC: **+30,66 M**
-    * Utilização da amplitude diária média (ADR): **202.29%**
-    * Recuo desde o maior fechamento registrado pelo Heniu: **-15.08%** (maior fechamento: **31226.82**, 2026-10-06)
-
-* **Contrato futuro NQ:** fechamento **26523.25 (-2.44%)**
-    * Fluxo acumulado (CVD): **−104,95 K [panica]**
-    * Utilização da amplitude diária média (ADR): **135.79%**
-
-* **ETF QQQ:** fechamento **645.10 (-2.19%)**
-    * Fluxo acumulado (CVD): **−5,82 M [panica]**
-    * Utilização da amplitude diária média (ADR): **207.55%**
-
-* **Amplitude de mercado (TICKQ):** leitura no fechamento **-762.00 [panica]**
-    * Média de 200 leituras (SMA200): **-145.13 [załamanie rynku]**
-
-* **Opções sobre QQQ:**
-    * Volatilidade implícita (IV): **32.13%**
-    * Relação put/call (posições abertas, OI): **1.04**
-
-* **Cesta Nasdaq-100:**
-    * Capitalização total: **37.70 tri USD** (mudança desde o fechamento anterior: **-0.87 tri USD**)
-    * Participação de empresas acima de 1 trilhão de USD na capitalização da cesta: **66.24%** (mudança: **-2.80 p.p.**)
-    * Preço médio das ações na cesta: **$272.02** (mudança: **$-6.17**)
-    * Mudanças no grupo de empresas acima de 1 trilhão de USD: **abaixo de 1 trilhão de USD caíram: WMT**
-
-* **Saúde dos dados da sessão:** leituras por 100,0% da sessão à vista (Spot); sem lacunas maiores que um minuto; NDX sem mudança por mais de 2 min em 0,1% das leituras; leituras desatualizadas rejeitadas: 38
-
----
-
-[Veja este dia como um Conto Cósmico →](/pt-br/kosmiczna-opowiesc/opowiesc-0233/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Podsumowanie sesji Nasdaq-100 2026-11-19",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 
