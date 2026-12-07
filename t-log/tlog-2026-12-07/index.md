@@ -1,6 +1,6 @@
 # M15: 2026-12-07
 
-Data: 2026-12-07 16:29
+Data: 2026-12-07 16:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.07</h1>
+<h3>⏱️ [2026-12-07 16:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26512.65</strong> (-1.42%; od poprzedniego wpisu -34.78 pkt) · NQ <strong>26546.75</strong> (-1.45%; -37.50 pkt) · QQQ <strong>645.47 USD</strong> (-1.37%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-185.55 M</strong> [panika] · CVD NQ <strong>-43.63 K</strong> [załamanie rynku] (od poprzedniego wpisu -6.88 K) · CVD QQQ <strong>-689.04 K</strong> [test podaży] · TICKQ <strong>-404</strong> [załamanie rynku] · średnia SMA200 <strong>75.42</strong> [wystrzał rynku] (-2.52) · wskaźnik kierunku <strong>-23</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.24 bln USD</strong> (od poprzedniego wpisu -0.03 bln USD) · udział spółek powyżej 1 bln USD <strong>67.8%</strong> (+0.0 pp) · średnia cena akcji <strong>272.15 USD</strong> (-0.62 USD) · opcje QQQ: zmienność implikowana <strong>28.41%</strong>, put/call <strong>1.21</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>26220–26240</strong> (1.03% niżej) · najbliższa powyżej ceny <strong>26520–26540</strong> (0.03% wyżej)</li>
+</ul>
+<p>Indeks znajduje się obecnie powyżej najbliższego wsparcia i poniżej najbliższego oporu.</p>
 <h3>⏱️ [2026-12-07 16:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26547.43</strong> (-1.29%; od poprzedniego wpisu -17.84 pkt) · NQ <strong>26584.25</strong> (-1.31%; -21.25 pkt) · QQQ <strong>646.43 USD</strong> (-1.22%)</li>
