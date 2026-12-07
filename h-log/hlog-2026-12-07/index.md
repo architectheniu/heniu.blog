@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 12:07
+Data: 2026-12-07 13:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.07</h1>
+<h3>📈 [2026-12-07 13:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Rynek znajduje się w fazie cofnięcia od szczytu z dnia 03.12.2026 (27745.91), wynoszącego obecnie -3.07% (-851 pkt). Jest to zwykłe cofnięcie, które w 20% przypadków historycznych było głębsze niż obecne. Dane z zamknięcia sesji regularnej wskazują na indeks NDX na poziomie 26895.39 (-2.59%) oraz ETF QQQ na poziomie 654.56 (-2.64%).</li>
+<li><strong>Analiza kontraktów i przepływów:</strong> Kontrakty NQ notowane są na poziomie 26783.75 (-0.57%) przy ujemnym przepływie skumulowanym (CVD) wynoszącym -363, co wskazuje na testowanie podaży. Zbiorczy wskaźnik kierunku przepływów wynosi 30, co oznacza umiarkowaną przewagę napływu kapitału. Mimo spadku ceny indeksu NDX, odnotowano wysoki skumulowany przepływ (CVD) na poziomie 149,23 M akcji.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższe wsparcie znajduje się w strefie węzła wolumenu 26810–26830 (0.4% wolumenu), natomiast opór zlokalizowany jest w strefie 26980–27000 (1.0% wolumenu).</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 27.14%, a wskaźnik Put/Call Ratio na poziomie 1.02 sugeruje lekką przewagę pozycji zabezpieczających (hedgingu) lub oczekiwania na dalszą presję sprzedażową. Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 645.46 do 663.36.</li>
+</ul>
+<p>Raport H-Log: 2026-12-07 13:07</p>
 <h3>📈 [2026-12-07 12:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
