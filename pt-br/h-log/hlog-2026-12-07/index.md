@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 20:08
+Data: 2026-12-07 21:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.07 [PT-BR]</h1>
+<h3>📈 [2026-12-07 21:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado:</strong> O Índice Nasdaq-100 (NDX) registrou uma queda de 1,87% (preço 26391,27), o que representa um Recuo desde o pico do Heniu de 4,88% (-1355 pts) em relação ao pico do dia 03.12.2026 (27745,91). O fluxo acumulado (CVD) no mercado à vista mostra uma forte pressão de venda: NDX é -232,15 M, NQ -53,11 K, e QQQ -860,34 K. O indicador de direção dos fluxos é -28, o que confirma a dominância da distribuição de capital.</li>
+<li><strong>Amplitude de mercado e sentimento:</strong> A Amplitude de mercado (TICKQ) é de -254,00, o que, com a média SMA200 no nível de 54,03, indica uma forte pressão de oferta na amplitude do mercado de ações Nasdaq.</li>
+<li><strong>Análise de Opções sobre QQQ:</strong> A volatilidade implícita (IV) é de 29,56%, e a relação Put/Call Volume é de 1,07, o que sugere uma leve vantagem de posições de hedge ou a expectativa de maior pressão de baixa. O alcance de movimento esperado pelo mercado varia no intervalo de 635,37 a 652,23 pontos, com o volume de opções no nível de 6 327 677.</li>
+<li><strong>Níveis técnicos:</strong> A zona de suporte mais próxima (nó de volume) está no intervalo de 26220–26240. A zona de resistência está acima, no intervalo de 26520–26540.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-07 21:07</p>
 <h3>📈 [2026-12-07 20:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>

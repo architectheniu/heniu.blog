@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Date: 2026-12-07 20:08
+Date: 2026-12-07 21:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-07/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.07 [EN]</h1>
+<h3>📈 [2026-12-07 21:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation:</strong> The NDX index recorded a decrease of 1.87% (price 26391.27), which constitutes a pullback of 4.88% (-1355 pts) from the peak on 03.12.2026 (27745.91). Cumulative flow (CVD) on the cash market shows strong selling pressure: NDX is -232.15 M, NQ -53.11 K, and QQQ -860.34 K. The direction gauge of flows is -28, which confirms the dominance of capital distribution.</li>
+<li><strong>Broad market and sentiment:</strong> The TICKQ indicator is -254.00, which, with the SMA200 average at the level of 54.03, indicates strong supply pressure in the broad Nasdaq equity market.</li>
+<li><strong>QQQ options analysis:</strong> Implied volatility (IV) is 29.56%, and the Put/Call Volume ratio is 1.07, suggesting a slight advantage of hedging positions or expectation of further downward pressure. The market-expected movement range varies between 635.37 and 652.23 points, with options volume at the level of 6 327 677.</li>
+<li><strong>Technical levels:</strong> The nearest support zone (volume node) is located in the 26220–26240 range. The resistance zone is located above, in the 26520–26540 range.</li>
+</ul>
+<p>H-Log Report: 2026-12-07 21:07</p>
 <h3>📈 [2026-12-07 20:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
