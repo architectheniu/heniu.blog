@@ -6,8 +6,8 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
-- [M15: 2026-12-07](https://heniu.blog/en/t-log/tlog-2026-12-07/index.md) (2026-12-07)
 - [H1: 2026-12-07](https://heniu.blog/en/h-log/hlog-2026-12-07/index.md) (2026-12-07)
+- [M15: 2026-12-07](https://heniu.blog/en/t-log/tlog-2026-12-07/index.md) (2026-12-07)
 - [Fundamentals #0106: Company filings: Space Exploration Technologies, Amazon.com, Tesla; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-07-0106/index.md) (2026-12-07)
 - [Log #0246: Mass Reduction and Core Density Fluctuation](https://heniu.blog/en/posts/log-0246/index.md) (2026-12-06)
 - [H1: 2026-12-04](https://heniu.blog/en/h-log/hlog-2026-12-04/index.md) (2026-12-04)
