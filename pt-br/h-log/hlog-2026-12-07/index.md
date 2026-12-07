@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 21:08
+Data: 2026-12-07 23:07
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,10 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.07 [PT-BR]</h1>
+<h3>📈 [2026-12-07 fechamento]</h3>
+<p><strong>H-LOG: Resumo da sessão à vista (Spot)</strong></p>
+<p>Este é o resumo da sessão à vista (Spot) de 2026-12-07. O Índice Nasdaq-100 (NDX) fechou em 26453.67, o que representa uma mudança de -1.64% com o CVD em −350,33 M. O contrato futuro NQ encerrou a sessão em 26482.00 (-1.69%) com o consumo de alcance ADR em 76.79%. O ETF QQQ registrou o fechamento em 644.06, o que representa uma queda de -1.58%. O indicador TICKQ fechou em -548.00, enquanto a volatilidade implícita QQQ (IV) é de 29.00%.</p>
+<p>Relatório H-Log: resumo da sessão 2026-12-07</p>
 <h3>📈 [2026-12-07 21:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>

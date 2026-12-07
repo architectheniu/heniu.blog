@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Date: 2026-12-07 21:08
+Date: 2026-12-07 23:07
 URL: https://heniu.blog/en/h-log/hlog-2026-12-07/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,10 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.07 [EN]</h1>
+<h3>📈 [2026-12-07 close]</h3>
+<p><strong>H-LOG: the cash session (Spot) summary</strong></p>
+<p>This is the summary of the cash session (Spot) from 2026-12-07. The NDX index closed at 26453.67, representing a change of -1.64% with CVD at −350,33 M. The NQ futures contract ended the session at 26482.00 (-1.69%) with ADR range consumption at 76.79%. The QQQ ETF recorded a close at 644.06, which constitutes a decrease of -1.58%. The TICKQ indicator closed at -548.00, while the QQQ implied volatility (IV) is 29.00%.</p>
+<p>H-Log report: session summary 2026-12-07</p>
 <h3>📈 [2026-12-07 21:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
