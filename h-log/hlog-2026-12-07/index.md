@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 15:07
+Data: 2026-12-07 16:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.07</h1>
+<h3>📈 [2026-12-07 16:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX odnotowuje spadek o -1.11% (cena 26597.40), co przy skumulowanym przepływie CVD na poziomie -168,57 M wskazuje na silną presję podażową i panikę w segmencie kasowym. Potwierdza to kontrakt NQ (-1.14%, CVD -31,51 K) oraz ETF QQQ (-1.05%, CVD -511,05 K), gdzie obserwuje się testowanie podaży. Zbiorczy wskaźnik kierunku przepływów wynosi -23, co oznacza wyraźną przewagę dystrybucji kapitału nad jego akumulacją. Szeroki rynek (TICKQ) znajduje się w stanie silnej słabości na poziomie -215.00, znacznie poniżej średniej SMA200 (80.62).</p>
+</li>
+<li>
+<p><strong>Analiza opcji QQQ:</strong> Rynek opcji wykazuje wzrost oczekiwań na zmienność (IV: 28.50%) przy wolumenie 625,260 kontraktów. Wskaźnik Put/Call Ratio na poziomie 1.49 sugeruje dominację pozycji zabezpieczających (hedging) lub zwiększone zainteresowanie krótkimi pozycjami, co koreluje z bieżącym spadkiem cen. Oczekiwany przez rynek zasięg ruchu w ramach obecnych parametrów mieści się w przedziale od 628.56 do 659.67 punktów.</p>
+</li>
+<li>
+<p><strong>Kontekst techniczny i poziomy:</strong> Obecne cofnięcie od szczytu z dnia 03.12 (27745.91) wynosi -4.14% (-1149 pkt). Jest to klasyczne cofnięcie o charakterze zwykłym, mieszczące się w granicach historycznej mediany korekt. Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 26550–26570. Opór rynkowy zlokalizowany jest powyżej, w strefie 26810–26830.</p>
+</li>
+</ul>
+<p>Raport H-Log: 2026-12-07 16:07</p>
 <h3>📈 [2026-12-07 15:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
