@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 10:08
+Data: 2026-12-07 11:09
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.07 [PT-BR]</h1>
+<h3>📈 [2026-12-07 11:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação do mercado:</strong> O mercado encontra-se em uma fase de Recuo desde o pico de 03.12.2026 (27745.91), totalizando atualmente -3.07% (-851 pts). Trata-se de um recuo comum, mais profundo do que em 20% das correções históricas analisadas na memória do sistema.</li>
+<li><strong>Contratos futuros e a sessão à vista (Spot):</strong> Os contratos NQ estão sendo negociados no nível de 26817.75 (-0.45%) com um fluxo acumulado (CVD) negativo de -926, o que indica um teste de oferta. Os dados para NDX e QQQ provêm do fechamento do pregão regular: NDX (26895.39, -2.59%) mostra um forte influxo de capital (CVD 149,23 M), enquanto QQQ (654.56, -2.64%) indica um teste de demanda (CVD 393,71 K). O indicador de direção de fluxos é 30, o que significa uma vantagem moderada de influxo de capital.</li>
+<li><strong>Níveis técnicos:</strong> O suporte mais próximo encontra-se na zona de volume 26810–26830 (0.4% de volume), localizada 0.24% abaixo do preço atual. A resistência encontra-se na zona 26980–27000 (1.0% de volume), 0.31% acima do último fechamento.</li>
+<li><strong>Análise de opções sobre QQQ:</strong> Com um volume de opções de 9,590,521 e uma relação Put/Call de 1.02, o mercado mostra uma leve vantagem de posições de proteção (put). A volatilidade implícita (IV) é de 27.14%, e o alcance esperado de movimento para QQQ situa-se no intervalo de 645.46 a 663.36.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-07 11:07</p>
 <h3>📈 [2026-12-07 10:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
