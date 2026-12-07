@@ -1,6 +1,6 @@
 # M15: 2026-12-07
 
-Data: 2026-12-07 15:59
+Data: 2026-12-07 16:14
 Adres: https://heniu.blog/t-log/tlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.07</h1>
+<h3>⏱️ [2026-12-07 16:14] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26565.27</strong> (-1.23%; od poprzedniego wpisu +59.80 pkt) · NQ <strong>26605.50</strong> (-1.23%; +64.00 pkt) · QQQ <strong>646.78 USD</strong> (-1.17%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-167.04 M</strong> [panika] · CVD NQ <strong>-31.44 K</strong> [wyprzedaż] (od poprzedniego wpisu +2.11 K) · CVD QQQ <strong>-474.22 K</strong> [test podaży] · TICKQ <strong>-284</strong> [załamanie rynku] · średnia SMA200 <strong>80.28</strong> [wystrzał rynku] (-2.30) · wskaźnik kierunku <strong>-23</strong> (skala ±100; -10)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.27 bln USD</strong> (od poprzedniego wpisu -0.35 bln USD) · udział spółek powyżej 1 bln USD <strong>67.8%</strong> (+0.1 pp) · średnia cena akcji <strong>272.90 USD</strong> (-0.01 USD) · opcje QQQ: zmienność implikowana <strong>28.56%</strong>, put/call <strong>1.41</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>26550–26570</strong> · najbliższa poniżej ceny <strong>26520–26540</strong> (0.10% niżej) · najbliższa powyżej ceny <strong>26810–26830</strong> (0.92% wyżej)</li>
+</ul>
+<p>Mimo wzrostu wartości kontraktu NQ od ostatniego wpisu, przepływ CVD uległ pogorszeniu. Cena znajduje się obecnie w strefie wsparcia, a najbliższy opór występuje powyżej obecnego poziomu.</p>
 <h3>⏱️ [2026-12-07 15:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26505.47</strong> (-1.45%; od poprzedniego wpisu -8.53 pkt) · NQ <strong>26541.50</strong> (-1.47%; -2.50 pkt) · QQQ <strong>645.43 USD</strong> (-1.37%)</li>
