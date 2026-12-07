@@ -1,6 +1,6 @@
 # M15: 2026-12-07
 
-Data: 2026-12-07 06:59
+Data: 2026-12-07 07:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.07</h1>
+<h3>⏱️ [2026-12-07 07:29] · Kontrakty terminowe (poza sesją regularną)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>26724.00</strong> (-0.79%; od poprzedniego wpisu +18.75 pkt, +0.07%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>51.28%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>-1.81 K</strong> [test podaży] (od poprzedniego wpisu +0.24 K) · wskaźnik kierunku <strong>30</strong> (skala ±100; +0)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej o 15:30 czasu polskiego.</li>
+</ul>
+<p>Wskaźnik kierunku pozostaje bez zmian, co nie współgra z kierunkiem przepływu CVD, który uległ pogłębieniu.</p>
 <h3>⏱️ [2026-12-07 06:59] · Kontrakty terminowe (poza sesją regularną)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>26705.25</strong> (-0.86%; od poprzedniego wpisu -47.50 pkt, -0.18%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>51.28%</strong></li>
