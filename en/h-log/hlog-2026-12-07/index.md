@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Date: 2026-12-07 02:07
+Date: 2026-12-07 03:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-07/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.07 [EN]</h1>
+<h3>📈 [2026-12-07 03:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status and NQ contracts:</strong> The market is in the futures session. NQ contracts are trading at 26906.75 (-0.12%), with negative cumulative flow (CVD) at -1,15 K, indicating a supply test. Data for NDX, QQQ, and TICKQ reflect the regular session close.</li>
+<li><strong>the cash session analysis (close):</strong> The NDX index closed the session with a result of -2.59% (price 26895.39). A significant anomaly was noted: despite the price drop, the cumulative flow (CVD) for NDX was 149,23 M, suggesting accumulation pressure in the cash session. The QQQ ETF closed at 654.56 (-2.64%) with a CVD of 393,71 K, indicating a demand test.</li>
+<li><strong>Sentiment and options:</strong> The direction gauge is 30, meaning a moderate advantage of capital inflow. The QQQ options market with a volume of 9,590,521 indicates a Put/Call Ratio of 1.02, suggesting a slight advantage of hedging positions or expectation of higher volatility. Implied volatility (IV) is 27.14%, and the expected range of movement lies between 645.46 and 663.36.</li>
+<li><strong>Technical levels:</strong> The current NDX price (26895.39) is located in a volume node in the 26890–26910 zone. The nearest support is in the 26810–26830 zone (0.4% volume), while resistance occurs in the 26980–27000 zone (1.0% volume). From the peak on 03.12 (27745.91), there has been a drawdown of 3.07% (-851 pts), which constitutes a normal pullback within the current trend.</li>
+</ul>
+<p>H-Log Report: 2026-12-07 03:07</p>
 <h3>📈 [2026-12-07 02:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>

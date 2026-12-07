@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 02:08
+Data: 2026-12-07 03:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.07 [PT-BR]</h1>
+<h3>📈 [2026-12-07 03:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado e contratos NQ:</strong> O mercado encontra-se na sessão de futuros. Os contratos NQ estão sendo negociados a um preço de 26906.75 (-0.12%), com um fluxo acumulado (CVD) negativo no nível de -1,15 K, o que indica um teste de oferta. Os dados para NDX, QQQ e TICKQ refletem o fechamento do pregão regular.</li>
+<li><strong>Análise do mercado à vista (fechamento):</strong> O índice NDX fechou a sessão com um resultado de -2.59% (preço 26895.39). Uma anomalia significativa foi registrada: apesar da queda no preço, o fluxo acumulado (CVD) para NDX foi de 149,23 M, o que sugere pressão de acumulação no mercado à vista. O ETF QQQ fechou em 654.56 (-2.64%) com um CVD de 393,71 K, indicando um teste de demanda.</li>
+<li><strong>Sentimento e opções:</strong> O indicador de direção de fluxos é 30, o que significa uma vantagem moderada na entrada de capital. O mercado de opções QQQ com volume de 9,590,521 indica um Put/Call Ratio de 1.02, sugerindo uma leve vantagem de posições de proteção (hedging) ou a expectativa de maior volatilidade. A volatilidade implícita (IV) é de 27.14%, e o alcance esperado de movimento situa-se no intervalo de 645.46 a 663.36.</li>
+<li><strong>Níveis técnicos:</strong> O preço atual do NDX (26895.39) encontra-se em um nó de volume na zona de 26890–26910. O suporte mais próximo está na zona de 26810–26830 (0.4% de volume), enquanto a resistência ocorre na zona de 26980–27000 (1.0% de volume). Desde o pico de 03.12 (27745.91), houve um recuo de 3.07% (-851 pts), o que constitui um recuo comum dentro da tendência atual.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-07 03:07</p>
 <h3>📈 [2026-12-07 02:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
