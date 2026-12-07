@@ -1,0 +1,141 @@
+{{- /* Podsumowanie M15 (T-Log) i H1 (H-Log) na górze wpisu, decyzja Architekta 7.12.2026. Tylko liczby i godziny ze strony. */ -}}
+{{- $jezyk := .Language.Lang -}}
+{{- $tekst := dict
+  "pl" (dict "m15" "M15 z %s: %d %s, od %s do %s."
+    "pelny" "Ostatni pełny odczyt, o %s: NDX %s (%s), NQ %s (%s), QQQ %s USD (%s)."
+    "ostatni_pelny" "Ostatni wpis, o %s: NDX %s (%s), NQ %s (%s), QQQ %s USD (%s)."
+    "kontrakt" "Ostatni wpis, o %s: kontrakt NQ %s (%s)."
+    "h1" "H1 z %s: %d %s godzina po godzinie, od %s do %s%s." "zamk" ", i podsumowanie zamknięcia sesji"
+    "h1_pelny" "Ostatni pełny odczyt w M15, o %s: NDX %s (%s), NQ %s (%s), QQQ %s USD (%s).")
+  "en" (dict "m15" "M15, %s: %d %s, from %s to %s (Polish time)."
+    "pelny" "Last full reading, at %s: NDX %s (%s), NQ %s (%s), QQQ %s USD (%s)."
+    "ostatni_pelny" "Last entry, at %s: NDX %s (%s), NQ %s (%s), QQQ %s USD (%s)."
+    "kontrakt" "Last entry, at %s: NQ contract %s (%s)."
+    "h1" "H1, %s: %d hour-by-hour %s, from %s to %s (Polish time)%s." "zamk" ", plus the session close summary"
+    "h1_pelny" "Last full reading in M15, at %s: NDX %s (%s), NQ %s (%s), QQQ %s USD (%s).")
+  "pt-br" (dict "m15" "M15 de %s: %d %s, das %s às %s (horário da Polônia)."
+    "pelny" "Última leitura completa, às %s: NDX %s (%s), NQ %s (%s), QQQ %s USD (%s)."
+    "ostatni_pelny" "Última entrada, às %s: NDX %s (%s), NQ %s (%s), QQQ %s USD (%s)."
+    "kontrakt" "Última entrada, às %s: contrato NQ %s (%s)."
+    "h1" "H1 de %s: %d %s hora a hora, das %s às %s (horário da Polônia)%s." "zamk" ", e o resumo do fechamento da sessão"
+    "h1_pelny" "Última leitura completa no M15, às %s: NDX %s (%s), NQ %s (%s), QQQ %s USD (%s).") -}}
+{{- $t := index $tekst $jezyk -}}
+{{- $miesiace := slice "Jan" "Feb" "Mar" "Apr" "May" "Jun" "Jul" "Aug" "Sep" "Oct" "Nov" "Dec" -}}
+{{- $reTlogNaglowek := `<h3>(?:\x{23F1}\x{FE0F}|\x{1F30C}) \[(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2})\]` -}}
+{{- $reTlogBlok := `(?s)<h3>\x{23F1}\x{FE0F} \[(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2})\][^<]*</h3>\s*<ul>(.*?)</ul>` -}}
+{{- $reHlogNaglowek := `<h3>\x{1F4C8} \[(\d{4})-(\d{2})-(\d{2}) ([^\]]+)\]</h3>` -}}
+{{- $reRynek := `(?s)NDX <strong>([\d.]+)</strong> \(([-+]?[\d.]+%).*?NQ <strong>([\d.]+)</strong> \(([-+]?[\d.]+%).*?QQQ <strong>([\d.]+) USD</strong> \(([-+]?[\d.]+%)` -}}
+{{- $reKontrakt := `<li><strong>(?:Kontrakt NQ|NQ contract|Contrato NQ):</strong> <strong>([\d.]+)</strong> \(([-+]?[\d.]+%)` -}}
+{{- /* godzina bez zera wiodącego: "00" -> "0", "09" -> "9" */ -}}
+{{- $surowyTlog := "" -}}
+{{- $zdania := slice -}}
+{{- if eq .Section "t-log" -}}
+  {{- $surowyTlog = .RawContent -}}
+{{- else if eq .Section "h-log" -}}
+  {{- with findRE `\d{4}-\d{2}-\d{2}` .File.TranslationBaseName 1 -}}
+    {{- with $.Site.GetPage (printf "/T-Log/tlog-%s" (index . 0)) -}}
+      {{- $surowyTlog = .RawContent -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* pierwszy blok T-Log z pełnym odczytem NDX, NQ i QQQ (wpisy są od najnowszych) */ -}}
+{{- $bloki := findRESubmatch $reTlogBlok $surowyTlog -}}
+{{- $pelnyIdx := -1 -}}
+{{- $pelny := slice -}}
+{{- range $i, $b := $bloki -}}
+  {{- if lt $pelnyIdx 0 -}}
+    {{- with findRESubmatch $reRynek (index $b 6) 1 -}}
+      {{- $pelnyIdx = $i -}}
+      {{- $pelny = index . 0 -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if eq .Section "t-log" -}}
+  {{- $naglowki := findRESubmatch $reTlogNaglowek $surowyTlog -}}
+  {{- with $naglowki -}}
+    {{- $n := len . -}}
+    {{- $najnowszy := index . 0 -}}
+    {{- $najstarszy := index . (sub $n 1) -}}
+    {{- $d := printf "%s.%s.%s" (strings.TrimLeft "0" (index $najnowszy 3) | default "0") (index $najnowszy 2) (index $najnowszy 1) -}}
+    {{- if eq $jezyk "en" -}}
+      {{- $d = printf "%s %s, %s" (index $miesiace (sub (int (strings.TrimLeft "0" (index $najnowszy 2))) 1)) (strings.TrimLeft "0" (index $najnowszy 3)) (index $najnowszy 1) -}}
+    {{- else if eq $jezyk "pt-br" -}}
+      {{- $d = printf "%s/%s/%s" (strings.TrimLeft "0" (index $najnowszy 3)) (strings.TrimLeft "0" (index $najnowszy 2)) (index $najnowszy 1) -}}
+    {{- end -}}
+    {{- $rz := "" -}}
+    {{- if eq $jezyk "pl" -}}
+      {{- $rz = cond (eq $n 1) "wpis" (cond (and (ge (mod $n 10) 2) (le (mod $n 10) 4) (not (and (ge (mod $n 100) 12) (le (mod $n 100) 14)))) "wpisy" "wpisów") -}}
+    {{- else if eq $jezyk "en" -}}
+      {{- $rz = cond (eq $n 1) "entry" "entries" -}}
+    {{- else -}}
+      {{- $rz = cond (eq $n 1) "entrada" "entradas" -}}
+    {{- end -}}
+    {{- $od := printf "%s:%s" (strings.TrimLeft "0" (index $najstarszy 4) | default "0") (index $najstarszy 5) -}}
+    {{- $do := printf "%s:%s" (strings.TrimLeft "0" (index $najnowszy 4) | default "0") (index $najnowszy 5) -}}
+    {{- $zdania = $zdania | append (printf ($t.m15) $d $n $rz $od $do) -}}
+    {{- if $bloki -}}
+      {{- $pierwszy := index $bloki 0 -}}
+      {{- if eq $pelnyIdx 0 -}}
+        {{- $g := printf "%s:%s" (strings.TrimLeft "0" (index $pierwszy 4) | default "0") (index $pierwszy 5) -}}
+        {{- $zdania = $zdania | append (printf ($t.ostatni_pelny) $g (index $pelny 1) (index $pelny 2) (index $pelny 3) (index $pelny 4) (index $pelny 5) (index $pelny 6)) -}}
+      {{- else -}}
+        {{- if gt $pelnyIdx 0 -}}
+          {{- $b := index $bloki $pelnyIdx -}}
+          {{- $g := printf "%s:%s" (strings.TrimLeft "0" (index $b 4) | default "0") (index $b 5) -}}
+          {{- $zdania = $zdania | append (printf ($t.pelny) $g (index $pelny 1) (index $pelny 2) (index $pelny 3) (index $pelny 4) (index $pelny 5) (index $pelny 6)) -}}
+        {{- end -}}
+        {{- with findRESubmatch $reKontrakt (index $pierwszy 6) 1 -}}
+          {{- $k := index . 0 -}}
+          {{- $g := printf "%s:%s" (strings.TrimLeft "0" (index $pierwszy 4) | default "0") (index $pierwszy 5) -}}
+          {{- $zdania = $zdania | append (printf ($t.kontrakt) $g (index $k 1) (index $k 2)) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- else if eq .Section "h-log" -}}
+  {{- $naglowki := findRESubmatch $reHlogNaglowek .RawContent -}}
+  {{- with $naglowki -}}
+    {{- $godzinne := slice -}}
+    {{- $zamkniecie := false -}}
+    {{- range . -}}
+      {{- if findRE `^\d{2}:\d{2}$` (index . 4) -}}
+        {{- $godzinne = $godzinne | append (index . 4) -}}
+      {{- else -}}
+        {{- $zamkniecie = true -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if $godzinne -}}
+      {{- $n := len $godzinne -}}
+      {{- $pierwszy := index . 0 -}}
+      {{- $d := printf "%s.%s.%s" (strings.TrimLeft "0" (index $pierwszy 3) | default "0") (index $pierwszy 2) (index $pierwszy 1) -}}
+      {{- if eq $jezyk "en" -}}
+        {{- $d = printf "%s %s, %s" (index $miesiace (sub (int (strings.TrimLeft "0" (index $pierwszy 2))) 1)) (strings.TrimLeft "0" (index $pierwszy 3)) (index $pierwszy 1) -}}
+      {{- else if eq $jezyk "pt-br" -}}
+        {{- $d = printf "%s/%s/%s" (strings.TrimLeft "0" (index $pierwszy 3)) (strings.TrimLeft "0" (index $pierwszy 2)) (index $pierwszy 1) -}}
+      {{- end -}}
+      {{- $rz := "" -}}
+      {{- if eq $jezyk "pl" -}}
+        {{- $rz = cond (eq $n 1) "opis" (cond (and (ge (mod $n 10) 2) (le (mod $n 10) 4) (not (and (ge (mod $n 100) 12) (le (mod $n 100) 14)))) "opisy" "opisów") -}}
+      {{- else if eq $jezyk "en" -}}
+        {{- $rz = cond (eq $n 1) "summary" "summaries" -}}
+      {{- else -}}
+        {{- $rz = cond (eq $n 1) "resumo" "resumos" -}}
+      {{- end -}}
+      {{- $hod := split (index $godzinne (sub $n 1)) ":" -}}
+      {{- $hdo := split (index $godzinne 0) ":" -}}
+      {{- $od := printf "%s:%s" (strings.TrimLeft "0" (index $hod 0) | default "0") (index $hod 1) -}}
+      {{- $do := printf "%s:%s" (strings.TrimLeft "0" (index $hdo 0) | default "0") (index $hdo 1) -}}
+      {{- $zdania = $zdania | append (printf ($t.h1) $d $n $rz $od $do (cond $zamkniecie $t.zamk "")) -}}
+    {{- end -}}
+    {{- if ge $pelnyIdx 0 -}}
+      {{- $b := index $bloki $pelnyIdx -}}
+      {{- $g := printf "%s:%s" (strings.TrimLeft "0" (index $b 4) | default "0") (index $b 5) -}}
+      {{- $zdania = $zdania | append (printf ($t.h1_pelny) $g (index $pelny 1) (index $pelny 2) (index $pelny 3) (index $pelny 4) (index $pelny 5) (index $pelny 6)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $zdania -}}
+<p class="podsumowanie-dnia" style="border-left: 3px solid #ff9900; padding-left: 12px; opacity: 0.9;">{{ delimit . " " }}</p>
+{{- end -}}
