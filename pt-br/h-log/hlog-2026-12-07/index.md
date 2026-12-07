@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 16:08
+Data: 2026-12-07 17:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.07 [PT-BR]</h1>
+<h3>📈 [2026-12-07 17:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado:</strong> O Índice NDX encontra-se em fase de Recuo desde o pico do Heniu do dia 03.12.2026 (27745.91), perdendo 4.60% (-1276 pts). O preço atual de 26470.21 com o fluxo acumulado (CVD) no nível de -183,81 M para NDX e -44,69 K para o contrato NQ indica forte pressão de oferta e colapso do mercado. O indicador de direção de fluxos é de -28, o que confirma a dominância da distribuição de capital.</li>
+<li><strong>Análise de mercado amplo e ETF:</strong> O mercado de ações Nasdaq apresenta forte fraqueza, o que é confirmado pelo valor de TICKQ no nível de -541.00 (com uma média SMA200 de 73.44). O ETF QQQ é negociado ao preço de 644.41 (-1.53%), o que, com o CVD no nível de -698,74 K, sugere um teste de oferta.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 28.46%, e a proporção Put/Call Volume é de 1.15, o que indica maior interesse em proteção (hedging) ou posições vendidas. O alcance de movimento esperado pelo mercado situa-se no intervalo de 636.49 a 655.17 pontos.</li>
+<li><strong>Níveis técnicos:</strong> A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 26220–26240. A zona de resistência encontra-se acima, no intervalo 26520–26540.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-07 17:07</p>
 <h3>📈 [2026-12-07 16:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
