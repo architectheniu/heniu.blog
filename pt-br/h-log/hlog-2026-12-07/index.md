@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 05:08
+Data: 2026-12-07 06:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.07 [PT-BR]</h1>
+<h3>📈 [2026-12-07 06:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação de mercado:</strong> O contrato NQ está sendo negociado atualmente ao preço de 26757.50 (-0.66%), o que, com o fluxo acumulado CVD no nível de -691, indica um teste de oferta. Os dados do fechamento do pregão regular para o índice NDX (26895.39, -2.59%) e o ETF QQQ (654.56, -2.64%) indicam uma forte pressão de venda no último ciclo.</li>
+<li><strong>Análise de fluxo e sentimento:</strong> O indicador de direção de fluxo é 30, o que significa uma vantagem moderada na entrada de capital. Apesar da queda do preço do índice NDX de -2.59%, foi registrado um influxo de capital acumulado no mercado à vista (CVD NDX) no valor de 149,23 mi de ações.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 27.14%, e o Put/Call Volume Ratio no nível de 1.02 sugere uma leve vantagem de posições de proteção (put). O alcance esperado do movimento com base nos dados de opções situa-se no intervalo de 645.46 a 663.36 pontos.</li>
+<li><strong>Níveis técnicos:</strong> O recuo atual desde o pico de 03.12 (27745.91) é de -3.07% (-851 pts), o que o classifica como um recuo comum. As zonas de suporte mais próximas (nós de volume abaixo do preço) encontram-se nos intervalos 26810–26830 (0.4% de volume) e 0.24% abaixo. A zona de resistência encontra-se acima do preço no intervalo 26980–27000 (1.0% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-07 06:07</p>
 <h3>📈 [2026-12-07 05:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
