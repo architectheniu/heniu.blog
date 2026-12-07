@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [M15: 2026-12-08](https://heniu.blog/t-log/tlog-2026-12-08/index.md) (2026-12-08)
 - [H1: 2026-12-08](https://heniu.blog/h-log/hlog-2026-12-08/index.md) (2026-12-08)
 - [H1: 2026-12-07](https://heniu.blog/h-log/hlog-2026-12-07/index.md) (2026-12-07)
 - [M15: 2026-12-07](https://heniu.blog/t-log/tlog-2026-12-07/index.md) (2026-12-07)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Fundamenty #0093: CrowdStrike: wyniki za 3Q2027](https://heniu.blog/f-log/flog-2026-11-23-0093/index.md) (2026-11-23)
 - [Fundamenty #0092: Zgłoszenia spółek: PayPal, PepsiCo, Alphabet; transakcje insiderów](https://heniu.blog/f-log/flog-2026-11-23-0092/index.md) (2026-11-23)
 - [Log #0235: Kolaps Grawitacyjny i Przejście w Stan Niestabilności](https://heniu.blog/posts/log-0235/index.md) (2026-11-22)
-- [H1: 2026-11-20](https://heniu.blog/h-log/hlog-2026-11-20/index.md) (2026-11-20)
 
