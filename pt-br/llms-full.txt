@@ -7,6 +7,29 @@ Seções: M15 (antes T-Log, /t-log/), H1 (antes H-Log, /h-log/), Fundamentos (an
 
 ---
 
+## Fundamentos #0106: Notificações de empresas: Space Exploration Technologies, Amazon.com, Tesla; transações de insiders
+
+Data: 2026-12-07 10:11
+Endereço: https://heniu.blog/pt-br/f-log/flog-2026-12-07-0106/
+
+
+Space Exploration Technologies (SPCX) apresentou um relatório de obrigação financeira.
+
+Amazon.com (AMZN) apresentou um relatório de outros eventos.
+
+Tesla (TSLA) apresentou um relatório sobre os resultados das votações da Assembleia Geral de Acionistas.
+
+Insiders venderam ações no valor de 260,1 mi USD, incluindo 240,9 mi USD de planos 10b5-1; as compras no mercado foram 0. A maior venda foi reportada pelos insiders da Moderna (MRNA): 220,2 mi USD, e a segunda maior venda referiu-se à Datadog (DDOG): 22,7 mi USD.
+
+Space Exploration Technologies (SPCX): 8-K: 2.03 obrigação financeira (Documento: 8-K 2.03; Data de submissão (hora EUA): 4.12; Conteúdo 8-K 2.03 (nova obrigação financeira): citação (EN): „As previously announced on October 26, 2026, Space Exploration Technologies Corp. (the "Company") entered into a binding commitment letter to enter into a master finance lease with an entity managed by an affiliate of Apollo Global Management, Inc. (the “Lessor”).”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/0001628280-26-077444-index.htm).
+
+Amazon.com (AMZN): 8-K: 8.01 outros eventos (Documento: 8-K 8.01,9.01; Data de submissão (hora EUA): 4.12; Conteúdo 8-K 8.01 (outro evento): citação (EN): „On December 4, 2026, Amazon.com, Inc. (the “Company”) completed its previously announced private unregistered offering of $13,000,000,000 aggregate principal amount of its 0.75% convertible senior notes due 2030 (the “Notes”).”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/0001104659-26-134848-index.htm).
+
+Tesla (TSLA): 8-K: 5.07 resultados de votações da Assembleia Geral (Documento: 8-K 5.07; Data de submissão (hora EUA): 4.12; Conteúdo 8-K 5.07 (resultados da votação dos acionistas): citação (EN): „At the Annual Meeting held on December 3, 2026, Tesla’s shareholders voted on the following three proposals, and Tesla’s inspector of election certified the vote tabulations indicated below . Proposal 1 The individuals listed below were elected as Class I directors at the Annual Meeting to serve on the Board for a…”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/0001628280-26-077324-index.htm).
+
+
+---
+
 ## Log #0246: Redução de Massa e Flutuação de Densidade do Núcleo
 
 Data: 2026-12-06 09:01
@@ -1385,36 +1408,5 @@ A empresa espera um crescimento nas vendas de lojas comparáveis no 4º trimestr
 ### O que diz a diretoria
 
 A diretoria enfatizou que o crescimento é impulsionado principalmente por um maior tráfego nas lojas e pelo aumento de novos clientes e clientes recorrentes. Segundo a diretoria, a empresa ainda vê grandes oportunidades de ganhar participação de mercado, e muitas iniciativas estão em estágio inicial. A diretoria afirmou que a empresa não sente a pressão de preços da concorrência que possa prejudicar seu negócio. Segundo a diretoria, na temporada de festas, os resultados podem ser afetados pelo transporte doméstico mais caro e por maiores gastos com salários nas lojas e marketing.
-
-
----
-
-## Fundamentos #0089: Intuit: resultados do 1Q2027
-
-Data: 2026-11-20 01:03
-Endereço: https://heniu.blog/pt-br/f-log/flog-2026-11-20-0089/
-
-
-> ⚠️ **ERRATUM (2026-11-24)**  
-> **O texto não informava que a empresa reduziu a projeção anual de receita.**
->
-> **Correção:**
-> - Em 25/08/2026 a empresa projetava receita de 23,279–23,512 bi USD no ano fiscal de 2027; em 19/11/2026 indicou 23,081–23,365 bi USD. Segundo o comunicado, a mudança se refere à Credit Karma, com ajuste no segmento Consumer.
->
-> A empresa reafirmou as projeções de lucro operacional e de lucro por ação para o ano fiscal de 2027. Os demais números e datas não mudam.
-
-A receita da Intuit (INTU) cresceu 12,1% ano a ano no trimestre para 4,35 bi USD, e o lucro por ação foi de 2,59 USD contra 1,59 USD no ano anterior (+62,9% ano a ano).
-
-### Resultados do trimestre
-
-O lucro operacional foi de 868,00 mi USD contra 534,00 mi USD no ano anterior (+62,5% ano a ano). O lucro líquido atingiu 695,00 mi USD contra 446,00 mi USD no ano anterior (+55,8% ano a ano). O lucro por ação ajustado foi de 2,91 USD contra 1,87 USD no ano anterior (+55,6% ano a ano).
-
-### Projeção da empresa
-
-A empresa projeta a receita no ano fiscal 2027 em um nível de 23,081 bi USD – 23,365 bi USD. A empresa espera um lucro por ação ajustado no ano fiscal 2027 na faixa de 22,88 USD – 23,12 USD.
-
-### O que diz a administração
-
-A administração enfatizou a confiança na execução dos planos relativos à margem e às obrigações em escala anual. Segundo a administração, a estratégia baseada em uma plataforma apoiada por inteligência artificial é crucial para vencer no mercado. A administração indicou que as experiências com TurboTax e QuickBooks devem, com o tempo, melhorar a visibilidade da Credit Karma. A administração também anunciou que, após o fechamento da transação, todo o caixa da venda da Mailchimp será destinado à recompra de ações próprias.
 
 

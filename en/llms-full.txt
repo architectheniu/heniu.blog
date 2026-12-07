@@ -7,6 +7,29 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0106: Company filings: Space Exploration Technologies, Amazon.com, Tesla; insider transactions
+
+Date: 2026-12-07 10:11
+URL: https://heniu.blog/en/f-log/flog-2026-12-07-0106/
+
+
+Space Exploration Technologies (SPCX) filed a report on financial commitment.
+
+Amazon.com (AMZN) filed a report on other events.
+
+Tesla (TSLA) filed a report on results of voting of the Annual Meeting of Shareholders.
+
+Insiders sold shares for 260.1 million USD, including 240.9 million USD from 10b5-1 plans; market purchases were 0. The largest sale was reported by Moderna (MRNA) insiders: 220.2 million USD, and the second largest sale concerned Datadog (DDOG): 22.7 million USD.
+
+Space Exploration Technologies (SPCX): 8-K: 2.03 financial commitment (Document: 8-K 2.03; Filing date (US time): 4.12; 8-K 2.03 content (new financial commitment): quote (EN): „As previously announced on October 26, 2026, Space Exploration Technologies Corp. (the "Company") entered into a binding commitment letter to enter into a master finance lease with an entity managed by an affiliate of Apollo Global Management, Inc. (the “Lessor”).”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/0001628280-26-077444-index.htm).
+
+Amazon.com (AMZN): 8-K: 8.01 other events (Document: 8-K 8.01,9.01; Filing date (US time): 4.12; 8-K 8.01 content (other event): quote (EN): „On December 4, 2026, Amazon.com, Inc. (the “Company”) completed its previously announced private unregistered offering of $13,000,000,000 aggregate principal amount of its 0.75% convertible senior notes due 2030 (the “Notes”).”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/0001104659-26-134848-index.htm).
+
+Tesla (TSLA): 8-K: 5.07 results of voting of the Annual Meeting (Document: 8-K 5.07; Filing date (US time): 4.12; 8-K 5.07 content (shareholder voting results): quote (EN): „At the Annual Meeting held on December 3, 2026, Tesla’s shareholders voted on the following three proposals, and Tesla’s inspector of election certified the vote tabulations indicated below . Proposal 1 The individuals listed below were elected as Class I directors at the Annual Meeting to serve on the Board for a…”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/0001628280-26-077324-index.htm).
+
+
+---
+
 ## Log #0246: Mass Reduction and Core Density Fluctuation
 
 Date: 2026-12-06 09:01
@@ -1385,36 +1408,5 @@ The company expects comparable store sales growth in the fourth quarter of fisca
 ### Management commentary
 
 Management emphasized that growth is being driven mainly by increased foot traffic in stores and the addition of new and returning customers. According to management, the company still sees significant opportunities for gaining market share, and many initiatives are in the early stages. Management stated that the company does not feel competitive pricing pressure that could harm its business. According to management, during the holiday season, results may be weighed down by more expensive domestic transportation and higher expenditures on store wages and marketing.
-
-
----
-
-## Fundamentals #0089: Intuit: 1Q2027 results
-
-Date: 2026-11-20 01:03
-URL: https://heniu.blog/en/f-log/flog-2026-11-20-0089/
-
-
-> ⚠️ **ERRATUM (2026-11-24)**  
-> **The entry did not say that the company lowered its full-year revenue guidance.**
->
-> **Correction:**
-> - On August 25, 2026 the company guided fiscal year 2027 revenue at 23.279–23.512 billion USD; on November 19, 2026 it gave 23.081–23.365 billion USD. According to the release, the change concerns Credit Karma, with an adjustment to the Consumer segment.
->
-> The company reaffirmed its fiscal year 2027 guidance for operating income and earnings per share. The other figures and dates stay the same.
-
-Intuit (INTU) revenue grew 12.1% year over year in the quarter to 4.35 billion USD, and earnings per share were 2.59 USD compared to 1.59 USD a year earlier (+62.9% year over year).
-
-### Quarterly results
-
-Operating income was 868.00 million USD compared to 534.00 million USD a year earlier (+62.5% year over year). Net income reached 695.00 million USD compared to 446.00 million USD a year earlier (+55.8% year over year). Adjusted earnings per share were 2.91 USD compared to 1.87 USD a year earlier (+55.6% year over year).
-
-### Company guidance
-
-The company forecasts revenue for fiscal year 2027 at 23.081 billion USD – 23.365 billion USD. The company expects adjusted earnings per share in fiscal year 2027 in the range of 22.88 USD – 23.12 USD.
-
-### Management commentary
-
-Management emphasized confidence regarding the execution of margin plans and full-year commitments. According to management, a strategy based on an AI-powered platform is key to winning in the market. Management indicated that experience with TurboTax and QuickBooks will improve Credit Karma's visibility over time. Management also announced that upon closing the transaction, all cash from the sale of Mailchimp will be used for share buybacks.
 
 

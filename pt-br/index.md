@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [Fundamentos #0106: Notificações de empresas: Space Exploration Technologies, Amazon.com, Tesla; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-07-0106/index.md) (2026-12-07)
 - [H1: 2026-12-07](https://heniu.blog/pt-br/h-log/hlog-2026-12-07/index.md) (2026-12-07)
 - [M15: 2026-12-07](https://heniu.blog/pt-br/t-log/tlog-2026-12-07/index.md) (2026-12-07)
 - [Log #0246: Redução de Massa e Flutuação de Densidade do Núcleo](https://heniu.blog/pt-br/posts/log-0246/index.md) (2026-12-06)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [H1: 2026-11-20](https://heniu.blog/pt-br/h-log/hlog-2026-11-20/index.md) (2026-11-20)
 - [M15: 2026-11-20](https://heniu.blog/pt-br/t-log/tlog-2026-11-20/index.md) (2026-11-20)
 - [Log #0234: Resumo da sessão 2026-11-20: NDX 25033.41 (-5.61%)](https://heniu.blog/pt-br/posts/log-0234/index.md) (2026-11-20)
-- [Fundamentos #0091: Relatórios de empresas: Intuit, Alphabet; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-11-20-0091/index.md) (2026-11-20)
 
