@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Date: 2026-12-07 15:07
+Date: 2026-12-07 16:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-07/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.07 [EN]</h1>
+<h3>📈 [2026-12-07 16:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Market situation and flows:</strong> The NDX index records a decrease of -1.11% (price 26597.40), which, with cumulative CVD flow at -168,57 M, indicates strong supply pressure and panic in the cash segment. This is confirmed by the NQ contract (-1.14%, CVD -31,51 K) and the QQQ ETF (-1.05%, CVD -511,05 K), where supply testing is observed. The aggregate direction gauge of flows is -23, meaning a clear advantage of capital distribution over its accumulation. Market breadth (TICKQ) is in a state of strong weakness at -215.00, significantly below the SMA200 average (80.62).</p>
+</li>
+<li>
+<p><strong>QQQ Options Analysis:</strong> The options market shows an increase in volatility expectations (IV: 28.50%) with a volume of 625,260 contracts. The Put/Call Ratio at 1.49 suggests a dominance of hedging positions or increased interest in short positions, which correlates with the current price decline. The market-expected range of movement within current parameters lies in the interval from 628.56 to 659.67 points.</p>
+</li>
+<li>
+<p><strong>Technical context and levels:</strong> The current drawdown from the peak of 03.12 (27745.91) is -4.14% (-1149 pts). This is a classic pullback of a regular nature, falling within the historical median of corrections. The nearest support zone (volume node) is located in the 26550–26570 range. Market resistance is located above, in the 26810–26830 zone.</p>
+</li>
+</ul>
+<p>H-Log Report: 2026-12-07 16:07</p>
 <h3>📈 [2026-12-07 15:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
