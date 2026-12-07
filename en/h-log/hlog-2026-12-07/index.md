@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Date: 2026-12-07 13:08
+Date: 2026-12-07 14:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-07/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.07 [EN]</h1>
+<h3>📈 [2026-12-07 14:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status and NQ contracts:</strong> The market is in the futures session. NQ contracts are trading at a price of 26660.00 (-1.03%), with a negative cumulative flow (CVD) at -4,75 K, indicating a supply test.</li>
+<li><strong>Flow and sentiment analysis:</strong> The flow direction gauge is 30, which means a moderate advantage in capital inflow. Despite the NDX index price decrease of -2.59%, the cash session recorded a cumulative flow (CVD) at 149,23 M, suggesting the presence of demand at current price levels.</li>
+<li><strong>QQQ options market:</strong> Options volume was 9,590,521 with a Put/Call Ratio at 1.02, indicating a near balance between hedges and long positions. Implied volatility (IV) is 27.14%, and the market-expected range of movement is between 645.46 and 663.36 points.</li>
+<li><strong>Technical levels:</strong> From the peak on 03.12 (27745.91), the NDX index is in a drawdown of -3.07% (-851 pts). The nearest significant zones are support in the 26810–26830 range (0.4% volume) and resistance in the 26980–27000 zone (1.0% volume).</li>
+</ul>
+<p>H-Log Report: 2026-12-07 14:07</p>
 <h3>📈 [2026-12-07 13:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
