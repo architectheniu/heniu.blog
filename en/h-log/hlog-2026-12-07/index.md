@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Date: 2026-12-07 09:08
+Date: 2026-12-07 10:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-07/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.07 [EN]</h1>
+<h3>📈 [2026-12-07 10:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market situation:</strong> NQ futures contracts are trading at 26846.75 (-0.34%), with cumulative flow (CVD) at -943, indicating a supply test. The market flow direction gauge is 30, meaning a moderate advantage in capital inflow.</li>
+<li><strong>the cash session (Spot) context:</strong> The NDX index closed the regular session at 26895.39 (-2.59%), with a very high cumulative flow (CVD) of 149.23 M. The QQQ ETF closed at 654.56 (-2.64%) with CVD at 393.71 K.</li>
+<li><strong>QQQ Options Analysis:</strong> Implied volatility (IV) is 27.14%, and the Put/Call Volume Ratio stands at 1.02 with a volume of 9,590,521. These data suggest a near equilibrium between hedges and long positions, with a slight advantage to the sell side (put). The expected range of movement in the near term is between 645.46 and 663.36.</li>
+<li><strong>Technical levels:</strong> The current price is in the process of a drawdown from the peak of 03.12 (27745.91), currently amounting to -3.07% (-851 pts). The nearest support zones (volume nodes) are located in the ranges 26810–26830 (0.4% volume) and 0.24% lower. The resistance zone is located in the range 26980–27000 (1.0% volume).</li>
+</ul>
+<p>H-Log Report: 2026-12-07 10:07</p>
 <h3>📈 [2026-12-07 09:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>

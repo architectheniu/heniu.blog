@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 09:08
+Data: 2026-12-07 10:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.07 [PT-BR]</h1>
+<h3>📈 [2026-12-07 10:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação de mercado:</strong> O contrato NQ está sendo negociado ao preço de 26846.75 (-0.34%), com o fluxo acumulado (CVD) em -943, o que indica um teste de oferta. O indicador de direção do fluxo de mercado é 30, o que significa uma vantagem moderada de entrada de capital.</li>
+<li><strong>Contexto da sessão à vista (Spot):</strong> O índice NDX fechou o pregão regular no nível de 26895.39 (-2.59%), com um fluxo acumulado (CVD) muito alto de 149,23 M. O ETF QQQ fechou no nível de 654.56 (-2.64%) com CVD no nível de 393,71 K.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 27.14%, e o Put/Call Volume Ratio está em 1.02 com um volume de 9,590,521. Esses dados sugerem um equilíbrio próximo entre proteções e posições de alta, com uma leve vantagem para o lado da venda (put). O alcance esperado de movimento em breve é o intervalo de 645.46 a 663.36.</li>
+<li><strong>Níveis técnicos:</strong> O preço atual está em meio ao Recuo desde o pico do dia 03.12 (27745.91), que atualmente é de -3.07% (-851 pts). As zonas de suporte mais próximas (nós de volume) encontram-se nos intervalos 26810–26830 (0.4% de volume) e 0.24% abaixo. A zona de resistência encontra-se no intervalo 26980–27000 (1.0% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-07 10:07</p>
 <h3>📈 [2026-12-07 09:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
