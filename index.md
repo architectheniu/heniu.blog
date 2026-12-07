@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [Log #0247: Podsumowanie sesji 2026-12-07: NDX 26453.67 (-1.64%)](https://heniu.blog/posts/log-0247/index.md) (2026-12-07)
 - [M15: 2026-12-07](https://heniu.blog/t-log/tlog-2026-12-07/index.md) (2026-12-07)
 - [H1: 2026-12-07](https://heniu.blog/h-log/hlog-2026-12-07/index.md) (2026-12-07)
 - [Fundamenty #0106: Zgłoszenia spółek: Space Exploration Technologies, Amazon.com, Tesla; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-07-0106/index.md) (2026-12-07)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Log #0235: Kolaps Grawitacyjny i Przejście w Stan Niestabilności](https://heniu.blog/posts/log-0235/index.md) (2026-11-22)
 - [H1: 2026-11-20](https://heniu.blog/h-log/hlog-2026-11-20/index.md) (2026-11-20)
 - [M15: 2026-11-20](https://heniu.blog/t-log/tlog-2026-11-20/index.md) (2026-11-20)
-- [Log #0234: Podsumowanie sesji 2026-11-20: NDX 25033.41 (-5.61%)](https://heniu.blog/posts/log-0234/index.md) (2026-11-20)
 
