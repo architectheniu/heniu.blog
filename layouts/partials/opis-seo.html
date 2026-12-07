@@ -1,0 +1,55 @@
+{{- /*
+  Opis strony dla wyszukiwarki: meta description, og:description i twitter:description (decyzja Architekta 7.12.2026).
+  Własny .Description zostaje bez zmian. W przeciwnym razie opis składa się z samych zdań strony, bez nowych słów:
+  bierzemy bloki tekstu z .Content (akapity i cytaty; wypunktowania tylko wtedy, gdy ich brak), pomijamy nagłówki,
+  bloki będące samą pogrubioną etykietą (pogrubiony śródtytuł na początku akapitu, kończący się kropką albo łamaniem wiersza, odcinamy), techniczne linie nagłówkowe wpisów i stały wstęp Kosmicznej opowieści,
+  a z pierwszego bloku z prozą zdania, dopóki całość mieści się w 160 znakach. Zbyt długie pierwsze zdanie
+  ucinamy na granicy słowa i kończymy wielokropkiem. Zwraca zwykły tekst albo pusty tekst (wtedy head.html bierze .Summary).
+  Wywołanie: {{ partial "opis-seo.html" . }}.
+*/ -}}
+{{- $strona := . -}}
+{{- $limit := 160 -}}
+{{- $wynik := "" -}}
+{{- if $strona.Description -}}
+  {{- $wynik = $strona.Description | plainify -}}
+{{- else -}}
+  {{- $tresc := string $strona.Content -}}
+  {{- $pomijane := `(?i)^(?:(?:Stardate|Status Systemów|Status dos Sistemas|Systems? Status|Sektor|Sector|Setor|Data sesji|Session date|Data da sessão)\s*:|[TH]-LOG\b|(?:Raport|Report|Relatório) H-LOG\b|\[|(?:STATUS|OBSERWATOR|OBSERVER|OBSERVADOR)\s*:|⏱|📈|⚠|#|Zapis sesji w dawnym|A record of the session in Heniu|Um registro da sessão no antigo)` -}}
+  {{- $kandydaci := slice -}}
+  {{- range slice `(?s)<blockquote[^>]*>.*?</blockquote>|<p(?:\s[^>]*)?>.*?</p>` `(?s)<li(?:\s[^>]*)?>.*?</li>` -}}
+    {{- if not $kandydaci -}}
+      {{- range findRE . $tresc -}}
+        {{- $blok := . -}}
+        {{- $surowy := trim ($blok | plainify | htmlUnescape | replaceRE `[*\\]` "" | replaceRE `\s+` " ") " " -}}
+        {{- $bezPogrubien := replaceRE `(?s)<(?:strong|b)>.*?</(?:strong|b)>` "" $blok | plainify | htmlUnescape | replaceRE `[\s*\\]+` "" -}}
+        {{- if and $bezPogrubien (not (findRE $pomijane $surowy 1)) -}}
+          {{- $blok = replaceRE `^(<(?:p|li)[^>]*>\s*)<(?:strong|b)>[^<]*(?:\.\s*</(?:strong|b)>|</(?:strong|b)>[ \t]*(?:<br\s*/?>|\n))\s*` "${1}" $blok -}}
+          {{- $tekst := trim ($blok | plainify | htmlUnescape | replaceRE `[*\\]` "" | replaceRE `\s+` " ") " " -}}
+          {{- if and (findRE `\p{L}{3,}.*\p{L}{3,}` $tekst 1) (not (findRE `^[-•]\s` $tekst 1)) -}}
+            {{- $kandydaci = $kandydaci | append $tekst -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $koniec := false -}}
+  {{- range $kandydaci -}}
+    {{- range findRE `(?s).*?[.!?](?:\s|$)|.+$` . -}}
+      {{- if not $koniec -}}
+        {{- $zdanie := trim . " " -}}
+        {{- $laczone := cond (eq $wynik "") $zdanie (printf "%s %s" $wynik $zdanie) -}}
+        {{- if le (strings.RuneCount $laczone) $limit -}}
+          {{- $wynik = $laczone -}}
+        {{- else -}}
+          {{- if eq $wynik "" -}}
+            {{- $ciete := substr $zdanie 0 (sub $limit 1) -}}
+            {{- if ne (substr $zdanie (sub $limit 1) 1) " " -}}{{- $ciete = replaceRE `\s+\S*$` "" $ciete -}}{{- end -}}
+            {{- $wynik = printf "%s…" (replaceRE `[\s,;:(\-–—]+$` "" $ciete) -}}
+          {{- end -}}
+          {{- $koniec = true -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $wynik -}}

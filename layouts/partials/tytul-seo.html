@@ -1,0 +1,62 @@
+{{- /*
+  Tytuł wpisu dla wyszukiwarki, czyli treść <title> (decyzja Architekta 7.12.2026). Nie zmienia tytułu widocznego na stronie
+  (ten daje tytul-wpisu.html). Zwraca zwykły tekst o długości najwyżej 65 znaków albo pusty tekst, gdy strona nie jest wpisem
+  z listy sekcji; wtedy baseof.html zostawia dotychczasowy <title>.
+  Wywołanie: {{ partial "tytul-seo.html" . }}. Data D to dzień sesji z tytułu wpisu, a bez niej data wpisu.
+  Skraca się tylko część zmienną (tytuł twórczy, reszta tytułu F-Log): na granicy słowa, z wielokropkiem na końcu.
+*/ -}}
+{{- $strona := . -}}
+{{- $limit := 65 -}}
+{{- $sekcja := lower $strona.Section -}}
+{{- $tytul := $strona.Title -}}
+{{- $jezyk := $strona.Site.Language.Lang -}}
+{{- $i := 0 -}}
+{{- $fmt := "2.01.2006" -}}
+{{- if eq $jezyk "en" -}}{{- $i = 1 -}}{{- $fmt = "Jan 2, 2006" -}}{{- else if eq $jezyk "pt-br" -}}{{- $i = 2 -}}{{- $fmt = "2/1/2006" -}}{{- end -}}
+{{- $d := $strona.Date.Format $fmt -}}
+{{- with findRE `\d{4}-\d{2}-\d{2}` $tytul 1 -}}{{- $d = (time.AsTime (index . 0)).Format $fmt -}}{{- end -}}
+{{- $przed := "" -}}
+{{- $wolny := "" -}}
+{{- $po := "" -}}
+{{- if $strona.IsPage -}}
+  {{- if eq $sekcja "t-log" -}}
+    {{- $przed = printf (index (slice "US100 %s na żywo: NDX, NQ i QQQ (M15)" "US100 %s live: NDX, NQ and QQQ (M15)" "US100 %s ao vivo: NDX, NQ e QQQ (M15)") $i) $d -}}
+  {{- else if eq $sekcja "h-log" -}}
+    {{- $przed = printf (index (slice "US100 %s godzina po godzinie: NDX, NQ i QQQ (H1)" "US100 %s hour by hour: NDX, NQ and QQQ (H1)" "US100 %s hora a hora: NDX, NQ e QQQ (H1)") $i) $d -}}
+  {{- else if eq $sekcja "posts" -}}
+    {{- $numer := "" -}}
+    {{- with findRESubmatch `^Log #(\w+)(?: \([^)]*\))?:` $tytul 1 -}}{{- $numer = index (index . 0) 1 -}}{{- end -}}
+    {{- $tagi := $strona.Params.tags | default slice -}}
+    {{- $dzienny := findRESubmatch `^Log #\w+: (?:Podsumowanie sesji|Session summary|SESSION REPORT|Resumo da sessão) \d{4}-\d{2}-\d{2}: NDX ([\d.,]+) \(([^)]+)\)` $tytul 1 -}}
+    {{- if $numer -}}
+      {{- if in $tagi "weekly-report" -}}
+        {{- $przed = printf (index (slice "US100: raport tygodniowy z %s (Log #%s)" "US100: weekly report, %s (Log #%s)" "US100: relatório semanal de %s (Log #%s)") $i) $d $numer -}}
+      {{- else if $dzienny -}}
+        {{- $przed = printf (index (slice "US100 %s: NDX %s (%s), podsumowanie sesji" "US100 %s: NDX %s (%s), session summary" "US100 %s: NDX %s (%s), resumo da sessão") $i) $d (index (index $dzienny 0) 1) (index (index $dzienny 0) 2) -}}
+      {{- else -}}
+        {{- $przed = printf "US100 %s: " $d -}}
+        {{- $wolny = replaceRE `^Log #\w+(?: \([^)]*\))?:\s*` "" $tytul -}}
+      {{- end -}}
+    {{- end -}}
+  {{- else if eq $sekcja "f-log" -}}
+    {{- with findRESubmatch `^F-Log #(\d+): (.+)$` $tytul 1 -}}
+      {{- $wolny = index (index . 0) 2 -}}
+      {{- $po = printf (index (slice " · Fundamenty US100 #%s" " · Fundamentals US100 #%s" " · Fundamentos US100 #%s") $i) (index (index . 0) 1) -}}
+    {{- end -}}
+  {{- else if eq $sekcja "kosmiczna-opowiesc" -}}
+    {{- with findRESubmatch `^[^#]+#(\w+):` $tytul 1 -}}
+      {{- $przed = printf (index (slice "US100 %s: kosmiczna opowieść o sesji (#%s)" "US100 %s: cosmic tale of the session (#%s)" "US100 %s: conto cósmico da sessão (#%s)") $i) $d (index (index . 0) 1) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $wolny -}}
+  {{- $dost := sub $limit (add (strings.RuneCount $przed) (strings.RuneCount $po)) -}}
+  {{- if gt (strings.RuneCount $wolny) $dost -}}
+    {{- $ciete := substr $wolny 0 (sub $dost 1) -}}
+    {{- if ne (substr $wolny (sub $dost 1) 1) " " -}}{{- $ciete = replaceRE `\s+\S*$` "" $ciete -}}{{- end -}}
+    {{- $wolny = printf "%s…" (replaceRE `[\s,;:(\-–—]+$` "" $ciete) -}}
+  {{- end -}}
+{{- end -}}
+{{- $wynik := "" -}}
+{{- if or $wolny (and $przed (not $po)) -}}{{- $wynik = printf "%s%s%s" $przed $wolny $po -}}{{- end -}}
+{{- return $wynik -}}

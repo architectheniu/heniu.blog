@@ -2,7 +2,10 @@
 <html lang="{{ $.Site.Language }}">
 <head>
   {{ block "title" . }}
-    <title>{{ if .IsHome }}{{ $.Site.Title }}{{ with $.Site.Params.tytulStrony }} — {{ . }}{{ end }}{{ else }}{{ with .Params.naglowek }}{{ . }}{{ else }}{{ partial "tytul-wpisu.html" (dict "strona" . "seo" true) }}{{ end }} :: {{ $.Site.Title }}{{ end }}</title>
+    {{- /* Wpisy z listy sekcji dostają tytuł z tytul-seo.html, bez dopisku ::; reszta stron oraz wpisy z tytul_seo lub naglowek bez zmian (7.12.2026). */ -}}
+    {{- $tytulSeo := "" -}}
+    {{- if and .IsPage (not .Params.naglowek) (not .Params.tytul_seo) -}}{{- $tytulSeo = partial "tytul-seo.html" . -}}{{- end }}
+    <title>{{ if .IsHome }}{{ $.Site.Title }}{{ with $.Site.Params.tytulStrony }} — {{ . }}{{ end }}{{ else if $tytulSeo }}{{ $tytulSeo }}{{ else }}{{ with .Params.naglowek }}{{ . }}{{ else }}{{ partial "tytul-wpisu.html" (dict "strona" . "seo" true) }}{{ end }} :: {{ $.Site.Title }}{{ end }}</title>
   {{ end }}
   {{ partial "head.html" . }}
 

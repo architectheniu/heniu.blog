@@ -2,9 +2,14 @@
      i tytuły wpisów z nowymi nazwami sekcji (22.10.2026, partial tytul-wpisu.html). */}}
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="{{ if .IsHome }}{{ $.Site.Params.Subtitle }}{{ else if .Description}}{{ .Description | plainify }}{{ else }}{{ .Summary | plainify }}{{ end }}" />
+{{/* Opis wpisu składany z jego własnych zdań (opis-seo.html, 7.12.2026); strony tagów nie trafiają do wyszukiwarki. */}}
+{{- $tagi := false -}}
+{{- if in (slice "taxonomy" "term") .Kind -}}{{- $tagi = eq .Data.Plural "tags" -}}{{- end }}
+<meta name="description" content="{{ if .IsHome }}{{ $.Site.Params.Subtitle }}{{ else }}{{ with partial "opis-seo.html" . }}{{ . }}{{ else }}{{ .Summary | plainify }}{{ end }}{{ end }}" />
 <meta name="keywords" content="{{ with .Params.Keywords }}{{ delimit . ", " }}{{ else }}{{ $.Site.Params.Keywords }}{{ end }}" />
-{{ if .Params.noindex }}
+{{ if $tagi }}
+  <meta name="robots" content="noindex" />
+{{ else if .Params.noindex }}
   {{ if or (eq (.Param "noindex") true) (eq (.Param "noindex") "true") }}
     <meta name="robots" content="noindex" />
   {{ end }}
@@ -47,7 +52,7 @@
 <meta name="twitter:card" content="{{ if $kartaLinku }}summary_large_image{{ else }}summary{{ end }}" />
 {{ with $kartaLinku }}<meta name="twitter:image" content="{{ . }}" />
 <meta name="twitter:title" content="{{ with $.Params.naglowek }}{{ . }}{{ else }}{{ partial "tytul-wpisu.html" $ }}{{ end }}" />
-<meta name="twitter:description" content="{{ with $.Description }}{{ . | plainify }}{{ else }}{{ $.Summary | plainify }}{{ end }}" />
+<meta name="twitter:description" content="{{ if $.IsHome }}{{ with $.Description }}{{ . | plainify }}{{ else }}{{ $.Summary | plainify }}{{ end }}{{ else }}{{ with partial "opis-seo.html" $ }}{{ . }}{{ else }}{{ $.Summary | plainify }}{{ end }}{{ end }}" />
 {{ end -}}
 {{ if (isset $.Site.Params "twitter") }}
   {{ if (isset $.Site.Params.Twitter "site") }}
@@ -60,7 +65,7 @@
 <meta property="og:locale" content="{{ $.Site.Language.Lang }}" />
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}" />
 <meta property="og:title" content="{{ if .IsHome }}{{ $.Site.Title }}{{ else }}{{ with .Params.naglowek }}{{ . }}{{ else }}{{ partial "tytul-wpisu.html" $ }}{{ end }}{{ end }}">
-<meta property="og:description" content="{{ if .IsHome }}{{ $.Site.Params.Subtitle }}{{ else if .Description}}{{ .Description | plainify }}{{ else }}{{ .Summary | plainify }}{{ end }}" />
+<meta property="og:description" content="{{ if .IsHome }}{{ $.Site.Params.Subtitle }}{{ else }}{{ with partial "opis-seo.html" . }}{{ . }}{{ else }}{{ .Summary | plainify }}{{ end }}{{ end }}" />
 <meta property="og:url" content="{{ .Permalink }}" />
 <meta property="og:site_name" content="{{ $.Site.Title }}" />
 {{ if (isset .Params "cover") }}
