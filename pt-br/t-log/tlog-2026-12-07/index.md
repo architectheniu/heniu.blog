@@ -1,6 +1,6 @@
 # M15: 2026-12-07
 
-Data: 2026-12-07 17:44
+Data: 2026-12-07 17:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.07 [PT-BR]</h1>
+<h3>⏱️ [2026-12-07 17:59] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>26477.97</strong> (-1.55%; desde a entrada anterior +60.39 pts) · NQ <strong>26511.50</strong> (-1.58%; +59.50 pts) · QQQ <strong>644.62 USD</strong> (-1.50%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>-198.85 M</strong> [pânico] · CVD NQ <strong>-56.31 K</strong> [colapso do mercado] (desde a entrada anterior +2.92 K) · CVD QQQ <strong>-1.07 M</strong> [sell-off] · TICKQ <strong>-355</strong> [colapso do mercado] · média SMA200 <strong>67.31</strong> [disparada do mercado] (-2.80) · indicador de direção <strong>-28</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>37.11 trilhões de USD</strong> (desde a entrada anterior -0.05 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>67.9%</strong> (+0.0 p.p.) · preço médio das ações <strong>271.89 USD</strong> (+0.73 USD) · opções sobre QQQ: volatilidade implícita <strong>29.60%</strong>, put/call <strong>1.12</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>26220–26240</strong> (0.90% abaixo) · mais próxima acima do preço <strong>26520–26540</strong> (0.16% acima)</li>
+</ul>
+<p>O suporte mais próximo encontra-se abaixo do preço atual, enquanto a resistência está localizada acima.</p>
 <h3>⏱️ [2026-12-07 17:44] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>26417.58</strong> (-1.78%; desde a entrada anterior +9.00 pts) · NQ <strong>26452.00</strong> (-1.80%; +4.00 pts) · QQQ <strong>643.17 USD</strong> (-1.72%)</li>
