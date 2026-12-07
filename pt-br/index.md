@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [H1: 2026-12-08](https://heniu.blog/pt-br/h-log/hlog-2026-12-08/index.md) (2026-12-08)
 - [H1: 2026-12-07](https://heniu.blog/pt-br/h-log/hlog-2026-12-07/index.md) (2026-12-07)
 - [M15: 2026-12-07](https://heniu.blog/pt-br/t-log/tlog-2026-12-07/index.md) (2026-12-07)
 - [Log #0247: Resumo da sessão 2026-12-07: NDX 26453.67 (-1.64%)](https://heniu.blog/pt-br/posts/log-0247/index.md) (2026-12-07)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [Fundamentos #0092: Relatórios de empresas: PayPal, PepsiCo, Alphabet; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-11-23-0092/index.md) (2026-11-23)
 - [Log #0235: Colapso Gravitacional e Transição para o Estado de Instabilidade](https://heniu.blog/pt-br/posts/log-0235/index.md) (2026-11-22)
 - [H1: 2026-11-20](https://heniu.blog/pt-br/h-log/hlog-2026-11-20/index.md) (2026-11-20)
-- [M15: 2026-11-20](https://heniu.blog/pt-br/t-log/tlog-2026-11-20/index.md) (2026-11-20)
 
