@@ -1,6 +1,6 @@
 # M15: 2026-12-07
 
-Date: 2026-12-07 21:59
+Date: 2026-12-07 22:29
 URL: https://heniu.blog/en/t-log/tlog-2026-12-07/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.07 [EN]</h1>
+<h3>⏱️ [2026-12-07 22:29] · Futures (outside regular trading hours)</h3>
+<ul>
+<li><strong>NQ contract:</strong> <strong>26496.25</strong> (-1.64%; since the previous entry -0.25 pts, +0.00%) · share of the average daily range (ADR) used <strong>76.79%</strong></li>
+<li><strong>NQ flow:</strong> CVD <strong>-61.28 K</strong> [panic] (since the previous entry -18.10 K) · direction gauge <strong>-30</strong> (±100 scale; +3)</li>
+<li>NDX, QQQ, market breadth and the company basket return with the opening of the cash session on Tuesday at 15:30 Polish time.</li>
+</ul>
+<p>The CVD indicator has deteriorated, which means an increase in selling pressure. The NQ contract price repeatedly pierced the level of the new volume node, oscillating around it without a lasting direction.</p>
 <h3>⏱️ [2026-12-07 21:59] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>26457.05</strong> (-1.63%; since the previous entry +28.97 pts) · NQ <strong>26496.50</strong> (-1.64%; +30.50 pts) · QQQ <strong>644.15 USD</strong> (-1.57%)</li>
