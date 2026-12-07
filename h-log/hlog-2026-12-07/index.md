@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 13:07
+Data: 2026-12-07 14:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.07</h1>
+<h3>📈 [2026-12-07 14:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku i kontrakty NQ:</strong> Rynek znajduje się w sesji terminowej. Kontrakty NQ notowane są przy cenie 26660.00 (-1.03%), przy ujemnym przepływie skumulowanym (CVD) na poziomie -4,75 K, co wskazuje na testowanie podaży.</li>
+<li><strong>Analiza przepływów i sentymentu:</strong> Wskaźnik kierunku przepływów wynosi 30, co oznacza umiarkowaną przewagę napływu kapitału. Mimo spadku ceny indeksu NDX o -2.59%, na rynku kasowym odnotowano skumulowany przepływ (CVD) na poziomie 149,23 M, co sugeruje obecność popytu przy obecnych poziomach cenowych.</li>
+<li><strong>Rynek opcji QQQ:</strong> Wolumen opcji wyniósł 9,590,521 przy współczynniku Put/Call Ratio na poziomie 1.02, co wskazuje na zbliżoną równowagę między zabezpieczeniami a pozycjami wzrostowymi. Implikowana zmienność (IV) wynosi 27.14%, a oczekiwany przez rynek zakres ruchu mieści się w przedziale 645.46 do 663.36 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Od szczytu z 03.12 (27745.91) indeks NDX znajduje się w korekcie o -3.07% (-851 pkt). Najbliższe istotne strefy to wsparcie w przedziale 26810–26830 (0.4% wolumenu) oraz opór w strefie 26980–27000 (1.0% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-07 14:07</p>
 <h3>📈 [2026-12-07 13:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
