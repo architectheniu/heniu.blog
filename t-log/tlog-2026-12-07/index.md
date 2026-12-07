@@ -1,6 +1,6 @@
 # M15: 2026-12-07
 
-Data: 2026-12-07 17:59
+Data: 2026-12-07 18:14
 Adres: https://heniu.blog/t-log/tlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.07</h1>
+<h3>⏱️ [2026-12-07 18:14] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26477.92</strong> (-1.55%; od poprzedniego wpisu -0.05 pkt) · NQ <strong>26516.00</strong> (-1.57%; +4.50 pkt) · QQQ <strong>644.68 USD</strong> (-1.49%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-205.88 M</strong> [panika] · CVD NQ <strong>-51.89 K</strong> [załamanie rynku] (od poprzedniego wpisu +4.42 K) · CVD QQQ <strong>-972.08 K</strong> [test podaży] · TICKQ <strong>-46</strong> [test podaży] · średnia SMA200 <strong>68.54</strong> [wystrzał rynku] (+1.23) · wskaźnik kierunku <strong>-28</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.17 bln USD</strong> (od poprzedniego wpisu +0.06 bln USD) · udział spółek powyżej 1 bln USD <strong>67.9%</strong> (+0.0 pp) · średnia cena akcji <strong>271.99 USD</strong> (+0.10 USD) · opcje QQQ: zmienność implikowana <strong>29.31%</strong>, put/call <strong>1.11</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>26220–26240</strong> (0.90% niżej) · najbliższa powyżej ceny <strong>26520–26540</strong> (0.16% wyżej)</li>
+</ul>
+<p>Indeks NDX spadł, podczas gdy wskaźnik TICKQ wskazuje na testowanie podaży. Odnotowano rozbieżność między kierunkiem ruchu indeksu a zmianą szerokości rynku. Najbliższe wsparcie znajduje się poniżej aktualnej ceny, a opór powyżej.</p>
 <h3>⏱️ [2026-12-07 17:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26477.97</strong> (-1.55%; od poprzedniego wpisu +60.39 pkt) · NQ <strong>26511.50</strong> (-1.58%; +59.50 pkt) · QQQ <strong>644.62 USD</strong> (-1.50%)</li>
