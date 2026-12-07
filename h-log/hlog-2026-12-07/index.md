@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 05:07
+Data: 2026-12-07 06:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.07</h1>
+<h3>📈 [2026-12-07 06:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Kontrakty NQ notowane są obecnie przy cenie 26757.50 (-0.66%), co przy skumulowanym przepływie CVD na poziomie -691 wskazuje na testowanie podaży. Dane z zamknięcia sesji regularnej dla indeksu NDX (26895.39, -2.59%) oraz ETF QQQ (654.56, -2.64%) wskazują na silną presję sprzedażową w ostatnim cyklu.</li>
+<li><strong>Analiza przepływów i sentymentu:</strong> Wskaźnik kierunku przepływów wynosi 30, co oznacza umiarkowaną przewagę napływu kapitału. Mimo spadku ceny indeksu NDX o -2.59%, odnotowano skumulowany napływ kapitału na rynku kasowym (CVD NDX) w wysokości 149,23 M akcji.</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 27.14%, a Put/Call Volume Ratio na poziomie 1.02 sugeruje lekką przewagę pozycji zabezpieczających (put). Oczekiwany zasięg ruchu w oparciu o dane opcyjne mieści się w przedziale 645.46 do 663.36 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Obecna korekta od szczytu z 03.12 (27745.91) wynosi -3.07% (-851 pkt), co klasyfikuje ją jako zwykłe cofnięcie. Najbliższe strefy wsparcia (węzły wolumenu poniżej ceny) znajdują się w przedziałach 26810–26830 (0.4% wolumenu) oraz 0.24% niżej. Strefa oporu znajduje się powyżej ceny w przedziale 26980–27000 (1.0% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-07 06:07</p>
 <h3>📈 [2026-12-07 05:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
