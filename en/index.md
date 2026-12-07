@@ -6,8 +6,8 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
-- [H1: 2026-12-07](https://heniu.blog/en/h-log/hlog-2026-12-07/index.md) (2026-12-07)
 - [M15: 2026-12-07](https://heniu.blog/en/t-log/tlog-2026-12-07/index.md) (2026-12-07)
+- [H1: 2026-12-07](https://heniu.blog/en/h-log/hlog-2026-12-07/index.md) (2026-12-07)
 - [Log #0246: Mass Reduction and Core Density Fluctuation](https://heniu.blog/en/posts/log-0246/index.md) (2026-12-06)
 - [H1: 2026-12-04](https://heniu.blog/en/h-log/hlog-2026-12-04/index.md) (2026-12-04)
 - [M15: 2026-12-04](https://heniu.blog/en/t-log/tlog-2026-12-04/index.md) (2026-12-04)
