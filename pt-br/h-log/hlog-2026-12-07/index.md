@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 18:08
+Data: 2026-12-07 19:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.07 [PT-BR]</h1>
+<h3>📈 [2026-12-07 19:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> O mercado encontra-se em uma forte fase de sell-off. O Índice Nasdaq-100 (NDX) caiu 1,84% para o nível 26401,43, com o fluxo acumulado (CVD) no NDX sendo de -220,25 M de ações, o que indica um pânico de venda intenso. Os contratos NQ (26437,75; -1,86%) e o ETF QQQ (642,78; -1,78%) confirmam o colapso do mercado. O indicador de direção de fluxos agregado é de -28, o que significa uma clara vantagem da distribuição de capital sobre a acumulação.</li>
+<li><strong>Amplitude de mercado e sentimento:</strong> A Amplitude de mercado (TICKQ) é de -37,00, o que, com a média SMA200 no nível 60,34, confirma uma forte pressão de oferta no amplo setor tecnológico.</li>
+<li><strong>Análise de opções sobre QQQ:</strong> A volatilidade implícita (IV) é de 30,11%, o que sugere um aumento nas expectativas de maior volatilidade do instrumento. O Put/Call Volume Ratio no nível de 1,08 indica uma leve vantagem de posições de proteção (hedging) ou expectativas de quedas adicionais. O alcance de movimento esperado pelo mercado para o ETF QQQ está na faixa de 635,19 – 653,07.</li>
+<li><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico de 03.12 (27745,91) é de 4,85% (-1344 pts). Este é um recuo comum, mais profundo do que em 40% das correções históricas registradas na memória do sistema. A zona de suporte mais próxima (nó de volume) encontra-se na faixa de 26220–26240. A zona de resistência encontra-se acima, na faixa de 26520–26540.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-07 19:07</p>
 <h3>📈 [2026-12-07 18:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>

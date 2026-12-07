@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Date: 2026-12-07 18:08
+Date: 2026-12-07 19:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-07/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.07 [EN]</h1>
+<h3>📈 [2026-12-07 19:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation and flows:</strong> The market is in a strong sell-off phase. The NDX index fell by 1.84% to the level of 26401.43, with the cumulative flow (CVD) on NDX at -220.25 M shares, indicating intense selling panic. NQ futures contracts (26437.75; -1.86%) and the QQQ ETF (642.78; -1.78%) confirm the market collapse. The aggregate flow direction gauge is -28, meaning a clear dominance of capital distribution over accumulation.</li>
+<li><strong>Broad market and sentiment:</strong> The TICKQ indicator is -37.00, which, with the SMA200 average at the level of 60.34, confirms strong supply pressure in the broad technology sector.</li>
+<li><strong>QQQ options analysis:</strong> Implied volatility (IV) is 30.11%, suggesting increased expectations for higher instrument volatility. The Put/Call Volume Ratio at 1.08 indicates a slight dominance of hedging positions or expectations for further declines. The market-expected movement range for QQQ is within the 635.19 – 653.07 range.</li>
+<li><strong>Technical context and levels:</strong> The current drawdown from the peak of 03.12 (27745.91) is 4.85% (-1344 pts). This is a standard pullback, deeper than in 40% of historical corrections recorded in the system memory. The nearest support zone (volume node) is in the 26220–26240 range. The resistance zone is above, in the 26520–26540 range.</li>
+</ul>
+<p>H-Log Report: 2026-12-07 19:07</p>
 <h3>📈 [2026-12-07 18:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
