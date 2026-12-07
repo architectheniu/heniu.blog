@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 19:07
+Data: 2026-12-07 20:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.07</h1>
+<h3>📈 [2026-12-07 20:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Indeks NDX odnotował spadek o 1.73% (cena 26429.46), co przy skumulowanym przepływie CVD na poziomie −213,45 M na rynku kasowym wskazuje na silną presję sprzedażową. Kontrakty NQ spadły o 1.75% (26466.75) przy CVD wynoszącym −48,03 K, co potwierdza załamanie trendu w krótkim terminie. Wskaźnik kierunku przepływów wynosi -28, co oznacza przewagę dystrybucji kapitału.</li>
+<li><strong>Szeroki rynek i opcje:</strong> Wskaźnik TICKQ wynosi -227.00 (przy średniej SMA200 równej 56.87), co sygnalizuje silną dominację podaży w szerokim rynku akcji. Na rynku opcji QQQ wolumen wyniósł 5,537,307, przy współczynniku Put/Call Ratio na poziomie 1.05, co sugeruje zwiększone zainteresowanie zabezpieczaniem pozycji (hedging) lub oczekiwanie na dalszą przecenę. Zmienność implikowana (IV) wynosi 29.10%, a oczekiwany zakres ruchu mieści się w przedziale 632.87 do 650.27 punktów.</li>
+<li><strong>Analiza techniczna i poziomy:</strong> Obecne cofnięcie indeksu NDX od szczytu z 03.12 (27745.91) wynosi 4.74% (-1316 pkt). Jest to klasyczne cofnięcie, które w kontekście historycznym (10 zakończonych korekt) plasuje się w zakresie typowych ruchów korygujących. Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 26220–26240, natomiast najbliższy opór to strefa 26520–26540.</li>
+</ul>
+<p>Raport H-Log: 2026-12-07 20:07</p>
 <h3>📈 [2026-12-07 19:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
