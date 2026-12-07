@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 10:07
+Data: 2026-12-07 11:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.07</h1>
+<h3>📈 [2026-12-07 11:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Rynek znajduje się w fazie cofnięcia od szczytu z dnia 03.12.2026 (27745.91), wynoszącego obecnie -3.07% (-851 pkt). Jest to zwykłe cofnięcie, głębsze niż w 20% historycznych korekt analizowanych w pamięci systemu.</li>
+<li><strong>Kontrakty terminowe i rynek kasowy:</strong> Kontrakty NQ notowane są na poziomie 26817.75 (-0.45%) przy ujemnym przepływie skumulowanym (CVD) wynoszącym -926, co wskazuje na test podaży. Dane dla NDX i QQQ pochodzą z zamknięcia sesji regularnej: NDX (26895.39, -2.59%) wykazuje silny napływ kapitału (CVD 149,23 M), podczas gdy QQQ (654.56, -2.64%) wskazuje na test popytu (CVD 393,71 K). Wskaźnik kierunku przepływów wynosi 30, co oznacza umiarkowaną przewagę napływu kapitału.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższe wsparcie znajduje się w strefie węzła wolumenu 26810–26830 (0.4% wolumenu), zlokalizowanej 0.24% poniżej obecnej ceny. Opór znajduje się w strefie 26980–27000 (1.0% wolumenu), 0.31% powyżej ostatniego zamknięcia.</li>
+<li><strong>Analiza opcji QQQ:</strong> Przy wolumenie opcji 9,590,521 i współczynniku Put/Call Ratio na poziomie 1.02, rynek wykazuje lekką przewagę pozycji zabezpieczających (put). Zmienność implikowana (IV) wynosi 27.14%, a oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 645.46 do 663.36.</li>
+</ul>
+<p>Raport H-Log: 2026-12-07 11:07</p>
 <h3>📈 [2026-12-07 10:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
