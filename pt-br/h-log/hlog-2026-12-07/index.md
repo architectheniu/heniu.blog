@@ -1,6 +1,6 @@
 # H1: 2026-12-07
 
-Data: 2026-12-07 17:08
+Data: 2026-12-07 18:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-07/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.07 [PT-BR]</h1>
+<h3>📈 [2026-12-07 18:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado:</strong> O Índice NDX está em tendência de queda, perdendo 1,63% (preço 26456,35), o que representa um Recuo desde o pico do Heniu de 4,65% (-1290 pts) desde o pico de 03.12.2026. O fluxo acumulado (CVD) mostra forte pressão de venda em todos os instrumentos: NDX (-202,23 mi), NQ (-55,6 K) e QQQ (-1,04 mi). O indicador de direção dos fluxos é de -28, o que confirma a predominância da distribuição de capital.</li>
+<li><strong>Análise de amplitude de mercado e opções:</strong> O indicador TICKQ é de 20,00, o que, com a média SMA200 no nível de 68,87, indica fraqueza na tendência de alta na amplitude de mercado. No mercado de Opções sobre QQQ, foi registrado um volume de 3 456 767 com uma Put/Call Ratio de 1,11, o que sugere um aumento na atividade de proteção de posições vendidas (hedging). A volatilidade implícita (IV) é de 29,52%, e o alcance esperado de movimento está na faixa de 635,21 a 653,87.</li>
+<li><strong>Níveis técnicos:</strong> A zona de suporte mais próxima (nó de volume) está na faixa de 26220–26240. Uma zona de resistência próxima está acima, na faixa de 26520–26540. O preço atual está abaixo da resistência mais próxima, o que aumenta a distância para recuperar os níveis do dia 27.11.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-07 18:07</p>
 <h3>📈 [2026-12-07 17:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
