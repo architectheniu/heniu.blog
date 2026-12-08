@@ -1,6 +1,6 @@
 # H1: 2026-12-08
 
-Data: 2026-12-08 16:08
+Data: 2026-12-08 17:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-08/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.08 [PT-BR]</h1>
+<h3>📈 [2026-12-08 17:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de preços e fluxos:</strong> O Índice NDX está subindo 0.16% para o nível 26497.42, no entanto, o fluxo acumulado (CVD) mostra pressão de venda no nível −52,79 M. Ocorre uma divergência entre a alta do preço e o fluxo de capital negativo na sessão à vista. O contrato NQ (+0.15%) e o ETF QQQ (+0.16%) mostram leves altas, com o QQQ registrando um teste de oferta (CVD: −584,22 K). O indicador de direção de fluxo agregado é -28, o que significa uma predominância de distribuição de capital.</li>
+<li><strong>Mercado amplo e sentimento:</strong> O indicador TICKQ é -203.00, o que, com a média SMA200 no nível 26.20, indica uma forte dominância de vendas no mercado amplo de ações Nasdaq.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 28.58%, e a relação de volume de opções Put para Call (PCR) no nível 1.04 sugere uma leve predominância de posições de hedge ou expectativa de maior volatilidade. O alcance esperado do movimento está na faixa de 633.20 a 655.12 pontos. O volume total de opções é 2,374,463.</li>
+<li><strong>Níveis técnicos:</strong> O Recuo desde o pico de 03.12 (27745.91) atual é de 4.50% (-1248 pkt). Este é um recuo comum, mais profundo do que em 40% dos casos históricos. A zona de suporte mais próxima (nó de volume) está na faixa de 26440–26460. A zona de resistência mais próxima está na faixa de 26520–26540.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-08 17:07</p>
 <h3>📈 [2026-12-08 16:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
