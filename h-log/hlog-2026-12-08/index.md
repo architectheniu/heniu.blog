@@ -1,6 +1,6 @@
 # H1: 2026-12-08
 
-Data: 2026-12-08 15:07
+Data: 2026-12-08 16:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-08/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.08</h1>
+<h3>📈 [2026-12-08 16:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX rośnie o 0,47% do poziomu 26579,35, przy jednoczesnym ujemnym skumulowanym przepływie (CVD) na poziomie −25,08 M akcji, co wskazuje na presję sprzedażową na rynku kasowym. Kontrastyczne zachowanie obserwujemy w kontraktach NQ (+0,46%; CVD 22,62 K) oraz funduszu QQQ (+0,47%; CVD 313,92 K), gdzie widoczny jest test popytu. Wskaźnik kierunku przepływów wynosi 7, co oznacza bliskość neutralnego punktu równowagi z lekką przewagą napływu kapitału.</li>
+<li><strong>Szeroki rynek i sentyment:</strong> Wskaźnik TICKQ wynosi -185,00, co przy średniej SMA200 na poziomie 38,72 wskazuje na silną dominację podaży w szerokim rynku akcji Nasdaq.</li>
+<li><strong>Analiza opcji QQQ:</strong> Przy wolumenie 471,528, zmienność implikowana (IV) wynosi 28,04%. Put/Call Volume Ratio na poziomie 0,95 sugeruje wyrównany sentyment z lekką przewagą opcji kupna. Oczekiwany przez rynek zasięg ruchu mieści się w przedziale 631,87 do 656,45 punktów.</li>
+<li><strong>Kontekst techniczny:</strong> Obecne cofnięcie od szczytu z 03.12 (27745,91) wynosi 4,20% (-1167 pkt), co klasyfikuje ruch jako zwykłe cofnięcie (poniżej 80. percentyla historycznych korekt). Najbliższe strefy wsparcia znajdują się w węźle wolumenu 26550–26570, natomiast opór techniczny zlokalizowany jest w przedziale 26670–26690.</li>
+</ul>
+<p>Raport H-Log: 2026-12-08 16:07</p>
 <h3>📈 [2026-12-08 15:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
