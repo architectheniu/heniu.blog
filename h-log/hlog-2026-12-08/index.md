@@ -1,6 +1,6 @@
 # H1: 2026-12-08
 
-Data: 2026-12-08 20:07
+Data: 2026-12-08 21:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-08/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.08</h1>
+<h3>📈 [2026-12-08 21:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Analiza przepływów i ceny:</strong> Indeks NDX rośnie o 0,94% do poziomu 26702,81, jednak skumulowany przepływ (CVD) dla NDX wykazuje presję sprzedażową na poziomie -44,95 M. Występuje rozbieżność względem kontraktów NQ (cena 26733,75, +0,92%), gdzie odnotowano akumulację (CVD 12,85 K). ETF QQQ przy wzroście o 0,92% (cena 650,05) przechodzi test podaży z CVD wynoszącym -298,52 K. Wskaźnik kierunku przepływów wynosi -28, co oznacza przewagę dystrybucji kapitału na rynku.</li>
+<li><strong>Szeroki rynek:</strong> Wskaźnik TICKQ wynosi 223,00, co przy średniej SMA200 na poziomie 14,59 wskazuje na ekstremalnie silną presję kupujących w szerokim rynku akcji Nasdaq.</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 27,69%, a stosunek wolumenu Put/Call (PCR) kształtuje się na poziomie 1,07, co sugeruje lekką przewagę pozycji zabezpieczających (hedging) lub oczekiwanie na większą zmiwność. Oczekiwany zasięg ruchu w oparciu o wolumen opcji (7,159,825) mieści się w przedziale 633,20 do 655,12.</li>
+<li><strong>Kontekst techniczny:</strong> Obecne cofnięcie NDX od szczytu z dnia 03.12 (27745,91) wynosi -3,76% (-1043 pkt). Jest to klasyczne cofnięcie, głębsze niż w 30% historycznych korekt. Najbliższy opór znajduje się w strefie węzła wolumenu 26810–26830 (0,5% wolumenu), natomiast wsparcie lokuje się w strefie 26670–26690 (0,3% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-08 21:07</p>
 <h3>📈 [2026-12-08 20:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
