@@ -1,6 +1,6 @@
 # H1: 2026-12-08
 
-Data: 2026-12-08 18:08
+Data: 2026-12-08 19:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-08/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.08 [PT-BR]</h1>
+<h3>📈 [2026-12-08 19:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de preços e fluxos:</strong> O Índice NDX sobe 0,78% para o nível 26660,27, entretanto o fluxo acumulado (CVD) indica um sell-off no nível de -37,11 M. Existe uma divergência entre a alta do preço e o fluxo de capital negativo na sessão à vista. Os contratos NQ (+0,76%) mostram um teste de demanda (CVD 8,47 K), enquanto o ETF QQQ (+0,76%) passa por um teste de oferta (CVD -383,6 K). O indicador de direção de fluxos agregado é de -20, o que significa uma predominância de distribuição de capital.</li>
+<li><strong>Mercado amplo e opções:</strong> O indicador TICKQ é de 118,00, o que, com a média SMA200 no nível de 27,77, sinaliza uma forte atividade de compradores no mercado amplo. No mercado de opções QQQ, o volume é de 4 814 781, com o Put/Call Ratio no nível de 1,01, o que sugere um sentimento equilibrado com uma leve predominância de opções de venda. A volatilidade implícita (IV) é de 27,85%, e o alcance esperado do movimento situa-se no intervalo de 633,20 a 655,12 pontos.</li>
+<li><strong>Análise técnica e níveis:</strong> O Recuo desde o pico do Heniu do índice NDX desde 03.12 (27745,91) é de -3,91% (-1086 pts), o que se classifica como um recuo comum. A resistência mais próxima encontra-se na zona de volume 26670–26690 (0,3% do volume), enquanto o suporte mais próximo é a zona 26550–26570 (0,8% do volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-08 19:07</p>
 <h3>📈 [2026-12-08 18:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
