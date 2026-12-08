@@ -1,6 +1,6 @@
 # H1: 2026-12-08
 
-Date: 2026-12-08 15:08
+Date: 2026-12-08 16:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-08/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.08 [EN]</h1>
+<h3>📈 [2026-12-08 16:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Price situation and flows:</strong> The NDX index is rising by 0.47% to the level of 26579.35, while simultaneously having a negative cumulative flow (CVD) at −25.08 M shares, which indicates selling pressure in the cash market. Contrasting behavior is observed in the NQ contracts (+0.46%; CVD 22.62 K) and the QQQ fund (+0.47%; CVD 313.92 K), where a demand test is visible. The flow direction gauge is 7, which means proximity to the neutral equilibrium point with a slight advantage of capital inflow.</li>
+<li><strong>Broad market and sentiment:</strong> The TICKQ indicator is -185.00, which, with an SMA200 average at 38.72, indicates strong supply dominance in the broad Nasdaq equity market.</li>
+<li><strong>QQQ options analysis:</strong> With a volume of 471,528, implied volatility (IV) is 28.04%. The Put/Call Volume Ratio at 0.95 suggests balanced sentiment with a slight advantage of call options. The market-expected movement range is between 631.87 and 656.45 points.</li>
+<li><strong>Technical context:</strong> The current drawdown from the peak of 03.12 (27745.91) is 4.20% (-1167 pts), which classifies the move as a standard pullback (below the 80th percentile of historical corrections). The nearest support zones are located in the volume zone 26550–26570, while technical resistance is located in the 26670–26690 range.</li>
+</ul>
+<p>H-Log Report: 2026-12-08 16:07</p>
 <h3>📈 [2026-12-08 15:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
