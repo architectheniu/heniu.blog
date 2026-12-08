@@ -1,6 +1,6 @@
 # M15: 2026-12-08
 
-Data: 2026-12-08 17:29
+Data: 2026-12-08 17:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-08/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.08</h1>
+<h3>⏱️ [2026-12-08 17:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26519.29</strong> (+0.25%; od poprzedniego wpisu +14.51 pkt) · NQ <strong>26551.00</strong> (+0.23%; +18.25 pkt) · QQQ <strong>645.62 USD</strong> (+0.23%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-43.18 M</strong> [wyprzedaż] · CVD NQ <strong>4.29 K</strong> [test popytu] (od poprzedniego wpisu +0.91 K) · CVD QQQ <strong>-351.35 K</strong> [test podaży] · TICKQ <strong>-117</strong> [wyprzedaż] · średnia SMA200 <strong>20.70</strong> [akumulacja] (-5.73) · wskaźnik kierunku <strong>-28</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.21 bln USD</strong> (od poprzedniego wpisu +0.00 bln USD) · udział spółek powyżej 1 bln USD <strong>67.9%</strong> (+0.0 pp) · średnia cena akcji <strong>271.56 USD</strong> (+0.33 USD) · opcje QQQ: zmienność implikowana <strong>28.81%</strong>, put/call <strong>1.05</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>26440–26460</strong> (0.22% niżej) · najbliższa powyżej ceny <strong>26520–26540</strong> (0.00% wyżej)</li>
+</ul>
+<p>Wartość indeksów wzrosła, choć dane dotyczące przepływów i wskaźnika TICKQ wskazują na przewagę sprzedaży. Cena NDX znajduje się obecnie bezpośrednio pod najbliższym oporem, a wsparcie znajduje się poniżej aktualnego poziomu.</p>
 <h3>⏱️ [2026-12-08 17:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26504.78</strong> (+0.18%; od poprzedniego wpisu +19.98 pkt) · NQ <strong>26532.75</strong> (+0.16%; +13.75 pkt) · QQQ <strong>645.21 USD</strong> (+0.16%)</li>
