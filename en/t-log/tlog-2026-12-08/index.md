@@ -1,6 +1,6 @@
 # M15: 2026-12-08
 
-Date: 2026-12-08 19:44
+Date: 2026-12-08 19:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-08/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.08 [EN]</h1>
+<h3>⏱️ [2026-12-08 19:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>26632.12</strong> (+0.67%; since the previous entry -20.69 pts) · NQ <strong>26669.00</strong> (+0.67%; -19.00 pts) · QQQ <strong>648.44 USD</strong> (+0.67%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>-42.68 M</strong> [sell-off] · CVD NQ <strong>9.89 K</strong> [demand test] (since the previous entry +0.56 K) · CVD QQQ <strong>-416 K</strong> [supply test] · TICKQ <strong>113</strong> [accumulation] · SMA200 average <strong>16.39</strong> [demand test] (-1.47) · direction gauge <strong>-28</strong> (±100 scale; +0)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>37.50 trillion USD</strong> (since the previous entry +0.00 trillion USD) · share of companies above 1 trillion USD <strong>65.3%</strong> (+0.0 pp) · average share price <strong>272.76 USD</strong> (+0.01 USD) · QQQ options: implied volatility <strong>27.57%</strong>, put/call <strong>1.04</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>26550–26570</strong> (0.23% lower) · nearest above the price <strong>26670–26690</strong> (0.14% higher)</li>
+</ul>
+<p>The TICKQ indicator suggests accumulation, which creates a divergence from the direction of flows in other instruments. Price is currently located close to resistance above and support below.</p>
 <h3>⏱️ [2026-12-08 19:44] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>26652.81</strong> (+0.75%; since the previous entry +18.24 pts) · NQ <strong>26688.00</strong> (+0.75%; +21.00 pts) · QQQ <strong>648.97 USD</strong> (+0.74%)</li>
