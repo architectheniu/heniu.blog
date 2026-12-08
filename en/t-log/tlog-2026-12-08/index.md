@@ -1,6 +1,6 @@
 # M15: 2026-12-08
 
-Date: 2026-12-08 18:44
+Date: 2026-12-08 18:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-08/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.08 [EN]</h1>
+<h3>⏱️ [2026-12-08 18:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>26678.35</strong> (+0.85%; since the previous entry +43.31 pts) · NQ <strong>26710.00</strong> (+0.83%; +41.50 pts) · QQQ <strong>649.50 USD</strong> (+0.83%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>-28.6 M</strong> [sell-off] · CVD NQ <strong>11.8 K</strong> [accumulation] (since the previous entry +3.10 K) · CVD QQQ <strong>-215.76 K</strong> [supply test] · TICKQ <strong>144</strong> [accumulation] · SMA200 average <strong>25.88</strong> [accumulation] (-0.38) · direction gauge <strong>5</strong> (±100 scale; +25)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>37.48 trillion USD</strong> (since the previous entry +0.14 trillion USD) · share of companies above 1 trillion USD <strong>65.3%</strong> (-2.6 pp) · average share price <strong>272.89 USD</strong> (+0.50 USD) · QQQ options: implied volatility <strong>27.93%</strong>, put/call <strong>1.00</strong></li>
+<li><strong>Volume zones from session profiles:</strong> price inside the zone <strong>26670–26690</strong> · nearest below the price <strong>26550–26570</strong> (0.41% lower) · nearest above the price <strong>26810–26830</strong> (0.49% higher)</li>
+</ul>
+<p>Indices are posting gains, even though cash flows in NDX indicate a sell-off, and in QQQ indicate a supply test. The weight of mega-cap companies in the basket has decreased, while the average share price has risen. The current price is in a volume zone, and the nearest support and resistance lie at a similar distance from the price.</p>
 <h3>⏱️ [2026-12-08 18:44] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>26635.04</strong> (+0.68%; since the previous entry +54.48 pts) · NQ <strong>26668.50</strong> (+0.67%; +53.50 pts) · QQQ <strong>648.49 USD</strong> (+0.67%)</li>
