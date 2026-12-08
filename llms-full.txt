@@ -7,6 +7,84 @@ Sekcje: M15 (dawniej T-Log, /t-log/), H1 (dawniej H-Log, /h-log/), Fundamenty (d
 
 ---
 
+## Log #0248: Podsumowanie sesji 2026-12-08: NDX 26693.75 (+0.90%)
+
+Data: 2026-12-08 22:04
+Adres: https://heniu.blog/posts/log-0248/
+
+
+**Data sesji:** 2026-12-08
+
+> *Zamknięcie sesji 2026-12-08: NDX 26693.75 (+0.90%), NQ 26691.25 (+0.76%), QQQ 649.66 (+0.86%).*
+
+---
+
+### Przebieg sesji
+
+**Otwarcie i główny ruch dnia.** Sesja rozpoczęła się o 9:30 ET (15:30 PL) od poziomu NDX 26544.37 i NQ 26610.00. W pierwszych 30 minutach NDX wzrósł o 66.33 pkt (+0.25%) do 26610.70, a NQ wzrósł o 25.50 pkt (+0.10%) do 26635.50. Maksimum sesji odnotowano o 9:50 ET (15:50 PL) na poziomie NDX 26785.72 i NQ 26813.25, natomiast minimum wystąpiło o 11:04 ET (17:04 PL) na poziomie NDX 26457.45 i NQ 26485.25. Zamknięcie NDX na poziomie 26693.75 znajduje się 91.97 pkt poniżej maksimum oraz 236.30 pkt powyżej minimum.
+
+**Przepływy i szerokość rynku.** Kierunki przepływu skumulowanego (CVD) na zamknięciu były rozbieżne: NDX odnotował ujemny wynik -217,41 M, NQ dodatni 2,27 K, a QQQ ujemny -836,8 K. Szerokość rynku TICKQ na zamknięciu wyniosła 47.00, przy średniej SMA200 na poziomie 9.13. Udział spółek powyżej 1 bln USD w kapitalizacji koszyka wyniósł 65.35%.
+
+**Końcówka sesji, opcje i spółki.** W ostatniej godzinie sesji NDX wzrósł o 21.12 pkt (+0.08%) do poziomu 26693.75. Anomalia na zamknięciu (MOC) wyniosła -30,17 M. Zmienność implikowana (IV) dla opcji na QQQ wynosiła 27.27%, a stosunek put/call wyniósł 1.13. Saldo transakcji insiderów z ostatnich 5 sesji wyniosło -2,04 mln USD dla spółek powyżej 1 bln USD oraz -506,10 mln USD dla całego Nasdaq-100.
+
+**Bilans dnia.** Indeks Nasdaq-100 zamknął się z wynikiem +0.90% na poziomie 26693.75.
+
+---
+
+### Telemetria Zamknięcia
+
+* **Indeks Nasdaq-100 (NDX):** zamknięcie **26693.75 (+0.90%)**
+    * Przepływ skumulowany (CVD): **−217,41 M [panika]**
+    * Anomalia na zamknięciu (MOC): **-30,17 M**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **50.92%**
+    * Zejście od najwyższego zamknięcia zapisanego przez Henia: **-14.52%** (najwyższe zamknięcie: **31226.82**, 2026-10-06)
+
+* **Kontrakt terminowy NQ:** zamknięcie **26691.25 (+0.76%)**
+    * Przepływ skumulowany (CVD): **2,27 K [test popytu]**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **43.09%**
+
+* **ETF QQQ:** zamknięcie **649.66 (+0.86%)**
+    * Przepływ skumulowany (CVD): **−836,8 K [test podaży]**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **50.28%**
+
+* **Szerokość rynku (TICKQ):** odczyt na zamknięciu **47.00 [test popytu]**
+    * Średnia 200 odczytów (SMA200): **9.13 [test popytu]**
+
+* **Opcje na QQQ:**
+    * Zmienność implikowana (IV): **27.27%**
+    * Stosunek put/call (otwarte pozycje, OI): **1.13**
+
+* **Koszyk Nasdaq-100:**
+    * Łączna kapitalizacja: **37.55 bln USD** (zmiana od poprzedniego zamknięcia: **+0.49 bln USD**)
+    * Udział spółek powyżej 1 bln USD w kapitalizacji koszyka: **65.35%** (zmiana: **+0.15 pkt proc.**)
+    * Średnia cena akcji w koszyku: **$273.55** (zmiana: **+$2.30**)
+    * Zmiany w grupie spółek powyżej 1 bln USD: **bez zmian**
+
+---
+
+[Zobacz ten dzień jako Kosmiczną opowieść →](/kosmiczna-opowiesc/opowiesc-0248/)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Podsumowanie sesji Nasdaq-100 2026-12-08",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
+}
+</script>
+
+
+---
+
 ## Fundamenty #0107: Zgłoszenia spółek: CoreWeave, Space Exploration Technologies, Tesla; transakcje insiderów
 
 Data: 2026-12-08 10:10
@@ -1385,84 +1463,6 @@ Układ znajduje się w fazie gwałtownej dekompresji. Wysoka zmienność (IV) i 
     "name": "Heniu.blog"
   },
   "about": "Algorithmic Trading, Order Flow Cosmology, Market Microstructure, macro, weekly-report"
-}
-</script>
-
-
----
-
-## Log #0234: Podsumowanie sesji 2026-11-20: NDX 25033.41 (-5.61%)
-
-Data: 2026-11-20 22:04
-Adres: https://heniu.blog/posts/log-0234/
-
-
-**Data sesji:** 2026-11-20
-
-> *Zamknięcie sesji 2026-11-20: NDX 25033.41 (-5.61%), NQ 25274.25 (-4.99%), QQQ 610.04 (-5.41%).*
-
----
-
-### Przebieg sesji
-
-**Otwarcie i główny ruch dnia.** Sesja rozpoczęła się o 9:30 ET (15:30 PL) przy poziomie NDX 26187.19 i NQ 26262.00. W pierwszych 30 minutach indeksy odnotowały wzrosty, osiągając o 10:00 ET (16:00 PL) maksimum na poziomie NDX 26412.56 i NQ 26493.00. Następnie nastąpił spadek do minimum w godzinie 15:56 ET (21:56 PL), które wyniosło NDX 24919.01 i NQ 24984.50. Zamknięcie NDX na poziomie 25033.41 znajduje się 1379.15 pkt poniżej maksimum i 114.40 pkt powyżej minimum.
-
-**Przepływy i szerokość rynku.** Kierunek przepływu skumulowanego (CVD) dla NDX, NQ oraz QQQ był ujemny, co oznacza zgodność kierunków na wszystkich trzech instrumentach. Szerokość rynku TICKQ na zamknięciu wyniosła -462.00, co przy średniej SMA200 na poziomie -231.66 wskazuje na ekstremalnie ujemną szerokość. Spółki powyżej 1 bln USD stanowiły 68.95% kapitalizacji koszyka.
-
-**Końcówka sesji, opcje i spółki.** W ostatniej godzinie sesji NDX spadło o 249.91 pkt do poziomu zamknięcia. Na zamknięciu odnotowano anomalię MOC w wysokości +71,99 M, a zmienność implikowana (IV) dla opcji na QQQ wyniosła 40.88% przy stosunku put/call na poziomie 1.01. W spółkach INTU i ROST ogłoszono wyniki finansowe oraz wytyczne zarządu, a w PYPL nastąpiła zmiana w zarządzie.
-
-**Bilans dnia.** Indeks Nasdaq-100 zamknął się ze spadkiem o 5.61%.
-
----
-
-### Telemetria Zamknięcia
-
-* **Indeks Nasdaq-100 (NDX):** zamknięcie **25033.41 (-5.61%)**
-    * Przepływ skumulowany (CVD): **−166,48 M [panika]**
-    * Anomalia na zamknięciu (MOC): **+71,99 M**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **225.71%**
-    * Zejście od najwyższego zamknięcia zapisanego przez Henia: **-19.83%** (najwyższe zamknięcie: **31226.82**, 2026-10-06)
-
-* **Kontrakt terminowy NQ:** zamknięcie **25274.25 (-4.99%)**
-    * Przepływ skumulowany (CVD): **−120,01 K [panika]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **162.05%**
-
-* **ETF QQQ:** zamknięcie **610.04 (-5.41%)**
-    * Przepływ skumulowany (CVD): **−8,9 M [panika]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **221.86%**
-
-* **Szerokość rynku (TICKQ):** odczyt na zamknięciu **-462.00 [załamanie rynku]**
-    * Średnia 200 odczytów (SMA200): **-231.66 [ekstremalnie ujemna szerokość]**
-
-* **Opcje na QQQ:**
-    * Zmienność implikowana (IV): **40.88%**
-    * Stosunek put/call (otwarte pozycje, OI): **1.01**
-
-* **Koszyk Nasdaq-100:**
-    * Łączna kapitalizacja: **35.84 bln USD** (zmiana od poprzedniego zamknięcia: **-1.89 bln USD**)
-    * Udział spółek powyżej 1 bln USD w kapitalizacji koszyka: **68.95%** (zmiana: **+2.70 pkt proc.**)
-    * Średnia cena akcji w koszyku: **$253.50** (zmiana: **$-18.64**)
-    * Zmiany w grupie spółek powyżej 1 bln USD: **powyżej 1 bln USD weszły: WMT**
-
----
-
-[Zobacz ten dzień jako Kosmiczną opowieść →](/kosmiczna-opowiesc/opowiesc-0234/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Podsumowanie sesji Nasdaq-100 2026-11-20",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
 }
 </script>
 
