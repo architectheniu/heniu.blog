@@ -1,6 +1,6 @@
 # M15: 2026-12-08
 
-Date: 2026-12-08 15:29
+Date: 2026-12-08 15:44
 URL: https://heniu.blog/en/t-log/tlog-2026-12-08/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.08 [EN]</h1>
+<h3>⏱️ [2026-12-08 15:44] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>26674.30</strong> (+0.84%) · NQ <strong>26708.75</strong> (+0.82%; since the previous entry +111.25 pts) · QQQ <strong>649.48 USD</strong> (+0.82%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>-32.17 M</strong> [sell-off] · CVD NQ <strong>19.56 K</strong> [accumulation] (since the previous entry +18.32 K) · CVD QQQ <strong>503.06 K</strong> [demand test] · TICKQ <strong>-69</strong> [sell-off] · SMA200 average <strong>42.52</strong> [accumulation] · direction gauge <strong>15</strong> (±100 scale; +40)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>37.15 trillion USD</strong> · share of companies above 1 trillion USD <strong>65.2%</strong> · average share price <strong>273.13 USD</strong> · QQQ options: implied volatility <strong>28.69%</strong>, put/call <strong>0.80</strong></li>
+<li><strong>Volume zones from session profiles:</strong> price inside the zone <strong>26670–26690</strong> · nearest below the price <strong>26550–26570</strong> (0.39% lower) · nearest above the price <strong>26810–26830</strong> (0.51% higher)</li>
+</ul>
+<p>The NQ contract price rose, which occurred after a series of upward-directed flow alarms and after breaking the US100 ecosystem HVN level. The CVD value for NQ also rose since the previous entry, while the CVD for NDX indicates a sell-off. The nearest resistance is located above the current price, and support is located below.</p>
+<p><strong>Flow alarms since the previous Log:</strong> 15:30 sudden NQ flow down; NQ flow ignition; 15:37 sudden NQ flow up; NQ flow ignition; 15:42 sudden NQ flow up; NQ flow ignition.</p>
 <h3>⏱️ [2026-12-08 15:29] · Futures (outside regular trading hours)</h3>
 <ul>
 <li><strong>NQ contract:</strong> <strong>26597.50</strong> (+0.41%; since the previous entry +5.25 pts, +0.02%) · share of the average daily range (ADR) used <strong>34.79%</strong></li>

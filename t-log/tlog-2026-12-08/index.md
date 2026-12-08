@@ -1,6 +1,6 @@
 # M15: 2026-12-08
 
-Data: 2026-12-08 15:29
+Data: 2026-12-08 15:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-08/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.08</h1>
+<h3>⏱️ [2026-12-08 15:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26674.30</strong> (+0.84%) · NQ <strong>26708.75</strong> (+0.82%; od poprzedniego wpisu +111.25 pkt) · QQQ <strong>649.48 USD</strong> (+0.82%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-32.17 M</strong> [wyprzedaż] · CVD NQ <strong>19.56 K</strong> [akumulacja] (od poprzedniego wpisu +18.32 K) · CVD QQQ <strong>503.06 K</strong> [test popytu] · TICKQ <strong>-69</strong> [wyprzedaż] · średnia SMA200 <strong>42.52</strong> [akumulacja] · wskaźnik kierunku <strong>15</strong> (skala ±100; +40)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.15 bln USD</strong> · udział spółek powyżej 1 bln USD <strong>65.2%</strong> · średnia cena akcji <strong>273.13 USD</strong> · opcje QQQ: zmienność implikowana <strong>28.69%</strong>, put/call <strong>0.80</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>26670–26690</strong> · najbliższa poniżej ceny <strong>26550–26570</strong> (0.39% niżej) · najbliższa powyżej ceny <strong>26810–26830</strong> (0.51% wyżej)</li>
+</ul>
+<p>Cena kontraktu NQ wzrosła, co nastąpiło po serii alarmów przepływu skierowanych w górę oraz po przełamaniu poziomu HVN ekosystemu US100. Wartość CVD dla NQ również wzrosła w porównaniu do poprzedniego wpisu, podczas gdy CVD dla NDX wskazuje na wyprzedaż. Najbliższy opór znajduje się powyżej obecnej ceny, a wsparcie znajduje się poniżej.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 15:30 nagły przepływ NQ w dół; zapłon przepływu NQ; 15:37 nagły przepływ NQ w górę; zapłon przepływu NQ; 15:42 nagły przepływ NQ w górę; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-08 15:29] · Kontrakty terminowe (poza sesją regularną)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>26597.50</strong> (+0.41%; od poprzedniego wpisu +5.25 pkt, +0.02%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>34.79%</strong></li>
