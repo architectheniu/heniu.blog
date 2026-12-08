@@ -1,6 +1,6 @@
 # H1: 2026-12-08
 
-Date: 2026-12-08 14:08
+Date: 2026-12-08 15:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-08/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.08 [EN]</h1>
+<h3>📈 [2026-12-08 15:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market situation and the NQ contract:</strong> The market is in the futures session. NQ contracts are trading at 26581.50 (+0.34%), showing a demand test with cumulative flow (CVD) at the level of 1.62 K. This relates to the closing levels of the cash session (Spot), where NDX closed at 26455.24 (-1.64%), and QQQ at 644.06 (-1.57%).</li>
+<li><strong>Flow and sentiment analysis:</strong> The aggregate direction gauge is -25, indicating a dominance of capital distribution. In the cash session (Spot), strong supply pressure was recorded (CVD NDX: -350,33 M), which, with an index drop of -1.64%, suggests the execution of sell orders.</li>
+<li><strong>Support and resistance levels:</strong> Key volume nodes for the NDX index are located in the support zone 26380–26400 (0.4% volume) and in the resistance zone 26520–26540 (0.8% volume). The current price of NQ contracts is above the resistance zone from the cash session (Spot).</li>
+<li><strong>QQQ options market:</strong> Implied volatility (IV) is 28.88%, and the Put/Call Volume Ratio is at the level of 0.75, indicating a moderate dominance of long positions in options. The market-expected range of movement within QQQ is between 631.87 and 656.45.</li>
+<li><strong>Technical context:</strong> The current drawdown from Heniu's peak on 03.12 (27745.91) is -4.65% (-1291 pts). This is a regular correction, deeper than 40% of historical corrections in the analyzed period.</li>
+</ul>
+<p>H-Log Report: 2026-12-08 15:07</p>
 <h3>📈 [2026-12-08 14:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
