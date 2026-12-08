@@ -1,6 +1,6 @@
 # M15: 2026-12-08
 
-Data: 2026-12-08 21:59
+Data: 2026-12-08 22:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-08/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.08 [PT-BR]</h1>
+<h3>⏱️ [2026-12-08 22:29] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>26692.00</strong> (+0.76%; desde a entrada anterior -55.25 pts, -0.21%) · parcela da amplitude média diária (ADR) utilizada <strong>43.09%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>2.5 K</strong> [teste de demanda] (desde a entrada anterior -12.60 K) · indicador de direção <strong>-10</strong> (escala ±100; +18)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista na quarta-feira às 15:30 (horário da Polônia).</li>
+</ul>
+<p>O preço do contrato NQ caiu em relação à entrada anterior, e o fluxo CVD registrou uma redução significativa, o que indica um teste de demanda. Um novo nó de volume apareceu no mercado acima das cotações atuais, desempenhando o papel de resistência. O alerta de fluxo anterior registrou uma queda súbita no valor do contrato.</p>
+<p><strong>Alarmes de fluxo desde o Log anterior:</strong> 22:00 fluxo repentino de NQ para baixo; ignição de fluxo de NQ.</p>
 <h3>⏱️ [2026-12-08 21:59] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>26714.49</strong> (+0.98%; desde a entrada anterior +10.06 pts) · NQ <strong>26747.25</strong> (+0.97%; +11.75 pts) · QQQ <strong>650.46 USD</strong> (+0.98%)</li>
