@@ -1,6 +1,6 @@
 # H1: 2026-12-08
 
-Data: 2026-12-08 03:07
+Data: 2026-12-08 04:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-08/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.08</h1>
+<h3>📈 [2026-12-08 04:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku i sesji kasowej:</strong> Sesja regularna jest zamknięta. Indeks NDX zamknął się na poziomie 26455.24 (-1.64%), a ETF QQQ na poziomie 644.06 (-1.58%). Na rynku kontraktów terminowych NQ odnotowuje się obecnie wzrost o +0.55% (cena 26636.75) przy dodatnim przepływie CVD wynoszącym 1,8 K, co wskazuje na testowanie popytu w handlu pozagiełdowym.</li>
+<li><strong>Analiza przepływów i sentymentu:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi -10, co oznacza przewagę dystrybucji kapitału. Na zamknięciu sesji kasowej odnotowano silną presję sprzedażową na indeksie NDX (CVD: -350,33 M) oraz na funduszu QQQ (CVD: -926,95 K).</li>
+<li><strong>Rynek opcji:</strong> Implikowana zmienność (IV) wynosi 29.17%, a współczynnik Put/Call Ratio na poziomie 1.07 sugeruje lekką przewagę pozycji zabezpieczających (hedging) lub oczekiwanie na dalszą presję spadkową. Oczekiwany przez rynek zasięg ruchu w ramach opcji QQQ mieści się w przedziale 631.87 do 656.45 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Bieżące cofnięcie indeksu NDX od szczytu z dnia 03.12 (27745.91) wynosi -4.65% (-1291 pkt). Jest to zwykłe cofnięcie, głębsze niż w 40% historycznych przypadków. Najbliższe węzły wolumenu to wsparcie w strefie 26380–26400 (0.4% wolumenu) oraz opór w strefie 26520–26540 (0.8% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-08 04:07</p>
 <h3>📈 [2026-12-08 03:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
