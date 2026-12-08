@@ -7,6 +7,35 @@ Seções: M15 (antes T-Log, /t-log/), H1 (antes H-Log, /h-log/), Fundamentos (an
 
 ---
 
+## Fundamentos #0107: Relatórios de empresas: CoreWeave, Space Exploration Technologies, Tesla; transações de insiders
+
+Data: 2026-12-08 10:11
+Endereço: https://heniu.blog/pt-br/f-log/flog-2026-12-08-0107/
+
+
+CoreWeave (CRWV) apresentou o registro de prateleira S-3ASR.
+
+Space Exploration Technologies (SPCX) apresentou um relatório de outros eventos.
+
+Tesla (TSLA) apresentou um relatório de outros eventos.
+
+Insiders venderam ações no valor de 0,1 mi USD, incluindo 0,1 mi USD de planos 10b5-1; compras no mercado foram 0. A maior venda foi reportada pelos insiders da Western Digital (WDC): 0,1 mi USD.
+
+Cynthia L. Tregillis, conselheira jurídica principal e secretária corporativa da Western Digital (WDC), vendeu 432 ações no valor de 0,1 mi USD como parte do plano 10b5-1.
+
+Vidyadhara K. Gubbi, chefe de operações globais da Western Digital (WDC), transferiu para fins de impostos 1 765 ações no valor de 0,6 mi USD.
+
+Brian Scott Davis, diretor de vendas e marketing da Western Digital (WDC), transferiu para fins de impostos 883 ações no valor de 0,3 mi USD.
+
+Também foram reportadas outras 4 transações.
+
+Space Exploration Technologies (SPCX): 8-K: 8.01 outros eventos (Documento: 8-K 8.01; Data de submissão (hora EUA): 7.12; Conteúdo 8-K 8.01 (outro evento): citação (EN): „We previously disclosed that a special committee of our board of directors was evaluating a potential combination between SpaceX and Tesla.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/0001628280-26-077534-index.htm).
+
+Tesla (TSLA): 8-K: 8.01 outros eventos (Documento: 8-K 8.01; Data de submissão (hora EUA): 7.12; Conteúdo 8-K 8.01 (outro evento): citação (EN): „As previously disclosed, the Board of Directors of Tesla, Inc. (“Tesla”) had formed a special committee (the “Tesla Special Committee”) to explore deepening Tesla’s relationship with SpaceX, which could be through certain arrangements including without limitation a business combination.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/0001628280-26-077532-index.htm).
+
+
+---
+
 ## Log #0247: Resumo da sessão 2026-12-07: NDX 26453.67 (-1.64%)
 
 Data: 2026-12-07 22:04
@@ -1436,24 +1465,5 @@ Endereço: https://heniu.blog/pt-br/posts/log-0234/
   "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
 }
 </script>
-
-
----
-
-## Fundamentos #0091: Relatórios de empresas: Intuit, Alphabet; transações de insiders
-
-Data: 2026-11-20 10:10
-Endereço: https://heniu.blog/pt-br/f-log/flog-2026-11-20-0091/
-
-
-Intuit (INTU) apresentou um relatório sobre a celebração de um contrato importante de Asset Purchase Agreement e outros eventos.
-
-Alphabet (GOOGL) apresentou um formulário de prospecto de emissão.
-
-Insiders venderam ações em 19.11 por 19,0 mi USD, incluindo 17,8 mi USD de planos 10b5-1; compras no mercado foram 0. A maior venda foi reportada por insiders da Meta Platforms (META): 11,6 mi USD. A segunda maior venda foi reportada por insiders da CrowdStrike (CRWD): 4,5 mi USD.
-
-Intuit (INTU): 8-K: 1.01 contrato importante, 8.01 outros eventos (Documento: 8-K 1.01,8.01,9.01; Data de submissão (hora EUA): 19.11; Conteúdo 8-K 1.01 (celebração de um contrato importante): contrato: Asset Purchase Agreement; citação (EN): „On November 19, 2026, Intuit Inc. (“ Intuit ”) entered into an Equity and Asset Purchase Agreement (the “ Purchase Agreement ”) with Bending Spoons US Inc., a Delaware corporation (“ Purchaser ”) and an indirect subsidiary of Bending Spoons S.p.A., an Italian joint stock company ( società per azioni ) (“ Parent ”),…”; Conteúdo 8-K 8.01 (outro evento): citação (EN): „On November 19, 2026, Intuit issued a press release announcing entry into the Purchase Agreement.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/0001193125-26-468834-index.htm).
-
-Alphabet (GOOGL): formulário 424B5 (Documento: 424B5; Data de submissão (hora EUA): 19.11).
 
 

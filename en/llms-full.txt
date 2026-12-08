@@ -7,6 +7,35 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0107: Company filings: CoreWeave, Space Exploration Technologies, Tesla; insider transactions
+
+Date: 2026-12-08 10:10
+URL: https://heniu.blog/en/f-log/flog-2026-12-08-0107/
+
+
+CoreWeave (CRWV) filed an S-3ASR shelf registration.
+
+Space Exploration Technologies (SPCX) filed a report of other events.
+
+Tesla (TSLA) filed a report of other events.
+
+Insiders sold shares worth 0.1 million USD, including 0.1 million USD from 10b5-1 plans; market purchases were 0. The largest sale was reported by Western Digital (WDC) insiders: 0.1 million USD.
+
+Cynthia L. Tregillis, General Counsel and Corporate Secretary of Western Digital (WDC), sold 432 shares worth 0.1 million USD under a 10b5-1 plan.
+
+Vidyadhara K. Gubbi, Head of Global Operations at Western Digital (WDC), surrendered 1,765 shares worth 0.6 million USD for taxes.
+
+Brian Scott Davis, Sales and Marketing Director at Western Digital (WDC), surrendered 883 shares worth 0.3 million USD for taxes.
+
+4 other transactions were also reported.
+
+Space Exploration Technologies (SPCX): 8-K: 8.01 other events (Document: 8-K 8.01; Filing date (US time): 7.12; 8-K 8.01 content (other event): quote (EN): „We previously disclosed that a special committee of our board of directors was evaluating a potential combination between SpaceX and Tesla.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/0001628280-26-077534-index.htm).
+
+Tesla (TSLA): 8-K: 8.01 other events (Document: 8-K 8.01; Filing date (US time): 7.12; 8-K 8.01 content (other event): quote (EN): „As previously disclosed, the Board of Directors of Tesla, Inc. (“Tesla”) had formed a special committee (the “Tesla Special Committee”) to explore deepening Tesla’s relationship with SpaceX, which could be through certain arrangements including without limitation a business combination.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/0001628280-26-077532-index.htm).
+
+
+---
+
 ## Log #0247: SESSION REPORT 2026-12-07: NDX 26453.67 (-1.64%)
 
 Date: 2026-12-07 22:04
@@ -1436,24 +1465,5 @@ URL: https://heniu.blog/en/posts/log-0234/
   "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
 }
 </script>
-
-
----
-
-## Fundamentals #0091: Company filings: Intuit, Alphabet; insider transactions
-
-Date: 2026-11-20 10:10
-URL: https://heniu.blog/en/f-log/flog-2026-11-20-0091/
-
-
-Intuit (INTU) filed a report regarding the entry into a material Asset Purchase Agreement and other events.
-
-Alphabet (GOOGL) filed a prospectus form.
-
-Insiders on 19.11 sold shares for 19.0 million USD, including 17.8 million USD from 10b5-1 plans; market purchases amounted to 0. The largest sale was reported by Meta Platforms (META) insiders: 11.6 million USD. The second largest sale was reported by CrowdStrike (CRWD) insiders: 4.5 million USD.
-
-Intuit (INTU): 8-K: 1.01 material agreement, 8.01 other events (Document: 8-K 1.01,8.01,9.01; Filing date (US time): 19.11; 8-K content 1.01 (entry into a material agreement): agreement: Asset Purchase Agreement; quote (EN): „On November 19, 2026, Intuit Inc. (“ Intuit ”) entered into an Equity and Asset Purchase Agreement (the “ Purchase Agreement ”) with Bending Spoons US Inc., a Delaware corporation (“ Purchaser ”) and an indirect subsidiary of Bending Spoons S.p.A., an Italian joint stock company ( società per azioni ) (“ Parent ”),…”; 8-K content 8.01 (other event): quote (EN): „On November 19, 2026, Intuit issued a press release announcing entry into the Purchase Agreement.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/0001193125-26-468834-index.htm).
-
-Alphabet (GOOGL): form 424B5 (Document: 424B5; Filing date (US time): 19.11).
 
 
