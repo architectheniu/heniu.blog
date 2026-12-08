@@ -1,6 +1,6 @@
 # M15: 2026-12-08
 
-Data: 2026-12-08 22:29
+Data: 2026-12-08 22:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-08/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.08 [PT-BR]</h1>
+<h3>⏱️ [2026-12-08 22:59] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>26686.75</strong> (+0.74%; desde a entrada anterior -5.25 pts, -0.02%) · parcela da amplitude média diária (ADR) utilizada <strong>43.09%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>2.36 K</strong> [teste de demanda] (desde a entrada anterior -0.14 K) · indicador de direção <strong>-10</strong> (escala ±100; +0)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista na quarta-feira às 15:30 (horário da Polônia).</li>
+</ul>
+<p>Desde a entrada anterior o contrato NQ variou -5.25 pts (-0.02%) e negociou em uma faixa estreita de 26672.50–26690.75.</p>
 <h3>⏱️ [2026-12-08 22:29] · Futuros (fora do pregão regular)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>26692.00</strong> (+0.76%; desde a entrada anterior -55.25 pts, -0.21%) · parcela da amplitude média diária (ADR) utilizada <strong>43.09%</strong></li>
