@@ -1,6 +1,6 @@
 # H1: 2026-12-08
 
-Date: 2026-12-08 20:08
+Date: 2026-12-08 21:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-08/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.08 [EN]</h1>
+<h3>📈 [2026-12-08 21:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Flow and price analysis:</strong> The NDX index is rising by 0.94% to the level of 26702.81, however, the cumulative flow (CVD) for NDX shows selling pressure at -44.95 M. There is a divergence compared to the NQ futures contract (price 26733.75, +0.92%), where accumulation was recorded (CVD 12.85 K). The QQQ ETF, with a rise of 0.92% (price 650.05), is undergoing a supply test with CVD at -298.52 K. The flow direction gauge is -28, which indicates a predominance of capital distribution in the market.</li>
+<li><strong>Broad market:</strong> The TICKQ indicator is 223.00, which, with a SMA200 average at 14.59, indicates extremely strong buying pressure in the broad Nasdaq equity market.</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 27.69%, and the Put/Call ratio (PCR) is at 1.07, suggesting a slight predominance of hedging positions or expectation of higher volatility. The expected range of movement based on options volume (7,159,825) falls within the range of 633.20 to 655.12.</li>
+<li><strong>Technical context:</strong> The current drawdown from the NDX peak of 03.12 (27745.91) is -3.76% (-1043 pts). This is a classic drawdown, deeper than in 30% of historical corrections. The nearest resistance is located in the volume zone 26810–26830 (0.5% volume), while support is located in the 26670–26690 zone (0.3% volume).</li>
+</ul>
+<p>H-Log Report: 2026-12-08 21:07</p>
 <h3>📈 [2026-12-08 20:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
