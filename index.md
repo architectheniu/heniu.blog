@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [M15: 2026-12-09](https://heniu.blog/t-log/tlog-2026-12-09/index.md) (2026-12-09)
 - [H1: 2026-12-09](https://heniu.blog/h-log/hlog-2026-12-09/index.md) (2026-12-09)
 - [H1: 2026-12-08](https://heniu.blog/h-log/hlog-2026-12-08/index.md) (2026-12-08)
 - [M15: 2026-12-08](https://heniu.blog/t-log/tlog-2026-12-08/index.md) (2026-12-08)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [M15: 2026-11-24](https://heniu.blog/t-log/tlog-2026-11-24/index.md) (2026-11-24)
 - [Log #0237: Podsumowanie sesji 2026-11-24: NDX 26218.83 (-1.99%)](https://heniu.blog/posts/log-0237/index.md) (2026-11-24)
 - [Fundamenty #0094: Zgłoszenia spółek: NVIDIA, CrowdStrike, Advanced Micro Devices i inne; transakcje insiderów](https://heniu.blog/f-log/flog-2026-11-24-0094/index.md) (2026-11-24)
-- [Log #0236: Podsumowanie sesji 2026-11-23: NDX 26746.10 (+6.86%)](https://heniu.blog/posts/log-0236/index.md) (2026-11-24)
 
