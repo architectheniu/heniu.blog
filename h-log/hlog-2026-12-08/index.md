@@ -1,6 +1,6 @@
 # H1: 2026-12-08
 
-Data: 2026-12-08 02:07
+Data: 2026-12-08 03:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-08/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.08</h1>
+<h3>📈 [2026-12-08 03:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Kontrakty NQ notowane są obecnie na poziomie 26542.00 (+0.19%), co stanowi lekkie odbicie względem zamknięcia sesji regularnej, gdzie indeks NDX zamknął się na poziomie 26455.24 (-1.64%). Skumulowany przepływ (CVD) dla kontraktów NQ wynosi -620, co wskazuje na testowanie podaży w obecnej sesji.</li>
+<li><strong>Analiza przepływów i sentymentu:</strong> Wskaźnik kierunku przepływów wynosi -30, co oznacza przewagę dystrybucji kapitału. Na zamknięciu sesji regularnej odnotowano silną presję sprzedażową na rynku kasowym (CVD NDX = -350,33 M).</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 29.17%, a wskaźnik Put/Call Volume Ratio na poziomie 1.07 sugeruje lekką przewagę pozycji zabezpieczających (hedgingu) lub oczekiwanie na dalszą presję spadkową. Oczekiwany zasięg ruchu mieści się w przedziale 631.87 do 656.45 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Bieżąca cena znajduje się w pobliżu węzła wolumenu w strefie 26440–26460. Najbliższe wsparcie (strefa wolumenu 0.4%) znajduje się w przedziale 26380–26400, natomiast najbliższy opór (strefa wolumenu 0.8%) zlokalizowany jest w przedziale 26520–26540.</li>
+<li><strong>Kontekst korekty:</strong> Obecne cofnięcie od szczytu z dnia 03.12 (27745.91) wynosi -4.65% (-1291 pkt), co przy ATR na poziomie 742 pkt oznacza ruch o 1.7 średniego zakresu dnia. Korekta ta jest głębsza niż 40% historycznych korekcji w analizowanym okresie.</li>
+</ul>
+<p>Raport H-Log: 2026-12-08 03:07</p>
 <h3>📈 [2026-12-08 02:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
