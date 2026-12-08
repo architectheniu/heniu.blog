@@ -1,6 +1,6 @@
 # H1: 2026-12-08
 
-Data: 2026-12-08 10:09
+Data: 2026-12-08 11:09
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-08/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.08 [PT-BR]</h1>
+<h3>📈 [2026-12-08 11:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Análise dos contratos NQ e níveis de mercado</strong>: Os contratos NQ estão sendo negociados atualmente no nível 26611.50 (+0.46%), mostrando um teste de demanda com o fluxo acumulado CVD no nível 268. Diante do fechamento da sessão à vista (Spot), o preço dos contratos está acima do nível de fechamento do índice NDX (26455.24). A resistência mais próxima (nó de volume) está na zona 26520–26540, enquanto o suporte mais próximo está na zona 26380–26400.</li>
+<li><strong>Situação no mercado à vista (dados de fechamento)</strong>: O índice NDX fechou a sessão com resultado de -1.64% (26455.24), com um fluxo acumulado (CVD) extremamente negativo de -350,33 M, o que indica forte pressão de venda. O ETF QQQ fechou no nível 644.06 (-1.57%) com um teste de oferta (CVD: -926,95 K).</li>
+<li><strong>Sentimento e fluxos</strong>: O indicador de direção dos fluxos é -10, o que significa a predominância de distribuição de capital e sentimento de mercado negativo. O Recuo desde o pico do Heniu do índice NDX de 03.12 (27745.91) é de 4.65% (-1291 pts), o que classifica o movimento atual como um recuo comum (mediana de correções históricas).</li>
+<li><strong>Mercado de opções QQQ</strong>: Com volume de 7,781,459 e uma Put/Call Ratio no nível 1.07, o mercado mostra uma leve vantagem de posições de proteção (put). A volatilidade implícita (IV) é de 29.17%, e o alcance esperado de movimento para QQQ está no intervalo de 631.87 a 656.45.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-08 11:07</p>
 <h3>📈 [2026-12-08 10:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>

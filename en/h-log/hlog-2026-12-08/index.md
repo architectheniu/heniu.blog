@@ -1,6 +1,6 @@
 # H1: 2026-12-08
 
-Date: 2026-12-08 10:09
+Date: 2026-12-08 11:09
 URL: https://heniu.blog/en/h-log/hlog-2026-12-08/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.08 [EN]</h1>
+<h3>📈 [2026-12-08 11:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Analysis of NQ contracts and market levels</strong>: NQ contracts are currently trading at 26611.50 (+0.46%), showing a demand test with cumulative flow (CVD) at 268. In view of the close of the cash session, the contract price is above the Nasdaq-100 index (NDX) closing level (26455.24). The nearest resistance (volume node) is in the 26520–26540 zone, while the nearest support is in the 26380–26400 zone.</li>
+<li><strong>Cash market situation (closing data)</strong>: The NDX index closed the session with a result of -1.64% (26455.24), with an extreme negative cumulative flow (CVD) of -350,33 M, indicating strong selling pressure. The QQQ ETF closed at 644.06 (-1.57%) with a supply test (CVD: -926,95 K).</li>
+<li><strong>Sentiment and flows</strong>: The direction gauge is -10, which means an advantage of capital distribution and negative market sentiment. The current drawdown from Heniu's peak on 03.12 (27745.91) is 4.65% (-1291 pts), which classifies the current movement as a regular pullback (median of historical corrections).</li>
+<li><strong>QQQ options market</strong>: With a volume of 7,781,459 and a Put/Call Ratio at 1.07, the market shows a slight advantage of hedging positions (put). Implied volatility (IV) is 29.17%, and the expected price range for QQQ is between 631.87 and 656.45.</li>
+</ul>
+<p>H-Log Report: 2026-12-08 11:07</p>
 <h3>📈 [2026-12-08 10:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
