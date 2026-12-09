@@ -1,0 +1,19 @@
+# M15: 2026-12-10
+
+Data: 2026-12-10 00:29
+Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-10/
+Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+---
+
+
+<h1>T-LOG 2026.12.10 [PT-BR]</h1>
+<h3>⏱️ [2026-12-10 00:29] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>26885.25</strong> (+0.21%; desde a entrada anterior -24.50 pts, -0.09%) · parcela da amplitude média diária (ADR) utilizada <strong>63.12%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>23.61 K</strong> [acumulação] · indicador de direção <strong>40</strong> (escala ±100; desde a entrada anterior +0)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
+</ul>
+<p>Após o registro de um aumento súbito no fluxo, ocorreu um rompimento da resistência na forma de uma zona HVN. Simultaneamente, surgiu um novo nó de volume abaixo do preço atual, que agora serve como suporte. O preço do contrato NQ caiu em relação à entrada anterior, apesar da acumulação contínua do indicador CVD.</p>
+<p><strong>Alarmes de fluxo desde o Log anterior:</strong> 00:28 fluxo repentino de NQ para cima; ignição de fluxo NQ.</p>
+
