@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Date: 2026-12-09 20:08
+Date: 2026-12-09 21:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-09/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.09 [EN]</h1>
+<h3>📈 [2026-12-09 21:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Market situation and flows:</strong> The NDX index is trading at 26718.00 (+0.10%), with cumulative flow (CVD) at 76,85 M shares, indicating strong buying pressure in the cash market. The direction gauge is 63, confirming the dominance of capital inflow. However, there is a divergence between the cash market and NQ futures contracts (26742.25, +0.13%), where CVD is -3,63 K, suggesting a supply test in derivatives. The QQQ ETF (650.32, +0.09%) shows a demand test with CVD at 739,2 K. Market breadth (TICKQ) is at 445.00, significantly above the SMA200 average of -6.91.</p>
+</li>
+<li>
+<p><strong>Options analysis:</strong> On the QQQ options market, a volume of 4,665,876 contracts was recorded with implied volatility (IV) at 27.41%. The Put/Call Volume Ratio is 1.16, indicating a prevalence of Put positions and potentially suggesting hedging by investors. The expected range of movement in the near term is between 630.36 and 657.96 points.</p>
+</li>
+<li>
+<p><strong>Technical context and levels:</strong> The current drawdown from Heniu's peak on 03.12 (27745.91) is -3.70% (-1028 pts). This is a classic drawdown that falls within standard historical correction ranges. The nearest support zone (volume node) is in the 26690–26710 range (0.7% volume). A nearby resistance zone is above the price, in the 26750–26770 range (0.4% volume).</p>
+</li>
+</ul>
+<p>H-Log Report: 2026-12-09 21:07</p>
 <h3>📈 [2026-12-09 20:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>

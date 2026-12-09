@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Data: 2026-12-09 20:08
+Data: 2026-12-09 21:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.09 [PT-BR]</h1>
+<h3>📈 [2026-12-09 21:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Situação de mercado e fluxos:</strong> O Índice NDX está sendo negociado no nível 26718.00 (+0.10%), com o fluxo acumulado (CVD) no nível de 76,85 mi de ações, o que indica uma forte pressão de compra no mercado à vista. O indicador de direção dos fluxos é 63, o que confirma a dominância da entrada de capital. No entanto, ocorre uma divergência entre o mercado à vista e os contratos futuros NQ (26742.25, +0.13%), onde o CVD é de -3,63 K, o que sugere um teste de oferta nos derivativos. O ETF QQQ (650.32, +0.09%) mostra um teste de demanda com CVD no nível de 739,2 K. A Amplitude de mercado (TICKQ) está no nível 445.00, significativamente acima da média SMA200 de -6.91.</p>
+</li>
+<li>
+<p><strong>Análise de opções:</strong> No mercado de opções QQQ, foi registrado um volume de 4,665,876 contratos com a volatilidade implícita (IV) no nível de 27.41%. O Put/Call Volume Ratio é de 1.16, o que indica a predominância de posições do tipo Put e pode sugerir a construção de hedge pelos investidores. O alcance esperado do movimento em um futuro próximo está na faixa de 630.36 a 657.96 pontos.</p>
+</li>
+<li>
+<p><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico do Heniu do índice NDX desde o dia 03.12 (27745.91) é de -3.70% (-1028 pts). Este é um recuo clássico que se enquadra nos intervalos padrão de correções históricas. A zona de suporte mais próxima (nódulo de volume) está na faixa de 26690–26710 (0.7% de volume). A zona de resistência próxima está acima do preço, na faixa de 26750–26770 (0.4% de volume).</p>
+</li>
+</ul>
+<p>Relatório H-Log: 2026-12-09 21:07</p>
 <h3>📈 [2026-12-09 20:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
