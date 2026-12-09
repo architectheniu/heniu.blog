@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Data: 2026-12-09 00:07
+Data: 2026-12-09 01:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.09</h1>
+<h3>📈 [2026-12-09 01:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja na kontraktach NQ:</strong> Kontrakty terminowe NQ notowane są przy cenie 26598.00 (-0.43%), co wskazuje na testowanie podaży. Zbiorczy wskaźnik kierunku przepływów wynosi -30, co oznacza przewagę dystrybucji kapitału na rynku.</li>
+<li><strong>Dane z zamknięcia sesji kasowej:</strong> Indeks NDX zamknął się na poziomie 26693.75 (+0.90%), jednak skumulowany przepływ (CVD) na rynku kasowym wyniósł -217,41 M, co wskazuje na silną presję sprzedażową (panikę) przy zamknięciu. ETF QQQ zamknął się na poziomie 649.66 (+0.86%) z odczytem CVD na poziomie -836,8 K, co potwierdza test podaży.</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 27.32%, a wskaźnik Put/Call Volume Ratio na poziomie 1.12 sugeruje przewagę pozycji zabezpieczających (hedgingu) lub oczekiwanie na spadki. Przy wolumenie 8,563,620, oczekiwany zasięg ruchu mieści się w przedziale 630.36 do 657.96 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Bieżąca cena NQ znajduje się w pobliżu wsparcia wynikającego z węzła wolumenu w strefie 26630–26650 (0.6% wolumenu). Opór znajduje się w strefie 26750–26770 (0.4% wolumenu). Całkowite cofnięcie indeksu NDX od szczytu z dnia 03.12 (27745.91) wynosi obecnie -3.79% (-1052 pkt), co klasyfikuje obecną sytuację jako zwykłe cofnięcie.</li>
+</ul>
+<p>Raport H-Log: 2026-12-09 01:07</p>
 <h3>📈 [2026-12-09 00:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
