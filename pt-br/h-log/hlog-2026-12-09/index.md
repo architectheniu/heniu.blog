@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Data: 2026-12-09 03:08
+Data: 2026-12-09 04:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.09 [PT-BR]</h1>
+<h3>📈 [2026-12-09 04:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Análise dos contratos NQ e níveis de fechamento:</strong> Os contratos NQ estão sendo negociados a um preço de 26454.00 (-0.97%), o que constitui um teste de oferta com o fluxo acumulado CVD no nível de -5,85k. Em relação ao fechamento do pregão regular, o índice NDX fechou no nível de 26687.00 (+0.90%), e o ETF QQQ no nível de 649.66 (+0.86%).</li>
+<li><strong>Fluxos de capital e sentimento:</strong> O indicador de direção agregado dos fluxos é de -30, o que indica a predominância de distribuição de capital. Apesar do aumento do preço do índice NDX no fechamento do pregão regular, foi registrada uma forte pressão de venda nos dados à vista (CVD NDX: -217,41 M), o que sugere uma grande intensidade de sell-off.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 27.32%, com volume de opções de 8,563,620. O Put/Call Ratio no nível de 1.12 indica a predominância de posições de proteção (hedging) ou expectativa de quedas. O alcance esperado do movimento do instrumento está no intervalo de 630.36 a 657.96.</li>
+<li><strong>Contexto técnico e zonas de volume:</strong> O recuo atual desde o pico do dia 03.12 (27745.91) é de -3.82% (-1059 pts), o que classifica o movimento como um recuo comum. A zona de suporte mais próxima (zona de volume) encontra-se no intervalo de 26630–26650, enquanto a resistência está no intervalo de 26690–26710.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-09 04:07</p>
 <h3>📈 [2026-12-09 03:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
