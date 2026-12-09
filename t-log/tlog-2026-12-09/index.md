@@ -1,6 +1,6 @@
 # M15: 2026-12-09
 
-Data: 2026-12-09 15:29
+Data: 2026-12-09 15:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.09</h1>
+<h3>⏱️ [2026-12-09 15:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26762.62</strong> (+0.27%) · NQ <strong>26796.50</strong> (+0.31%; od poprzedniego wpisu +199.25 pkt) · QQQ <strong>651.59 USD</strong> (+0.29%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>72.78 M</strong> [wystrzał rynku] · CVD NQ <strong>-8.19 K</strong> [test podaży] (od poprzedniego wpisu -2.26 K) · CVD QQQ <strong>386.61 K</strong> [test popytu] · TICKQ <strong>404</strong> [wystrzał rynku] · średnia SMA200 <strong>10.87</strong> [test popytu] · wskaźnik kierunku <strong>75</strong> (skala ±100; +105)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.51 bln USD</strong> · udział spółek powyżej 1 bln USD <strong>65.3%</strong> · średnia cena akcji <strong>275.48 USD</strong> · opcje QQQ: zmienność implikowana <strong>27.89%</strong>, put/call <strong>1.11</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>26750–26770</strong> · najbliższa poniżej ceny <strong>26690–26710</strong> (0.20% niżej) · najbliższa powyżej ceny <strong>26810–26830</strong> (0.18% wyżej)</li>
+</ul>
+<p>W tym samym czasie odnotowano nagłe przepływy kapitału w górę oraz wzrost wartości CVD dla indeksu NDX.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 15:30 nagły przepływ NQ w górę; zapłon przepływu NQ; 15:36 nagły przepływ NQ w górę; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-09 15:29] · Kontrakty terminowe (poza sesją regularną)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>26597.25</strong> (-0.43%; od poprzedniego wpisu -50.00 pkt, -0.19%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>33.36%</strong></li>
