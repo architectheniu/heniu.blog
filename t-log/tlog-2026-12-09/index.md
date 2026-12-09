@@ -1,6 +1,6 @@
 # M15: 2026-12-09
 
-Data: 2026-12-09 16:59
+Data: 2026-12-09 17:14
 Adres: https://heniu.blog/t-log/tlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.09</h1>
+<h3>⏱️ [2026-12-09 17:14] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26842.31</strong> (+0.57%; od poprzedniego wpisu +14.55 pkt) · NQ <strong>26872.25</strong> (+0.60%; +12.50 pkt) · QQQ <strong>653.51 USD</strong> (+0.58%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>93.39 M</strong> [euforia] · CVD NQ <strong>-9.68 K</strong> [test podaży] (od poprzedniego wpisu +2.74 K) · CVD QQQ <strong>533 K</strong> [test popytu] · TICKQ <strong>-99</strong> [wyprzedaż] · średnia SMA200 <strong>6.99</strong> [test popytu] (-0.22) · wskaźnik kierunku <strong>57</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.64 bln USD</strong> (od poprzedniego wpisu -0.04 bln USD) · udział spółek powyżej 1 bln USD <strong>65.0%</strong> (+0.0 pp) · średnia cena akcji <strong>275.85 USD</strong> (+0.25 USD) · opcje QQQ: zmienność implikowana <strong>26.77%</strong>, put/call <strong>1.03</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>26810–26830</strong> (0.05% niżej) · najbliższa powyżej ceny <strong>26890–26910</strong> (0.18% wyżej)</li>
+</ul>
+<p>Indeks NDX rośnie, podczas gdy szerokość rynku wskazuje na wyprzedaż. Występuje rozbieżność między dodatnim kierunkiem zmiany indeksu a ujemnym odczytem TICKQ. Najbliższy opór znajduje się powyżej obecnej ceny, a wsparcie jest zlokalizowane poniżej.</p>
 <h3>⏱️ [2026-12-09 16:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26827.76</strong> (+0.52%; od poprzedniego wpisu -15.70 pkt) · NQ <strong>26859.75</strong> (+0.55%; -11.75 pkt) · QQQ <strong>653.19 USD</strong> (+0.53%)</li>
