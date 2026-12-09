@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Data: 2026-12-09 05:08
+Data: 2026-12-09 06:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.09 [PT-BR]</h1>
+<h3>📈 [2026-12-09 06:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado e contratos NQ:</strong> O mercado está na sessão de futuros. Os contratos NQ estão sendo negociados ao preço de 26451.75 (-0.98%), o que, com o fluxo acumulado (CVD) em -4,92 K, indica um teste de oferta.</li>
+<li><strong>Fluxos de capital e sentimento:</strong> O indicador de direção agregado dos fluxos é -30, o que significa uma predominância de distribuição de capital. Apesar do fechamento da sessão à vista (Spot), foi registrada uma pressão de venda significativa no mercado NDX (CVD NDX: -217,41 M), o que, com o fechamento do índice em +0.90%, indica uma forte atividade de venda na fase final do pregão regular.</li>
+<li><strong>Análise de opções QQQ:</strong> O mercado de opções mostra uma predominância de posições vendidas (Put/Call Ratio = 1.12) com volume de 8,563,620. A volatilidade implícita (IV) é de 27.32%, e o intervalo de movimento esperado para QQQ situa-se entre 630.36 e 657.96. Esses dados sugerem a construção de proteção (hedging) contra uma potencial volatilidade.</li>
+<li><strong>Níveis técnicos:</strong> O recuo atual desde o pico do dia 03.12 (27745.91) é de -3.82% (-1059 pts). Trata-se de um recuo comum, que não excede os extremos históricos de correções. Os nós de volume mais próximos são suporte na zona de 26630–26650 e resistência na zona de 26690–26710.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-09 06:07</p>
 <h3>📈 [2026-12-09 05:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
