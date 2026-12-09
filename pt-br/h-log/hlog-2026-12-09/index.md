@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Data: 2026-12-09 15:08
+Data: 2026-12-09 16:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.09 [PT-BR]</h1>
+<h3>📈 [2026-12-09 16:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Situação de mercado e fluxos:</strong> O Índice NDX está subindo 0,69% para o nível 26875,98, com um forte fluxo acumulado (CVD) de 94,61 M. O indicador de direção dos fluxos é 50, o que significa um equilíbrio neutro entre a entrada e a saída de capital. Ocorre uma divergência entre o mercado à vista e o de futuros: os contratos NQ (26907,75, +0,73%) mostram um teste de oferta com CVD negativo (-998), enquanto o ETF QQQ (654,35, +0,71%) confirma um teste de demanda (CVD 925,53 K). A Amplitude de mercado (TICKQ) está fortemente comprada no nível 357,00 com uma média SMA200 de 11,40.</p>
+</li>
+<li>
+<p><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 27,18%, e a relação Put/Call (PCR) está em 0,77, o que indica a dominância de posições compradas (call) e um sentimento moderadamente otimista. O alcance esperado do movimento com base no volume de opções (360,789) situa-se no intervalo de 630,36 a 657,96 pontos.</p>
+</li>
+<li>
+<p><strong>Níveis técnicos:</strong> O Recuo desde o pico do Heniu do índice NDX de 03.12 (27745,91) é de -3,14% (-870 pts), o que classifica a correção atual como um recuo comum (abaixo da mediana das correções históricas). A resistência mais próxima encontra-se no nó de volume na zona 26890–26910 (0,9% do volume). O suporte direto foi identificado na zona 26810–26830 (0,4% do volume).</p>
+</li>
+</ul>
+<p>Relatório H-Log: 2026-12-09 16:07</p>
 <h3>📈 [2026-12-09 15:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
