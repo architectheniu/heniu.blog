@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Data: 2026-12-09 06:08
+Data: 2026-12-09 07:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.09 [PT-BR]</h1>
+<h3>📈 [2026-12-09 07:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação nos contratos NQ:</strong> O contrato futuro NQ está sendo negociado a um preço de 26439.75 (-1.02%), o que indica um teste de oferta. O indicador de direção do fluxo de mercado é -30, o que significa uma predominância de distribuição de capital.</li>
+<li><strong>Contexto da sessão à vista (Spot):</strong> O índice NDX encerrou o pregão regular no nível de 26687.00 (+0.90%), no entanto, o fluxo acumulado (CVD) foi de -217,41 M, o que indica uma forte pressão de venda durante a sessão. O ETF QQQ fechou a um preço de 649.66 (+0.86%) com um teste de oferta (CVD: -836,8 K).</li>
+<li><strong>Níveis técnicos:</strong> A zona de suporte mais próxima encontra-se no intervalo 26630–26650 (0.6% de volume), enquanto a resistência mais próxima é a zona 26690–26710 (0.7% de volume). O preço atual dos contratos NQ está abaixo dos níveis de fechamento da sessão à vista (Spot).</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 27.32%, e a relação Put/Call Volume Ratio é de 1.12, o que sugere um aumento na atividade de proteção contra quedas (hedging). O alcance esperado de movimento para o QQQ está no intervalo de 630.36 a 657.96 com um volume de opções de 8,563,620.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-09 07:07</p>
 <h3>📈 [2026-12-09 06:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
