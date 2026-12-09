@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Data: 2026-12-09 07:08
+Data: 2026-12-09 08:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,20 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.09 [PT-BR]</h1>
+<h3>📈 [2026-12-09 08:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado e fluxos:</strong> Atualmente a sessão de futuros está em curso. Os contratos NQ estão sendo negociados a um preço de 26443.50 (-1.01%), o que indica um teste de oferta. O indicador de direção de fluxos agregado é de -30, o que significa uma predominância de distribuição de capital. Foi observada uma anomalia significativa no mercado à vista (Spot): apesar do aumento do preço do índice NDX de 0.90%, o fluxo acumulado (CVD) foi de -217,74 M, o que sugere uma forte pressão de venda durante o pregão regular.</li>
+<li><strong>Análise de opções QQQ:</strong> O mercado de opções mostra dominância de posições vendidas, conforme evidenciado pelo Put/Call Volume Ratio de 1.12. A volatilidade implícita (IV) é de 27.32%, e o volume de negociação em opções é de 8,563,620. O alcance de movimento esperado pelo mercado está na faixa de 630.36 a 657.96 pontos.</li>
+<li><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico do Heniu do índice NDX desde 03.12 (27745.91) é de -3.79% (-1052 pts). Trata-se de um recuo comum, classificado como mais profundo do que 30% das correções históricas.</li>
+<li><strong>Zonas de volume (níveis de suporte/resistência):</strong><ul>
+<li><strong>Resistência:</strong> Zona 26750–26770 (0.4% de volume).</li>
+<li><strong>Suporte:</strong> A zona de suporte mais próxima está na faixa de 26630–26650 (0.6% de volume).</li>
+</ul>
+</li>
+</ul>
+<p>Relatório H-Log: 2026-12-09 08:07</p>
 <h3>📈 [2026-12-09 07:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
