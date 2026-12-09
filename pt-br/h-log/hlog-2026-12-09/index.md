@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Data: 2026-12-09 18:08
+Data: 2026-12-09 19:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.09 [PT-BR]</h1>
+<h3>📈 [2026-12-09 19:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de preços e fluxos:</strong> O Índice NDX está em 26723.12 (+0.12%), exibindo uma divergência significativa em relação aos contratos NQ (26754.00, +0.15%). Apesar do aumento no preço do NDX, o fluxo acumulado (CVD) no mercado à vista é de 70,93 M, o que, junto com o CVD negativo nos contratos NQ (-17,82 K), indica uma acumulação ativa no setor de ações com um sell-off simultâneo de instrumentos derivativos. O indicador de direção dos fluxos é 60, o que confirma a predominância da entrada de capital.</li>
+<li><strong>Amplitude de mercado e sentimento:</strong> O indicador TICKQ no nível de 86.00 (com a média SMA200 em -0.55) indica uma forte força relativa da amplitude de mercado da Nasdaq. O ETF QQQ está sendo negociado no nível de 650.64 (+0.14%) com um teste de demanda positivo (CVD: 81,35 K).</li>
+<li><strong>Análise de opções:</strong> No mercado de opções QQQ, registrou-se um volume de 3,006,778 com a volatilidade implícita (IV) no nível de 27.06%. O Put/Call Ratio é de 1.21, o que sugere um interesse aumentado em instrumentos do tipo Put, que podem servir para construção de hedge na direção atual do mercado. O alcance esperado do movimento situa-se no intervalo de 630.36 a 657.96.</li>
+<li><strong>Níveis técnicos:</strong> O Recuo desde o pico de 03.12 (27745.91) é de -3.69% (-1023 pts). Este é um recuo comum, dentro do intervalo de correções históricas. A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 26690–26710, enquanto a resistência está no intervalo 26750–26770.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-09 19:07</p>
 <h3>📈 [2026-12-09 18:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
