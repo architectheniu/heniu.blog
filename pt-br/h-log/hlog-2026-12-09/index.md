@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Data: 2026-12-09 17:08
+Data: 2026-12-09 18:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.09 [PT-BR]</h1>
+<h3>📈 [2026-12-09 18:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de preços e fluxos:</strong> O Índice NDX encontra-se no nível 26730.62 (+0.15%), com um fluxo acumulado CVD de 65,24 M de ações, o que indica uma forte entrada de capital no mercado à vista. Há uma divergência em relação ao contrato NQ (preço 26759.50, +0.17%), onde o CVD mostra um sell-off no nível de -15,62 K. O ETF QQQ é negociado a 650.75 (+0.16%) com um teste de demanda positivo (CVD 234,68 K). O indicador de direção de fluxos é 72, o que confirma a forte predominância da entrada de capital.</li>
+<li><strong>Amplitude de mercado e sentimento:</strong> O indicador TICKQ é -264.00 (com uma média SMA200 de 4.04), o que sinaliza pressão de oferta na amplitude de mercado de ações da Nasdaq, apesar das altas do índice principal.</li>
+<li><strong>Análise de opções:</strong> O mercado de opções QQQ, com volume de 2,469,657, indica a predominância de posições vendidas (Put/Call Ratio = 1.21), o que sugere a construção de proteção (hedging) contra quedas. A volatilidade implícita (IV) é de 26.92%, e o alcance esperado do movimento está na faixa de 630.36 a 657.96 pontos.</li>
+<li><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico do Heniu de NDX desde 03.12 (27745.91) é de -3.66% (-1015 pkt), o que classifica a correção atual como um recuo comum. A zona de suporte mais próxima encontra-se na faixa de 26690–26710, enquanto a zona de resistência é 26750–26770.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-09 18:07</p>
 <h3>📈 [2026-12-09 17:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
