@@ -7,6 +7,84 @@ Seções: M15 (antes T-Log, /t-log/), H1 (antes H-Log, /h-log/), Fundamentos (an
 
 ---
 
+## Log #0249: Resumo da sessão 2026-12-09: NDX 26852.23 (+0.60%)
+
+Data: 2026-12-09 22:04
+Endereço: https://heniu.blog/pt-br/posts/log-0249/
+
+
+**Data da sessão:** 2026-12-09
+
+> *Fechamento da sessão 2026-12-09: NDX 26852.23 (+0.60%), NQ 26954.50 (+0.90%), QQQ 653.84 (+0.61%).*
+
+---
+
+### Visão geral da sessão
+
+**Abertura e movimento principal do dia.** A sessão começou às 9:30 ET (15:30 PL) com valores de NDX 26575.23 e NQ 26621.50. Nos primeiros 30 minutos até as 10:00 ET (16:00 PL), o índice NDX subiu 253.07 pts (+0.95%) para 26828.30, e o NQ subiu 243.50 pts (+0.91%) para 26865.00. O máximo da sessão foi registrado às 10:09 ET (16:09 PL) no nível NDX 26909.41, enquanto o mínimo ocorreu mais tarde, às 15:21 ET (21:21 PL) no nível NDX 26366.39. O fechamento do NDX no nível 26852.23 está 57.18 pts abaixo do máximo e 485.84 pts acima do mínimo.
+
+**Fluxos e amplitude de mercado.** A direção do fluxo acumulado (CVD) foi positiva para NDX, NQ e QQQ, o que significa a conformidade das direções nesses três instrumentos. A leitura de TICKQ no fechamento foi de -309.00 colapso de mercado, e a média SMA200 foi de -10.35 teste de oferta. Empresas acima de 1 tri USD representaram 64.95% da capitalização da cesta.
+
+**Final da sessão, opções e empresas.** Na última hora da sessão, das 15:00 ET (21:00 PL) até o fechamento às 16:00 ET (22:00 PL), o índice NDX subiu 167.04 pts (+0.63%) para 26852.23. A Anomalia MOC no fechamento foi de +37,21 M. A volatilidade implícita (IV) para opções sobre QQQ foi de 27.95%, e a relação put/call (OI) foi de 1.14.
+
+**Balanço do dia.** O Índice Nasdaq-100 fechou com resultado de +0.60%.
+
+---
+
+### Telemetria de Fechamento
+
+* **Índice Nasdaq-100 (NDX):** fechamento **26852.23 (+0.60%)**
+    * Fluxo acumulado (CVD): **326,46 M [euforia]**
+    * Anomalia no fechamento (MOC): **+37,21 M**
+    * Utilização da amplitude diária média (ADR): **90.31%**
+    * Recuo desde o maior fechamento registrado pelo Heniu: **-14.01%** (maior fechamento: **31226.82**, 2026-10-06)
+
+* **Contrato futuro NQ:** fechamento **26954.50 (+0.90%)**
+    * Fluxo acumulado (CVD): **26,69 K [acumulação]**
+    * Utilização da amplitude diária média (ADR): **68.41%**
+
+* **ETF QQQ:** fechamento **653.84 (+0.61%)**
+    * Fluxo acumulado (CVD): **2,97 M [erupção de mercado]**
+    * Utilização da amplitude diária média (ADR): **88.99%**
+
+* **Amplitude de mercado (TICKQ):** leitura no fechamento **-309.00 [colapso de mercado]**
+    * Média de 200 leituras (SMA200): **-10.35 [teste de oferta]**
+
+* **Opções sobre QQQ:**
+    * Volatilidade implícita (IV): **27.95%**
+    * Relação put/call (posições abertas, OI): **1.14**
+
+* **Cesta Nasdaq-100:**
+    * Capitalização total: **37.32 tri USD** (mudança desde o fechamento anterior: **-0.21 tri USD**)
+    * Participação de empresas acima de 1 tri USD na capitalização da cesta: **64.95%** (mudança: **-0.43 p.p.**)
+    * Preço médio das ações na cesta: **$276.98** (mudança: **+$3.35**)
+    * Mudanças no grupo de empresas acima de 1 tri USD: **sem mudanças**
+
+---
+
+[Veja este dia como um Conto Cósmico →](/pt-br/kosmiczna-opowiesc/opowiesc-0249/)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Resumo da sessão Nasdaq-100 2026-12-09",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
+}
+</script>
+
+
+---
+
 ## Fundamentos #0108: Notificações de empresas: Meta Platforms, Advanced Micro Devices, T-Mobile US e outras; transações de insiders
 
 Data: 2026-12-09 10:11
@@ -1374,32 +1452,5 @@ A empresa projeta a receita no IV trimestre do ano fiscal 2027 em um nível de 1
 ### O que diz a diretoria
 
 A diretoria enfatizou que os resultados melhores do que o planejado são fruto da pressão sobre as vendas, da melhoria da margem bruta e de uma maior eficiência operacional. Segundo a diretoria, a segurança tornou-se o motor de propulsão, e a empresa está se tornando o ponto de entrada para a implementação de IA nas empresas. A diretoria acredita que o momento para a aquisição é o apropriado e aponta para preparativos de longo prazo para a integração da tecnologia. Segundo a diretoria, a combinação com a nova entidade permitirá tornar-se a maior empresa na área de segurança de IA.
-
-
----
-
-## Fundamentos #0092: Relatórios de empresas: PayPal, PepsiCo, Alphabet; transações de insiders
-
-Data: 2026-11-23 10:11
-Endereço: https://heniu.blog/pt-br/f-log/flog-2026-11-23-0092/
-
-
-PayPal (PYPL): 8-K: 5.02 mudanças na diretoria/conselho, 7.01 Reg FD (Documento: 8-K 5.02,7.01,9.01; Data de submissão (horário EUA): 20.11; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: presidente (President); tipo de mudança: saída (renúncia); data: 3.02.2027; pessoas: Claire Bramley; sucessor: indicado no documento; citação (EN): „On November 20, 2026, PayPal Holdings, Inc. (the “ Company ”) announced that the Board of Directors (the “ Board ”) of the Company appointed Claire Bramley, age 49, as Executive Vice President, Chief Financial Officer of the Company, effective as of February 3, 2027.”; Conteúdo 8-K 7.01 (comunicado (Reg FD)): citação (EN): „On November 20, 2026, the Company issued a press release announcing the appointment of Ms. Bramley as Chief Financial Officer of the Company and the departure of Ms. Miller.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/0001193125-26-469335-index.htm).
-
-PepsiCo (PEP) realizou registro shelf.
-
-Alphabet (GOOGL) submeteu materiais de oferta.
-
-Insiders em 20.11 venderam ações por 3,7 mi USD, incluindo 3,7 mi USD de planos 10b5-1; compras no mercado foram 0. A maior venda foi reportada por insiders da Cisco Systems (CSCO): 2,0 mi USD.
-
-Insiders da Amazon.com (AMZN) no período 23.08–20.11 venderam ações por 1,7 mi USD, com compras sendo 0.
-
-Insiders da Cisco Systems (CSCO) no período 23.08–20.11 venderam ações por 47,6 mi USD, com compras sendo 0.
-
-Insiders da Intuitive Surgical (ISRG) no período 23.08–20.11 venderam ações por 19,8 mi USD, com compras sendo 0.
-
-Insiders da Lumentum (LITE) no período 23.08–20.11 venderam ações por 28,8 mi USD, com compras sendo 0.
-
-PepsiCo (PEP): registro shelf S-3ASR (Documento: S-3ASR; Data de submissão (horário EUA): 20.11).
 
 
