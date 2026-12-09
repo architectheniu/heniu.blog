@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Data: 2026-12-09 04:07
+Data: 2026-12-09 05:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.09</h1>
+<h3>📈 [2026-12-09 05:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku i kontraktów NQ</strong>: Sesja regularna jest zamknięta; dane dla NDX, QQQ i TICKQ odzwierciedlają zamknięcie sesji kasowej. Kontrakty NQ notowane są obecnie na poziomie 26441.50 (-1.02%), co przy skumulowanym przepływie (CVD) na poziomie -5.8K wskazuje na testowanie podaży w handlu poza sesją.</li>
+<li><strong>Analiza sesji kasowej (zamknięcie)</strong>: Indeks NDX zamknął się na poziomie 26687.00 (+0.90%), jednak odnotowano znaczną anomalię w przepływach: skumulowany CVD dla NDX wyniósł -217.41M, co przy wzroście ceny sugeruje presję sprzedażową wewnątrz sesji. Wskaźnik kierunku przepływów wynosi -30, co potwierdza przewagę dystrybucji kapitału.</li>
+<li><strong>Poziomy techniczne i wolumen</strong>: Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 26630–26650. Opór zidentyfikowano w strefie 26690–26710. Obecna korekta od szczytu (27745.91) wynosi -3.82% (-1059 pkt), co mieści się w granicach zwykłego cofnięcia.</li>
+<li><strong>Rynek opcji QQQ</strong>: Put/Call Ratio wynosi 1.12, co wskazuje na przewagę pozycji typu Put i budowanie zabezpieczeń przed spadkami. Zmienność implikowana (IV) na poziomie 27.32% przy wolumenie 8,563,620 sugeruje oczekiwanie na większą zmitłość, z przewidywanym zakresem ruchu w granicach 630.36 do 657.96 punktów.</li>
+</ul>
+<p>Raport H-Log: 2026-12-09 05:07</p>
 <h3>📈 [2026-12-09 04:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
