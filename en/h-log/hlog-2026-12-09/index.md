@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Date: 2026-12-09 16:08
+Date: 2026-12-09 17:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-09/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.09 [EN]</h1>
+<h3>📈 [2026-12-09 17:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation and flows:</strong> The NDX index is rising by 0.64% to the level of 26863.19, with cumulative flow (CVD) at 94.26 M, indicating strong buying pressure. The direction gauge is 57, confirming the dominance of capital inflow. However, a divergence was noted between the cash market and NQ contracts (price 26894.00, +0.68%), where CVD is -8.42 K, suggesting a supply test on derivatives. Market breadth (TICKQ) is in a zone of strong selling pressure at -180.00.</li>
+<li><strong>QQQ options analysis:</strong> Options volume was 1 648 758, with a Put/Call Ratio at 1.03, indicating a near equilibrium between hedges and directional positions. Implied volatility (IV) is 26.79%, and the expected range of movement lies within the interval of 630.36 to 657.96 points.</li>
+<li><strong>Technical levels and correction:</strong> The current drawdown from Heniu's peak on 03.12 (27745.91) is 3.18% (-883 pts). This is a classic pullback of a regular nature. The nearest support zone is located in the volume zone 26810–26830 (0.4% volume), while resistance is located in the 26890–26910 range (0.9% volume).</li>
+</ul>
+<p>H-Log Report: 2026-12-09 17:07</p>
 <h3>📈 [2026-12-09 16:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>

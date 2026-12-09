@@ -1,6 +1,6 @@
 # H1: 2026-12-09
 
-Data: 2026-12-09 16:08
+Data: 2026-12-09 17:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-09/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.09 [PT-BR]</h1>
+<h3>📈 [2026-12-09 17:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> O Índice NDX está subindo 0,64% para o nível 26863,19, com o fluxo acumulado (CVD) no nível de 94,26 M, o que indica uma forte pressão de compra. O indicador de direção de fluxos é 57, o que confirma a predominância do influxo de capital. No entanto, foi observada uma divergência entre o mercado à vista e os contratos NQ (preço 26894,00, +0,68%), onde o CVD é de -8,42 K, o que sugere um teste de oferta nos derivativos. A amplitude de mercado (TICKQ) encontra-se em uma zona de forte pressão de venda no nível de -180,00.</li>
+<li><strong>Análise de opções QQQ:</strong> O volume de opções foi de 1 648 758, com o Put/Call Ratio no nível de 1,03, o que indica um equilíbrio próximo entre proteções e posições direcionais. A volatilidade implícita (IV) é de 26,79%, e o alcance esperado do movimento situa-se no intervalo de 630,36 a 657,96 pontos.</li>
+<li><strong>Níveis técnicos e correção:</strong> O recuo atual do Índice NDX desde o pico de 03.12 (27745,91) é de 3,18% (-883 pts). Trata-se de um recuo clássico de natureza comum. A zona de suporte mais próxima encontra-se no nó de volume 26810–26830 (0,4% de volume), enquanto a resistência está localizada no intervalo 26890–26910 (0,9% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-09 17:07</p>
 <h3>📈 [2026-12-09 16:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
