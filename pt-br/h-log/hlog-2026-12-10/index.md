@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 05:08
+Data: 2026-12-10 06:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.10 [PT-BR]</h1>
+<h3>📈 [2026-12-10 06:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>A sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação nos contratos NQ:</strong> Os contratos futuros NQ estão sendo negociados atualmente ao preço de 26611.25 (-1.01%), o que, com o fluxo acumulado CVD no nível de -8,14 K, indica um teste de oferta no atual pregão fora do pregão regular.</li>
+<li><strong>Dados do fechamento do pregão regular:</strong> O índice NDX fechou no nível de 26858.18 (+0.60%) com um fluxo acumulado (CVD) muito alto de 326,51 mi. O ETF QQQ fechou ao preço de 653.84 (+0.61%) com CVD no nível de 2,97 mi. Esses dados indicam uma forte acumulação de capital no mercado à vista antes do fechamento da sessão.</li>
+<li><strong>Análise de opções QQQ:</strong> O mercado de opções mostra um Put/Call Volume Ratio no nível de 1.12, o que sugere uma predominância de posições de proteção (hedging) ou a expectativa de pressão de venda. A volatilidade implícita (IV) é de 26.58%, e o mercado precifica o alcance esperado do movimento na faixa de 628.33 a 659.99 pontos.</li>
+<li><strong>Sentimento e níveis:</strong> O indicador de direção agregado de fluxos é 20, o que indica uma vantagem moderada de entrada de capital. O atual recuo do índice NDX desde o pico de 03.12 (27745.91) é de -3.20% (-888 pts). As zonas de suporte (volume) mais próximas encontram-se no intervalo 26790–26810, enquanto a zona de resistência encontra-se acima de 26890–26910.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-10 06:07</p>
 <h3>📈 [2026-12-10 05:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
