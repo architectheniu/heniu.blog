@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 12:07
+Data: 2026-12-10 13:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.10</h1>
+<h3>📈 [2026-12-10 13:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Analiza kontraktów NQ:</strong> Kontrakty terminowe NQ notowane są przy cenie 26606.50, co stanowi spadek o 1.03% względem zamknięcia. Skumulowany przepływ (CVD) dla kontraktów wynosi -10,34k, co wskazuje na aktywną wyprzedaż w handlu poza sesją regularną.</li>
+<li><strong>Kontekst sesji kasowej (Spot):</strong> Indeks NDX zamknął sesję na poziomie 26858.18 (+0.60%) z bardzo wysokim skumulowanym przepływem (CVD) wynoszącym 326,51 M, co przy wzroście ceny wskazuje na silną akumulację na rynku kasowym. ETF QQQ zamknął się na poziomie 653.84 (+0.61%) z CVD na poziomie 2,97 M.</li>
+<li><strong>Sentyment i opcje:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi 20, co sygnalizuje umiarkowaną przewagę napływu kapitału. Rynek opcji na QQQ przy wolumenie 6,842,985 wskazuje na stosunkowo wysoki popyt na opcje sprzedaży (Put/Call Ratio = 1.12), co przy zmienności implikowanej (IV) na poziomie 26.58% sugeruje budowanie pozycji zabezpieczających (hedging) przed potencjalną zmiennością. Oczekiwany zasięg ruchu wynosi od 628.33 do 659.99 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Obecna cena kontraktów NQ znajduje się poniżej strefy wsparcia z dnia 09.12 (26790–26810). Najbliższy istotny opór (węzeł wolumenu) znajduje się w przedziale 26890–26910. Od szczytu z dnia 03.12 (27745.91) odnotowano cofnięcie o 3.20% (-888 pkt), co klasyfikuje obecną sytuację jako zwykłe cofnięcie w ramach trendu.</li>
+</ul>
+<p>Raport H-Log: 2026-12-10 13:07</p>
 <h3>📈 [2026-12-10 12:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
