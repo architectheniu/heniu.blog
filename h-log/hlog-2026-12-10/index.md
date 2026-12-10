@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 16:07
+Data: 2026-12-10 17:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.10</h1>
+<h3>📈 [2026-12-10 17:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Analiza przepływów i ceny:</strong> Indeks NDX odnotował spadek o -1.77% (cena 26381.67), przy jednoczesnym skumulowanym napływie kapitału (CVD) na poziomie 86,38 M akcji. Występuje tu dywergencja między spadkiem ceny a silnym napływem kapitału na rynku kasowym, co może sugerować pasywną absorpcję podaży. Kontrastywne zachowanie prezentują kontrakty NQ, które spadły o -1.77% (cena 26405.00) przy ujemnym przepływie CVD wynoszącym -12,04 K, co wskazuje na presję sprzedażową w sektorze terminowym.</li>
+<li><strong>Szeroki rynek i sentyment:</strong> Wskaźnik TICKQ wynosi 295.00 (przy średniej SMA200 na poziomie -24.70), co przy obecnej dynamice sesji wskazuje na silną obecność kupujących w szerokim rynku akcji. Zbiorczy wskaźnik kierunku przepływów wynosi 45, co oznacza umiarkowaną przewagę napływu kapitału.</li>
+<li><strong>Rynek opcji:</strong> Wolumen opcji QQQ wynosi 2,966,765, przy współczynniku Put/Call Ratio na poziomie 1.05, co sugeruje lekką przewagę pozycji zabezpieczających (hedging) lub oczekiwania na dalszą zmienność. Zmienność implikowana (IV) wynosi 28.37%, a rynek wycenia oczekiwany zasięg ruchu w przedziale od 628.33 do 659.99 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Bieżące cofnięcie indeksu NDX od szczytu z 03.12 (27745.91) wynosi -4.92% (-1364 pkt). Jest to zwykłe cofnięcie, głębsze niż w 40% historycznych przypadków. Najbliższe wsparcie (węzeł wolumenu) znajduje się w strefie 26220–26240 (0.9% wolumenu), natomiast opór w strefie 26450–26470 (0.7% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-10 17:07</p>
 <h3>📈 [2026-12-10 16:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
