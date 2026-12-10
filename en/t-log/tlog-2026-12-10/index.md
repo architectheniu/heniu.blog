@@ -1,6 +1,6 @@
 # M15: 2026-12-10
 
-Date: 2026-12-10 20:59
+Date: 2026-12-10 21:14
 URL: https://heniu.blog/en/t-log/tlog-2026-12-10/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.10 [EN]</h1>
+<h3>⏱️ [2026-12-10 21:14] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>26054.83</strong> (-2.97%; since the previous entry -1.52 pts) · NQ <strong>26084.00</strong> (-2.98%; +1.50 pts) · QQQ <strong>634.45 USD</strong> (-2.94%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>61.6 M</strong> [market surge] · CVD NQ <strong>-25.82 K</strong> [sell-off] (since the previous entry -1.31 K) · CVD QQQ <strong>212.83 K</strong> [demand test] · TICKQ <strong>-542</strong> [market breakdown] · SMA200 average <strong>-69.67</strong> [market breakdown] (-4.64) · direction gauge <strong>35</strong> (±100 scale; +0)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>36.57 trillion USD</strong> (since the previous entry +0.01 trillion USD) · share of companies above 1 trillion USD <strong>65.0%</strong> (+0.0 pp) · average share price <strong>267.46 USD</strong> (-0.17 USD) · QQQ options: implied volatility <strong>30.41%</strong>, put/call <strong>0.91</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest above the price <strong>26190–26210</strong> (0.52% higher)</li>
+</ul>
+<p>CVD flows for NDX and QQQ show different directions than in the case of NQ, which recorded a deepening sell-off. The TICKQ indicator and the SMA200 average indicate a market breakdown, and the nearest resistance is located above the current price.</p>
 <h3>⏱️ [2026-12-10 20:59] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>26056.35</strong> (-2.96%; since the previous entry -40.72 pts) · NQ <strong>26082.50</strong> (-2.99%; -39.50 pts) · QQQ <strong>634.41 USD</strong> (-2.95%)</li>
