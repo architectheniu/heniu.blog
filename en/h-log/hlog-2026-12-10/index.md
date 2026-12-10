@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Date: 2026-12-10 17:08
+Date: 2026-12-10 18:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-10/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.10 [EN]</h1>
+<h3>📈 [2026-12-10 18:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation and flows:</strong> The NDX index recorded a decrease of -1.92% (price 26334.65), however, with cumulative flow (CVD) at 97.11 M, strong buying pressure is visible in the cash market, which, given the falling price, suggests passive absorption of supply. A contrasting picture is presented by NQ futures contracts (price 26358.75, decrease -1.95%) with a negative CVD of -13.41 K, indicating the dominance of a sell-off in the futures segment. The direction gauge is 45, which means a moderate advantage in capital inflow.</li>
+<li><strong>Broad market and sentiment analysis:</strong> The TICKQ indicator is -295.00, which, given the SMA200 average at -33.40, signals strong selling pressure in the broad Nasdaq equity market. The QQQ ETF is recording a decrease of -1.91% (price 641.21) with a positive flow of 586.21 K, which constitutes a demand test in current conditions.</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 29.47%, and the Put/Call Volume Ratio is at 1.01 with a volume of 4,408,153. These data indicate a neutral-negative sentiment with a slight tilt towards hedging against further declines, with the market expecting a movement range within 628.33 to 659.99 points.</li>
+<li><strong>Technical context and levels:</strong> The current correction from the peak on 03.12 (27745.91) is -5.09% (-1411 pts), which classifies this move as a standard pullback. The nearest support zone (volume node) is in the 26220–26240 range, while market resistance is located above the 26380–26400 level.</li>
+</ul>
+<p>H-Log Report: 2026-12-10 18:07</p>
 <h3>📈 [2026-12-10 17:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>

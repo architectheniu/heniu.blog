@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 17:08
+Data: 2026-12-10 18:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.10 [PT-BR]</h1>
+<h3>📈 [2026-12-10 18:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> O índice NDX registrou uma queda de -1.92% (preço 26334.65), no entanto, com o fluxo acumulado (CVD) no nível de 97,11 M, é visível uma forte pressão de compra no mercado à vista, o que, com o preço em queda, sugere uma absorção passiva da oferta. O contrato NQ apresenta uma imagem contrastante (preço 26358.75, queda -1.95%) com um CVD negativo de -13,41 K, o que indica a dominância de sell-off no segmento de futuros. O indicador de direção dos fluxos é 45, o que significa uma vantagem moderada no influxo de capital.</li>
+<li><strong>Análise de amplitude de mercado e sentimento:</strong> O indicador TICKQ é -295.00, o que, com a média SMA200 no nível de -33.40, sinaliza uma forte pressão de venda na amplitude de mercado de ações da Nasdaq. O ETF QQQ registra uma queda de -1.91% (preço 641.21) com um fluxo positivo de 586,21 K, o que constitui um teste de demanda nas condições atuais.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 29.47%, e o Put/Call Volume Ratio está no nível de 1.01 com volume de 4,408,153. Esses dados indicam um sentimento neutro-negativo com uma leve inclinação para proteção (hedging) contra novas quedas, com o mercado esperando um alcance de movimento na faixa de 628.33 a 659.99 pontos.</li>
+<li><strong>Contexto técnico e níveis:</strong> O recuo atual desde o pico do dia 03.12 (27745.91) é de -5.09% (-1411 pts), o que classifica este movimento como um recuo comum. A zona de suporte mais próxima (nó de volume) está no intervalo 26220–26240, enquanto a resistência de mercado está localizada acima do nível 26380–26400.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-10 18:07</p>
 <h3>📈 [2026-12-10 17:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
