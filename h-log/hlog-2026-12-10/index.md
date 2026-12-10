@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 02:07
+Data: 2026-12-10 03:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.10</h1>
+<h3>📈 [2026-12-10 03:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Kontrakty NQ notowane są obecnie na poziomie 26475.50, co stanowi spadek o 1.52% względem sesji regularnej. Wskaźnik kierunku przepływów wynosi 20, co wskazuje na umiarkowaną przewagę napływu kapitału. Dane dla NDX, QQQ oraz TICKQ odzwierciedlają zamknięcie sesji kasowej.</li>
+<li><strong>Analiza przepływów i anomalii:</strong> Na zamknięciu sesji kasowej odnotowano istotną rozbieżność (divergence): mimo wzrostu indeksu NDX o 0.60%, skumulowany przepływ (CVD) dla NDX wyniósł 326,51 M, co przy jednoczesnym spadku kontraktów NQ o 1.52% i ujemnym CVD kontraktów (-10,64 K) sugeruje aktywną absorpcję popytu na rynku kasowym przy jednoczesnej dystrybucji na rynku terminowym.</li>
+<li><strong>Poziomy techniczne:</strong> Indeks NDX znajduje się w fazie cofnięcia od szczytu z dnia 03.12 (27745.91), wynoszącego obecnie -3.20% (-888 pkt). Najbliższe strefy wsparcia (węzły wolumenu) znajdują się w przedziale 26790–26810, natomiast opór zlokalizowany jest w strefie 26890–26910.</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 26.58%, a stosunek Put/Call Volume Ratio kształtuje się na poziomie 1.12, co wskazuje na zwiększoną aktywność w sektorze zabezpieczeń (hedgingu) po stronie opcji sprzedaży. Oczekiwany zasięg ruchu dla QQQ to przedział 628.33 do 659.99 punktów przy wolumenie opcji 6,842,985.</li>
+</ul>
+<p>Raport H-Log: 2026-12-10 03:07</p>
 <h3>📈 [2026-12-10 02:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
