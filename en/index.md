@@ -6,6 +6,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [Fundamentals #0110: Company filings: Constellation Energy, NVIDIA, Microsoft; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-10-0110/index.md) (2026-12-10)
 - [H1: 2026-12-10](https://heniu.blog/en/h-log/hlog-2026-12-10/index.md) (2026-12-10)
 - [M15: 2026-12-10](https://heniu.blog/en/t-log/tlog-2026-12-10/index.md) (2026-12-10)
 - [Fundamentals #0109: Synopsys: 4Q2026 results](https://heniu.blog/en/f-log/flog-2026-12-09-0109/index.md) (2026-12-10)
@@ -55,5 +56,4 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 - [Log #0238: Session summary 2026-11-25: NDX 26046.04 (-0.64%)](https://heniu.blog/en/posts/log-0238/index.md) (2026-11-25)
 - [Fundamentals #0098: Workday: 3Q2027 results](https://heniu.blog/en/f-log/flog-2026-11-25-0098/index.md) (2026-11-25)
 - [Fundamentals #0097: Autodesk: 3Q2027 results](https://heniu.blog/en/f-log/flog-2026-11-25-0097/index.md) (2026-11-25)
-- [Fundamentals #0096: Company filings: QUALCOMM, Alphabet; insider transactions](https://heniu.blog/en/f-log/flog-2026-11-25-0096/index.md) (2026-11-25)
 

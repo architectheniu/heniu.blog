@@ -7,6 +7,27 @@ Seções: M15 (antes T-Log, /t-log/), H1 (antes H-Log, /h-log/), Fundamentos (an
 
 ---
 
+## Fundamentos #0110: Notificações de empresas: Constellation Energy, NVIDIA, Microsoft; transações de insiders
+
+Data: 2026-12-10 10:10
+Endereço: https://heniu.blog/pt-br/f-log/flog-2026-12-10-0110/
+
+
+Constellation Energy (CEG) apresentou um relatório de mudanças no conselho ou diretoria, no qual foi registrada a saída de Data Economy do cargo de diretor de operações (COO) com data de 1.01.2027.
+
+NVIDIA (NVDA) apresentou um relatório de mudanças no conselho ou diretoria referente à saída de um membro do conselho de administração com data de 7.12.2026.
+
+NVIDIA (NVDA) apresentou o relatório financeiro trimestral 10-Q.
+
+Microsoft (MSFT) apresentou um relatório sobre os resultados das votações da assembleia geral de acionistas.
+
+Insiders venderam ações em 9.12 por 2,3 mi USD, incluindo 2,3 mi USD de planos 10b5-1; as compras no mercado totalizaram 40 mil USD. A maior venda foi reportada por insiders da Meta Platforms (META): 0,9 mi USD; a segunda: DoorDash (DASH): 0,9 mi USD.
+
+Microsoft (MSFT): 8-K: 5.07 resultados das votações da Assembleia Geral de Acionistas (Documento: 8-K 5.07; Data de submissão (horário EUA): 9.12; Conteúdo 8-K 5.07 (resultados da votação dos acionistas): citação (EN): „There were 7,426,426,719 shares of common stock entitled to be voted at the Annual Meeting, of which 6,294,324,822 were present or represented by proxy.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/0001193125-26-492053-index.htm).
+
+
+---
+
 ## Fundamentos #0109: Synopsys: resultados do 4Q2026
 
 Data: 2026-12-10 00:32
@@ -1382,75 +1403,5 @@ Insiders em 23.11 venderam ações por 66,2 mi USD, incluindo 63,2 mi USD de pla
 CrowdStrike (CRWD): 8-K: 1.01 contrato importante, 7.01 Reg FD (Documento: 8-K 1.01,7.01,9.01; Data de protocolo (hora EUA): 23.11; Conteúdo 8-K 1.01 (celebração de contrato importante): contrato: Material Definitive Agreement; citação (EN): „On November 22, 2026, CrowdStrike Holdings, Inc., a Delaware corporation (“ Parent ”), entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) among Parent, Neon Speedway, Inc., a Delaware corporation and a wholly owned direct Subsidiary of Parent (“ Merger Sub ”), and Zscaler, Inc., a Delaware…”; Conteúdo 8-K 7.01 (comunicado (Reg FD)): citação (EN): „Important Information about the Transaction and Where to Find It In connection with the transaction, Parent and the Company will make filings with the SEC, including a registration statement on Form S-4 filed by Parent that will include a proxy statement of the Company that also constitutes a prospectus of Parent.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1535527/000110465926130785/0001104659-26-130785-index.htm).
 
 DoorDash (DASH): 8-K: 1.01 contrato importante, 2.03 obrigação financeira, 8.01 outros eventos (Documento: 8-K 1.01,2.03,8.01,9.01; Data de protocolo (hora EUA): 23.11; Conteúdo 8-K 1.01 (celebração de contrato importante): contrato: Material Definitive Agreement; citação (EN): „On November 23, 2026, DoorDash, Inc., a Nevada corporation (the “ Company ”), entered into a Commitment Increase Supplement (the “ Commitment Increase Supplement ”) to its existing Revolving Credit and Guaranty Agreement, dated as of November 19, 2019 (as previously amended and restated as of August 5, 2026, the “…”; Conteúdo 8-K 8.01 (outro evento): citação (EN): „Reduction of Bridge Facility Commitments The commitments that the Company obtained for a 364-day senior unsecured bridge term loan facility in the aggregate principal amount of $13.0 billion under that certain commitment letter, dated as of October 28, 2026, which was previously disclosed in the Signing Form 8-K,…”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1792789/000114036126045152/0001140361-26-045152-index.htm).
-
-
----
-
-## Log #0236: Resumo da sessão 2026-11-23: NDX 26746.10 (+6.86%)
-
-Data: 2026-11-24 07:49
-Endereço: https://heniu.blog/pt-br/posts/log-0236/
-
-
-**Data da sessão:** 2026-11-23
-
-> *Fechamento da sessão 2026-11-23: NDX 26746.10 (+6.86%), NQ 26812.50, QQQ 650.87 (+7.00%).*
-
----
-
-### Visão geral da sessão
-
-**Madrugada e abertura.** O contrato NQ retomou as negociações no domingo às 18:00 ET (segunda-feira às 0:00 PL) em 25561.50, 270.50 pontos acima do último negócio de sexta-feira (25291.00). Às 9:00 ET estava em 26682.25 e às 9:30 ET em 26878.50. A sessão começou às 9:30 ET (15:30 PL) no nível NDX 26889.29, 1860.30 pontos (+7.43%) acima do fechamento de sexta-feira (25028.99).
-
-**Primeira hora.** Nos primeiros 15 minutos o NDX caiu até a mínima do dia, 26386.42 (entre 9:40 e 9:45 ET, 15:40–15:45 PL), 502.87 pontos abaixo da abertura. Nos primeiros 30 minutos o NQ marcou tanto a máxima da sessão, 27137.00, quanto a mínima, 26450.25. Em seguida o NDX subiu 632.46 pontos até a máxima do dia, 27018.88 (entre 10:25 e 10:30 ET, 16:25–16:30 PL).
-
-**Restante da sessão.** Das 11:00 ET até o fechamento o NDX oscilou entre 26573.28 e 26875.53 (302.25 pontos). Na última hora subiu 28.44 pontos, de 26717.66 às 15:00 ET para o fechamento de 26746.10. O fechamento ficou 272.78 pontos abaixo da máxima e 359.68 pontos acima da mínima do dia.
-
-**Fluxos e amplitude de mercado.** O fluxo acumulado (CVD) no fechamento foi negativo no NDX (−329,44 M) e no QQQ (−3,82 M), enquanto no NQ permaneceu positivo durante toda a sessão à vista. No QQQ, o último quarto de hora da sessão o reduziu de −1,74 M. A amplitude de mercado TICKQ no fechamento foi de -109.00.
-
-**Empresas.** Antes da abertura a CRWD divulgou os resultados financeiros do terceiro trimestre do ano fiscal de 2027 (6:04 ET) e registrou um acordo para adquirir a Zscaler (6:15 ET).
-
-**Balanço do dia.** O Índice Nasdaq-100 fechou com uma alta de 6.86%. O fechamento ficou 229.08 pontos acima do fechamento de 19.11 registrado pelo Heniu (26517.02).
-
----
-
-### Telemetria de Fechamento
-
-* **Índice Nasdaq-100 (NDX):** fechamento **26746.10 (+6.86%)**
-    * Abertura: **26889.29**, máxima: **27018.88**, mínima: **26386.42**
-    * Fluxo acumulado (CVD): **−329,44 M**
-    * Utilização do alcance diário médio (ADR): **87.22%**
-    * Recuo desde o maior fechamento registrado pelo Heniu: **-14.35%** (maior fechamento: **31226.82**, 2026-10-06)
-
-* **Contrato futuro NQ:** às 16:00 ET **26812.50** (**1678.75 pontos (+6.68%)** acima de sexta-feira às 16:00 ET)
-    * Máxima e mínima da sessão à vista: **27137.00** e **26450.25**
-
-* **ETF QQQ:** fechamento **650.87 (+7.00%)**
-    * Fluxo acumulado (CVD): **−3,82 M**
-    * Utilização do alcance diário médio (ADR): **86.65%**
-
-* **Amplitude de mercado (TICKQ):** leitura no fechamento **-109.00**
-
----
-
-*Este resumo foi elaborado a partir de um conjunto de dados não padrão.*
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Resumo da sessão Nasdaq-100 2026-11-23",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 
