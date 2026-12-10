@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 02:08
+Data: 2026-12-10 03:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.10 [PT-BR]</h1>
+<h3>📈 [2026-12-10 03:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação do mercado:</strong> O contrato NQ está sendo negociado atualmente no nível 26475.50, o que representa uma queda de 1.52% em relação ao pregão regular. O indicador de direção de fluxo é 20, o que indica uma vantagem moderada no influxo de capital. Os dados para NDX, QQQ e TICKQ refletem o fechamento da sessão à vista (Spot).</li>
+<li><strong>Análise de fluxo e anomalias:</strong> No fechamento da sessão à vista (Spot), foi observada uma divergência significativa: apesar do aumento do índice NDX de 0.60%, o fluxo acumulado (CVD) para NDX foi de 326,51 mi, o que, com a queda simultânea dos contratos NQ de 1.52% e o CVD negativo dos contratos (-10,64 K), sugere uma absorção ativa de demanda no mercado à vista (Spot) com distribuição simultânea no mercado de futuros.</li>
+<li><strong>Níveis técnicos:</strong> O índice NDX encontra-se em uma fase de Recuo desde o pico do Heniu do dia 03.12 (27745.91), totalizando atualmente -3.20% (-888 pts). As zonas de suporte mais próximas (nós de volume) encontram-se no intervalo 26790–26810, enquanto a resistência está localizada na zona 26890–26910.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 26.58%, e a proporção Put/Call Volume Ratio está em 1.12, o que indica um aumento na atividade no setor de proteção (hedging) do lado das opções de venda. O alcance esperado de movimento para o ETF QQQ é o intervalo de 628.33 a 659.99 pontos com volume de opções de 6,842,985.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-10 03:07</p>
 <h3>📈 [2026-12-10 02:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
