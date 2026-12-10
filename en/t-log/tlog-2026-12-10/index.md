@@ -1,6 +1,6 @@
 # M15: 2026-12-10
 
-Date: 2026-12-10 17:14
+Date: 2026-12-10 17:29
 URL: https://heniu.blog/en/t-log/tlog-2026-12-10/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.10 [EN]</h1>
+<h3>⏱️ [2026-12-10 17:29] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>26382.01</strong> (-1.77%; since the previous entry -9.70 pts) · NQ <strong>26398.75</strong> (-1.80%; -23.25 pts) · QQQ <strong>642.10 USD</strong> (-1.77%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>87.05 M</strong> [market surge] · CVD NQ <strong>-14 K</strong> [sell-off] (since the previous entry -3.29 K) · CVD QQQ <strong>351.43 K</strong> [demand test] · TICKQ <strong>-594</strong> [market breakdown] · SMA200 average <strong>-26.55</strong> [sell-off] (+0.25) · direction gauge <strong>45</strong> (±100 scale; +0)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>36.95 trillion USD</strong> (since the previous entry -0.04 trillion USD) · share of companies above 1 trillion USD <strong>65.1%</strong> (+0.0 pp) · average share price <strong>270.31 USD</strong> (-0.10 USD) · QQQ options: implied volatility <strong>29.39%</strong>, put/call <strong>1.04</strong></li>
+<li><strong>Volume zones from session profiles:</strong> price inside the zone <strong>26380–26400</strong> · nearest below the price <strong>26220–26240</strong> (0.54% lower) · nearest above the price <strong>26450–26470</strong> (0.26% higher)</li>
+</ul>
+<p>The NDX index fell, while the TICKQ indicator recorded a sharp collapse, indicating a divergence between the index direction and market breadth. Company capitalization underwent a slight decrease, and the stock price also recorded a decline. The current price is in a volume zone, between the nearest support and resistance.</p>
 <h3>⏱️ [2026-12-10 17:14] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>26391.71</strong> (-1.70%; since the previous entry +45.50 pts) · NQ <strong>26422.00</strong> (-1.71%; +51.50 pts) · QQQ <strong>642.68 USD</strong> (-1.68%)</li>

@@ -1,6 +1,6 @@
 # M15: 2026-12-10
 
-Data: 2026-12-10 17:14
+Data: 2026-12-10 17:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.10 [PT-BR]</h1>
+<h3>⏱️ [2026-12-10 17:29] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>26382.01</strong> (-1.77%; desde a entrada anterior -9.70 pts) · NQ <strong>26398.75</strong> (-1.80%; -23.25 pts) · QQQ <strong>642.10 USD</strong> (-1.77%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>87.05 M</strong> [disparada do mercado] · CVD NQ <strong>-14 K</strong> [sell-off] (desde a entrada anterior -3.29 K) · CVD QQQ <strong>351.43 K</strong> [teste de demanda] · TICKQ <strong>-594</strong> [colapso do mercado] · média SMA200 <strong>-26.55</strong> [sell-off] (+0.25) · indicador de direção <strong>45</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>36.95 trilhões de USD</strong> (desde a entrada anterior -0.04 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>65.1%</strong> (+0.0 p.p.) · preço médio das ações <strong>270.31 USD</strong> (-0.10 USD) · opções sobre QQQ: volatilidade implícita <strong>29.39%</strong>, put/call <strong>1.04</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> preço dentro da zona <strong>26380–26400</strong> · mais próxima abaixo do preço <strong>26220–26240</strong> (0.54% abaixo) · mais próxima acima do preço <strong>26450–26470</strong> (0.26% acima)</li>
+</ul>
+<p>O índice NDX caiu, enquanto o indicador TICKQ registrou um colapso abrupto, o que indica uma divergência entre a direção do índice e a amplitude de mercado. A capitalização das empresas sofreu uma redução insignificante, e o preço das ações também registrou uma queda. O preço atual encontra-se em uma zona de volume, entre o suporte e a resistência mais próximos.</p>
 <h3>⏱️ [2026-12-10 17:14] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>26391.71</strong> (-1.70%; desde a entrada anterior +45.50 pts) · NQ <strong>26422.00</strong> (-1.71%; +51.50 pts) · QQQ <strong>642.68 USD</strong> (-1.68%)</li>
