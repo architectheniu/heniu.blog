@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 13:08
+Data: 2026-12-10 14:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.10 [PT-BR]</h1>
+<h3>📈 [2026-12-10 14:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Análise do contrato NQ:</strong> Os contratos futuros NQ estão sendo negociados atualmente ao preço de 26667.25 (-0.80%), com um fluxo acumulado (CVD) negativo no nível de -10,64 K, o que indica pressão de venda fora do pregão regular.</li>
+<li><strong>Referência à sessão à vista (Spot):</strong> No fechamento do pregão regular, o índice NDX estava no nível de 26858.18 (+0.60%) com uma alta entrada de capital acumulada (CVD) de 326,51 mi. O ETF QQQ fechou no nível de 653.84 (+0.61%) com CVD de 2,97 mi. O indicador de direção de fluxo é 20, o que sinaliza uma vantagem moderada na entrada de capital.</li>
+<li><strong>Níveis técnicos e volume:</strong> O preço atual dos contratos NQ está abaixo da zona de suporte mais próxima definida pelos nós de volume no nível de 26790–26810. A resistência mais próxima (zona acima do preço) está localizada no intervalo de 26890–26910. Desde o pico do dia 03.12 (27745.91), foi registrado um Recuo desde o pico do Heniu de -3.20% (-888 pts).</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 26.58%, e o Put/Call Volume Ratio no nível de 1.12 sugere uma predominância de posições de hedge ou expectativa de movimentos de baixa. O alcance esperado do movimento dentro do volume de opções (6,842,985) situa-se no intervalo de 628.33 a 659.99 pontos.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-10 14:07</p>
 <h3>📈 [2026-12-10 13:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
