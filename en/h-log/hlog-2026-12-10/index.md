@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Date: 2026-12-10 09:07
+Date: 2026-12-10 10:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-10/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.10 [EN]</h1>
+<h3>📈 [2026-12-10 10:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Analysis of NQ contracts and cash levels</strong>: NQ contracts are trading at 26563.75 (-1.19%), indicating a supply test with cumulative CVD flow at -9,11 K. In reference to the regular session close, the NDX index (26858.18, +0.60%) and the QQQ ETF (653.84, +0.61%) show strong accumulation in the cash market, where CVD for NDX is 326,51 M, and for QQQ is 2,97 M.</li>
+<li><strong>Sentiment and flows</strong>: The direction gauge is 20, which means a moderate advantage in capital inflow. There is a divergence between the NQ contract price decline and the positive flow in the cash market (NDX/QQQ), which may suggest a supply absorption process.</li>
+<li><strong>QQQ options market</strong>: Implied volatility (IV) is 26.58%, and the Put/Call Volume Ratio at 1.12 indicates higher activity in put options, suggesting the building of hedging positions. The expected movement range based on a volume of 6,842,985 is from 628.33 to 659.99 points.</li>
+<li><strong>Technical levels</strong>: The nearest support zones (volume nodes) are in the 26790–26810 range. The resistance zone is above the 26890–26910 level. The current drawdown from the peak of 03.12 (27745.91) is -3.20% (-888 pts).</li>
+</ul>
+<p>H-Log Report: 2026-12-10 10:07</p>
 <h3>📈 [2026-12-10 09:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>

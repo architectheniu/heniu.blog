@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 09:08
+Data: 2026-12-10 10:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.10 [PT-BR]</h1>
+<h3>📈 [2026-12-10 10:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Análise dos contratos NQ e níveis à vista</strong>: Os contratos NQ estão sendo negociados a um preço de 26563.75 (-1.19%), o que indica um teste de oferta com o fluxo acumulado CVD no nível de -9,11 K. Em relação ao fechamento do pregão regular, o índice NDX (26858.18, +0.60%) e o ETF QQQ (653.84, +0.61%) mostram uma forte acumulação no mercado à vista, onde o CVD para NDX é de 326,51 mi, e para QQQ é de 2,97 mi.</li>
+<li><strong>Sentimento e fluxos</strong>: O indicador de direção de fluxos é 20, o que significa uma vantagem moderada na entrada de capital. Existe uma divergência entre a queda do preço dos contratos NQ e o fluxo positivo no mercado à vista (NDX/QQQ), o que pode sugerir um processo de absorção de oferta.</li>
+<li><strong>Mercado de opções QQQ</strong>: A volatilidade implícita (IV) é de 26.58%, e a relação Put/Call Volume Ratio no nível de 1.12 indica maior atividade em opções de venda, o que sugere a construção de posições de proteção (hedging). O alcance esperado do movimento com base no volume de 6,842,985 é de 628.33 a 659.99 pontos.</li>
+<li><strong>Níveis técnicos</strong>: As zonas de suporte mais próximas (nós de volume) encontram-se no intervalo de 26790–26810. A zona de resistência encontra-se acima do nível 26890–26910. O recuo atual desde o pico do dia 03.12 (27745.91) é de -3.20% (-888 pts).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-10 10:07</p>
 <h3>📈 [2026-12-10 09:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
