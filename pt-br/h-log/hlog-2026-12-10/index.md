@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 20:08
+Data: 2026-12-10 21:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.10 [PT-BR]</h1>
+<h3>📈 [2026-12-10 21:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Análise de preço e fluxos:</strong> O Índice NDX registrou uma queda de -2.90% para o nível 26073.34, o que representa uma correção de 6.03% desde o pico de 03.12.2026 (27745.91). Apesar da queda no preço, ocorre uma forte divergência no mercado à vista: o fluxo acumulado (CVD) para NDX é de 65,52 mi, o que, com um sell-off simultâneo nos contratos NQ (CVD -25,13 K), sugere uma absorção passiva de oferta por entidades comprando ações. O ETF QQQ mostra um teste de demanda com CVD no nível de 296,58 K.</li>
+<li><strong>Amplitude de mercado e sentimento:</strong> O indicador TICKQ é de -462.00, o que, com uma média SMA200 de -69.28, indica uma forte pressão de venda na amplitude de mercado. O indicador de direção de fluxo agregado é de 25, o que significa uma vantagem moderada de entrada de capital em escala de todo o mercado.</li>
+<li><strong>Mercado de opções:</strong> Com um volume de 7,956,846 contratos, a volatilidade implícita (IV) é de 30.37%. O Put/Call Ratio no nível de 0.91 indica um equilíbrio próximo entre a demanda por opções de compra e venda, com o alcance de movimento esperado pelo mercado na faixa de 628.33 a 659.99 pontos.</li>
+<li><strong>Níveis técnicos:</strong> A zona de resistência mais próxima (nó de volume) encontra-se no intervalo 26190–26210. O preço atual está abaixo deste nível, o que aumenta a distância até a zona de acumulação.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-10 21:07</p>
 <h3>📈 [2026-12-10 20:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
