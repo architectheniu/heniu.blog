@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 17:07
+Data: 2026-12-10 18:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.10</h1>
+<h3>📈 [2026-12-10 18:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX odnotował spadek o -1.92% (cena 26334.65), jednak przy skumulowanym przepływie (CVD) na poziomie 97,11 M, widoczna jest silna presja zakupowa na rynku kasowym, co przy spadającej cenie sugeruje pasywną absorpcję podaży. Kontrastywny obraz prezentują kontrakty NQ (cena 26358.75, spadek -1.95%) z ujemnym CVD wynoszącym -13,41 K, co wskazuje na dominację wyprzedaży w segmencie terminowym. Wskaźnik kierunku przepływów wynosi 45, co oznacza umiarkowaną przewagę napływu kapitału.</li>
+<li><strong>Analiza szerokiego rynku i sentymentu:</strong> Wskaźnik TICKQ wynosi -295.00, co przy średniej SMA200 na poziomie -33.40 sygnalizuje silną presję sprzedażową w szerokim rynku akcji Nasdaq. ETF QQQ notuje spadek o -1.91% (cena 641.21) przy dodatnim przepływie 586,21 K, co stanowi test popytu w obecnych warunkach.</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 29.47%, a wskaźnik Put/Call Volume Ratio kształtuje się na poziomie 1.01 przy wolumenie 4,408,153. Dane te wskazują na neutralno-negatywny sentyment z lekkim nachyleniem w stronę zabezpieczeń (hedgingu) przed dalszymi spadkami, przy oczekiwanym przez rynek zasięgu ruchu w przedziale 628.33 do 659.99 punktów.</li>
+<li><strong>Kontekst techniczny i poziomy:</strong> Bieżąca korekta od szczytu z dnia 03.12 (27745.91) wynosi -5.09% (-1411 pkt), co klasyfikuje ten ruch jako zwykłe cofnięcie. Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 26220–26240, natomiast opór rynkowy zlokalizowany jest powyżej poziomu 26380–26400.</li>
+</ul>
+<p>Raport H-Log: 2026-12-10 18:07</p>
 <h3>📈 [2026-12-10 17:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
