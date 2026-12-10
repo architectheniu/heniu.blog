@@ -1,6 +1,6 @@
 # M15: 2026-12-10
 
-Data: 2026-12-10 20:14
+Data: 2026-12-10 20:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.10</h1>
+<h3>⏱️ [2026-12-10 20:29] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26117.19</strong> (-2.74%; od poprzedniego wpisu +47.72 pkt) · NQ <strong>26141.25</strong> (-2.76%; +46.25 pkt) · QQQ <strong>635.87 USD</strong> (-2.72%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>70.97 M</strong> [wystrzał rynku] · CVD NQ <strong>-24.18 K</strong> [wyprzedaż] (od poprzedniego wpisu +4.18 K) · CVD QQQ <strong>531.2 K</strong> [test popytu] · TICKQ <strong>-469</strong> [załamanie rynku] · średnia SMA200 <strong>-58.11</strong> [załamanie rynku] (-3.73) · wskaźnik kierunku <strong>25</strong> (skala ±100; +5)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>36.56 bln USD</strong> (od poprzedniego wpisu +0.03 bln USD) · udział spółek powyżej 1 bln USD <strong>65.0%</strong> (+0.0 pp) · średnia cena akcji <strong>267.99 USD</strong> (+0.44 USD) · opcje QQQ: zmienność implikowana <strong>31.02%</strong>, put/call <strong>0.93</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa powyżej ceny <strong>26190–26210</strong> (0.28% wyżej)</li>
+</ul>
+<p>Wartość indeksu NDX wzrosła względem poprzedniego wpisu, mimo odnotowanego spadku. Występuje tu rozbieżność, ponieważ szerokość rynku wskazuje na załamanie, co stoi w przeciwieństwie do kierunku zmiany indeksu. Najbliższa strefa wolumenu znajduje się powyżej aktualnej ceny i stanowi opór.</p>
 <h3>⏱️ [2026-12-10 20:14] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26069.47</strong> (-2.91%; od poprzedniego wpisu -26.76 pkt) · NQ <strong>26095.00</strong> (-2.94%; -31.75 pkt) · QQQ <strong>634.67 USD</strong> (-2.91%)</li>
