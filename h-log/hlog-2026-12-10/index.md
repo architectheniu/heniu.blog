@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 20:07
+Data: 2026-12-10 21:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.10</h1>
+<h3>📈 [2026-12-10 21:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Analiza kursu i przepływów:</strong> Indeks NDX odnotował spadek o -2.90% do poziomu 26073.34, co stanowi korektę o 6.03% od szczytu z 03.12.2026 (27745.91). Mimo spadku ceny, na rynku kasowym występuje silna dywergencja: skumulowany przepływ (CVD) dla NDX wynosi 65,52 M, co przy jednoczesnej wyprzedaży na kontraktach NQ (CVD -25,13 K) sugeruje pasywną absorpcję podaży przez podmioty kupujące akcje. ETF QQQ wykazuje testowanie popytu przy CVD na poziomie 296,58 K.</li>
+<li><strong>Szeroki rynek i sentyment:</strong> Wskaźnik TICKQ wynosi -462.00, co przy średniej SMA200 wynoszącej -69.28 wskazuje na silną presję sprzedażową w szerokim rynku. Zbiorczy wskaźnik kierunku przepływów wynosi 25, co oznacza umiarkowaną przewagę napływu kapitału w skali całego rynku.</li>
+<li><strong>Rynek opcji:</strong> Przy wolumenie 7,956,846 kontraktów, zmienność implikowana (IV) wynosi 30.37%. Put/Call Ratio na poziomie 0.91 wskazuje na zbliżoną równowagę między popytem na opcje kupna i sprzedaży, przy oczekiwanym przez rynek zasięgu ruchu w przedziale 628.33 do 659.99 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższa strefa oporu (węzeł wolumenu) znajduje się w przedziale 26190–26210. Obecna cena znajduje się poniżej tego poziomu, co zwiększa dystans do strefy akumulacji.</li>
+</ul>
+<p>Raport H-Log: 2026-12-10 21:07</p>
 <h3>📈 [2026-12-10 20:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
