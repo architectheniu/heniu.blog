@@ -1,6 +1,6 @@
 # H1: 2026-12-10
 
-Data: 2026-12-10 13:07
+Data: 2026-12-10 14:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.10</h1>
+<h3>📈 [2026-12-10 14:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Analiza kontraktów NQ:</strong> Kontrakty terminowe NQ notowane są obecnie przy cenie 26667.25 (-0.80%), przy ujemnym przepływie skumulowanym (CVD) na poziomie -10,64 K, co wskazuje na presję sprzedażową w handlu poza sesją regularną.</li>
+<li><strong>Odniesienie do sesji kasowej:</strong> Na zamknięciu sesji regularnej indeks NDX znajdował się na poziomie 26858.18 (+0.60%) z wysokim skumulowanym napływem kapitału (CVD) wynoszącym 326,51 M. ETF QQQ zamknął się na poziomie 653.84 (+0.61%) z CVD 2,97 M. Wskaźnik kierunku przepływów wynosi 20, co sygnalizuje umiarkowaną przewagę napływu kapitału.</li>
+<li><strong>Poziomy techniczne i wolumen:</strong> Obecna cena kontraktów NQ znajduje się poniżej najbliższej strefy wsparcia wyznaczonej przez węzły wolumenu na poziomie 26790–26810. Najbliższy opór (strefa powyżej ceny) zlokalizowany jest w przedziale 26890–26910. Od szczytu z dnia 03.12 (27745.91) odnotowano cofnięcie o -3.20% (-888 pkt).</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 26.58%, a wskaźnik Put/Call Volume Ratio na poziomie 1.12 sugeruje przewagę pozycji zabezpieczających (hedgingu) lub oczekiwanie na ruchy spadkowe. Oczekiwany zasięg ruchu w ramach wolumenu opcji (6,842,985) mieści się w przedziale od 628.33 do 659.99 punktów.</li>
+</ul>
+<p>Raport H-Log: 2026-12-10 14:07</p>
 <h3>📈 [2026-12-10 13:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
