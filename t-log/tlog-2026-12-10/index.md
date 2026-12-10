@@ -1,6 +1,6 @@
 # M15: 2026-12-10
 
-Data: 2026-12-10 17:29
+Data: 2026-12-10 17:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.10</h1>
+<h3>⏱️ [2026-12-10 17:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26308.65</strong> (-2.02%; od poprzedniego wpisu -73.36 pkt) · NQ <strong>26336.00</strong> (-2.04%; -62.75 pkt) · QQQ <strong>640.62 USD</strong> (-2.00%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>81.77 M</strong> [wystrzał rynku] · CVD NQ <strong>-17.82 K</strong> [wyprzedaż] (od poprzedniego wpisu -3.82 K) · CVD QQQ <strong>181.79 K</strong> [test popytu] · TICKQ <strong>-331</strong> [załamanie rynku] · średnia SMA200 <strong>-29.38</strong> [wyprzedaż] (-2.83) · wskaźnik kierunku <strong>45</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>36.99 bln USD</strong> (od poprzedniego wpisu +0.03 bln USD) · udział spółek powyżej 1 bln USD <strong>65.1%</strong> (+0.0 pp) · średnia cena akcji <strong>269.95 USD</strong> (-0.36 USD) · opcje QQQ: zmienność implikowana <strong>28.83%</strong>, put/call <strong>1.01</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>26220–26240</strong> (0.26% niżej) · najbliższa powyżej ceny <strong>26380–26400</strong> (0.27% wyżej)</li>
+</ul>
+<p>Spadek indeksu NQ odbywa się przy słabnącym przepływie CVD, co potwierdza trend wyprzedaży. Wskaźnik TICKQ uległ pogłębieniu, a średnia SMA200 wskazuje na dalszą wyprzedaż. Cena znajduje się obecnie pomiędzy najbliższym wsparciem a oporem.</p>
 <h3>⏱️ [2026-12-10 17:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26382.01</strong> (-1.77%; od poprzedniego wpisu -9.70 pkt) · NQ <strong>26398.75</strong> (-1.80%; -23.25 pkt) · QQQ <strong>642.10 USD</strong> (-1.77%)</li>
