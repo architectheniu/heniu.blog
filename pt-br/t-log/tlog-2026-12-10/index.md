@@ -1,6 +1,6 @@
 # M15: 2026-12-10
 
-Data: 2026-12-10 09:59
+Data: 2026-12-10 10:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-10/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.10 [PT-BR]</h1>
+<h3>⏱️ [2026-12-10 10:29] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>26578.50</strong> (-1.14%; desde a entrada anterior +46.00 pts, +0.17%) · parcela da amplitude média diária (ADR) utilizada <strong>79.48%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>-9.51 K</strong> [teste de oferta] (desde a entrada anterior +0.12 K) · indicador de direção <strong>20</strong> (escala ±100; +0)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
+</ul>
+<p>O preço do contrato NQ subiu em relação à entrada anterior, apesar do alerta prévio de fluxo repentino para baixo. Enquanto isso, ocorreu uma série de rompimentos de níveis de suporte e resistência no ecossistema US100, o que levou à derrubada de zonas anteriormente definidas como suporte. O fluxo CVD negativo diminuiu, o que significa que a pressão de oferta enfraqueceu.</p>
+<p><strong>Alarmes de fluxo desde a entrada anterior:</strong> 10:08 fluxo repentino de NQ para baixo; ignição de fluxo de NQ.</p>
 <h3>⏱️ [2026-12-10 09:59] · Futuros (fora do pregão regular)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>26532.50</strong> (-1.30%; desde a entrada anterior -16.00 pts, -0.06%) · parcela da amplitude média diária (ADR) utilizada <strong>79.48%</strong></li>
