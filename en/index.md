@@ -6,8 +6,8 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
-- [M15: 2026-12-10](https://heniu.blog/en/t-log/tlog-2026-12-10/index.md) (2026-12-10)
 - [H1: 2026-12-10](https://heniu.blog/en/h-log/hlog-2026-12-10/index.md) (2026-12-10)
+- [M15: 2026-12-10](https://heniu.blog/en/t-log/tlog-2026-12-10/index.md) (2026-12-10)
 - [Fundamentals #0110: Company filings: Constellation Energy, NVIDIA, Microsoft; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-10-0110/index.md) (2026-12-10)
 - [Fundamentals #0109: Synopsys: 4Q2026 results](https://heniu.blog/en/f-log/flog-2026-12-09-0109/index.md) (2026-12-10)
 - [H1: 2026-12-09](https://heniu.blog/en/h-log/hlog-2026-12-09/index.md) (2026-12-09)
