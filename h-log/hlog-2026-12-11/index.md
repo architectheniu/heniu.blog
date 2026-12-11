@@ -1,6 +1,6 @@
 # H1: 2026-12-11
 
-Data: 2026-12-11 16:07
+Data: 2026-12-11 17:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-11/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.11</h1>
+<h3>📈 [2026-12-11 17:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX rośnie o 1,07% do poziomu 26258,66, przy jednoczesnym skumulowanym przepływie (CVD) na poziomie 126,55 M, co wskazuje na silną euforię zakupową na rynku kasowym. Potwierdzają to dane z ETF QQQ (+1,07%, cena 639,35) oraz kontraktów NQ (+1,00%, cena 26277,25), gdzie odnotowano akumulację. Wskaźnik kierunku przepływów wynosi 58, co oznacza wyraźną przewagę napływu kapitału. Szeroki rynek (TICKQ) znajduje się na poziomie -35,00, co przy średniej SMA200 wynoszącej -88,17, sugeruje odwrócenie trendu wewnątrz sesji.</li>
+<li><strong>Analiza opcji:</strong> Na rynku opcji QQQ odnotowano wolumen 2 414 118 kontraktów przy zmienności implikowanej (IV) na poziomie 28,92%. Put/Call Volume Ratio wynosi 1,12, co wskazuje na większą aktywność w opcjach sprzedaży, mogącą służyć jako zabezpieczenie (hedging) przed potencjalną zmiennością. Oczekiwany zasięg ruchu mieści się w przedziale od 625,49 do 662,83 punktów.</li>
+<li><strong>Kontekst korekty i poziomy techniczne:</strong> Bieżąca korekta od szczytu z dnia 03.12 (27745,91) wynosi -5,36% (-1487 pkt). Na podstawie analizy historycznej jest to zwykłe cofnięcie, mieszczące się w medianie dotychczasowych korekt. Najbliższe wsparcie (węzeł wolumenu) znajduje się w strefie 26190–26210 (0,9% wolumenu), natomiast opór znajduje się w strefie 26340–26360 (0,5% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-11 17:07</p>
 <h3>📈 [2026-12-11 16:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
