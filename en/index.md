@@ -6,8 +6,8 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
-- [M15: 2026-12-11](https://heniu.blog/en/t-log/tlog-2026-12-11/index.md) (2026-12-11)
 - [H1: 2026-12-11](https://heniu.blog/en/h-log/hlog-2026-12-11/index.md) (2026-12-11)
+- [M15: 2026-12-11](https://heniu.blog/en/t-log/tlog-2026-12-11/index.md) (2026-12-11)
 - [Fundamentals #0112: Costco Wholesale: 1Q2027 results](https://heniu.blog/en/f-log/flog-2026-12-11-0112/index.md) (2026-12-11)
 - [Fundamentals #0111: Company filings: Palo Alto Networks, PACCAR; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-11-0111/index.md) (2026-12-11)
 - [H1: 2026-12-10](https://heniu.blog/en/h-log/hlog-2026-12-10/index.md) (2026-12-10)

@@ -1,6 +1,6 @@
 # H1: 2026-12-11
 
-Data: 2026-12-11 18:08
+Data: 2026-12-11 19:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-11/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.11 [PT-BR]</h1>
+<h3>📈 [2026-12-11 19:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> O Índice NDX está subindo 1,69% para o nível 26419,77, com um fluxo acumulado (CVD) no mercado à vista de 170,27 mi de ações. Os contratos NQ (+1,64%) e o ETF QQQ (+1,69%) mostram uma forte correlação de alta, o que confirma uma ampla entrada de recursos. O indicador de direção de fluxos é 40, o que indica um sentimento positivo e predominância de entrada de capital.</li>
+<li><strong>Análise de amplitude de mercado e opções:</strong> A Radiação de Fundo (TICKQ) é de 7,00, o que, com a média SMA200 no nível de -89,28, indica a presença de força compradora, embora este valor permaneça significativamente abaixo da média histórica. No mercado de opções sobre QQQ, registrou-se um volume de 5 067 534, com o Put/Call Ratio no nível de 1,13, o que sugere um aumento na atividade de proteção (hedging) ou a expectativa de maior volatilidade. A volatilidade implícita (IV) é de 28,02%, e o alcance de movimento esperado pelo mercado situa-se no intervalo de 625,49 a 662,83 pontos.</li>
+<li><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico de 03.12 (27745,91) é de -4,78% (-1326 pts). Com base na análise histórica, trata-se de um recuo comum, mais profundo do que 40% dos recuos anteriores. O nível de suporte mais próximo (zona de volume) encontra-se na zona de 26380–26400, enquanto a resistência mais próxima encontra-se na zona de 26450–26470.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-11 19:07</p>
 <h3>📈 [2026-12-11 18:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
