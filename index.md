@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [H1: 2026-12-11](https://heniu.blog/h-log/hlog-2026-12-11/index.md) (2026-12-11)
 - [M15: 2026-12-11](https://heniu.blog/t-log/tlog-2026-12-11/index.md) (2026-12-11)
 - [H1: 2026-12-10](https://heniu.blog/h-log/hlog-2026-12-10/index.md) (2026-12-10)
 - [Log #0250: Podsumowanie sesji 2026-12-10: NDX 25979.30 (-3.25%)](https://heniu.blog/posts/log-0250/index.md) (2026-12-10)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Fundamenty #0099: Zgłoszenia spółek: Mondelez International, NXP Semiconductors, Axon Enterprise; transakcje insiderów](https://heniu.blog/f-log/flog-2026-11-26-0099/index.md) (2026-11-26)
 - [H1: 2026-11-25](https://heniu.blog/h-log/hlog-2026-11-25/index.md) (2026-11-25)
 - [M15: 2026-11-25](https://heniu.blog/t-log/tlog-2026-11-25/index.md) (2026-11-25)
-- [Log #0238: Podsumowanie sesji 2026-11-25: NDX 26046.04 (-0.64%)](https://heniu.blog/posts/log-0238/index.md) (2026-11-25)
 
