@@ -6,8 +6,8 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
-- [H1: 2026-12-11](https://heniu.blog/pt-br/h-log/hlog-2026-12-11/index.md) (2026-12-11)
 - [M15: 2026-12-11](https://heniu.blog/pt-br/t-log/tlog-2026-12-11/index.md) (2026-12-11)
+- [H1: 2026-12-11](https://heniu.blog/pt-br/h-log/hlog-2026-12-11/index.md) (2026-12-11)
 - [Fundamentos #0111: Relatórios de empresas: Palo Alto Networks, PACCAR; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-11-0111/index.md) (2026-12-11)
 - [H1: 2026-12-10](https://heniu.blog/pt-br/h-log/hlog-2026-12-10/index.md) (2026-12-10)
 - [Log #0250: Resumo da sessão 2026-12-10: NDX 25979.30 (-3.25%)](https://heniu.blog/pt-br/posts/log-0250/index.md) (2026-12-10)
