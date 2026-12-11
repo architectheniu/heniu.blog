@@ -9,6 +9,10 @@
 */ -}}
 {{- $strona := . -}}
 {{- $limit := 160 -}}
+{{- /* Zdania szablonowe, takie same na wielu stronach, pomijamy: wstęp podsumowania sesji i stan „rynek kasowy zamknięty” (7.12.2026).
+     Gdy na stronie nie ma innego zdania, zostaje pierwsze z nich. */ -}}
+{{- $szablonowe := `(?i)^(?:(?:jest to|to jest) podsumowanie sesji kasowej \(spot\) z \d{4}-\d{2}-\d{2}\.|this is (?:a|the) summary of the cash session \(spot\) from \d{4}-\d{2}-\d{2}\.|este é o resumo da sessão à vista \(spot\) de \d{4}-\d{2}-\d{2}\.)$|rynek kasowy[^.]*zamknięty|rynku kasowego[^.]*zamknięty|cash market[^.]*closed|mercado à vista[^.]*fechado` -}}
+{{- $zapasowy := "" -}}
 {{- $wynik := "" -}}
 {{- if $strona.Description -}}
   {{- $wynik = $strona.Description | plainify -}}
@@ -35,7 +39,9 @@
   {{- $koniec := false -}}
   {{- range $kandydaci -}}
     {{- range findRE `(?s).*?[.!?](?:\s|$)|.+$` . -}}
-      {{- if not $koniec -}}
+      {{- $pominiete := findRE $szablonowe (trim . " ") 1 -}}
+      {{- if and $pominiete (eq $zapasowy "") -}}{{- $zapasowy = trim . " " -}}{{- end -}}
+      {{- if and (not $koniec) (not $pominiete) -}}
         {{- $zdanie := trim . " " -}}
         {{- $laczone := cond (eq $wynik "") $zdanie (printf "%s %s" $wynik $zdanie) -}}
         {{- if le (strings.RuneCount $laczone) $limit -}}
@@ -52,4 +58,5 @@
     {{- end -}}
   {{- end -}}
 {{- end -}}
+{{- if and (eq $wynik "") $zapasowy (le (strings.RuneCount $zapasowy) $limit) -}}{{- $wynik = $zapasowy -}}{{- end -}}
 {{- return $wynik -}}
