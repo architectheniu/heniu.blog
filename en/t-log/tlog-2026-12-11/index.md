@@ -1,6 +1,6 @@
 # M15: 2026-12-11
 
-Date: 2026-12-11 18:14
+Date: 2026-12-11 18:29
 URL: https://heniu.blog/en/t-log/tlog-2026-12-11/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.11 [EN]</h1>
+<h3>⏱️ [2026-12-11 18:29] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>26374.60</strong> (+1.51%; since the previous entry -52.90 pts) · NQ <strong>26395.50</strong> (+1.46%; -51.00 pts) · QQQ <strong>642.15 USD</strong> (+1.51%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>153.98 M</strong> [euphoria] · CVD NQ <strong>40.16 K</strong> [market surge] (since the previous entry +0.27 K) · CVD QQQ <strong>2.89 M</strong> [market surge] · TICKQ <strong>-85</strong> [sell-off] · SMA200 average <strong>-87.17</strong> [market breakdown] (-1.30) · direction gauge <strong>40</strong> (±100 scale; -8)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>36.96 trillion USD</strong> (since the previous entry +0.10 trillion USD) · share of companies above 1 trillion USD <strong>64.8%</strong> (+0.0 pp) · average share price <strong>271.76 USD</strong> (-0.65 USD) · QQQ options: implied volatility <strong>28.34%</strong>, put/call <strong>1.13</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>26340–26360</strong> (0.06% lower) · nearest above the price <strong>26380–26400</strong> (0.02% higher)</li>
+</ul>
+<p>CVD flow for NQ increased, and the direction gauge was lowered since the previous entry. The nearest support is located below the current level, while resistance occurs above.</p>
 <h3>⏱️ [2026-12-11 18:14] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>26427.50</strong> (+1.72%; since the previous entry +47.68 pts) · NQ <strong>26446.50</strong> (+1.66%; +48.25 pts) · QQQ <strong>643.45 USD</strong> (+1.72%)</li>
