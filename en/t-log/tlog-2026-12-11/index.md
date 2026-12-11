@@ -1,6 +1,6 @@
 # M15: 2026-12-11
 
-Date: 2026-12-11 21:59
+Date: 2026-12-11 22:29
 URL: https://heniu.blog/en/t-log/tlog-2026-12-11/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.11 [EN]</h1>
+<h3>⏱️ [2026-12-11 22:29] · Futures (outside regular trading hours)</h3>
+<ul>
+<li><strong>NQ contract:</strong> <strong>26354.75</strong> (+1.31%; since the previous entry -5.50 pts, -0.02%) · share of the average daily range (ADR) used <strong>97.22%</strong></li>
+<li><strong>NQ flow:</strong> CVD <strong>20.46 K</strong> [accumulation] (since the previous entry -15.42 K) · direction gauge <strong>-5</strong> (±100 scale; -50)</li>
+<li>NDX, QQQ, market breadth and the company basket return with the opening of the cash session on Monday at 15:30 Polish time.</li>
+</ul>
+<p>During the session, there were many sudden downward flows, which, however, did not result in a change of price direction towards a downward move.</p>
+<p><strong>Flow alarms since the previous Log:</strong> 09:47 sudden NQ flow down; 09:53 sudden NQ flow down; 11:10 sudden NQ flow down; NQ flow ignition; 15:15 sudden NQ flow up; NQ flow ignition; 15:30 sudden NQ flow down; NQ flow ignition; 15:35 sudden NQ flow down; NQ flow ignition; 15:41 sudden NQ flow down; NQ flow ignition; 18:56 sudden NQ flow down; NQ flow ignition; 20:02 sudden NQ flow up; NQ flow ignition; 20:23 sudden NQ flow down; NQ flow ignition; 21:51 sudden NQ flow down; NQ flow ignition; 21:57 sudden NQ flow down; NQ flow ignition.</p>
 <h3>⏱️ [2026-12-11 21:59] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>26337.97</strong> (+1.35%; since the previous entry +11.62 pts) · NQ <strong>26360.25</strong> (+1.31%; +14.25 pts) · QQQ <strong>641.38 USD</strong> (+1.39%)</li>

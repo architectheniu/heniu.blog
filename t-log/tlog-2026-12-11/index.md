@@ -1,6 +1,6 @@
 # M15: 2026-12-11
 
-Data: 2026-12-11 21:59
+Data: 2026-12-11 22:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-11/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.11</h1>
+<h3>⏱️ [2026-12-11 22:29] · Kontrakty terminowe (poza sesją regularną)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>26354.75</strong> (+1.31%; od poprzedniego wpisu -5.50 pkt, -0.02%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>97.22%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>20.46 K</strong> [akumulacja] (od poprzedniego wpisu -15.42 K) · wskaźnik kierunku <strong>-5</strong> (skala ±100; -50)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej w poniedziałek o 15:30 czasu polskiego.</li>
+</ul>
+<p>W ciągu sesji wystąpiło wiele nagłych przepływów w dół, które jednak nie przełożyły się na zmianę kierunku ruchu ceny w stronę spadkową.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 09:47 nagły przepływ NQ w dół; 09:53 nagły przepływ NQ w dół; 11:10 nagły przepływ NQ w dół; zapłon przepływu NQ; 15:15 nagły przepływ NQ w górę; zapłon przepływu NQ; 15:30 nagły przepływ NQ w dół; zapłon przepływu NQ; 15:35 nagły przepływ NQ w dół; zapłon przepływu NQ; 15:41 nagły przepływ NQ w dół; zapłon przepływu NQ; 18:56 nagły przepływ NQ w dół; zapłon przepływu NQ; 20:02 nagły przepływ NQ w górę; zapłon przepływu NQ; 20:23 nagły przepływ NQ w dół; zapłon przepływu NQ; 21:51 nagły przepływ NQ w dół; zapłon przepływu NQ; 21:57 nagły przepływ NQ w dół; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-11 21:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26337.97</strong> (+1.35%; od poprzedniego wpisu +11.62 pkt) · NQ <strong>26360.25</strong> (+1.31%; +14.25 pkt) · QQQ <strong>641.38 USD</strong> (+1.39%)</li>
