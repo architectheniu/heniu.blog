@@ -7,6 +7,25 @@ Sekcje: M15 (dawniej T-Log, /t-log/), H1 (dawniej H-Log, /h-log/), Fundamenty (d
 
 ---
 
+## Fundamenty #0111: Zgłoszenia spółek: Palo Alto Networks, PACCAR; transakcje insiderów
+
+Data: 2026-12-11 10:10
+Adres: https://heniu.blog/f-log/flog-2026-12-11-0111/
+
+
+Palo Alto Networks (PANW) złożyła raport o zmianach w zarządzie/radzie oraz raport o wynikach głosowań walnego zgromadzenia akcjonariuszy.
+
+PACCAR (PCAR) złożyła raport o zmianach w zarządzie/radzie oraz raport dotyczący ujawnienia istotnych informacji.
+
+Insiderzy 10.12 sprzedali akcje za 6,3 mln USD, w tym 6,3 mln USD z planów 10b5-1; zakupy na rynku wyniosły 5,0 mln USD. Największą sprzedaż zgłosili insiderzy CrowdStrike (CRWD): 5,1 mln USD. Drugą największą sprzedaż zgłosili insiderzy Apple (AAPL): 0,8 mln USD.
+
+Palo Alto Networks (PANW): 8-K: 5.02 zmiany w zarządzie/radzie, 5.07 wyniki głosowań WZA (Dokument: 8-K 5.02,5.07,9.01; Data złożenia (czas USA): 10.12; Treść 8-K 5.02 (zmiana w zarządzie lub radzie): stanowisko: niepodane; rodzaj zmiany: niepodany; data: 8.12.2026; następca: nie wskazano; cytat (EN): „On December 8, 2026, Palo Alto Networks, Inc. (the “ Company ”) held its 2026 Annual Meeting of Shareholders (the “ Annual Meeting ”).”; Treść 8-K 5.07 (wyniki głosowania akcjonariuszy): cytat (EN): „At the Annual Meeting, the Company’s shareholders voted on the following six proposals and cast their votes as described below. 1.”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm).
+
+PACCAR (PCAR): 8-K: 5.02 zmiany w zarządzie/radzie, 7.01 Reg FD (Dokument: 8-K 5.02,7.01,9.01; Data złożenia (czas USA): 10.12; Treść 8-K 5.02 (zmiana w zarządzie lub radzie): stanowisko: prezes zarządu (CEO); rodzaj zmiany: przejście na emeryturę; data: 1.03.2027; osoby: Kevin D. Baney; następca: nie wskazano; cytat (EN): „The PACCAR Board of Directors has elected Kevin D. Baney, age 56, as chief executive officer (CEO) effective March 1, 2027.”; Treść 8-K 7.01 (komunikat (Reg FD)): cytat (EN): „PACCAR is issuing a press release announcing the appointment of Mr. Baney and the retirement of Mr. Feight attached as Exhibit 99.1 to this report.”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/0001193125-26-492836-index.htm).
+
+
+---
+
 ## Log #0250: Podsumowanie sesji 2026-12-10: NDX 25979.30 (-3.25%)
 
 Data: 2026-12-10 22:16
@@ -1374,83 +1393,5 @@ Spółka spodziewa się przychodów w pierwszym kwartale roku obrotowego 2027 na
 ### Co mówi zarząd
 
 Zarząd podkreślał, że popyt jest nadal mocny, a anulowanie zamówień utrzymuje się na normalnym poziomie, co pozwala spółce uważać, że wciąż znajduje się w środku cyklu. Według zarządu sztuczna inteligencja jest dopiero na początku rozbudowy jako kluczowa technologia, która wpłynie na wszystkie inne technologie. Zarząd podkreślał, że ze względu na mocny portfel projektów i dynamikę rozwoju, zaufanie do przyszłego wzrostu wzrosło, co skutkuje dalszą rozbudową mocy produkcyjnych. Według zarządu moce produkcyjne są napięte zarówno we własnych fabrykach, jak i u zewnętrznych producentów, co jest zjawiskiem obserwowanym w całej branży. Zarząd podkreślał również, że klienci rozwiązują coraz trudniejsze problemy na styku świata fizycznego i cyfrowego, na co spółka jest przygotowana, aby dostarczać im coraz większą wartość. Według zarządu nie widać jeszcze oznak istotnej odbudowy zapasów u klientów.
-
-
----
-
-## Log #0237: Podsumowanie sesji 2026-11-24: NDX 26218.83 (-1.99%)
-
-Data: 2026-11-24 22:04
-Adres: https://heniu.blog/posts/log-0237/
-
-
-**Data sesji:** 2026-11-24
-
-> *Zamknięcie sesji 2026-11-24: NDX 26218.83 (-1.99%), NQ 26222.00 (-2.19%), QQQ 638.12 (-1.97%).*
-
----
-
-### Przebieg sesji
-
-**Otwarcie i główny ruch dnia.** Sesja rozpoczęła się o 9:30 ET (15:30 PL) przy wartości NDX 26298.14. W pierwszych 30 minutach indeks NDX wzrósł o 89.03 pkt (+0.34%) do 26387.17. Maksimum sesji odnotowano o 9:51 ET (15:51 PL) na poziomie 26421.56, a minimum o 11:15 ET (17:15 PL) na poziomie 25935.47. Zamknięcie na poziomie 26218.83 znajduje się 202.73 pkt poniżej maksimum oraz 283.36 pkt powyżej minimum.
-
-**Przepływy i szerokość rynku.** Kierunek przepływu skumulowanego (CVD) był rozbieżny, ponieważ NQ zanotował wartość ujemną −5,43 K, a QQQ odnotował wartość dodatnią 2,01 M. Szerokość rynku (TICKQ) na zamknięciu wyniosła -154.00, co oznacza wyprzedaż, przy czym średnia 200 odczytów (SMA200) wynosiła -190.13. Udział spółek powyżej 1 bln USD w kapitalizacji koszyka wyniósł 69.23%.
-
-**Końcówka sesji, opcje i spółki.** W ostatniej godzinie sesji NDX wzrósł o 107.39 pkt (+0.41%) do zamknięcia na poziomie 26218.83. Zmienność implikowana (IV) dla opcji na QQQ wyniosła 32.95%, a stosunek put/call wynosił 1.10. W spółkach powyżej 1 bln USD saldo transakcji insiderów z 5 sesji wyniosło −53,42 mln USD.
-
-**Bilans dnia.** Indeks Nasdaq-100 zamknął się ze spadkiem o 1.99%.
-
----
-
-### Telemetria Zamknięcia
-
-* **Indeks Nasdaq-100 (NDX):** zamknięcie **26218.83 (-1.99%)**
-    * Przepływ skumulowany (CVD): **[BRAK DANYCH]**
-    * Anomalia na zamknięciu (MOC): **[BRAK DANYCH]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **[BRAK DANYCH]**
-    * Zejście od najwyższego zamknięcia zapisanego przez Henia: **-16.04%** (najwyższe zamknięcie: **31226.82**, 2026-10-06)
-
-* **Kontrakt terminowy NQ:** zamknięcie **26222.00 (-2.19%)**
-    * Przepływ skumulowany (CVD): **−5,43 K [test podaży]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **89.74%**
-
-* **ETF QQQ:** zamknięcie **638.12 (-1.97%)**
-    * Przepływ skumulowany (CVD): **2,01 M [wystrzał rynku]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **90.11%**
-
-* **Szerokość rynku (TICKQ):** odczyt na zamknięciu **-154.00 [wyprzedaż]**
-    * Średnia 200 odczytów (SMA200): **-190.13 [ekstremalnie ujemna szerokość]**
-
-* **Opcje na QQQ:**
-    * Zmienność implikowana (IV): **32.95%**
-    * Stosunek put/call (otwarte pozycje, OI): **1.10**
-
-* **Koszyk Nasdaq-100:**
-    * Łączna kapitalizacja: **37.24 bln USD** (zmiana od poprzedniego zamknięcia: **-1.02 bln USD**)
-    * Udział spółek powyżej 1 bln USD w kapitalizacji koszyka: **69.23%** (zmiana: **+0.09 pkt proc.**)
-    * Średnia cena akcji w koszyku: **$263.47** (zmiana: **$-5.06**)
-    * Zmiany w grupie spółek powyżej 1 bln USD: **bez zmian**
-
----
-
-[Zobacz ten dzień jako Kosmiczną opowieść →](/kosmiczna-opowiesc/opowiesc-0237/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Podsumowanie sesji Nasdaq-100 2026-11-24",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 

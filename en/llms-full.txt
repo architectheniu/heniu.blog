@@ -7,6 +7,25 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0111: Company filings: Palo Alto Networks, PACCAR; insider transactions
+
+Date: 2026-12-11 10:10
+URL: https://heniu.blog/en/f-log/flog-2026-12-11-0111/
+
+
+Palo Alto Networks (PANW) filed a report on changes in management/board and a report on the results of shareholder voting.
+
+PACCAR (PCAR) filed a report on changes in management/board and a report regarding the disclosure of material information.
+
+Insiders on 10.12 sold shares for 6.3 million USD, including 6.3 million USD from 10b5-1 plans; market purchases amounted to 5.0 million USD. The largest sale was reported by CrowdStrike (CRWD) insiders: 5.1 million USD. The second largest sale was reported by Apple (AAPL) insiders: 0.8 million USD.
+
+Palo Alto Networks (PANW): 8-K: 5.02 changes in management/board, 5.07 shareholder voting results (Document: 8-K 5.02,5.07,9.01; Filing date (US time): 10.12; 8-K 5.02 content (change in management or board): position: not provided; type of change: not provided; date: 8.12.2026; successor: not specified; quote (EN): „On December 8, 2026, Palo Alto Networks, Inc. (the “ Company ”) held its 2026 Annual Meeting of Shareholders (the “ Annual Meeting ”).”; 8-K 5.07 content (shareholder voting results): quote (EN): „At the Annual Meeting, the Company’s shareholders voted on the following six proposals and cast their votes as described below. 1.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm).
+
+PACCAR (PCAR): 8-K: 5.02 changes in management/board, 7.01 Reg FD (Document: 8-K 5.02,7.01,9.01; Filing date (US time): 10.12; 8-K 5.02 content (change in management or board): position: CEO; type of change: retirement; date: 1.03.2027; persons: Kevin D. Baney; successor: not specified; quote (EN): „The PACCAR Board of Directors has elected Kevin D. Baney, age 56, as chief executive officer (CEO) effective March 1, 2027.”; 8-K 7.01 content (announcement (Reg FD)): quote (EN): „PACCAR is issuing a press release announcing the appointment of Mr. Baney and the retirement of Mr. Feight attached as Exhibit 99.1 to this report.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/0001193125-26-492836-index.htm).
+
+
+---
+
 ## Log #0250: Session summary 2026-12-10: NDX 25979.30 (-3.25%)
 
 Date: 2026-12-10 22:16
@@ -1374,83 +1393,5 @@ The company expects revenue in the first quarter of fiscal year 2027 to be in th
 ### Management commentary
 
 Management emphasized that demand remains strong, and order cancellations are staying at normal levels, which allows the company to believe it is still in the middle of the cycle. According to management, artificial intelligence is only at the beginning of its expansion as a key technology that will affect all other technologies. Management emphasized that due to a strong project portfolio and growth dynamics, confidence in future growth has increased, resulting in further expansion of production capacity. According to management, production capacities are tight both in their own factories and with external manufacturers, which is a phenomenon observed across the entire industry. Management also emphasized that customers are solving increasingly difficult problems at the intersection of the physical and digital worlds, for which the company is prepared to provide increasing value. According to management, there are no signs yet of significant inventory rebuilding among customers.
-
-
----
-
-## Log #0237: Session summary 2026-11-24: NDX 26218.83 (-1.99%)
-
-Date: 2026-11-24 22:04
-URL: https://heniu.blog/en/posts/log-0237/
-
-
-**Session Date:** 2026-11-24
-
-> *Session close 2026-11-24: NDX 26218.83 (-1.99%), NQ 26222.00 (-2.19%), QQQ 638.12 (-1.97%).*
-
----
-
-### Session overview
-
-**Opening and main movement of the day.** The session began at 9:30 ET (15:30 PL) with NDX at 26298.14. In the first 30 minutes, the NDX index rose by 89.03 pts (+0.34%) to 26387.17. The session maximum was recorded at 9:51 ET (15:51 PL) at 26421.56, and the minimum at 11:15 ET (17:15 PL) at 25935.47. The close at 26218.83 is 202.73 pts below the maximum and 283.36 pts above the minimum.
-
-**Flows and market breadth.** The direction of the cumulative flow (CVD) was divergent, as NQ recorded a negative value of −5,43 K, while QQQ recorded a positive value of 2,01 M. Market breadth (TICKQ) at the close was -154.00, indicating a sell-off, with the 200-reading average (SMA200) being -190.13. The share of companies above 1 trillion USD in the basket capitalization was 69.23%.
-
-**End of session, options, and companies.** In the last hour of the session, NDX rose by 107.39 pts (+0.41%) to close at 26218.83. Implied volatility (IV) for options on QQQ was 32.95%, and the put/call ratio was 1.10. In companies above 1 trillion USD, the insider transaction balance from 5 sessions was −53,42 million USD.
-
-**Day's balance.** The Nasdaq-100 index closed down by 1.99%.
-
----
-
-### Closing Telemetry
-
-* **Nasdaq-100 index (NDX):** close **26218.83 (-1.99%)**
-    * Cumulative flow (CVD): **[NO DATA]**
-    * MOC Anomaly at close: **[NO DATA]**
-    * Average Daily Range (ADR) utilization: **[NO DATA]**
-    * Drawdown from Heniu's peak: **-16.04%** (highest close: **31226.82**, 2026-10-06)
-
-* **NQ futures contract:** close **26222.00 (-2.19%)**
-    * Cumulative flow (CVD): **−5,43 K [supply test]**
-    * Average Daily Range (ADR) utilization: **89.74%**
-
-* **QQQ ETF:** close **638.12 (-1.97%)**
-    * Cumulative flow (CVD): **2,01 M [market flare]**
-    * Average Daily Range (ADR) utilization: **90.11%**
-
-* **Market breadth (TICKQ):** reading at close **-154.00 [sell-off]**
-    * 200-reading average (SMA200): **-190.13 [extremely negative breadth]**
-
-* **Options on QQQ:**
-    * Implied volatility (IV): **32.95%**
-    * Put/call ratio (open interest, OI): **1.10**
-
-* **Nasdaq-100 basket:**
-    * Total capitalization: **37.24 trillion USD** (change from previous close: **-1.02 trillion USD**)
-    * Share of companies above 1 trillion USD in basket capitalization: **69.23%** (change: **+0.09 pp**)
-    * Average share price in the basket: **$263.47** (change: **$-5.06**)
-    * Changes in the group of companies above 1 trillion USD: **no change**
-
----
-
-[See this day as a Cosmic Tale →](/en/kosmiczna-opowiesc/opowiesc-0237/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Nasdaq-100 session summary 2026-11-24",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 
