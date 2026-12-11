@@ -1,6 +1,6 @@
 # H1: 2026-12-11
 
-Date: 2026-12-11 21:08
+Date: 2026-12-11 23:07
 URL: https://heniu.blog/en/h-log/hlog-2026-12-11/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,10 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.11 [EN]</h1>
+<h3>📈 [2026-12-11 close]</h3>
+<p><strong>H-LOG: the cash session (Spot) summary</strong></p>
+<p>This is the summary of the cash session (Spot) from 2026-12-11. The NDX index closed at 26312.78, representing an increase of 1.25%, with CVD at −285,56 M and ADR range consumption of 88.80%. The NQ contract reached a close of 26319.25 (+1.17%) with CVD of 18,59 K and ADR consumption at 97.22%. The QQQ ETF ended the session at 640.39 (+1.23%), with CVD of 1,27 M and ADR of 87.41%. The TICKQ indicator closed at 279.00, while TICKQ SMA200 was -112.50, and the MOC Anomaly was -39,52 M.</p>
+<p>H-Log report: session summary 2026-12-11</p>
 <h3>📈 [2026-12-11 21:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
