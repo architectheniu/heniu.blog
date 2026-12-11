@@ -1,6 +1,6 @@
 # H1: 2026-12-11
 
-Data: 2026-12-11 18:07
+Data: 2026-12-11 19:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-11/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.11</h1>
+<h3>📈 [2026-12-11 19:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX rośnie o 1,69% do poziomu 26419,77, przy skumulowanym napływie kapitału (CVD) na rynku kasowym wynoszącym 170,27 M akcji. Kontrakty NQ (+1,64%) oraz ETF QQQ (+1,69%) wykazują silną korelację wzrostową, co potwierdza szeroki napływ środków. Wskaźnik kierunku przepływów wynosi 40, co wskazuje na dodatni sentyment i przewagę napływu kapitału.</li>
+<li><strong>Analiza szerokiego rynku i opcji:</strong> Wskaźnik TICKQ wynosi 7,00, co przy średniej SMA200 na poziomie -89,28 wskazuje na obecność siły kupujących, choć wartość ta pozostaje znacznie poniżej średniej historycznej. Na rynku opcji QQQ odnotowano wolumen 5 067 534, przy współczynniku Put/Call Ratio na poziomie 1,13, co sugeruje zwiększoną aktywność w budowaniu zabezpieczeń (hedgingu) lub oczekiwanie na większą zmienność. Zmienność implikowana (IV) wynosi 28,02%, a oczekiwany przez rynek zasięg ruchu mieści się w przedziale od 625,49 do 662,83 punktów.</li>
+<li><strong>Kontekst techniczny i poziomy:</strong> Bieżąca korekta od szczytu z dnia 03.12 (27745,91) wynosi -4,78% (-1326 pkt). Na podstawie analizy historycznej jest to zwykłe cofnięcie, głębsze niż 40% dotychczasowych korekt. Najbliższy poziom wsparcia (węzeł wolumenu) znajduje się w strefie 26380–26400, natomiast najbliższy opór znajduje się w strefie 26450–26470.</li>
+</ul>
+<p>Raport H-Log: 2026-12-11 19:07</p>
 <h3>📈 [2026-12-11 18:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
