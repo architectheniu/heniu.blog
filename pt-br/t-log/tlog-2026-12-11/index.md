@@ -1,6 +1,6 @@
 # M15: 2026-12-11
 
-Data: 2026-12-11 20:44
+Data: 2026-12-11 20:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-11/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.11 [PT-BR]</h1>
+<h3>⏱️ [2026-12-11 20:59] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>26319.48</strong> (+1.31%; desde a entrada anterior -50.19 pts) · NQ <strong>26339.75</strong> (+1.25%; -52.50 pts) · QQQ <strong>640.83 USD</strong> (+1.30%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>134.28 M</strong> [euforia] · CVD NQ <strong>39.36 K</strong> [acumulação] (desde a entrada anterior -3.80 K) · CVD QQQ <strong>2.97 M</strong> [disparada do mercado] · TICKQ <strong>-165</strong> [sell-off] · média SMA200 <strong>-105.25</strong> [colapso do mercado] (-1.42) · indicador de direção <strong>40</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>36.98 trilhões de USD</strong> (desde a entrada anterior +0.07 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>65.0%</strong> (+0.0 p.p.) · preço médio das ações <strong>270.69 USD</strong> (-0.41 USD) · opções sobre QQQ: volatilidade implícita <strong>27.60%</strong>, put/call <strong>1.20</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>26240–26260</strong> (0.23% abaixo) · mais próxima acima do preço <strong>26340–26360</strong> (0.08% acima)</li>
+</ul>
+<p>O fluxo CVD para o NQ caiu desde a entrada anterior, enquanto o indicador de direção permaneceu sem alterações.</p>
 <h3>⏱️ [2026-12-11 20:44] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>26369.67</strong> (+1.50%; desde a entrada anterior +0.98 pts) · NQ <strong>26392.25</strong> (+1.45%; +5.25 pts) · QQQ <strong>642.09 USD</strong> (+1.50%)</li>
