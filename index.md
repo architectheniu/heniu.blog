@@ -6,8 +6,8 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
-- [Fundamenty #0112: Costco Wholesale: wyniki za 1Q2027](https://heniu.blog/f-log/flog-2026-12-11-0112/index.md) (2026-12-11)
 - [M15: 2026-12-11](https://heniu.blog/t-log/tlog-2026-12-11/index.md) (2026-12-11)
+- [Fundamenty #0112: Costco Wholesale: wyniki za 1Q2027](https://heniu.blog/f-log/flog-2026-12-11-0112/index.md) (2026-12-11)
 - [H1: 2026-12-11](https://heniu.blog/h-log/hlog-2026-12-11/index.md) (2026-12-11)
 - [Fundamenty #0111: Zgłoszenia spółek: Palo Alto Networks, PACCAR; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-11-0111/index.md) (2026-12-11)
 - [H1: 2026-12-10](https://heniu.blog/h-log/hlog-2026-12-10/index.md) (2026-12-10)
