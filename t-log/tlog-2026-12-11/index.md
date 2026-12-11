@@ -1,6 +1,6 @@
 # M15: 2026-12-11
 
-Data: 2026-12-11 15:29
+Data: 2026-12-11 15:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-11/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.11</h1>
+<h3>⏱️ [2026-12-11 15:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26001.69</strong> (+0.08%) · NQ <strong>26025.50</strong> (+0.03%; od poprzedniego wpisu -27.75 pkt) · QQQ <strong>633.24 USD</strong> (+0.10%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>58.21 M</strong> [akumulacja] · CVD NQ <strong>-2.38 K</strong> [test podaży] (od poprzedniego wpisu -3.85 K) · CVD QQQ <strong>-123.27 K</strong> [test podaży] · TICKQ <strong>-576</strong> [załamanie rynku] · średnia SMA200 <strong>-86.94</strong> [załamanie rynku] · wskaźnik kierunku <strong>50</strong> (skala ±100; +10)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>36.42 bln USD</strong> · udział spółek powyżej 1 bln USD <strong>65.1%</strong> · średnia cena akcji <strong>267.90 USD</strong> · opcje QQQ: zmienność implikowana <strong>30.59%</strong>, put/call <strong>1.16</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa powyżej ceny <strong>26050–26070</strong> (0.19% wyżej)</li>
+</ul>
+<p>Cena NQ spadła w stosunku do poprzedniego wpisu, podczas gdy przepływ CVD odnotował dodatkowy spadek. Wystąpiło kilka nagłych przepływów w dół w okolicach godziny 15:30, co zbiegło się z testowaniem podaży. Najbliższy opór znajduje się powyżej aktualnych poziomów.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 15:30 nagły przepływ NQ w dół; zapłon przepływu NQ; 15:35 nagły przepływ NQ w dół; zapłon przepływu NQ; 15:41 nagły przepływ NQ w dół; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-11 15:29] · Kontrakty terminowe (poza sesją regularną)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>26053.25</strong> (+0.15%; od poprzedniego wpisu -0.50 pkt, +0.00%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>61.75%</strong></li>
