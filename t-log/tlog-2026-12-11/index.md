@@ -1,6 +1,6 @@
 # M15: 2026-12-11
 
-Data: 2026-12-11 16:14
+Data: 2026-12-11 16:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-11/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.11</h1>
+<h3>⏱️ [2026-12-11 16:29] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26157.26</strong> (+0.69%; od poprzedniego wpisu +37.96 pkt) · NQ <strong>26182.25</strong> (+0.64%; +49.75 pkt) · QQQ <strong>637.03 USD</strong> (+0.70%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>104.48 M</strong> [euforia] · CVD NQ <strong>16.47 K</strong> [akumulacja] (od poprzedniego wpisu +3.15 K) · CVD QQQ <strong>1.3 M</strong> [akumulacja] · TICKQ <strong>83</strong> [akumulacja] · średnia SMA200 <strong>-88.99</strong> [załamanie rynku] (+0.43) · wskaźnik kierunku <strong>50</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>36.48 bln USD</strong> (od poprzedniego wpisu -0.02 bln USD) · udział spółek powyżej 1 bln USD <strong>64.9%</strong> (+0.0 pp) · średnia cena akcji <strong>269.49 USD</strong> (+0.79 USD) · opcje QQQ: zmienność implikowana <strong>30.18%</strong>, put/call <strong>1.16</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>26090–26110</strong> (0.18% niżej) · najbliższa powyżej ceny <strong>26190–26210</strong> (0.13% wyżej)</li>
+</ul>
+<p>Przepływy CVD dla indeksów NDX, NQ oraz QQQ wykazują ten sam kierunek wzrostowy względem poprzedniego wpisu. Średnia SMA200 wykazuje niewielką poprawę, choć jej wartość jest nadal ujemna. Obecna cena znajduje się pomiędzy wsparciem a oporem.</p>
 <h3>⏱️ [2026-12-11 16:14] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26119.30</strong> (+0.54%; od poprzedniego wpisu +123.17 pkt) · NQ <strong>26132.50</strong> (+0.48%; +119.50 pkt) · QQQ <strong>635.84 USD</strong> (+0.51%)</li>
