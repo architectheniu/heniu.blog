@@ -7,6 +7,25 @@ Sekcje: M15 (dawniej T-Log, /t-log/), H1 (dawniej H-Log, /h-log/), Fundamenty (d
 
 ---
 
+## Fundamenty #0112: Costco Wholesale: wyniki za 1Q2027
+
+Data: 2026-12-11 13:50
+Adres: https://heniu.blog/f-log/flog-2026-12-11-0112/
+
+
+Przychody Costco Wholesale (COST) wzrosły w pierwszym kwartale roku obrotowego 2027 o 12,6% r/r do 75,77 mld USD, a zysk na akcję wzrósł o 25,8% r/r do 5,66 USD.
+
+### Wyniki kwartału
+
+Zysk operacyjny wyniósł 2,92 mld USD wobec 2,46 mld USD rok wcześniej (+18,6% r/r), a zysk netto sięgnął 2,51 mld USD wobec 2,00 mld USD rok wcześniej (+25,6% r/r). W segmencie Net sales odnotowano 74,36 mld USD wobec 65,98 mld USD rok wcześniej (+12,7% r/r), natomiast w segmencie Membership fees przychody wyniosły 1,41 mld USD wobec 1,33 mld USD rok wcześniej (+6,2% r/r).
+
+### Co mówi zarząd
+
+Zarząd podkreślał, że członkostwo jest najważniejszym produktem, a wyniki finansowe opierają się na sile modelu członkowskiego. Według zarządu dyscyplina cenowa pozwala budować lojalność i zdobywać udział w rynku. Zarząd wskazywał, że marka własna stanowi centrum strategii oferowania niższych cen przy zachowaniu wysokiej jakości. Według zarządu usprawnienia cyfrowe zwiększają zaangażowanie członków i wartość członkostwa. Zarząd podkreślał, że priorytetem jest inwestowanie w rozwój firmy, a dywidenda specjalna pozwala zwrócić środki inwestorom. Według zarządu zwiększanie sprzedaży dzięki niższym cenom jest najlepszym sposobem na wzrost marży w przyszłości.
+
+
+---
+
 ## Fundamenty #0111: Zgłoszenia spółek: Palo Alto Networks, PACCAR; transakcje insiderów
 
 Data: 2026-12-11 10:10
@@ -1370,28 +1389,5 @@ Alphabet (GOOGL) złożył raport o innych zdarzeniach.
 Insiderzy sprzedali akcje za 141,2 mln USD, w tym 65,6 mln USD z planów 10b5-1; zakupy na rynku wyniosły 122,3 mln USD. Największą sprzedaż zgłosili insiderzy Palantir Technologies (PLTR): 98,7 mln USD. Insiderzy Amazon.com (AMZN) sprzedali akcje za 16,6 mln USD.
 
 Alphabet (GOOGL): 8-K: 8.01 inne zdarzenia (Dokument: 8-K 8.01,9.01; Data złożenia (czas USA): 24.11; Treść 8-K 8.01 (inne zdarzenie): cytat (EN): „On November 24, 2026, Alphabet Inc. (“Alphabet”) closed its underwritten public offering of C$6 billion aggregate principal amount of Canadian dollar-denominated senior notes (the “Notes”) pursuant to Alphabet’s registration statement on Form S-3 (File No. 333-296395).”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/0001193125-26-475973-index.htm).
-
-
----
-
-## Fundamenty #0095: Analog Devices: wyniki za 4Q2026
-
-Data: 2026-11-25 09:09
-Adres: https://heniu.blog/f-log/flog-2026-11-25-0095/
-
-
-Przychody Analog Devices (ADI) wzrosły w kwartale o 42,2% r/r do 4,37 mld USD, a zysk na akcję wzrósł o 112,5% r/r do 3,40 USD.
-
-### Wyniki kwartału
-
-Marża brutto wyniosła 69,3% wobec 63,1% rok wcześniej (+6,2 pp r/r). Zysk operacyjny sięgnął 1,87 mld USD wobec 945,21 mln USD rok wcześniej (+97,7% r/r), a zysk netto wyniósł 1,65 mld USD wobec 787,74 mln USD rok wcześniej (+109,5% r/r). Marża operacyjna wyniosła 42,7% wobec 30,7% rok wcześniej (+12,0 pp r/r), natomiast skorygowany zysk na akcję wyniósł 4,06 USD wobec 2,26 USD rok wcześniej (+79,6% r/r).
-
-### Prognoza spółki
-
-Spółka spodziewa się przychodów w pierwszym kwartale roku obrotowego 2027 na poziomie od 4,25 mld USD do 4,55 mld USD. Spółka prognozuje marżę operacyjną (GAAP) w pierwszym kwartale roku obrotowego 2027 w przedziale 38,8% – 41,8%, skorygowaną marżę operacyjną na poziomie 49,5% – 51,5% oraz zysk na akcję (GAAP) od 2,82 USD do 3,22 USD. Spółka prognozuje również skorygowany zysk na akcję w pierwszym kwartale roku obrotowego 2027 w przedziale 3,62–4,02 USD.
-
-### Co mówi zarząd
-
-Zarząd podkreślał, że popyt jest nadal mocny, a anulowanie zamówień utrzymuje się na normalnym poziomie, co pozwala spółce uważać, że wciąż znajduje się w środku cyklu. Według zarządu sztuczna inteligencja jest dopiero na początku rozbudowy jako kluczowa technologia, która wpłynie na wszystkie inne technologie. Zarząd podkreślał, że ze względu na mocny portfel projektów i dynamikę rozwoju, zaufanie do przyszłego wzrostu wzrosło, co skutkuje dalszą rozbudową mocy produkcyjnych. Według zarządu moce produkcyjne są napięte zarówno we własnych fabrykach, jak i u zewnętrznych producentów, co jest zjawiskiem obserwowanym w całej branży. Zarząd podkreślał również, że klienci rozwiązują coraz trudniejsze problemy na styku świata fizycznego i cyfrowego, na co spółka jest przygotowana, aby dostarczać im coraz większą wartość. Według zarządu nie widać jeszcze oznak istotnej odbudowy zapasów u klientów.
 
 

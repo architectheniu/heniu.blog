@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [Fundamentos #0112: Costco Wholesale: resultados do 1Q2027](https://heniu.blog/pt-br/f-log/flog-2026-12-11-0112/index.md) (2026-12-11)
 - [M15: 2026-12-11](https://heniu.blog/pt-br/t-log/tlog-2026-12-11/index.md) (2026-12-11)
 - [H1: 2026-12-11](https://heniu.blog/pt-br/h-log/hlog-2026-12-11/index.md) (2026-12-11)
 - [Fundamentos #0111: Relatórios de empresas: Palo Alto Networks, PACCAR; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-11-0111/index.md) (2026-12-11)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [H1: 2026-11-26](https://heniu.blog/pt-br/h-log/hlog-2026-11-26/index.md) (2026-11-26)
 - [M15: 2026-11-26](https://heniu.blog/pt-br/t-log/tlog-2026-11-26/index.md) (2026-11-26)
 - [Fundamentos #0099: Notificações de empresas: Mondelez International, NXP Semiconductors, Axon Enterprise; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-11-26-0099/index.md) (2026-11-26)
-- [H1: 2026-11-25](https://heniu.blog/pt-br/h-log/hlog-2026-11-25/index.md) (2026-11-25)
 

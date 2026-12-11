@@ -7,6 +7,25 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0112: Costco Wholesale: 1Q2027 results
+
+Date: 2026-12-11 13:50
+URL: https://heniu.blog/en/f-log/flog-2026-12-11-0112/
+
+
+Costco Wholesale (COST) revenue increased in the first quarter of fiscal year 2027 by 12.6% year over year to 75.77 billion USD, and earnings per share increased by 25.8% year over year to 5.66 USD.
+
+### Quarterly results
+
+Operating income was 2.92 billion USD compared to 2.46 billion USD a year earlier (+18.6% year over year), and net income reached 2.51 billion USD compared to 2.00 billion USD a year earlier (+25.6% year over year). In the Net sales segment, 74.36 billion USD was recorded compared to 65.98 billion USD a year earlier (+12.7% year over year), while in the Membership fees segment, revenue was 1.41 billion USD compared to 1.33 billion USD a year earlier (+6.2% year over year).
+
+### What management says
+
+Management emphasized that membership is the most important product, and financial results are based on the strength of the membership model. According to management, price discipline allows for building loyalty and gaining market share. Management indicated that private labels form the center of the strategy of offering lower prices while maintaining high quality. According to management, digital improvements increase member engagement and membership value. Management emphasized that the priority is investing in the company's development, and a special dividend allows for returning funds to investors. According to management, increasing sales through lower prices is the best way to grow margins in the future.
+
+
+---
+
 ## Fundamentals #0111: Company filings: Palo Alto Networks, PACCAR; insider transactions
 
 Date: 2026-12-11 10:10
@@ -1370,28 +1389,5 @@ Alphabet (GOOGL) filed a report on other events.
 Insiders sold shares for 141.2 million USD, including 65.6 million USD from 10b5-1 plans; market purchases amounted to 122.3 million USD. The largest sale was reported by Palantir Technologies (PLTR) insiders: 98.7 million USD. Amazon.com (AMZN) insiders sold shares for 16.6 million USD.
 
 Alphabet (GOOGL): 8-K: 8.01 other events (Document: 8-K 8.01,9.01; Filing date (US time): 24.11; 8-K 8.01 content (other event): quote (EN): „On November 24, 2026, Alphabet Inc. (“Alphabet”) closed its underwritten public offering of C$6 billion aggregate principal amount of Canadian dollar-denominated senior notes (the “Notes”) pursuant to Alphabet’s registration statement on Form S-3 (File No. 333-296395).”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/0001193125-26-475973-index.htm).
-
-
----
-
-## Fundamentals #0095: Analog Devices: 4Q2026 results
-
-Date: 2026-11-25 09:10
-URL: https://heniu.blog/en/f-log/flog-2026-11-25-0095/
-
-
-Analog Devices (ADI) revenue increased in the quarter by 42.2% year over year to 4.37 billion USD, and earnings per share increased by 112.5% year over year to 3.40 USD.
-
-### Quarterly results
-
-Gross margin was 69.3% compared to 63.1% a year earlier (+6.2 pp year over year). Operating income reached 1.87 billion USD compared to 945.21 million USD a year earlier (+97.7% year over year), and net income was 1.65 billion USD compared to 787.74 million USD a year earlier (+109.5% year over year). Operating margin was 42.7% compared to 30.7% a year earlier (+12.0 pp year over year), while adjusted earnings per share was 4.06 USD compared to 2.26 USD a year earlier (+79.6% year over year).
-
-### Company guidance
-
-The company expects revenue in the first quarter of fiscal year 2027 to be in the range of 4.25 billion USD to 4.55 billion USD. The company forecasts operating margin (GAAP) in the first quarter of fiscal year 2027 in the range of 38.8% – 41.8%, adjusted operating margin at the level of 49.5% – 51.5%, and earnings per share (GAAP) from 2.82 USD to 3.22 USD. The company also forecasts adjusted earnings per share in the first quarter of fiscal year 2027 in the range of 3.62–4.02 USD.
-
-### Management commentary
-
-Management emphasized that demand remains strong, and order cancellations are staying at normal levels, which allows the company to believe it is still in the middle of the cycle. According to management, artificial intelligence is only at the beginning of its expansion as a key technology that will affect all other technologies. Management emphasized that due to a strong project portfolio and growth dynamics, confidence in future growth has increased, resulting in further expansion of production capacity. According to management, production capacities are tight both in their own factories and with external manufacturers, which is a phenomenon observed across the entire industry. Management also emphasized that customers are solving increasingly difficult problems at the intersection of the physical and digital worlds, for which the company is prepared to provide increasing value. According to management, there are no signs yet of significant inventory rebuilding among customers.
 
 

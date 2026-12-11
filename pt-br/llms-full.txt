@@ -7,6 +7,25 @@ Seções: M15 (antes T-Log, /t-log/), H1 (antes H-Log, /h-log/), Fundamentos (an
 
 ---
 
+## Fundamentos #0112: Costco Wholesale: resultados do 1Q2027
+
+Data: 2026-12-11 13:50
+Endereço: https://heniu.blog/pt-br/f-log/flog-2026-12-11-0112/
+
+
+A receita da Costco Wholesale (COST) aumentou no primeiro trimestre do ano fiscal de 2027 em 12,6% ano a ano para 75,77 bi USD, e o lucro por ação aumentou 25,8% ano a ano para 5,66 USD.
+
+### Resultados do trimestre
+
+O lucro operacional foi de 2,92 bi USD em comparação com 2,46 bi USD no ano anterior (+18,6% ano a ano), e o lucro líquido atingiu 2,51 bi USD em comparação com 2,00 bi USD no ano anterior (+25,6% ano a ano). No segmento Net sales, foram registrados 74,36 bi USD em comparação com 65,98 bi USD no ano anterior (+12,7% ano a ano), enquanto no segmento Membership fees a receita foi de 1,41 bi USD em comparação com 1,33 bi USD no ano anterior (+6,2% ano a ano).
+
+### O que diz a administração
+
+A administração enfatizou que a assinatura é o produto mais importante e que os resultados financeiros baseiam-se na força do modelo de assinatura. Segundo a administração, a disciplina de preços permite construir lealdade e ganhar participação de mercado. A administração indicou que a marca própria constitui o centro da estratégia de oferecer preços mais baixos mantendo a alta qualidade. Segundo a administração, as melhorias digitais aumentam o engajamento dos membros e o valor da assinatura. A administração enfatizou que a prioridade é investir no desenvolvimento da empresa, e o dividendo especial permite retornar fundos aos investidores. Segundo a administração, aumentar as vendas através de preços mais baixos é a melhor maneira de aumentar a margem no futuro.
+
+
+---
+
 ## Fundamentos #0111: Relatórios de empresas: Palo Alto Networks, PACCAR; transações de insiders
 
 Data: 2026-12-11 10:11
@@ -1370,28 +1389,5 @@ Alphabet (GOOGL) submeteu um relatório sobre outros eventos.
 Insiders venderam ações por 141,2 mi USD, incluindo 65,6 mi USD de planos 10b5-1; compras no mercado totalizaram 122,3 mi USD. A maior venda foi reportada pelos insiders da Palantir Technologies (PLTR): 98,7 mi USD. Insiders da Amazon.com (AMZN) venderam ações por 16,6 mi USD.
 
 Alphabet (GOOGL): 8-K: 8.01 outros eventos (Documento: 8-K 8.01,9.01; Data de submissão (horário EUA): 24.11; Conteúdo 8-K 8.01 (outro evento): citação (EN): „On November 24, 2026, Alphabet Inc. (“Alphabet”) closed its underwritten public offering of C$6 billion aggregate principal amount of Canadian dollar-denominated senior notes (the “Notes”) pursuant to Alphabet’s registration statement on Form S-3 (File No. 333-296395).”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/0001193125-26-475973-index.htm).
-
-
----
-
-## Fundamentos #0095: Analog Devices: resultados do 4Q2026
-
-Data: 2026-11-25 09:10
-Endereço: https://heniu.blog/pt-br/f-log/flog-2026-11-25-0095/
-
-
-A receita da Analog Devices (ADI) aumentou no trimestre em 42,2% ano a ano para 4,37 bi USD, e o lucro por ação aumentou em 112,5% ano a ano para 3,40 USD.
-
-### Resultados do trimestre
-
-A margem bruta foi de 69,3% contra 63,1% no ano anterior (+6,2 p.p. ano a ano). O lucro operacional atingiu 1,87 bi USD contra 945,21 mi USD no ano anterior (+97,7% ano a ano), e o lucro líquido foi de 1,65 bi USD contra 787,74 mi USD no ano anterior (+109,5% ano a ano). A margem operacional foi de 42,7% contra 30,7% no ano anterior (+12,0 p.p. ano a ano), enquanto o lucro por ação ajustado foi de 4,06 USD contra 2,26 USD no ano anterior (+79,6% ano a ano).
-
-### Projeção da empresa
-
-A empresa espera uma receita no primeiro trimestre do ano fiscal 2027 em um nível de 4,25 bi USD a 4,55 bi USD. A empresa projeta uma margem operacional (GAAP) no primeiro trimestre do ano fiscal 2027 na faixa de 38,8% – 41,8%, uma margem operacional ajustada no nível de 49,5% – 51,5% e lucro por ação (GAAP) de 2,82 USD a 3,22 USD. A empresa também projeta o lucro por ação ajustado no primeiro trimestre do ano fiscal 2027 na faixa de 3,62–4,02 USD.
-
-### O que diz a administração
-
-A administração enfatizou que a demanda continua forte e o cancelamento de pedidos mantém-se em níveis normais, o que permite à empresa acreditar que ainda está no meio do ciclo. Segundo a administração, a inteligência artificial está apenas no início da expansão como uma tecnologia fundamental que afetará todas as outras tecnologias. A administração enfatizou que, devido ao forte portfólio de projetos e à dinâmica de crescimento, a confiança no crescimento futuro aumentou, resultando em uma expansão adicional da capacidade de produção. Segundo a administração, as capacidades de produção estão apertadas tanto em suas próprias fábricas quanto em fabricantes externos, o que é um fenômeno observado em toda a indústria. A administração também enfatizou que os clientes estão resolvendo problemas cada vez mais difíceis na intersecção entre o mundo físico e o digital, para o que a empresa está preparada para fornecer cada vez mais valor. Segundo a administração, ainda não se veem sinais de uma recuperação significativa de estoques por parte dos clientes.
 
 
