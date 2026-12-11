@@ -1,6 +1,6 @@
 # M15: 2026-12-11
 
-Date: 2026-12-11 16:59
+Date: 2026-12-11 17:14
 URL: https://heniu.blog/en/t-log/tlog-2026-12-11/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.11 [EN]</h1>
+<h3>⏱️ [2026-12-11 17:14] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>26293.53</strong> (+1.21%; since the previous entry +4.64 pts) · NQ <strong>26310.25</strong> (+1.13%; +0.50 pts) · QQQ <strong>640.15 USD</strong> (+1.19%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>135.95 M</strong> [euphoria] · CVD NQ <strong>32.24 K</strong> [accumulation] (since the previous entry +1.42 K) · CVD QQQ <strong>2.68 M</strong> [market surge] · TICKQ <strong>-134</strong> [sell-off] · SMA200 average <strong>-88.67</strong> [market breakdown] (-1.28) · direction gauge <strong>58</strong> (±100 scale; +0)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>36.81 trillion USD</strong> (since the previous entry +0.11 trillion USD) · share of companies above 1 trillion USD <strong>64.9%</strong> (+0.0 pp) · average share price <strong>270.92 USD</strong> (+0.46 USD) · QQQ options: implied volatility <strong>28.71%</strong>, put/call <strong>1.11</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>26240–26260</strong> (0.13% lower) · nearest above the price <strong>26340–26360</strong> (0.18% higher)</li>
+</ul>
+<p>Nasdaq-100 and QQQ indices are rising, as confirmed by increased capital flows. At the same time, there is a divergence between price growth and market breadth, as the TICKQ indicator indicates a sell-off. The current price is closer to the resistance zone than the support zone.</p>
 <h3>⏱️ [2026-12-11 16:59] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>26288.89</strong> (+1.19%; since the previous entry +97.20 pts) · NQ <strong>26309.75</strong> (+1.13%; +105.50 pts) · QQQ <strong>640.14 USD</strong> (+1.19%)</li>
