@@ -7,6 +7,84 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Log #0251: SESSION REPORT 2026-12-11: NDX 26312.78 (+1.25%)
+
+Date: 2026-12-11 22:04
+URL: https://heniu.blog/en/posts/log-0251/
+
+
+**Session date:** 2026-12-11
+
+> *Session close 2026-12-11: NDX 26312.78 (+1.25%), NQ 26319.25 (+1.17%), QQQ 640.39 (+1.23%).*
+
+---
+
+### Session overview
+
+**Opening and main move of the day.** The session started at 9:30 ET (15:30 PL) at NDX level 26023.43. In the first 30 minutes, the NDX index fell by 51.45 pts to the level of 25971.98. The session minimum was recorded at 10:00 ET (16:00 PL) at level 25949.62, and the maximum at 11:33 ET (17:33 PL) at level 26496.61. The close at level 26312.78 is 183.83 pts below the maximum and 363.16 pts above the minimum.
+
+**Flows and market breadth.** The direction of the cumulative flow (CVD) was divergent, as NDX recorded a negative result of -285,56 M panic, while NQ and QQQ recorded positive results of 18,59 K accumulation and 1,27 M accumulation respectively. The TICKQ market breadth at the close was 279.00 market flare, while the 200 reading average SMA200 was -112.50 market collapse. Companies above 1 trillion USD accounted for 65.02% of the basket capitalization.
+
+**End of session, options and companies.** In the last hour of the session, the NDX index fell by 16.34 pts to the level of 26312.78. A MOC Anomaly of -39,52 M occurred at the close. Implied volatility (IV) for options on QQQ was 28.22%, and the put/call ratio was 1.12. In the fundamental block, financial results for company COST were recorded.
+
+**Day's balance.** The Nasdaq-100 index closed with an increase of 1.25% at level 26312.78.
+
+---
+
+### Closing Telemetry
+
+* **Nasdaq-100 index (NDX):** close **26312.78 (+1.25%)**
+    * Cumulative flow (CVD): **−285,56 M [panic]**
+    * Closing anomaly (MOC): **-39,52 M**
+    * Average daily range (ADR) utilization: **88.80%**
+    * Drawdown from Heniu's peak highest close: **-15.74%** (highest close: **31226.82**, 2026-10-06)
+
+* **NQ futures contract:** close **26319.25 (+1.17%)**
+    * Cumulative flow (CVD): **18,59 K [accumulation]**
+    * Average daily range (ADR) utilization: **97.22%**
+
+* **QQQ ETF:** close **640.39 (+1.23%)**
+    * Cumulative flow (CVD): **1,27 M [accumulation]**
+    * Average daily range (ADR) utilization: **87.41%**
+
+* **Market breadth (TICKQ):** close reading **279.00 [market flare]**
+    * 200 reading average (SMA200): **-112.50 [market collapse]**
+
+* **Options on QQQ:**
+    * Implied volatility (IV): **28.22%**
+    * Put/call ratio (open interest, OI): **1.12**
+
+* **Nasdaq-100 basket:**
+    * Total capitalization: **36.84 trillion USD** (change from previous close: **+0.33 trillion USD**)
+    * Share of companies above 1 trillion USD in basket capitalization: **65.02%** (change: **+0.02 pp**)
+    * Average share price in the basket: **$270.29** (change: **+$3.82**)
+    * Changes in the group of companies above 1 trillion USD: **unchanged**
+
+---
+
+[See this day as a Cosmic Tale →](/en/kosmiczna-opowiesc/opowiesc-0251/)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Nasdaq-100 session summary 2026-12-11",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
+}
+</script>
+
+
+---
+
 ## Fundamentals #0112: Costco Wholesale: 1Q2027 results
 
 Date: 2026-12-11 13:50
@@ -1372,22 +1450,5 @@ The company expects revenue in the fourth quarter of fiscal year 2027 to be at a
 ### Management commentary
 
 Management emphasized that the company had a strong quarter and signed the largest corporate contract in its history with a client. According to management, artificial intelligence represents an exceptional opportunity to increase the value of software for customers, and falling AI costs allow for the automation of more processes. Management emphasized that with highly automated processes, the company will earn from some of them. According to management, the acquired MaintainX business slightly exceeded expectations, and interest in maintenance solutions is very high. Management emphasized that contract renewals remain strong, demand in key markets is healthy, and the company enters the final quarter of the year from a position of strength. According to management, long-term growth potential remains relevant, and the company is well on track with its established plans.
-
-
----
-
-## Fundamentals #0096: Company filings: QUALCOMM, Alphabet; insider transactions
-
-Date: 2026-11-25 10:10
-URL: https://heniu.blog/en/f-log/flog-2026-11-25-0096/
-
-
-QUALCOMM (QCOM): 8-K: 5.02 changes in management/board (Document: 8-K 5.02,9.01; Filing date (US time): 24.11; 8-K 5.02 content (change in management or board): position: Chief Executive Officer (CEO); type of change: compensation terms; date: 20.11.2026; persons: Palkhiwala. Each Award; successor: not applicable; quote (EN): „On November 20, 2026 (the “Grant Date”), the Board of Directors (the “Board”) of QUALCOMM Incorporated (the “Company”) approved the grant of special long-term equity incentive awards (the “Value Creation Awards” or the “Awards”) to Cristiano Amon, the Company’s President and Chief Executive Officer, and Akash…”; Source (SEC): https://www.sec.gov/Archives/edgar/data/804328/000080432826000138/0000804328-26-000138-index.htm).
-
-Alphabet (GOOGL) filed a report on other events.
-
-Insiders sold shares for 141.2 million USD, including 65.6 million USD from 10b5-1 plans; market purchases amounted to 122.3 million USD. The largest sale was reported by Palantir Technologies (PLTR) insiders: 98.7 million USD. Amazon.com (AMZN) insiders sold shares for 16.6 million USD.
-
-Alphabet (GOOGL): 8-K: 8.01 other events (Document: 8-K 8.01,9.01; Filing date (US time): 24.11; 8-K 8.01 content (other event): quote (EN): „On November 24, 2026, Alphabet Inc. (“Alphabet”) closed its underwritten public offering of C$6 billion aggregate principal amount of Canadian dollar-denominated senior notes (the “Notes”) pursuant to Alphabet’s registration statement on Form S-3 (File No. 333-296395).”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/0001193125-26-475973-index.htm).
 
 
