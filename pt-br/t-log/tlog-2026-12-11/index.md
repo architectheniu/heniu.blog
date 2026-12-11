@@ -1,6 +1,6 @@
 # M15: 2026-12-11
 
-Data: 2026-12-11 12:59
+Data: 2026-12-11 13:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-11/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.11 [PT-BR]</h1>
+<h3>⏱️ [2026-12-11 13:29] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>26112.75</strong> (+0.37%; desde a entrada anterior -69.50 pts, -0.27%) · parcela da amplitude média diária (ADR) utilizada <strong>61.75%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>4.77 K</strong> [teste de demanda] (desde a entrada anterior -0.59 K) · indicador de direção <strong>40</strong> (escala ±100; +0)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
+</ul>
+<p>O preço do contrato NQ caiu em comparação com a entrada anterior, embora esteja atualmente no positivo. No entanto, essa queda não é sustentada pelo fluxo de ordens, pois o valor do CVD diminuiu. O movimento do preço ocorre, portanto, com um fluxo de demanda enfraquecendo.</p>
 <h3>⏱️ [2026-12-11 12:59] · Futuros (fora do pregão regular)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>26182.25</strong> (+0.64%; desde a entrada anterior +125.00 pts, +0.48%) · parcela da amplitude média diária (ADR) utilizada <strong>61.75%</strong></li>
