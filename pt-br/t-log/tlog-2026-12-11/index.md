@@ -1,6 +1,6 @@
 # M15: 2026-12-11
 
-Data: 2026-12-11 17:44
+Data: 2026-12-11 17:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-11/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.11 [PT-BR]</h1>
+<h3>⏱️ [2026-12-11 17:59] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>26379.82</strong> (+1.54%; desde a entrada anterior -11.70 pts) · NQ <strong>26398.25</strong> (+1.48%; -12.25 pts) · QQQ <strong>642.25 USD</strong> (+1.53%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>150.74 M</strong> [euforia] · CVD NQ <strong>40.38 K</strong> [disparada do mercado] (desde a entrada anterior -1.87 K) · CVD QQQ <strong>2.87 M</strong> [disparada do mercado] · TICKQ <strong>160</strong> [acumulação] · média SMA200 <strong>-84.50</strong> [colapso do mercado] (+0.64) · indicador de direção <strong>48</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>36.79 trilhões de USD</strong> (desde a entrada anterior +0.02 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>64.9%</strong> (+0.0 p.p.) · preço médio das ações <strong>272.08 USD</strong> (+0.12 USD) · opções sobre QQQ: volatilidade implícita <strong>27.85%</strong>, put/call <strong>1.09</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>26340–26360</strong> (0.08% abaixo) · mais próxima acima do preço <strong>26380–26400</strong> (0.00% acima)</li>
+</ul>
+<p>Desde a entrada anterior o contrato NQ variou -12.25 pts, e o fluxo CVD NQ está em 40.38 K [disparada do mercado].</p>
 <h3>⏱️ [2026-12-11 17:44] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>26391.52</strong> (+1.58%; desde a entrada anterior -37.41 pts) · NQ <strong>26410.50</strong> (+1.53%; -29.00 pts) · QQQ <strong>642.59 USD</strong> (+1.58%)</li>
