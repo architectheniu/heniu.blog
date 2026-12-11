@@ -1,6 +1,6 @@
 # H1: 2026-12-11
 
-Data: 2026-12-11 19:08
+Data: 2026-12-11 20:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-11/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.11 [PT-BR]</h1>
+<h3>📈 [2026-12-11 20:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação do mercado:</strong> O Índice NDX está subindo 1.53% para o nível 26377.98, com um influxo simultâneo de capital (CVD) no nível de 160,32 M. O contrato NQ (+1.48%) e o ETF QQQ (+1.55%) mostram uma forte correlação de alta. O indicador de direção de fluxos é 40, o que indica um sentimento positivo e predominância de influxo de capital.</li>
+<li><strong>Análise de amplitude de mercado e opções:</strong> O indicador TICKQ é -295.00, o que, com a média SMA200 no nível de -99.00, indica uma forte pressão de oferta na amplitude de mercado de ações da Nasdaq, apesar das altas dos principais índices. O mercado de opções QQQ (volume 5,938,314) mostra uma Put/Call Ratio no nível de 1.16, o que sugere a construção de posições de hedge ou a predominância de posições vendidas. A volatilidade implícita (IV) é de 27.46%, e o alcance esperado do movimento está na faixa de 625.49 a 662.83.</li>
+<li><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico de 03.12 (27745.91) é de -4.93% (-1368 pts), o que classifica este movimento como um recuo comum (abaixo da mediana e do percentil 80 de recuos históricos). A resistência mais próxima (zona de volume) encontra-se na zona 26380–26400, enquanto o suporte encontra-se abaixo do preço na zona 26340–26360.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-11 20:07</p>
 <h3>📈 [2026-12-11 19:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
