@@ -1,6 +1,6 @@
 # H1: 2026-12-11
 
-Data: 2026-12-11 16:08
+Data: 2026-12-11 17:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-11/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.11 [PT-BR]</h1>
+<h3>📈 [2026-12-11 17:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> O Índice NDX está subindo 1,07% para o nível 26258,66, com um fluxo acumulado (CVD) de 126,55 M, o que indica uma forte euforia de compra no mercado à vista. Isso é confirmado pelos dados do ETF QQQ (+1,07%, preço 639,35) e dos contratos NQ (+1,00%, preço 26277,25), onde foi registrada acumulação. O indicador de direção de fluxos é 58, o que significa uma clara vantagem na entrada de capital. A Amplitude de mercado (TICKQ) está no nível -35,00, o que, com uma média SMA200 de -88,17, sugere uma reversão de tendência dentro da sessão.</li>
+<li><strong>Análise de opções:</strong> No mercado de opções QQQ, foi registrado um volume de 2 414 118 contratos com volatilidade implícita (IV) no nível de 28,92%. O Put/Call Volume Ratio é de 1,12, o que indica uma maior atividade em opções de venda, podendo servir como proteção (hedging) contra uma volatilidade potencial. O alcance esperado do movimento está na faixa de 625,49 a 662,83 pontos.</li>
+<li><strong>Contexto de correção e níveis técnicos:</strong> O Recuo desde o pico de 03.12 (27745,91) é de -5,36% (-1487 pts). Com base na análise histórica, trata-se de um recuo comum, inserido na mediana das correções até o momento. O suporte mais próximo (nó de volume) encontra-se na zona 26190–26210 (0,9% de volume), enquanto a resistência encontra-se na zona 26340–26360 (0,5% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-11 17:07</p>
 <h3>📈 [2026-12-11 16:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>

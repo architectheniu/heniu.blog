@@ -1,6 +1,6 @@
 # H1: 2026-12-11
 
-Date: 2026-12-11 16:07
+Date: 2026-12-11 17:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-11/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.11 [EN]</h1>
+<h3>📈 [2026-12-11 17:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation and flows:</strong> The NDX index is rising by 1.07% to the level of 26258.66, with a simultaneous cumulative flow (CVD) at the level of 126.55 M, indicating strong buying euphoria in the cash market. This is confirmed by data from the QQQ ETF (+1.07%, price 639.35) and NQ futures contracts (+1.00%, price 26277.25), where accumulation was recorded. The direction gauge is 58, which means a clear advantage of capital inflow. Market breadth (TICKQ) is at the level of -35.00, which, with a SMA200 average of -88.17, suggests an intra-session trend reversal.</li>
+<li><strong>Options analysis:</strong> On the QQQ options market, a volume of 2 414 118 contracts was recorded with implied volatility (IV) at the level of 28.92%. The Put/Call Volume Ratio is 1.12, which indicates greater activity in put options, which may serve as hedging against potential volatility. The expected movement range is between 625.49 and 662.83 points.</li>
+<li><strong>Correction context and technical levels:</strong> The current drawdown from the peak on 03.12 (27745.91) is -5.36% (-1487 pts). Based on historical analysis, this is a standard pullback, falling within the median of previous corrections. The nearest support (volume zone) is in the 26190–26210 zone (0.9% volume), while resistance is in the 26340–26360 zone (0.5% volume).</li>
+</ul>
+<p>H-Log Report: 2026-12-11 17:07</p>
 <h3>📈 [2026-12-11 16:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
