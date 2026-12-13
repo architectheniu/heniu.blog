@@ -1,0 +1,21 @@
+# H1: 2026-12-14
+
+Data: 2026-12-14 00:09
+Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-14/
+Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+---
+
+
+<h1>H-LOG 2026.12.14 [PT-BR]</h1>
+<h3>📈 [2026-12-14 00:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado e contratos:</strong> o pregão regular está encerrado; os dados para NDX, QQQ e TICKQ refletem os preços de fechamento. O contrato NQ está sendo negociado atualmente no nível 26397.25 (+0.28%), com um fluxo acumulado (CVD) de -271, o que indica um teste de oferta na sessão noturna.</li>
+<li><strong>Fluxos de capital e sentimento:</strong> o indicador de direção agregado de fluxos é -20, o que significa uma predominância de distribuição e saída de capital do mercado. No fechamento da a sessão à vista (Spot), foi observado um sell-off significativo no NDX (CVD: -59,82 M), com acumulação simultânea no ETF QQQ (CVD: 1,27 M).</li>
+<li><strong>Análise de opções QQQ:</strong> o mercado de opções mostra uma predominância de posições vendidas (Put/Call Volume Ratio: 1.28) com um volume de 8,587,152. A volatilidade implícita (IV) é de 28.55%, e o alcance esperado do movimento está na faixa de 625.49 a 662.83. Isso sugere a construção de proteções (hedging) contra maior pressão de queda.</li>
+<li><strong>Níveis técnicos:</strong> o Índice Nasdaq-100 (NDX) está em meio a um Recuo desde o pico do Heniu de 03.12 (27745.91), que atualmente é de -5.16% (-1433 pts). Os nós de volume mais próximos são: suporte na zona 26240–26260 e resistência na zona 26350–26370. O preço atual oscila em torno da zona 26300–26320.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-14 00:07</p>
+
