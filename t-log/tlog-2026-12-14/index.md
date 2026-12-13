@@ -1,0 +1,18 @@
+# M15: 2026-12-14
+
+Data: 2026-12-14 00:29
+Adres: https://heniu.blog/t-log/tlog-2026-12-14/
+Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+---
+
+
+<h1>T-LOG 2026.12.14</h1>
+<h3>⏱️ [2026-12-14 00:29] · Kontrakty terminowe (poza sesją regularną)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>26443.50</strong> (+0.46%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>13.34%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>160</strong> [test popytu] · wskaźnik kierunku <strong>0</strong> (skala ±100)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej o 15:30 czasu polskiego.</li>
+</ul>
+<p>Od ostatniego raportu cena kontraktu NQ wzrosła, a w przepływie zleceń odnotowano test popytu. W ekosystemie US100 pojawiły się trzy nowe węzły wolumenowe, przy czym strefa powyżej obecnej ceny stanowi opór, a strefy poniżej działają jako wsparcie.</p>
+

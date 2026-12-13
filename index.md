@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [M15: 2026-12-14](https://heniu.blog/t-log/tlog-2026-12-14/index.md) (2026-12-14)
 - [H1: 2026-12-14](https://heniu.blog/h-log/hlog-2026-12-14/index.md) (2026-12-14)
 - [Log #0252: Degradacja Masy i Kolaps Grawitacyjny Układu](https://heniu.blog/posts/log-0252/index.md) (2026-12-13)
 - [H1: 2026-12-11](https://heniu.blog/h-log/hlog-2026-12-11/index.md) (2026-12-11)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Log #0240: Ekspansja Masy przy Negatywnej Radiacji Szerokości](https://heniu.blog/posts/log-0240/index.md) (2026-11-29)
 - [H1: 2026-11-27](https://heniu.blog/h-log/hlog-2026-11-27/index.md) (2026-11-27)
 - [Log #0239: Podsumowanie sesji 2026-11-27](https://heniu.blog/posts/log-0239/index.md) (2026-11-27)
-- [M15: 2026-11-27](https://heniu.blog/t-log/tlog-2026-11-27/index.md) (2026-11-27)
 
