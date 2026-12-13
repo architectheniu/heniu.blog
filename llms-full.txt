@@ -7,6 +7,93 @@ Sekcje: M15 (dawniej T-Log, /t-log/), H1 (dawniej H-Log, /h-log/), Fundamenty (d
 
 ---
 
+## Log #0252: Degradacja Masy i Kolaps Grawitacyjny Układu
+
+Data: 2026-12-13 09:00
+Adres: https://heniu.blog/posts/log-0252/
+
+
+**Stardate:** 2026.12.13\
+**Status Systemów:** Obserwacja Zewnętrzna\
+**Sektor:** Wewnętrzne Pasma Zmienności
+
+---
+
+### Telemetria Tygodnia: Bilans Otwarcia i Zamknięcia
+
+> *Tygodniowy cykl charakteryzował się gwałtowną ekspansją zmienności i ubytkiem masy całkowitej T-Mass o 0.82 bln USD. Dominacja podaży w strumieniu CVD NDX i NQ przy jednoczesnym wzroście agresywnego wolumenu w QQQ wskazuje na silną rekonfigurację przepływów wewnątrz Sfery Dysona.*
+
+* **Skaner Podprzestrzenny (Bilans Masy Tygodnia):**
+    * *T-Mass Układu (Otwarcie → Zamknięcie):* **37.62 bln USD → 36.80 bln USD**
+    * *Delta Tygodniowa Masy:* **-0.82 bln USD (-2.19%)**
+    * *Gęstość Jądra (Heavy Nine):* **67.65% → 65.03%** (Delta: **-2.62 p.p.**)
+    * *Średnia Akcja (Temperatura Peryferii):* **$275.17 → $270.29** (Delta: **-$4.88 | -1.77%**)
+    * *Fluktuacja Składu Jądra (>1 bln USD):* **Poniedziałek: poniżej 1 bln USD spadły: WMT**
+
+* **Gwiazda NDX (Słońce — Bilans 5 Sesji):**
+    * *Kurs (Zamknięcie poprzedniego piątku → Zamknięcie piątku):* **26894.74 → 26312.78 (-581.96 pkt | -2.16%)**
+    * *Zakres Tygodniowy (Ekstrema):* **25968.49 — 26919.76 (Amplituda: 951.27 pkt)**
+    * *Skumulowany Przepływ Energii (CVD Tygodnia):* **−266.19 M [panika]**
+
+* **Sonda NQ (Merkury — Bilans 5 Sesji):**
+    * *Kurs (Zamknięcie poprzedniego piątku → Zamknięcie piątku):* **26937.24 → 26319.25 (-617.99 pkt | -2.29%)**
+    * *Zakres Tygodniowy (Ekstrema):* **25684.25 — 27077.00 (Amplituda: 1392.75 pkt)**
+    * *Skumulowany Przepływ Energii (CVD Tygodnia):* **−32.44 K [wyprzedaż]**
+
+* **Sfera Dyson’a (QQQ — Bilans 5 Sesji):**
+    * *Kurs (Zamknięcie poprzedniego piątku → Zamknięcie piątku):* **654.40 → 640.39 (-14.01 USD | -2.14%)**
+    * *Zakres Tygodniowy (Ekstrema):* **632.18 — 655.36 (Amplituda: 23.18 USD)**
+    * *Skumulowany Przepływ Populacji (CVD Tygodnia):* **+3.65 M [wystrzał rynku]**
+
+* **Promieniowanie Tła (TICKQ — Szerokość Rynku w Tygodniu):**
+    * *Średnia Radiacja Tygodniowa (TICKQ SMA200):* **-9.73 [test podaży]**
+    * *Zakres Radiacji w Tygodniu:* **Min -112.14 / Max +85.01**
+
+* **Struktura Grawitacyjna (Opcje — Sfera Dysona):**
+    * *Implied Volatility (IV):* **28.22%** (Średnia Tygodniowa: **28.43%** | Zmiana od poniedziałku: **-0.78 p.p.**)
+    * *Struktura Pozycji (Put/Call OI):* **1.12**
+
+---
+
+### Dziennik Pokładowy: Degradacja Masy i Kolaps Grawitacyjny Układu
+
+**1. Trajektoria Tygodniowa i Zmienność Kursu (Przebieg Sesji Poniedziałek–Piątek)**
+W badanym cyklu nastąpiła gwałtowna kompresja kursów wszystkich kluczowych obiektów. Gwiazda NDX ewoluowała z poziomu 26894.74 do 26312.78, co stanowi spadek o 581.96 pkt (-2.16%), przy tygodniowej amplitudzie wahań wynoszącej 951.27 pkt (ekstrema: 25968.49 — 26919.76). Sonda NQ wykazała wyższą niestabilność, poruszając się w szerokim zakresie 1392.75 pkt (25684.25 — 27077.00) i kończąc cykl na poziomie 26319.25 (-2.29%). Sfera Dysona QQQ odnotowała spadek o 14.01 USD (-2.14%), zamykając tydzień na poziomie 640.39 przy amplitudzie 23.18 USD. Całość układu przeszła z fazy ekspansji w fazę gwałtownej degradacji kursowej.
+
+**2. Bilans Energii i Skumulowane Paliwo (Tygodniowy CVD i Wolumen)**
+Bilans energetyczny wskazuje na silną asymetrię sił. Skumulowany CVD dla Gwiazdy NDX wyniósł −266.19 M, co sygnalizuje panikę w przepływach. Sonda NQ potwierdziła ten trend z wynikiem −32.44 K (wyprzedaż). Wyjątek stanowi Sfera Dysona QQQ, gdzie odnotowano dodatni skumulowany CVD na poziomie +3.65 M, co wskazuje na agresywny napływ kapitału wewnątrz struktur ETF, mimo spadku ceny bazowej. Średnia radiacja TICKQ SMA200 wyniosła -9.73, co w skali tygodnia (od -112.14 do +85.01) potwierdza testowanie głębokich stref podaży.
+
+**3. Ewolucja Masy, Zagęszczenie Jądra i Tarcze Opcyjne**
+Układ doświadczył istotnego ubytku masy. T-Mass spadła z 37.62 bln USD do 36.80 bln USD (Delta: -0.82 bln USD | -2.19%). Gęstość Jądra uległa rozrzedzeniu, spadając z 67.65% do 65.03% (-2.62 p.p.). W zakresie fluktuacji składu Jądra (>1 bln USD) odnotowano, że w poniedziałek poniżej 1 bln USD spadły WMT. Średnia akcja obiektów spadła o 4.88 USD (-1.77%). W obszarze tarcz opcyjnych zmienność implikowana (IV) ustabilizowała się na poziomie 28.22% (średnia tygodniowa 28.43%), a wskaźnik Put/Call OI wynosi 1.12.
+
+**Werdykt Kwantowy:**
+Układ znajduje się w fazie ubytku masy i rozrzedzenia Jądra. Dominacja podaży w strumieniach NDX i NQ przy jednoczesnej akrecji w QQQ sugeruje przesuwanie się energii w stronę bardziej defensywnych struktur orbitalnych. Fizyka układu wskazuje na stan wysokiej entropii po gwałtownym ruchu w dół.
+
+**Status:** ZEWNĘTRZNA OBSERWACJA. Tarcze aktywne.
+
+**Koniec zapisu.**
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Kwantowa Kosmologia Rynku: Dziennik Pokładowy",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Algorithmic Trading, Order Flow Cosmology, Market Microstructure, macro, weekly-report"
+}
+</script>
+
+
+---
+
 ## Log #0251: Podsumowanie sesji 2026-12-11: NDX 26312.78 (+1.25%)
 
 Data: 2026-12-11 22:04
@@ -1427,28 +1514,5 @@ Spółka spodziewa się przychodów z subskrypcji w IV kwartale roku obrotowego 
 ### Co mówi zarząd
 
 Zarząd podkreślał, że spółka dostarcza produkty oparte na AI, z których klienci mogą korzystać już dziś. Według zarządu klienci przechodzą od eksperymentów do wdrażania rozwiązań AI i płacenia za nie. Zarząd zaznaczył, że popyt na AI jest mocny, a zarabianie na tych produktach nabiera tempa. Według zarządu w kolejnych latach kluczowe będzie pomoc klientom w przejściu od inwestowania w AI do jej masowego używania z mierzalnymi wynikami. Zarząd wyraził optymizm na kolejny rok ze względu na szeroką ofertę nowych produktów. Prezes postrzega model rozliczeń za zużycie AI jako szansę na wzrost marż w przyszłości.
-
-
----
-
-## Fundamenty #0097: Autodesk: wyniki za 3Q2027
-
-Data: 2026-11-25 14:09
-Adres: https://heniu.blog/f-log/flog-2026-11-25-0097/
-
-
-Przychody Autodesk (ADSK) wzrosły w kwartale o 16,6% r/r do 2,16 mld USD, a zysk na akcję wzrósł o 67,5% r/r do 2,68 USD.
-
-### Wyniki kwartału
-
-Zysk operacyjny wyniósł 551,00 mln USD wobec 470,00 mln USD rok wcześniej (+17,2% r/r). Zysk netto sięgnął 563,00 mln USD wobec 343,00 mln USD rok wcześniej (+64,1% r/r). Skorygowany zysk na akcję wyniósł 3,20 USD wobec 2,67 USD rok wcześniej (+19,9% r/r).
-
-### Prognoza spółki
-
-Spółka spodziewa się przychodów w IV kwartale roku obrotowego 2027 na poziomie 2,22 mld USD – 2,235 mld USD, a za cały rok obrotowy 2027 w przedziale 8,36 mld USD – 8,375 mld USD. Spółka prognozuje skorygowany zysk na akcję w roku obrotowym 2027 na poziomie 12,70–12,76 USD oraz billings w przedziale 8,60 mld USD – 8,65 mld USD. Spółka spodziewa się zysk na akcję (GAAP) w IV kwartale roku obrotowego 2027 w przedziale 2,64 USD – 3,02 USD, natomiast za cały rok obrotowy 2027 w przedziale 9,98 USD – 10,35 USD. Spółka prognozuje marżę operacyjną (GAAP) w roku obrotowym 2027 na poziomie ok. 27,0% oraz skorygowaną marżę operacyjną w przedziale 39,2% – 39,3%. Spółka spodziewa się wolnych przepływów pieniężnych w roku obrotowym 2027 w przedziale 2,725 mld USD – 2,75 mld USD.
-
-### Co mówi zarząd
-
-Zarząd podkreślał, że spółka miała mocny kwartał i podpisała największą w swojej historii umowę korporacyjną z klientem. Według zarządu sztuczna inteligencja stanowi wyjątkową szansę na zwiększenie wartości oprogramowania dla klientów, a spadające koszty AI pozwalają na automatyzację większej liczby procesów. Zarząd podkreślał, że przy mocno zautomatyzowanych procesach spółka będzie na części z nich zarabiać. Według zarządu przejęty biznes MaintainX nieco przekroczył oczekiwania, a zainteresowanie rozwiązaniami dla utrzymania ruchu jest bardzo duże. Zarząd podkreślał, że odnowienia umów są nadal mocne, popyt na kluczowych rynkach jest zdrowy, a spółka wchodzi w ostatni kwartał roku z pozycji siły. Według zarządu długoterminowy potencjał wzrostu pozostaje aktualny, a spółka dobrze realizuje założone plany.
 
 
