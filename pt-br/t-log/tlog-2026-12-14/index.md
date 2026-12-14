@@ -1,6 +1,6 @@
 # M15: 2026-12-14
 
-Data: 2026-12-14 16:44
+Data: 2026-12-14 16:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.14 [PT-BR]</h1>
+<h3>⏱️ [2026-12-14 16:59] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>26499.65</strong> (+0.71%; desde a entrada anterior -78.87 pts) · NQ <strong>26515.75</strong> (+0.73%; -86.50 pts) · QQQ <strong>645.27 USD</strong> (+0.73%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>110.5 M</strong> [euforia] · CVD NQ <strong>12.67 K</strong> [acumulação] (desde a entrada anterior -5.01 K) · CVD QQQ <strong>1.82 M</strong> [acumulação] · TICKQ <strong>-220</strong> [colapso do mercado] · média SMA200 <strong>-113.42</strong> [colapso do mercado] (-0.61) · indicador de direção <strong>50</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>37.28 trilhões de USD</strong> (desde a entrada anterior +0.01 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>65.0%</strong> (+0.0 p.p.) · preço médio das ações <strong>272.18 USD</strong> (-0.62 USD) · opções sobre QQQ: volatilidade implícita <strong>26.22%</strong>, put/call <strong>1.05</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>26440–26460</strong> (0.15% abaixo) · mais próxima acima do preço <strong>26520–26540</strong> (0.08% acima)</li>
+</ul>
+<p>Atualmente, a resistência está acima do preço atual, enquanto o suporte está posicionado abaixo.</p>
 <h3>⏱️ [2026-12-14 16:44] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>26578.52</strong> (+1.01%; desde a entrada anterior -47.53 pts) · NQ <strong>26602.25</strong> (+1.05%; -33.25 pts) · QQQ <strong>647.34 USD</strong> (+1.06%)</li>
