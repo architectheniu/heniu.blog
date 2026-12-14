@@ -7,6 +7,84 @@ Seções: M15 (antes T-Log, /t-log/), H1 (antes H-Log, /h-log/), Fundamentos (an
 
 ---
 
+## Log #0253: Resumo da sessão 2026-12-14: NDX 25951.01 (-1.37%)
+
+Data: 2026-12-14 22:04
+Endereço: https://heniu.blog/pt-br/posts/log-0253/
+
+
+**Data da sessão:** 2026-12-14
+
+> *Fechamento da sessão 2026-12-14: NDX 25951.01 (-1.37%), NQ 25967.50 (-1.35%), QQQ 631.80 (-1.35%).*
+
+---
+
+### Visão geral da sessão
+
+**Abertura e movimento principal do dia.** A sessão começou às 9:30 ET (15:30 PL) no nível de 26356.54 pts para o NDX e 26354.00 pts para o NQ. Nos primeiros 30 minutos até as 10:00 ET (16:00 PL), o NDX subiu 220.33 pts (+0.84%) para 26576.87, e o NQ subiu 232.75 pts (+0.88%) para 26586.75. O máximo da sessão foi registrado às 9:48 ET (15:48 PL) no nível de 26692.72 para o NDX, e o mínimo às 16:00 ET (22:00 PL) no nível de 25951.01 para o NDX. O fechamento no nível de 25951.01 representou o mínimo da sessão com um intervalo do dia de 741.71 pts.
+
+**Fluxos e amplitude de mercado.** As direções do fluxo acumulado (CVD) para NDX, NQ e QQQ foram negativas e consistentes em todos os três instrumentos. A amplitude de mercado (TICKQ) no fechamento foi de -215.00, e a média SMA200 apresentou leitura de -127.05. A participação de empresas acima de 1 tri USD na capitalização da cesta foi de 65.06%.
+
+**Final da sessão, opções e empresas.** Na última hora da sessão, das 15:00 ET (21:00 PL) até o fechamento às 16:00 ET (22:00 PL), o NDX caiu 230.73 pts (-0.88%) para 25951.01. A Anomalia MOC no fechamento foi de -38,92 M. A volatilidade implícita (IV) para opções sobre QQQ foi de 27.78%, e a razão put/call foi de 1.12. O saldo de transações de insiders das últimas 5 sessões foi de -3,87 mi USD para empresas acima de 1 tri USD e -58,61 mi USD para todo o Nasdaq-100.
+
+**Balanço do dia.** O Índice Nasdaq-100 fechou com queda de 1.37% no nível de 25951.01.
+
+---
+
+### Telemetria de Fechamento
+
+* **Índice Nasdaq-100 (NDX):** fechamento **25951.01 (-1.37%)**
+    * Fluxo acumulado (CVD): **−252,14 M [pânico]**
+    * Anomalia MOC: **-38,92 M**
+    * Utilização da amplitude diária média (ADR): **136.43%**
+    * Recuo desde o maior fechamento registrado pelo Heniu: **-16.90%** (maior fechamento: **31226.82**, 2026-10-06)
+
+* **Contrato futuro NQ:** fechamento **25967.50 (-1.35%)**
+    * Fluxo acumulado (CVD): **−16,89 K [sell-off]**
+    * Utilização da amplitude diária média (ADR): **94.73%**
+
+* **ETF QQQ:** fechamento **631.80 (-1.35%)**
+    * Fluxo acumulado (CVD): **−1,67 M [sell-off]**
+    * Utilização da amplitude diária média (ADR): **132.37%**
+
+* **Amplitude de mercado (TICKQ):** leitura no fechamento **-215.00 [colapso de mercado]**
+    * Média de 200 leituras (SMA200): **-127.05 [colapso de mercado]**
+
+* **Opções sobre QQQ:**
+    * Volatilidade implícita (IV): **27.78%**
+    * Razão put/call (posições abertas, OI): **1.12**
+
+* **Cesta Nasdaq-100:**
+    * Capitalização total: **36.59 tri USD** (mudança desde o fechamento anterior: **-0.20 tri USD**)
+    * Participação de empresas acima de 1 tri USD na capitalização da cesta: **65.06%** (mudança: **+0.03 p.p.**)
+    * Preço médio das ações na cesta: **$266.39** (mudança: **$-3.72**)
+    * Mudanças no grupo de empresas acima de 1 tri USD: **sem mudanças**
+
+---
+
+[Veja este dia como um Conto Cósmico →](/pt-br/kosmiczna-opowiesc/opowiesc-0253/)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Resumo da sessão Nasdaq-100 2026-12-14",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
+}
+</script>
+
+
+---
+
 ## Fundamentos #0113: Notificação da empresa NXP Semiconductors; transações de insiders
 
 Data: 2026-12-14 10:10
@@ -1428,83 +1506,5 @@ Axon Enterprise (AXON): 8-K: 5.02 mudanças na diretoria/conselho (Documento: 8-
 Insiders venderam ações em 25.11 por 17,1 mi USD, incluindo 10,5 mi USD de planos 10b5-1; compras no mercado foram 0. A maior venda foi reportada pelos insiders da Roper Technologies (ROP): 4,8 mi USD.
 
 NXP Semiconductors (NXPI): 8-K: 1.01 contrato importante, 2.03 compromisso financeiro (Documento: 8-K 1.01,2.03,9.01; Data de submissão (horário EUA): 25.11; Conteúdo 8-K 1.01 (celebração de contrato importante): contrato: Material Definitive Agreement; citação (EN): „On November 24, 2026, NXP B.V., NXP Funding LLC, NXP USA, Inc. (the “ Issuers ”) and NXP Semiconductors N.V. (the “ Company ”) completed an underwritten public offering of €500,000,000 aggregate principal amount of 4.625% Senior Notes due 2034 (the “ 2034 Notes ”) and €500,000,000 aggregate principal amount of 4.875%…”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1413447/000119312526478623/0001193125-26-478623-index.htm).
-
-
----
-
-## Log #0238: Resumo da sessão 2026-11-25: NDX 26046.04 (-0.64%)
-
-Data: 2026-11-25 22:04
-Endereço: https://heniu.blog/pt-br/posts/log-0238/
-
-
-**Data da sessão:** 2026-11-25
-
-> *Fechamento da sessão 2026-11-25: NDX 26046.04 (-0.64%), NQ 26145.50 (-0.50%), QQQ 633.95 (-0.65%).*
-
----
-
-### Visão geral da sessão
-
-**Abertura e movimento principal do dia.** A sessão começou às 9:30 ET (15:30 PL) nos níveis NDX 25314.78 e NQ 25379.00. Nos primeiros 30 minutos, o NDX subiu 87.15 pts (+0.34%) para 25401.93, e o NQ subiu 84.25 pts (+0.33%) para 25463.25. Primeiro, às 9:45 ET (15:45 PL), registrou-se a mínima de NDX 24979.59 e NQ 25041.75, e em seguida, às 14:31 ET (20:31 PL), ocorreu a máxima de NDX 26078.70 e NQ 26140.00. O fechamento de NDX 26046.04 está 32.66 pts abaixo da máxima e 1066.45 pts acima da mínima.
-
-**Fluxos e amplitude de mercado.** A direção do fluxo acumulado (CVD) para o NQ foi negativa (-32,6 K), e para o QQQ também foi negativa (-869,93 K), o que indica conformidade de direção em ambos os instrumentos. A leitura do TICKQ no fechamento foi de 1020.00, enquanto a média de 200 leituras (SMA200) era de -150.81. A participação de empresas acima de 1 trilhão de USD na capitalização da cesta foi de 69.17%.
-
-**Final da sessão, opções e empresas.** Na última hora da sessão, o NDX subiu 74.98 pts (+0.29%) para fechar no nível 26046.04. A volatilidade implícita (IV) para as opções sobre QQQ era de 35.12%, e a razão put/call foi de 1.08. Nas empresas ADI, ADSK e WDAY, foram anunciados resultados financeiros e orientações da diretoria, enquanto na PLTR foram registradas transações de insiders.
-
-**Balanço do dia.** O Índice Nasdaq-100 fechou com uma queda de 0.64%.
-
----
-
-### Telemetria de Fechamento
-
-* **Índice Nasdaq-100 (NDX):** fechamento **26046.04 (-0.64%)**
-    * Fluxo acumulado (CVD): **[SEM DADOS]**
-    * Anomalia no fechamento (MOC): **[SEM DADOS]**
-    * Utilização da amplitude média diária (ADR): **[SEM DADOS]**
-    * Recuo desde o maior fechamento registrado pelo Heniu: **-16.59%** (maior fechamento: **31226.82**, 2026-10-06)
-
-* **Contrato futuro NQ:** fechamento **26145.50 (-0.50%)**
-    * Fluxo acumulado (CVD): **−32,6 K [sell-off]**
-    * Utilização da amplitude média diária (ADR): **116.68%**
-
-* **ETF QQQ:** fechamento **633.95 (-0.65%)**
-    * Fluxo acumulado (CVD): **−869,93 K [teste de oferta]**
-    * Utilização da amplitude média diária (ADR): **143.42%**
-
-* **Amplitude de mercado (TICKQ):** leitura no fechamento **1020.00 [euforia]**
-    * Média de 200 leituras (SMA200): **-150.81 [amplitude extremamente negativa]**
-
-* **Opções sobre QQQ:**
-    * Volatilidade implícita (IV): **35.12%**
-    * Razão put/call (posições abertas, OI): **1.08**
-
-* **Cesta Nasdaq-100:**
-    * Capitalização total: **36.99 tri USD** (mudança desde o fechamento anterior: **-0.28 tri USD**)
-    * Participação de empresas acima de 1 trilhão de USD na capitalização da cesta: **69.17%** (mudança: **-0.07 p.p.**)
-    * Preço médio das ações na cesta: **$262.88** (mudança: **$-0.52**)
-    * Mudanças no grupo de empresas acima de 1 trilhão de USD: **sem mudanças**
-
----
-
-[Veja este dia como um Conto Cósmico →](/pt-br/kosmiczna-opowiesc/opowiesc-0238/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Resumo da sessão Nasdaq-100 2026-11-25",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 
