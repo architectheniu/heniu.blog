@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Date: 2026-12-14 19:08
+Date: 2026-12-14 20:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-14/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.14 [EN]</h1>
+<h3>📈 [2026-12-14 20:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li>The NDX index is in a phase of drawdown from the peak of 03.12.2026 (27745.91), which currently stands at -5.60% (-1554 pts). This is a standard pullback, deeper than in 40% of historical cases from the analyzed database.</li>
+<li>Despite the index price decrease of -0.46%, accumulation was recorded in the cash market (CVD NDX = 46,38 M), while NQ futures show a supply test (CVD NQ = -2,27 K). The direction gauge of flows is 48, indicating a moderate advantage in capital inflow.</li>
+<li>Nasdaq market breadth (TICKQ) shows strong selling pressure at -239.00, which is significantly below the SMA200 average (-123.94).</li>
+<li>The QQQ options market with a volume of 6,482,061 indicates increased interest in hedging (Put/Call Ratio = 1.10), which, with an implied volatility of 27.35%, suggests the building of protective positions. The market-expected range of movement is between 627.63 and 644.91.</li>
+<li>Key technical levels: the nearest support in the volume zone is located in the 26050–26070 range (0.7% volume), while resistance is in the 26240–26260 zone (0.9% volume). The current price oscillates in the 26190–26210 zone.</li>
+</ul>
+<p>H-Log Report: 2026-12-14 20:07</p>
 <h3>📈 [2026-12-14 19:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
