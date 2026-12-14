@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Date: 2026-12-14 09:08
+Date: 2026-12-14 10:07
 URL: https://heniu.blog/en/h-log/hlog-2026-12-14/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.14 [EN]</h1>
+<h3>📈 [2026-12-14 10:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status:</strong> The regular session is closed. Active trading is occurring on NQ contracts, priced at 26412.00 (+0.33%), with cumulative CVD flow at -812, indicating a supply test.</li>
+<li><strong>Flows and sentiment:</strong> The aggregate flow direction gauge is -20, indicating a dominance of capital distribution. In the cash session, a sell-off was recorded (CVD NDX: -59.82 M), despite the index price closing in the green.</li>
+<li><strong>Options market:</strong> The Put/Call Volume Ratio is 1.28, suggesting a dominance of Put positions and hedging by market participants. With implied volatility (IV) at 28.55% and a volume of 8,587,152, the expected movement range is from 625.49 to 662.83 points.</li>
+<li><strong>Technical analysis and levels:</strong> A correction from the peak on 03.12 (27745.91) is ongoing, currently amounting to -5.16% (-1433 pts). This is a standard median-statistical pullback. Key volume nodes: the nearest support is located in the 26240–26260 zone (0.9% volume), while resistance is in the 26350–26370 zone (0.7% volume).</li>
+</ul>
+<p>H-Log Report: 2026-12-14 10:07</p>
 <h3>📈 [2026-12-14 09:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>

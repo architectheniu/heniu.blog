@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Data: 2026-12-14 09:08
+Data: 2026-12-14 10:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.14 [PT-BR]</h1>
+<h3>📈 [2026-12-14 10:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> O pregão regular está encerrado. A negociação ativa ocorre nos contratos NQ, cujo preço é 26412.00 (+0.33%), com o fluxo acumulado CVD em -812, o que indica um teste de oferta.</li>
+<li><strong>Fluxos e sentimento:</strong> O indicador de direção de fluxos agregado é -20, o que significa uma predominância de distribuição de capital. Na a sessão à vista foi registrado um sell-off (CVD NDX: -59,82 M), apesar de o preço do índice ter fechado positivo.</li>
+<li><strong>Mercado de opções:</strong> O Put/Call Volume Ratio é de 1.28, o que sugere uma predominância de posições do tipo Put e a construção de proteção (hedging) pelos participantes do mercado. Com a volatilidade implícita (IV) em 28.55% e volume de 8,587,152, o alcance esperado do movimento é de 625.49 a 662.83 pontos.</li>
+<li><strong>Análise técnica e níveis:</strong> Está em curso um Recuo desde o pico de 03.12 (27745.91), que atualmente é de -5.16% (-1433 pts). Trata-se de um recuo comum de caráter mediano-estatístico. Nós de volume cruciais: o suporte mais próximo está na zona de 26240–26260 (0.9% de volume), enquanto a resistência está na zona de 26350–26370 (0.7% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-14 10:07</p>
 <h3>📈 [2026-12-14 09:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
