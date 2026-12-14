@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Data: 2026-12-14 20:08
+Data: 2026-12-14 21:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.14 [PT-BR]</h1>
+<h3>📈 [2026-12-14 21:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Situação de mercado e fluxos:</strong> O Índice NDX registrou uma queda de 0,62% (preço 26150,53), no entanto, o fluxo acumulado (CVD) no mercado à vista é de 34,29 mi de ações, o que indica uma acumulação ativa apesar da queda de preço. O indicador de direção dos fluxos é 13, o que significa uma leve vantagem no influxo de capital. Os contratos NQ (26168,50, -0,59%) mostram um teste de oferta com CVD no nível de -4,6 K, enquanto o ETF QQQ (636,77, -0,59%) mostra um teste de demanda (CVD 336,2 K). A amplitude de mercado (TICKQ) encontra-se em uma zona de forte pressão de venda com o valor de -268,00 (média SMA200: -121,83).</p>
+</li>
+<li>
+<p><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 27,32%, e o Put/Call Volume Ratio está em 1,12, o que sugere um aumento na atividade na área de proteção contra quedas (hedging). O alcance esperado de movimento para o QQQ está na faixa de 630,06 – 645,88 com volume de opções de 7,433,533.</p>
+</li>
+<li>
+<p><strong>Contexto técnico e níveis:</strong> O recuo atual desde o pico do dia 03.12 (27745,91) é de -5,75% (-1595 pts). Trata-se de um recuo comum, classificado como mais profundo do que 40% das correções históricas neste ciclo. A zona de suporte mais próxima (nó de volume) encontra-se na faixa de 26050–26070, enquanto a zona de resistência encontra-se acima do preço na faixa de 26190–26210.</p>
+</li>
+</ul>
+<p>Relatório H-Log: 2026-12-14 21:07</p>
 <h3>📈 [2026-12-14 20:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
