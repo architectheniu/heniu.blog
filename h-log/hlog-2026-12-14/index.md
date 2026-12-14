@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Data: 2026-12-14 19:07
+Data: 2026-12-14 20:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.14</h1>
+<h3>📈 [2026-12-14 20:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>Indeks NDX znajduje się w fazie korekty od szczytu z dnia 03.12.2026 (27745.91), która wynosi obecnie -5.60% (-1554 pkt). Jest to zwykłe cofnięcie, głębsze niż w 40% historycznych przypadków z analizowanej bazy.</li>
+<li>Mimo spadku ceny indeksu o -0.46%, na rynku kasowym odnotowano akumulację (CVD NDX = 46,38 M), podczas gdy kontrakty NQ wykazują test podaży (CVD NQ = -2,27 K). Wskaźnik kierunku przepływów wynosi 48, co wskazuje na umiarkowaną przewagę napływu kapitału.</li>
+<li>Szeroki rynek Nasdaq (TICKQ) wykazuje silną presję sprzedażową na poziomie -239.00, co znajduje się znacznie poniżej średniej SMA200 (-123.94).</li>
+<li>Rynek opcji QQQ przy wolumenie 6,482,061 wskazuje na zwiększone zainteresowanie zabezpieczeniami (Put/Call Ratio = 1.10), co przy zmienności implikowanej 27.35% sugeruje budowę pozycji ochronnych. Oczekiwany przez rynek zasięg ruchu mieści się w przedziale 627.63 do 644.91.</li>
+<li>Kluczowe poziomy techniczne: najbliższe wsparcie w strefie węzła wolumenu znajduje się w przedziale 26050–26070 (0.7% wolumenu), natomiast opór w strefie 26240–26260 (0.9% wolumenu). Obecna cena oscyluje w strefie 26190–26210.</li>
+</ul>
+<p>Raport H-Log: 2026-12-14 20:07</p>
 <h3>📈 [2026-12-14 19:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
