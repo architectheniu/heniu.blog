@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Data: 2026-12-14 11:08
+Data: 2026-12-14 12:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.14 [PT-BR]</h1>
+<h3>📈 [2026-12-14 12:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação nos contratos NQ:</strong> O preço dos contratos é 26365.75 (+0.16%), com o fluxo acumulado CVD em -1,94 K, o que indica um teste de oferta. O indicador de direção de fluxos é -20, o que significa a predominância de distribuição de capital no ambiente de mercado atual.</li>
+<li><strong>Contexto do pregão regular (encerrado):</strong> O índice NDX encerrou a sessão em 26312.85 (+1.28%), no entanto, desde o pico do dia 03.12 (27745.91), foi registrado um recuo de -5.16% (-1433 pts). Trata-se de um recuo comum, mais profundo do que 40% dos recuos históricos no período analisado.</li>
+<li><strong>Níveis de suporte e resistência:</strong> A zona de suporte mais próxima (nó de volume) está no intervalo 26240–26260 (0.9% de volume). A zona de resistência mais próxima é 26350–26370 (0.7% de volume).</li>
+<li><strong>Análise de opções QQQ:</strong> Com um volume de opções de 8,587,152 e uma Put/Call Ratio de 1.28, o mercado demonstra propensão à construção de proteções (hedging) ou predominância de posições vendidas. A volatilidade implícita (IV) é de 28.55%, e o alcance de movimento esperado pelo mercado situa-se no intervalo de 625.49 a 662.83 pontos.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-14 12:07</p>
 <h3>📈 [2026-12-14 11:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
