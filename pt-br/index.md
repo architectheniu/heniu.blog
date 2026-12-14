@@ -6,8 +6,8 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
-- [H1: 2026-12-14](https://heniu.blog/pt-br/h-log/hlog-2026-12-14/index.md) (2026-12-14)
 - [M15: 2026-12-14](https://heniu.blog/pt-br/t-log/tlog-2026-12-14/index.md) (2026-12-14)
+- [H1: 2026-12-14](https://heniu.blog/pt-br/h-log/hlog-2026-12-14/index.md) (2026-12-14)
 - [Log #0252: Degradação de Massa e Colapso Gravitacional do Sistema](https://heniu.blog/pt-br/posts/log-0252/index.md) (2026-12-13)
 - [H1: 2026-12-11](https://heniu.blog/pt-br/h-log/hlog-2026-12-11/index.md) (2026-12-11)
 - [M15: 2026-12-11](https://heniu.blog/pt-br/t-log/tlog-2026-12-11/index.md) (2026-12-11)
