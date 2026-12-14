@@ -1,6 +1,6 @@
 # M15: 2026-12-14
 
-Data: 2026-12-14 21:59
+Data: 2026-12-14 22:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.14</h1>
+<h3>⏱️ [2026-12-14 22:29] · Kontrakty terminowe (poza sesją regularną)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>26066.75</strong> (-0.97%; od poprzedniego wpisu +55.75 pkt, +0.21%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>94.73%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>-15.38 K</strong> [wyprzedaż] (od poprzedniego wpisu -6.89 K) · wskaźnik kierunku <strong>-50</strong> (skala ±100; +5)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej we wtorek o 15:30 czasu polskiego.</li>
+</ul>
+<p>W ostatnim czasie na rynku pojawiły się dwa nowe węzły wolumenowe powyżej aktualnej ceny kontraktu NQ, które stanowią strefy oporu. Jednocześnie odnotowano dalszy spadek wartości CVD oraz pogłębienie wyprzedaży, co nastąpiło po wcześniejszym alarmie nagłego przepływu kapitału w dół.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 22:00 nagły przepływ NQ w dół; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-14 21:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>25992.95</strong> (-1.22%; od poprzedniego wpisu -112.11 pkt) · NQ <strong>26011.00</strong> (-1.18%; -110.75 pkt) · QQQ <strong>632.94 USD</strong> (-1.19%)</li>
