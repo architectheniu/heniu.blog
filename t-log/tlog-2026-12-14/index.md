@@ -1,6 +1,6 @@
 # M15: 2026-12-14
 
-Data: 2026-12-14 15:59
+Data: 2026-12-14 16:14
 Adres: https://heniu.blog/t-log/tlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.14</h1>
+<h3>⏱️ [2026-12-14 16:14] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26576.60</strong> (+1.00%; od poprzedniego wpisu +19.13 pkt) · NQ <strong>26592.75</strong> (+1.02%; +19.25 pkt) · QQQ <strong>647.13 USD</strong> (+1.02%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>137.14 M</strong> [euforia] · CVD NQ <strong>15.21 K</strong> [akumulacja] (od poprzedniego wpisu +4.65 K) · CVD QQQ <strong>1.9 M</strong> [akumulacja] · TICKQ <strong>-141</strong> [wyprzedaż] · średnia SMA200 <strong>-113.41</strong> [załamanie rynku] (+0.70) · wskaźnik kierunku <strong>40</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.32 bln USD</strong> (od poprzedniego wpisu +0.43 bln USD) · udział spółek powyżej 1 bln USD <strong>65.0%</strong> (+0.0 pp) · średnia cena akcji <strong>272.79 USD</strong> (+0.14 USD) · opcje QQQ: zmienność implikowana <strong>26.82%</strong>, put/call <strong>0.96</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>26550–26570</strong> (0.02% niżej) · najbliższa powyżej ceny <strong>26580–26600</strong> (0.01% wyżej)</li>
+</ul>
+<p>Indeks NQ wzrósł, co było efektem przebicia barier wolumenowych w górę. Odnotowano przy tym wzrost wartości CVD dla NQ oraz zwiększenie całkowitej kapitalizacji rynku. Najbliższy opór znajduje się powyżej obecnej ceny, a wsparcie poniżej.</p>
 <h3>⏱️ [2026-12-14 15:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26557.47</strong> (+0.93%; od poprzedniego wpisu -44.89 pkt) · NQ <strong>26573.50</strong> (+0.95%; -42.75 pkt) · QQQ <strong>646.66 USD</strong> (+0.95%)</li>
