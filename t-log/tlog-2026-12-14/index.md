@@ -1,6 +1,6 @@
 # M15: 2026-12-14
 
-Data: 2026-12-14 17:29
+Data: 2026-12-14 17:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.14</h1>
+<h3>⏱️ [2026-12-14 17:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26367.56</strong> (+0.20%; od poprzedniego wpisu -109.14 pkt) · NQ <strong>26379.50</strong> (+0.21%; -112.25 pkt) · QQQ <strong>641.92 USD</strong> (+0.21%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>70.05 M</strong> [wystrzał rynku] · CVD NQ <strong>6.5 K</strong> [test popytu] (od poprzedniego wpisu -3.16 K) · CVD QQQ <strong>1.3 M</strong> [akumulacja] · TICKQ <strong>-662</strong> [panika] · średnia SMA200 <strong>-116.39</strong> [załamanie rynku] (-2.46) · wskaźnik kierunku <strong>50</strong> (skala ±100; -8)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>37.17 bln USD</strong> (od poprzedniego wpisu +0.00 bln USD) · udział spółek powyżej 1 bln USD <strong>65.1%</strong> (+0.0 pp) · średnia cena akcji <strong>271.15 USD</strong> (-0.79 USD) · opcje QQQ: zmienność implikowana <strong>25.98%</strong>, put/call <strong>1.06</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>26350–26370</strong> · najbliższa poniżej ceny <strong>26300–26320</strong> (0.18% niżej) · najbliższa powyżej ceny <strong>26380–26400</strong> (0.05% wyżej)</li>
+</ul>
+<p>Po wystąpieniu nagłego przepływu w górę, cena NQ spadła poniżej wsparcia na poziomie 26410 punktów. Przepływy CVD dla NQ uległy obniżeniu w stosunku do poprzedniego wpisu, a najbliższy opór znajduje się tuż powyżej aktualnej ceny.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 17:36 nagły przepływ NQ w górę; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-14 17:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26476.70</strong> (+0.62%; od poprzedniego wpisu -14.84 pkt) · NQ <strong>26491.75</strong> (+0.65%; -22.50 pkt) · QQQ <strong>644.74 USD</strong> (+0.65%)</li>
