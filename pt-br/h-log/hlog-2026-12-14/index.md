@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Data: 2026-12-14 16:09
+Data: 2026-12-14 17:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.14 [PT-BR]</h1>
+<h3>📈 [2026-12-14 17:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> o Índice Nasdaq-100 (NDX) está subindo 0,80% para o nível 26522,35, com um forte influxo de capital simultâneo no mercado à vista (CVD NDX = 101,21 M). Dados do contrato futuro NQ (+0,82%, CVD 12,84 K), ETF QQQ (+0,82%, CVD 1,94 M) e da amplitude de mercado (TICKQ) (128,00) confirmam a acumulação atual e a forte pressão de compra. O indicador de direção agregado de fluxos é 58, o que indica uma clara vantagem do influxo de capital para o mercado.</li>
+<li><strong>Análise de opções:</strong> O mercado de opções sobre QQQ, com volume de 2 255 416 contratos, apresenta um Put/Call Ratio de 1,05, o que sugere uma leve vantagem de posições de hedge ou a expectativa de maior volatilidade. A volatilidade implícita (IV) é de 26,20%, e o alcance de movimento esperado pelo mercado situa-se no intervalo de 624,41 a 663,91 pontos.</li>
+<li><strong>Contexto de correção e níveis técnicos:</strong> O Recuo desde o pico do Heniu em 03.12 (27745,91) é de -4,41% (-1224 pts), o que classifica a situação atual como um recuo comum (mediana de correções históricas). O nó de volume crucial encontra-se na zona 26520–26540. A resistência mais próxima (zona de volume 1,1%) está acima, no intervalo 26550–26570 (0,10% acima do preço atual). O suporte próximo (zona de volume 0,9%) está localizado no intervalo 26440–26460 (0,24% abaixo do preço atual).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-14 17:07</p>
 <h3>📈 [2026-12-14 16:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
