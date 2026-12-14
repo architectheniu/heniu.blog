@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Data: 2026-12-14 08:07
+Data: 2026-12-14 09:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.14</h1>
+<h3>📈 [2026-12-14 09:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Aktywność kontraktów NQ:</strong> Kontrakty terminowe NQ notowane są obecnie na poziomie 26530.00 (+0.79%), przy skumulowanym przepływie CVD wynoszącym 676, co wskazuje na testowanie popytu w bieżącym handlu poza sesją regularną.</li>
+<li><strong>Kontekst sesji kasowej (zamknięcie):</strong> Indeks NDX zamknął sesję na poziomie 26312.85 (+1.28%), jednak od szczytu z dnia 03.12 (27745.91) odnotowano korektę o -5.16% (-1433 pkt). Na tle historycznych danych, obecne cofnięcie ma charakter zwykłego wycofania kapitału.</li>
+<li><strong>Poziomy wsparcia i oporu:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 26240–26260 (0.9% wolumenu), natomiast strefa oporu to 26350–26370 (0.7% wolumenu).</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 28.55%, a wskaźnik Put/Call Ratio kształtuje się na poziomie 1.28, co sugeruje przewagę pozycji zabezpieczających (hedging) lub nastawienie na spadki. Przy wolumenie opcji 8,587,152, oczekiwany zasięg ruchu wynosi od 625.49 do 662.83 punktów.</li>
+<li><strong>Przepływy kapitałowe:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi 0, co oznacza neutralny sentyment rynkowy, bez wyraźnej przewagi ani napływu, ani odpływu kapitału w ujęciu skumulowanym.</li>
+</ul>
+<p>Raport H-Log: 2026-12-14 09:07</p>
 <h3>📈 [2026-12-14 08:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
