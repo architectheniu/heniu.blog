@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Data: 2026-12-14 01:08
+Data: 2026-12-14 02:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.14 [PT-BR]</h1>
+<h3>📈 [2026-12-14 02:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li>Atualmente, o contrato NQ está sendo negociado a 26523.50 (+0.76%), com o fluxo acumulado CVD em 2,14 mil [teste de demanda].</li>
+<li><strong>Análise de fluxo e sentimento:</strong> O indicador de direção agregado do fluxo é 0, o que significa a ausência de uma dominância clara de um dos lados no comércio de futuros atual. Na sessão à vista (Spot), foi observado um sell-off (CVD NDX: −59,82 M), no entanto, o ETF QQQ mostrou acumulação (CVD QQQ: 1,27 M).</li>
+<li><strong>Mercado de opções QQQ:</strong> Com um volume de 8,587,152 e um Put/Call Ratio de 1.28, o mercado mostra uma predominância de posições vendidas (put), o que sugere a construção de proteções ou a expectativa de maior volatilidade. A volatilidade implícita (IV) é de 28.55%, e o alcance esperado do movimento está na faixa de 625.49 a 662.83 pontos.</li>
+<li><strong>Contexto técnico e níveis:</strong> O Índice Nasdaq-100 (NDX) está em meio a um Recuo desde o pico do dia 03.12 (27745.91), que atualmente é de -5.16% (-1433 pts). Isso é um recuo comum, mais profundo do que 40% dos recuos históricos no período analisado. Nós de volume cruciais: o suporte mais próximo está na zona de 26240–26260 (0.9% de volume), enquanto a resistência está na zona de 26350–26370 (0.7% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-14 02:07</p>
 <h3>📈 [2026-12-14 01:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
