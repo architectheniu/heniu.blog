@@ -1,6 +1,6 @@
 # M15: 2026-12-14
 
-Date: 2026-12-14 13:29
+Date: 2026-12-14 13:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-14/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.14 [EN]</h1>
+<h3>⏱️ [2026-12-14 13:59] · Futures (outside regular trading hours)</h3>
+<ul>
+<li><strong>NQ contract:</strong> <strong>26376.75</strong> (+0.21%; since the previous entry +25.00 pts, +0.09%) · share of the average daily range (ADR) used <strong>36.60%</strong></li>
+<li><strong>NQ flow:</strong> CVD <strong>-2.73 K</strong> [supply test] (since the previous entry -0.22 K) · direction gauge <strong>-20</strong> (±100 scale; +0)</li>
+<li>NDX, QQQ, market breadth and the company basket return with the opening of the cash session at 15:30 Polish time.</li>
+</ul>
+<p>The NQ contract price is rising, even though the negative order flow has deepened compared to the previous entry. A sudden drop in flow was recorded, which triggered an alarm, while the cumulative sell volume was simultaneously conducting a supply test.</p>
+<p><strong>Flow alarms since the previous Log:</strong> 13:34 sudden NQ flow downwards; NQ flow ignition.</p>
 <h3>⏱️ [2026-12-14 13:29] · Futures (outside regular trading hours)</h3>
 <ul>
 <li><strong>NQ contract:</strong> <strong>26351.75</strong> (+0.11%; since the previous entry -10.75 pts, -0.04%) · share of the average daily range (ADR) used <strong>36.60%</strong></li>
