@@ -1,6 +1,6 @@
 # M15: 2026-12-14
 
-Date: 2026-12-14 21:14
+Date: 2026-12-14 21:29
 URL: https://heniu.blog/en/t-log/tlog-2026-12-14/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.14 [EN]</h1>
+<h3>⏱️ [2026-12-14 21:29] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>26112.80</strong> (-0.76%; since the previous entry -5.37 pts) · NQ <strong>26131.00</strong> (-0.74%; +2.25 pts) · QQQ <strong>635.87 USD</strong> (-0.73%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>25.34 M</strong> [accumulation] · CVD NQ <strong>-5.78 K</strong> [supply test] (since the previous entry -0.43 K) · CVD QQQ <strong>210.24 K</strong> [demand test] · TICKQ <strong>-280</strong> [market breakdown] · SMA200 average <strong>-123.50</strong> [market breakdown] (-0.14) · direction gauge <strong>13</strong> (±100 scale; +8)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>36.59 trillion USD</strong> (since the previous entry -0.12 trillion USD) · share of companies above 1 trillion USD <strong>65.1%</strong> (+0.0 pp) · average share price <strong>268.36 USD</strong> (-0.07 USD) · QQQ options: implied volatility <strong>27.29%</strong>, put/call <strong>1.15</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>26050–26070</strong> (0.16% lower) · nearest above the price <strong>26190–26210</strong> (0.30% higher)</li>
+</ul>
+<p>Market breadth indicators and the SMA200 average maintain a state of collapse. Currently, support is located below the current price, and resistance is above it.</p>
 <h3>⏱️ [2026-12-14 21:14] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>26118.17</strong> (-0.74%; since the previous entry -58.79 pts) · NQ <strong>26128.75</strong> (-0.74%; -60.50 pts) · QQQ <strong>635.86 USD</strong> (-0.74%)</li>
