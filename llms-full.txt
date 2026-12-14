@@ -7,6 +7,21 @@ Sekcje: M15 (dawniej T-Log, /t-log/), H1 (dawniej H-Log, /h-log/), Fundamenty (d
 
 ---
 
+## Fundamenty #0113: Zgłoszenie spółki NXP Semiconductors; transakcje insiderów
+
+Data: 2026-12-14 10:10
+Adres: https://heniu.blog/f-log/flog-2026-12-14-0113/
+
+
+NXP Semiconductors (NXPI) złożyła raport o zawarciu istotnej umowy oraz o zobowiązaniu finansowym.
+
+Insiderzy 11.12 sprzedali akcje za 25,0 mln USD, w tym 23,7 mln USD z planów 10b5-1; zakupy na rynku wyniosły 8 tys. USD. Największą sprzedaż zgłosili insiderzy Workday (WDAY): 18,3 mln USD.
+
+NXP Semiconductors (NXPI): 8-K: 1.01 istotna umowa, 2.03 zobowiązanie finansowe (Dokument: 8-K 1.01,2.03,9.01; Data złożenia (czas USA): 11.12; Treść 8-K 1.01 (zawarcie istotnej umowy): umowa: Material Definitive Agreement; cytat (EN): „On December 7, 2026, NXP B.V., a wholly owned subsidiary of NXP Semiconductors N.V. (the "Company"), entered into a guarantee agreement (the "Guarantee Agreement") in favor of the Singapore Economic Development Board ("EDB") in connection with a financing arrangement between EDB and VisionPower Semiconductor…”; Treść 8-K 2.03 (nowe zobowiązanie finansowe): cytat (EN): „The information set forth under.”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/0001413447-26-000066-index.htm).
+
+
+---
+
 ## Log #0252: Degradacja Masy i Kolaps Grawitacyjny Układu
 
 Data: 2026-12-13 09:00
@@ -1491,28 +1506,5 @@ Adres: https://heniu.blog/posts/log-0238/
   "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
 }
 </script>
-
-
----
-
-## Fundamenty #0098: Workday: wyniki za 3Q2027
-
-Data: 2026-11-25 14:31
-Adres: https://heniu.blog/f-log/flog-2026-11-25-0098/
-
-
-Przychody Workday (WDAY) wzrosły w III kwartale roku obrotowego 2027 o 11,2% r/r do 2,71 mld USD, a zysk na akcję wzrósł o 2,1% r/r do 0,96 USD.
-
-### Wyniki kwartału
-
-Zysk operacyjny wyniósł 329,00 mln USD wobec 259,00 mln USD rok wcześniej (+27,0% r/r). Marża operacyjna ukształtowała się na poziomie 12,1% wobec 10,7% rok wcześniej. Zysk netto wyniósł 237,00 mln USD wobec 252,00 mln USD rok wcześniej (−6,0% r/r). Skorygowany zysk na akcję wyniósł 2,82 USD wobec 2,32 USD rok wcześniej (+21,6% r/r).
-
-### Prognoza spółki
-
-Spółka spodziewa się przychodów z subskrypcji w IV kwartale roku obrotowego 2027 na poziomie 2,60 mld USD oraz w całym roku obrotowym 2027 na poziomie 9,958 mld USD. Spółka prognozuje wzrost przychodów z subskrypcji w IV kwartale roku obrotowego 2027 o 10,0%, a w całym roku obrotowym 2027 o 13,0%. Spółka spodziewa się skorygowanej marży operacyjnej w IV kwartale roku obrotowego 2027 na poziomie 31,7%, a w całym roku obrotowym 2027 na poziomie 31,5%.
-
-### Co mówi zarząd
-
-Zarząd podkreślał, że spółka dostarcza produkty oparte na AI, z których klienci mogą korzystać już dziś. Według zarządu klienci przechodzą od eksperymentów do wdrażania rozwiązań AI i płacenia za nie. Zarząd zaznaczył, że popyt na AI jest mocny, a zarabianie na tych produktach nabiera tempa. Według zarządu w kolejnych latach kluczowe będzie pomoc klientom w przejściu od inwestowania w AI do jej masowego używania z mierzalnymi wynikami. Zarząd wyraził optymizm na kolejny rok ze względu na szeroką ofertę nowych produktów. Prezes postrzega model rozliczeń za zużycie AI jako szansę na wzrost marż w przyszłości.
 
 

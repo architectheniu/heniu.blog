@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [Fundamentos #0113: Notificação da empresa NXP Semiconductors; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-14-0113/index.md) (2026-12-14)
 - [H1: 2026-12-14](https://heniu.blog/pt-br/h-log/hlog-2026-12-14/index.md) (2026-12-14)
 - [M15: 2026-12-14](https://heniu.blog/pt-br/t-log/tlog-2026-12-14/index.md) (2026-12-14)
 - [Log #0252: Degradação de Massa e Colapso Gravitacional do Sistema](https://heniu.blog/pt-br/posts/log-0252/index.md) (2026-12-13)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [Fundamentos #0100: Transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-11-30-0100/index.md) (2026-11-30)
 - [Log #0240: Expansão de Massa com Radiação de Largura Negativa](https://heniu.blog/pt-br/posts/log-0240/index.md) (2026-11-29)
 - [H1: 2026-11-27](https://heniu.blog/pt-br/h-log/hlog-2026-11-27/index.md) (2026-11-27)
-- [Log #0239: Resumo da sessão 2026-11-27](https://heniu.blog/pt-br/posts/log-0239/index.md) (2026-11-27)
 

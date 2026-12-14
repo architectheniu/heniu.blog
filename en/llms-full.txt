@@ -7,6 +7,21 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0113: NXP Semiconductors company filing; insider transactions
+
+Date: 2026-12-14 10:10
+URL: https://heniu.blog/en/f-log/flog-2026-12-14-0113/
+
+
+NXP Semiconductors (NXPI) filed a report regarding the entry into a material definitive agreement and a financial obligation.
+
+Insiders sold $25.0 million in shares on 11.12, including $23.7 million from 10b5-1 plans; market purchases amounted to $8 thousand. The largest sale was reported by Workday (WDAY) insiders: $18.3 million.
+
+NXP Semiconductors (NXPI): 8-K: 1.01 material definitive agreement, 2.03 financial obligation (Document: 8-K 1.01,2.03,9.01; Filing date (US time): 11.12; 8-K 1.01 content (entry into a material definitive agreement): agreement: Material Definitive Agreement; quote (EN): „On December 7, 2026, NXP B.V., a wholly owned subsidiary of NXP Semiconductors N.V. (the "Company"), entered into a guarantee agreement (the "Guarantee Agreement") in favor of the Singapore Economic Development Board ("EDB") in connection with a financing arrangement between EDB and VisionPower Semiconductor…”; 8-K 2.03 content (new financial obligation): quote (EN): „The information set forth under.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/0001413447-26-000066-index.htm).
+
+
+---
+
 ## Log #0252: Mass Degradation and Gravitational Collapse of the System
 
 Date: 2026-12-13 09:00
@@ -1491,28 +1506,5 @@ URL: https://heniu.blog/en/posts/log-0238/
   "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
 }
 </script>
-
-
----
-
-## Fundamentals #0098: Workday: 3Q2027 results
-
-Date: 2026-11-25 14:31
-URL: https://heniu.blog/en/f-log/flog-2026-11-25-0098/
-
-
-Workday (WDAY) revenue grew by 11.2% year over year in the third quarter of fiscal year 2027 to 2.71 billion USD, and EPS grew by 2.1% year over year to 0.96 USD.
-
-### Quarterly results
-
-Operating income was 329.00 million USD compared to 259.00 million USD a year earlier (+27.0% year over year). Operating margin stood at 12.1% compared to 10.7% a year earlier. Net income was 237.00 million USD compared to 252.00 million USD a year earlier (−6.0% year over year). Adjusted EPS was 2.82 USD compared to 2.32 USD a year earlier (+21.6% year over year).
-
-### Company guidance
-
-The company expects subscription revenue in the fourth quarter of fiscal year 2027 to be at the level of 2.60 billion USD and for the full fiscal year 2027 to be at the level of 9.958 billion USD. The company forecasts subscription revenue growth in the fourth quarter of fiscal year 2027 by 10.0%, and for the full fiscal year 2027 by 13.0%. The company expects adjusted operating margin in the fourth quarter of fiscal year 2027 to be at the level of 31.7%, and for the full fiscal year 2027 to be at the level of 31.5%.
-
-### Management commentary
-
-Management emphasized that the company delivers AI-based products that customers can use today. According to management, customers are moving from experimenting to implementing and paying for AI solutions. Management noted that demand for AI is strong and monetizing these products is gaining momentum. According to management, in the coming years, helping customers transition from investing in AI to its mass usage with measurable results will be key. Management expressed optimism for the next year due to the wide range of new products. The CEO views the AI consumption-based billing model as an opportunity for margin growth in the future.
 
 
