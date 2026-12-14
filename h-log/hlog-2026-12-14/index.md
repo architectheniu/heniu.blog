@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Data: 2026-12-14 17:07
+Data: 2026-12-14 18:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.14</h1>
+<h3>📈 [2026-12-14 18:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Indeks NDX notowany jest na poziomie 26275.91 (-0.14%), co stanowi korektę o 5.30% (-1470 pkt) od szczytu z dnia 03.12.2026. Mimo spadku ceny, skumulowany przepływ na rynku kasowym (CVD NDX) wynosi 42,54 M, co wskazuje na aktywną akumulację. Wskaźnik kierunku przepływów wynosi 40, co potwierdza ogólną przewagę napływu kapitału.</li>
+<li><strong>Analiza instrumentów:</strong> Kontrakty NQ (26288.25) wykazują test podaży (CVD: -437), podczas gdy ETF QQQ (639.66) testuje popyt (CVD: 536,49 K). Szeroki rynek (TICKQ) znajduje się w strefie negatywnej przy wartości -272.00, co jest wynikiem poniżej średniej SMA200 (-116.34).</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 26.40%, a wskaźnik Put/Call Ratio na poziomie 1.09 sugeruje lekką przewagę pozycji zabezpieczających (hedgingu) lub oczekiwanie na większą zmienność. Oczekiwany zasięg ruchu w ramach wolumenu 3,688,042 opcji mieści się w przedziale 624.41 do 663.91 pkt.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższe wsparcie znajduje się w węźle wolumenu w przedziale 26240–26260 (0.9% wolumenu). Opór zlokalizowany jest powyżej ceny w strefie 26300–26320 (0.7% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-14 18:07</p>
 <h3>📈 [2026-12-14 17:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
