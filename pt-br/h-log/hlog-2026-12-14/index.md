@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Data: 2026-12-14 08:08
+Data: 2026-12-14 09:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.14 [PT-BR]</h1>
+<h3>📈 [2026-12-14 09:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Atividade dos contratos NQ:</strong> Os contratos futuros NQ estão sendo negociados atualmente no nível 26530.00 (+0.79%), com um fluxo acumulado CVD de 676, o que indica um teste de demanda no atual fora do pregão regular.</li>
+<li><strong>Contexto da sessão à vista (fechamento):</strong> O índice NDX fechou a sessão no nível 26312.85 (+1.28%), porém, desde o pico do dia 03.12 (27745.91), registrou-se um recuo de -5.16% (-1433 pts). Em relação aos dados históricos, o recuo atual tem caráter de uma simples retirada de capital.</li>
+<li><strong>Níveis de suporte e resistência:</strong> A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 26240–26260 (0.9% de volume), enquanto a zona de resistência é 26350–26370 (0.7% de volume).</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 28.55%, e o indicador Put/Call Ratio está no nível 1.28, o que sugere uma predominância de posições de proteção (hedging) ou inclinação para quedas. Com um volume de opções de 8,587,152, o alcance esperado do movimento é de 625.49 a 662.83 pontos.</li>
+<li><strong>Fluxos de capital:</strong> O indicador de direção agregado dos fluxos é 0, o que significa um sentimento de mercado neutro, sem uma vantagem clara de entrada ou saída de capital em termos acumulados.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-14 09:07</p>
 <h3>📈 [2026-12-14 08:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
