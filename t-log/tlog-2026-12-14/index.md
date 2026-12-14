@@ -1,6 +1,6 @@
 # M15: 2026-12-14
 
-Data: 2026-12-14 19:29
+Data: 2026-12-14 19:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.14</h1>
+<h3>⏱️ [2026-12-14 19:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>26261.37</strong> (-0.19%; od poprzedniego wpisu +85.92 pkt) · NQ <strong>26278.50</strong> (-0.17%; +87.25 pkt) · QQQ <strong>639.49 USD</strong> (-0.17%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>54.07 M</strong> [akumulacja] · CVD NQ <strong>-1.42 K</strong> [test podaży] (od poprzedniego wpisu +2.63 K) · CVD QQQ <strong>619.08 K</strong> [test popytu] · TICKQ <strong>275</strong> [wystrzał rynku] · średnia SMA200 <strong>-123.84</strong> [załamanie rynku] (+0.68) · wskaźnik kierunku <strong>40</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>36.60 bln USD</strong> (od poprzedniego wpisu -0.07 bln USD) · udział spółek powyżej 1 bln USD <strong>65.1%</strong> (+0.0 pp) · średnia cena akcji <strong>269.87 USD</strong> (+0.75 USD) · opcje QQQ: zmienność implikowana <strong>27.89%</strong>, put/call <strong>1.12</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>26240–26260</strong> (0.01% niżej) · najbliższa powyżej ceny <strong>26300–26320</strong> (0.15% wyżej)</li>
+</ul>
+<p>Mimo odnotowanych spadków, wartość SMA200 wzrosła, a cena znajduje się bliżej oporu niż wsparcia. Ruch indeksu NQ odbywa się przy słabnącym przepływie CVD, co objawia się przejściem z akumulacji w test podaży.</p>
 <h3>⏱️ [2026-12-14 19:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>26175.45</strong> (-0.52%; od poprzedniego wpisu +5.18 pkt) · NQ <strong>26191.25</strong> (-0.50%; +5.75 pkt) · QQQ <strong>637.38 USD</strong> (-0.50%)</li>
