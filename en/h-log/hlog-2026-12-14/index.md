@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Date: 2026-12-14 00:08
+Date: 2026-12-14 01:07
 URL: https://heniu.blog/en/h-log/hlog-2026-12-14/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.14 [EN]</h1>
+<h3>📈 [2026-12-14 01:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status and NQ contracts:</strong> The futures session is currently underway. NQ contracts are trading at 26409.75 (+0.33%), with a cumulative CVD flow of -118, indicating a supply test.</li>
+<li><strong>Flow and sentiment analysis:</strong> The aggregate direction gauge is -20, indicating a dominance of capital distribution. At the close of the cash session (Spot), a sell-off was recorded on NDX (CVD: -59.82 M), despite the index price increasing by 1.28%. Simultaneously, accumulation was recorded on QQQ (CVD: 1.27 M).</li>
+<li><strong>QQQ options market:</strong> Implied volatility (IV) is 28.55%, and the Put/Call ratio (PCR) at 1.28 suggests a dominance of hedging positions or expectation of declines. The expected range of movement within a volume of 8,587,152 options falls within the range of 625.49 to 662.83 points.</li>
+<li><strong>Technical context and levels:</strong> The NDX index is currently in a correction from the peak of 03.12 (27745.91), which currently stands at -5.16% (-1433 pts). This is a standard pullback, not exceeding 40% of historical corrections. Key volume nodes: the nearest support is located in the 26240–26260 zone, while resistance is in the 26350–26370 zone.</li>
+</ul>
+<p>H-Log Report: 2026-12-14 01:07</p>
 <h3>📈 [2026-12-14 00:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
