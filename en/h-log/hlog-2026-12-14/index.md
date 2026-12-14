@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Date: 2026-12-14 17:08
+Date: 2026-12-14 18:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-14/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.14 [EN]</h1>
+<h3>📈 [2026-12-14 18:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation:</strong> The Nasdaq-100 index (NDX) is trading at 26275.91 (-0.14%), representing a 5.30% (-1470 pts) drawdown from Heniu's peak on 03.12.2026. Despite the price decline, the cumulative flow on the cash market (CVD NDX) is 42.54 M, indicating active accumulation. The direction gauge is 40, confirming the overall dominance of capital inflow.</li>
+<li><strong>Instrument analysis:</strong> NQ futures contracts (26288.25) show a supply test (CVD: -437), while the QQQ ETF (639.66) tests demand (CVD: 536.49 K). Market breadth (TICKQ) is in a negative zone at -272.00, which is a result below the SMA200 average (-116.34).</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 26.40%, and the Put/Call Ratio at 1.09 suggests a slight dominance of hedging positions or anticipation of higher volatility. The expected range of movement within a volume of 3,688,042 options falls within the 624.41 to 663.91 pts interval.</li>
+<li><strong>Technical levels:</strong> The nearest support is located in the volume zone within the 26240–26260 range (0.9% volume). Resistance is located above the price in the 26300–26320 zone (0.7% volume).</li>
+</ul>
+<p>H-Log Report: 2026-12-14 18:07</p>
 <h3>📈 [2026-12-14 17:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
