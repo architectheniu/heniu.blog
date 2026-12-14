@@ -1,6 +1,6 @@
 # M15: 2026-12-14
 
-Date: 2026-12-14 15:29
+Date: 2026-12-14 15:44
 URL: https://heniu.blog/en/t-log/tlog-2026-12-14/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.14 [EN]</h1>
+<h3>⏱️ [2026-12-14 15:44] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>26602.36</strong> (+1.10%) · NQ <strong>26616.25</strong> (+1.12%; since the previous entry +245.25 pts) · QQQ <strong>647.74 USD</strong> (+1.11%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>124.97 M</strong> [euphoria] · CVD NQ <strong>11.41 K</strong> [accumulation] (since the previous entry +14.32 K) · CVD QQQ <strong>1.31 M</strong> [accumulation] · TICKQ <strong>-54</strong> [sell-off] · SMA200 average <strong>-112.65</strong> [market breakdown] · direction gauge <strong>40</strong> (±100 scale; +80)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>36.89 trillion USD</strong> · share of companies above 1 trillion USD <strong>65.1%</strong> · average share price <strong>272.92 USD</strong> · QQQ options: implied volatility <strong>28.24%</strong>, put/call <strong>0.88</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>26580–26600</strong> (0.01% lower) · nearest above the price <strong>26630–26650</strong> (0.10% higher)</li>
+</ul>
+<p>After a previous sudden drop and a downward flow flare, the NQ price reversed direction and broke through subsequent volume barriers upwards. An increase in accumulation was noted in the CVD flows for NQ and an increase in the index value, while simultaneously shifting the nearest resistance higher.</p>
+<p><strong>Flow alarms since the previous Log:</strong> 15:30 sudden NQ flow downwards; NQ flow ignition.</p>
 <h3>⏱️ [2026-12-14 15:29] · Futures (outside regular trading hours)</h3>
 <ul>
 <li><strong>NQ contract:</strong> <strong>26371.00</strong> (+0.18%; since the previous entry -19.50 pts, -0.07%) · share of the average daily range (ADR) used <strong>36.60%</strong></li>
