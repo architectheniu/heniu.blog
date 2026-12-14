@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Data: 2026-12-14 02:07
+Data: 2026-12-14 03:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.14</h1>
+<h3>📈 [2026-12-14 03:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku i instrumenty:</strong> Trwa sesja terminowa. Kontrakty NQ notowane są po cenie 26364.25 (+0.16%), przy skumulowanym przepływie CVD na poziomie -242, co wskazuje na testowanie podaży.</li>
+<li><strong>Analiza przepływów i sentymentu:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi -20, co oznacza przewagę dystrybucji kapitału. Na zamknięciu sesji kasowej odnotowano wyprzedaż na NDX (CVD: -59,82 M), mimo wzrostu ceny indeksu o 1.28%. Wskaźnik Put/Call Ratio dla opcji QQQ wynosi 1.28 przy wolumenie 8,587,152, co sugeruje dominację pozycji zabezpieczających (hedging) lub oczekiwanie na spadki.</li>
+<li><strong>Zmienność i zasięg:</strong> Implikowana zmienność (IV) wynosi 28.55%. Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale od 625.49 do 662.83 punktów.</li>
+<li><strong>Analiza techniczna i poziomy:</strong> Bieżąca korekta od szczytu z 03.12 (27745.91) wynosi -5.16% (-1433 pkt), co klasyfikuje ten ruch jako zwykłe cofnięcie. Kluczowe węzły wolumenu: najbliższy opór znajduje się w strefie 26350–26370 (0.14% powyżej aktualnej ceny NQ), natomiast najbliższe wsparcie to strefa 26240–26260 (0.9% poniżej ceny).</li>
+</ul>
+<p>Raport H-Log: 2026-12-14 03:07</p>
 <h3>📈 [2026-12-14 02:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
