@@ -1,6 +1,6 @@
 # H1: 2026-12-14
 
-Data: 2026-12-14 11:07
+Data: 2026-12-14 12:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-14/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.14</h1>
+<h3>📈 [2026-12-14 12:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja na kontraktach NQ:</strong> Cena kontraktów wynosi 26365.75 (+0.16%), przy skumulowanym przepływie CVD na poziomie -1,94 K, co wskazuje na testowanie podaży. Wskaźnik kierunku przepływów wynosi -20, co oznacza przewagę dystrybucji kapitału w bieżącym otoczeniu rynkowym.</li>
+<li><strong>Kontekst sesji regularnej (zamkniętej):</strong> Indeks NDX zamknął sesję na poziomie 26312.85 (+1.28%), jednak od szczytu z dnia 03.12 (27745.91) odnotowano korektę o -5.16% (-1433 pkt). Jest to zwykłe cofnięcie, głębsze niż 40% historycznych korekt w analizowanym okresie.</li>
+<li><strong>Poziomy wsparcia i oporu:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 26240–26260 (0.9% wolumenu). Najbliższa strefa oporu to 26350–26370 (0.7% wolumenu).</li>
+<li><strong>Analiza opcji QQQ:</strong> Przy wolumenie opcji 8,587,152 i współczynniku Put/Call Ratio na poziomie 1.28, rynek wykazuje skłonność do budowy zabezpieczeń (hedgingu) lub przewagę pozycji krótkich. Zmienność implikowana (IV) wynosi 28.55%, a oczekiwany przez rynek zasięg ruchu mieści się w przedziale 625.49 do 662.83 punktów.</li>
+</ul>
+<p>Raport H-Log: 2026-12-14 12:07</p>
 <h3>📈 [2026-12-14 11:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
