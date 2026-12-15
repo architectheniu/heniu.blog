@@ -1,6 +1,6 @@
 # H1: 2026-12-15
 
-Date: 2026-12-15 18:08
+Date: 2026-12-15 19:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-15/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.15 [EN]</h1>
+<h3>📈 [2026-12-15 19:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Market situation and flows:</strong> The NDX index is rising by 0.52% to the level of 26085.97, however, the cumulative flow (CVD) on the cash market is -7.57 M, which indicates a supply test. A similar scenario is observed in the QQQ ETF (price 635.22, +0.54%; CVD -587.4 K) and in the NQ contracts (price 26374.00, +1.51%; CVD -15.99 K). The aggregate flow direction gauge is -7, which confirms the dominance of capital distribution at the current moment. Market breadth (TICKQ) is at the level of 611.00, which is a value significantly above the SMA200 average (-139.04).</p>
+</li>
+<li>
+<p><strong>Options analysis:</strong> On the QQQ options market, a volume of 4 403 127 contracts was recorded with implied volatility (IV) at the level of 28.30%. The Put/Call Ratio is 1.18, which suggests increased activity in the area of hedging against declines or the building of short positions. The market-expected range of movement is within the interval from 624.44 to 641.38 points.</p>
+</li>
+<li>
+<p><strong>Technical context and levels:</strong> The ongoing drawdown from the peak of 03.12 (27745.91) currently amounts to -5.98% (-1660 pts). Against the backdrop of historical data, this is a standard pullback, deeper than in 40% of recorded cases. The nearest volume zones are: support in the 26020–26040 zone and resistance in the 26100–26120 zone.</p>
+</li>
+</ul>
+<p>H-Log Report: 2026-12-15 19:07</p>
 <h3>📈 [2026-12-15 18:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
