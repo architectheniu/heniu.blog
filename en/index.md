@@ -6,6 +6,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [Log #0254: SESSION REPORT 2026-12-15: NDX 25729.53 (-0.86%)](https://heniu.blog/en/posts/log-0254/index.md) (2026-12-15)
 - [M15: 2026-12-15](https://heniu.blog/en/t-log/tlog-2026-12-15/index.md) (2026-12-15)
 - [H1: 2026-12-15](https://heniu.blog/en/h-log/hlog-2026-12-15/index.md) (2026-12-15)
 - [Fundamentals #0114: Company filings: Synopsys, DoorDash, CoreWeave; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-15-0114/index.md) (2026-12-15)
@@ -55,5 +56,4 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 - [Log #0242: Session summary 2026-12-01: NDX 27524.84 (+1.69%)](https://heniu.blog/en/posts/log-0242/index.md) (2026-12-01)
 - [Log #0241: Session summary 2026-11-30: NDX 27065.43 (+1.27%)](https://heniu.blog/en/posts/log-0241/index.md) (2026-12-01)
 - [Fundamentals #0101: Company filings: Honeywell International, Walmart, Baker Hughes and others; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-01-0101/index.md) (2026-12-01)
-- [M15: 2026-11-30](https://heniu.blog/en/t-log/tlog-2026-11-30/index.md) (2026-11-30)
 
