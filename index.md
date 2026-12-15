@@ -6,9 +6,9 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [M15: 2026-12-15](https://heniu.blog/t-log/tlog-2026-12-15/index.md) (2026-12-15)
 - [Fundamenty #0114: Zgłoszenia spółek: Synopsys, DoorDash, CoreWeave; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-15-0114/index.md) (2026-12-15)
 - [H1: 2026-12-15](https://heniu.blog/h-log/hlog-2026-12-15/index.md) (2026-12-15)
-- [M15: 2026-12-15](https://heniu.blog/t-log/tlog-2026-12-15/index.md) (2026-12-15)
 - [H1: 2026-12-14](https://heniu.blog/h-log/hlog-2026-12-14/index.md) (2026-12-14)
 - [M15: 2026-12-14](https://heniu.blog/t-log/tlog-2026-12-14/index.md) (2026-12-14)
 - [Log #0253: Podsumowanie sesji 2026-12-14: NDX 25951.01 (-1.37%)](https://heniu.blog/posts/log-0253/index.md) (2026-12-14)
