@@ -1,6 +1,6 @@
 # H1: 2026-12-15
 
-Data: 2026-12-15 19:08
+Data: 2026-12-15 20:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-15/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.15 [PT-BR]</h1>
+<h3>📈 [2026-12-15 20:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> O índice NDX registra uma queda de 0.25% (preço 25885.96), com um sell-off simultâneo no mercado à vista (CVD NDX: -35,99 M). O indicador de direção de fluxo agregado é de -35, o que confirma a predominância da distribuição de capital. A leitura TICKQ em -151.00, situada abaixo da média SMA200 (-142.91), indica um sentimento negativo do mercado amplo. Os contratos NQ mostram uma leve apreciação (+0.72%, preço 26174.50), porém com fluxo CVD negativo (-23,86 K), o que sugere a falta de uma confirmação forte das altas.</li>
+<li><strong>Análise de opções QQQ:</strong> O mercado de opções mostra uma pressão aumentada no lado da venda, o que reflete um Put/Call Volume Ratio de 1.15. A volatilidade implícita (IV) é de 28.16% e, com um volume de 5,531,915 opções, o alcance esperado do movimento no próximo ciclo oscila entre 625.43 e 641.91 pontos.</li>
+<li><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico de 03.12 (27745.91) é de 6.70% (-1860 pts). Trata-se de um recuo comum, classificado como um movimento de caráter de mediana de correções históricas. A zona de resistência mais próxima (nó de volume) encontra-se no intervalo 25970–25990.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-15 20:07</p>
 <h3>📈 [2026-12-15 19:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
