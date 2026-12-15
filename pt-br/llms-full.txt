@@ -7,6 +7,29 @@ Seções: M15 (antes T-Log, /t-log/), H1 (antes H-Log, /h-log/), Fundamentos (an
 
 ---
 
+## Fundamentos #0114: Relatórios de empresas: Synopsys, DoorDash, CoreWeave; transações de insiders
+
+Data: 2026-12-15 10:11
+Endereço: https://heniu.blog/pt-br/f-log/flog-2026-12-15-0114/
+
+
+Synopsys (SNPS) apresentou um relatório sobre mudanças na diretoria ou conselho referente à saída da diretora financeira (CFO), Shelagh Glaser, e de Sudhindra Kankanwadi.
+
+DoorDash (DASH) apresentou um registro de ações para fusão.
+
+CoreWeave (CRWV) apresentou um relatório sobre a celebração de um contrato material, obrigação financeira e sobre a divulgação de informações relevantes.
+
+Insiders em 14.12 venderam ações por 5,9 mi USD, incluindo 5,9 mi USD de planos 10b5-1; as compras no mercado foram 0. A maior venda foi reportada por insiders da Analog Devices (ADI): 3,3 mi USD, a segunda venda referiu-se à Cisco Systems (CSCO): 2,2 mi USD.
+
+Synopsys (SNPS): 8-K: 5.02 mudanças na diretoria/conselho (Documento: 8-K 5.02; Data de submissão (hora EUA): 14.12; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: diretora financeira (CFO); tipo de mudança: saída (renúncia); data: 4.01.2027; pessoas: Shelagh Glaser, Sudhindra Kankanwadi; sucessor: indicado no documento; citação (EN): „On December 9, 2026, Sudhindra Kankanwadi informed Synopsys, Inc. (“ Synopsys ”) that he will no longer serve as Synopsys’ Chief Accounting Officer and Deputy Chief Financial Officer, effective as of January 4, 2027 (the “ Transition Date ”).”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm).
+
+DoorDash (DASH): registro de ações para fusão (S-4) (Documento: S-4; Data de submissão (hora EUA): 14.12).
+
+CoreWeave (CRWV): 8-K: 1.01 contrato material, 2.03 obrigação financeira, 7.01 Reg FD (Documento: 8-K 1.01,2.03,7.01,9.01; Data de submissão (hora EUA): 14.12; Conteúdo 8-K 1.01 (celebração de contrato material): contrato: Material Definitive Agreement; citação (EN): „On December 11, 2026, CoreWeave Financing DDTL IV-V, LLC (“CW Financing IV-V” or the “Borrower”), a Delaware limited liability company and an indirect subsidiary of CoreWeave, Inc., a Delaware corporation (the “Parent”), entered into a credit agreement (the “Credit Agreement”) with Morgan Stanley Senior Funding,…”; Conteúdo 8-K 2.03 (nova obrigação financeira): citação (EN): „I tem 7.01 Regulation FD Disclosure. On December 14, 2026, the Parent issued a press release announcing the closing of the DDTL 4.5 Facility.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/0001769628-26-000496-index.htm).
+
+
+---
+
 ## Log #0253: Resumo da sessão 2026-12-14: NDX 25951.01 (-1.37%)
 
 Data: 2026-12-14 22:04
@@ -1487,24 +1510,5 @@ Endereço: https://heniu.blog/pt-br/posts/log-0239/
   "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
 }
 </script>
-
-
----
-
-## Fundamentos #0099: Notificações de empresas: Mondelez International, NXP Semiconductors, Axon Enterprise; transações de insiders
-
-Data: 2026-11-26 10:11
-Endereço: https://heniu.blog/pt-br/f-log/flog-2026-11-26-0099/
-
-
-Mondelez International (MDLZ): 8-K: 5.02 mudanças na diretoria/conselho (Documento: 8-K 5.02; Data de submissão (horário EUA): 25.11; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: diretor financeiro (CFO); tipo de mudança: destituição; data: 1.07.2026; pessoas: Amit Banati; sucessor: não indicado; citação (EN): „Amendment to Chief Financial Officer Make Whole Award As previously reported in the Current Report on Form 8-K filed by Mondelēz International, Inc. (the “Company”) with the Securities and Exchange Commission on June 18, 2026, in connection with the appointment of Amit Banati as Executive Vice President and Chief…”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1103982/000162828026075952/0001628280-26-075952-index.htm).
-
-NXP Semiconductors (NXPI) submeteu um relatório sobre a celebração de um Material Definitive Agreement importante e sobre um compromisso financeiro.
-
-Axon Enterprise (AXON): 8-K: 5.02 mudanças na diretoria/conselho (Documento: 8-K 5.02; Data de submissão (horário EUA): 25.11; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: membro do conselho de administração; tipo de mudança: saída (renúncia); data: 19.11.2026; pessoas: Caitlin E. Kalinowski; sucessor: não indicado; citação (EN): „On November 19, 2026, Caitlin E. Kalinowski notified the Board of Directors (the "Board") of Axon Enterprise, Inc. (the "Company") of her resignation as a director of the Company, effective immediately as of November 19, 2026.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1069183/000162828026075976/0001628280-26-075976-index.htm).
-
-Insiders venderam ações em 25.11 por 17,1 mi USD, incluindo 10,5 mi USD de planos 10b5-1; compras no mercado foram 0. A maior venda foi reportada pelos insiders da Roper Technologies (ROP): 4,8 mi USD.
-
-NXP Semiconductors (NXPI): 8-K: 1.01 contrato importante, 2.03 compromisso financeiro (Documento: 8-K 1.01,2.03,9.01; Data de submissão (horário EUA): 25.11; Conteúdo 8-K 1.01 (celebração de contrato importante): contrato: Material Definitive Agreement; citação (EN): „On November 24, 2026, NXP B.V., NXP Funding LLC, NXP USA, Inc. (the “ Issuers ”) and NXP Semiconductors N.V. (the “ Company ”) completed an underwritten public offering of €500,000,000 aggregate principal amount of 4.625% Senior Notes due 2034 (the “ 2034 Notes ”) and €500,000,000 aggregate principal amount of 4.875%…”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1413447/000119312526478623/0001193125-26-478623-index.htm).
 
 
