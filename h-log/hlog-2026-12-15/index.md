@@ -1,6 +1,6 @@
 # H1: 2026-12-15
 
-Data: 2026-12-15 09:07
+Data: 2026-12-15 10:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-15/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.15</h1>
+<h3>📈 [2026-12-15 10:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku i kontrakty NQ:</strong> Rynek znajduje się w sesji terminowej. Kontrakty NQ notowane są na poziomie 26445.75 (+1.75%), co wskazuje na wzrostową aktywność w handlu poza sesją regularną. Skumulowany przepływ (CVD) dla NQ wynosi 485, co sugeruje testowanie popytu.</li>
+<li><strong>Dane z zamknięcia sesji regularnej:</strong> Indeks NDX zamknął się na poziomie 25947.61 (-1.37%) z silnym ujemnym przepływem skumulowanym (CVD) wynoszącym −252,14 M akcji, co wskazuje na intensywną dystrybucję kapitału w trakcie sesji kasowej. ETF QQQ zamknął się na poziomie 631.80 (-1.37%) z ujemnym CVD na poziomie −1,67 M.</li>
+<li><strong>Sentyment i przepływy:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi -30, co oznacza przewagę odpływu kapitału z rynku.</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 28.61%, przy wolumenie opcji na poziomie 9,022,423. Put/Call Volume Ratio wynosi 1.17, co wskazuje na przewagę pozycji typu Put i budowanie zabezpieczeń (hedgingu) w obliczu spadków. Oczekiwany zasięg ruchu wynosi od 619.82 do 643.79 punktów.</li>
+<li><strong>Kontekst techniczny:</strong> Obecna korekta od szczytu (27745.91) wynosi -6.48% (-1798 pkt). Jest to zwykłe cofnięcie, mieszczące się w standardowych zakresach historycznych. Najbliższa strefa oporu (węzeł wolumenu) znajduje się w przedziale 25970–25990.</li>
+</ul>
+<p>Raport H-Log: 2026-12-15 10:07</p>
 <h3>📈 [2026-12-15 09:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
