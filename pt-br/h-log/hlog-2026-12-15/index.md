@@ -1,6 +1,6 @@
 # H1: 2026-12-15
 
-Data: 2026-12-15 01:08
+Data: 2026-12-15 02:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-15/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.15 [PT-BR]</h1>
+<h3>📈 [2026-12-15 02:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Estado do mercado e o pregão regular</strong>: O pregão regular foi encerrado. O Índice Nasdaq-100 (NDX) fechou em 25947.61 (-1.37%), e o ETF QQQ fechou em 631.80 (-1.35%). No mercado de contratos futuros NQ, registrou-se uma alta de +1.27%, com preço de 26318.00 e fluxo acumulado (CVD) em -89, o que indica um teste de oferta.</li>
+<li><strong>Análise de fluxo e sentimento</strong>: O indicador de direção agregado de fluxo é -50, o que significa uma clara vantagem de distribuição de capital. No fechamento da a sessão à vista (Spot), registrou-se uma forte pressão de venda no índice NDX (CVD: -252,14 M) e no ETF QQQ (CVD: -1,67 M).</li>
+<li><strong>Mercado de opções QQQ</strong>: A volatilidade implícita (IV) é de 28.61%, e o Put/Call Volume Ratio em 1.17 sugere uma vantagem de posições de proteção (hedging) ou a expectativa de maior pressão de queda. O alcance de movimento esperado pelo mercado está na faixa de 619.82 a 643.79 pontos.</li>
+<li><strong>Contexto técnico</strong>: O Recuo desde o pico do Heniu do dia 03.12 (27745.91) é de -6.48% (-1798 pts). Trata-se de um recuo comum, classificado como um processo de caráter padrão na tendência atual. A zona de resistência mais próxima (nó de volume) encontra-se na faixa de 25970–25990.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-15 02:07</p>
 <h3>📈 [2026-12-15 01:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
