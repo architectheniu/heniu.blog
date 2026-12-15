@@ -1,6 +1,6 @@
 # H1: 2026-12-15
 
-Data: 2026-12-15 08:08
+Data: 2026-12-15 09:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-15/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.15 [PT-BR]</h1>
+<h3>📈 [2026-12-15 09:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Análise dos contratos NQ:</strong> Os contratos futuros NQ estão sendo negociados em 26462.75 (+1.83%), com o fluxo acumulado CVD em 896, o que indica um teste de demanda no comércio atual fora do pregão regular.</li>
+<li><strong>Dados do fechamento da sessão à vista (Spot):</strong> O Índice NDX fechou em 25947.61 (-1.37%), e o ETF QQQ em 631.80 (-1.37%). O fluxo de capital acumulado no mercado à vista (CVD NDX) foi de -252,14 M, o que confirma a pressão de venda no fechamento. O indicador de direção do fluxo de mercado é -30, o que significa a predominância da distribuição de capital.</li>
+<li><strong>Contexto de correção e níveis:</strong> Desde o pico de 03.12 (27745.91), o Índice NDX está em uma correção de -6.48% (-1798 pts). Isso é um recuo comum, mais profundo do que em 40% dos casos históricos. A zona de resistência mais próxima (nó de volume) está na faixa de 25970–25990.</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 28.61%, e o Put/Call Volume Ratio em 1.17 sugere a predominância de posições de hedge ou a expectativa de maior pressão de baixa. O alcance esperado do movimento com base no volume de opções (9,022,423) está na faixa de 619.82 a 643.79 pontos.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-15 09:07</p>
 <h3>📈 [2026-12-15 08:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
