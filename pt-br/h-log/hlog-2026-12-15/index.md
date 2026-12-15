@@ -1,6 +1,6 @@
 # H1: 2026-12-15
 
-Data: 2026-12-15 16:08
+Data: 2026-12-15 17:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-15/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.15 [PT-BR]</h1>
+<h3>📈 [2026-12-15 17:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> O Índice NDX está subindo 0,32% para o nível 26032,78, com o fluxo acumulado (CVD) em 3,34 M, o que indica um teste de demanda na sessão à vista. No entanto, ocorre uma divergência com o contrato NQ (+1,31%, preço 26327,50), onde o CVD é de -17,33 K (sell-off), e com o ETF QQQ (+0,37%, preço 634,18), onde o CVD é de -773,66 K (teste de oferta). O indicador de direção de fluxos é 0, o que significa um balanço neutro entre a entrada e a saída de capital.</li>
+<li><strong>Amplitude de mercado:</strong> O indicador TICKQ é de 189,00, o que, com a média SMA200 no nível de -134,74, demonstra uma forte predominância da força dos compradores na amplitude de mercado de ações.</li>
+<li><strong>Análise de opções:</strong> A volatilidade implícita (IV) é de 28,45%, e o Put/Call Volume Ratio no nível de 1,29 sugere a predominância de posições de proteção (hedging) ou a expectativa de maior volatilidade para baixo. O alcance de movimento esperado para o QQQ situa-se no intervalo de 622,49 a 641,47 pontos, com o volume de opções em 2,272,071.</li>
+<li><strong>Contexto técnico:</strong> O recuo atual desde o pico de 03.12 (27745,91) é de -6,17% (-1713 pts). Trata-se de um recuo comum, classificado como o nível da mediana entre os recuos históricos.</li>
+<li><strong>Níveis de suporte e resistência:</strong> A zona de suporte mais próxima (nó de volume) encontra-se no intervalo de 25970–25990 (0,5% de volume), enquanto a resistência encontra-se acima do preço atual na zona de 26100–26120 (0,8% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-15 17:07</p>
 <h3>📈 [2026-12-15 16:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
