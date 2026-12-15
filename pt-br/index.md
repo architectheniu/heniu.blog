@@ -6,8 +6,8 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
-- [Log #0254: Resumo da sessão 2026-12-15: NDX 25729.53 (-0.86%)](https://heniu.blog/pt-br/posts/log-0254/index.md) (2026-12-15)
 - [M15: 2026-12-15](https://heniu.blog/pt-br/t-log/tlog-2026-12-15/index.md) (2026-12-15)
+- [Log #0254: Resumo da sessão 2026-12-15: NDX 25729.53 (-0.86%)](https://heniu.blog/pt-br/posts/log-0254/index.md) (2026-12-15)
 - [H1: 2026-12-15](https://heniu.blog/pt-br/h-log/hlog-2026-12-15/index.md) (2026-12-15)
 - [Fundamentos #0114: Relatórios de empresas: Synopsys, DoorDash, CoreWeave; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-15-0114/index.md) (2026-12-15)
 - [H1: 2026-12-14](https://heniu.blog/pt-br/h-log/hlog-2026-12-14/index.md) (2026-12-14)

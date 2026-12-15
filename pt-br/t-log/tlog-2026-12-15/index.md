@@ -1,6 +1,6 @@
 # M15: 2026-12-15
 
-Data: 2026-12-15 21:59
+Data: 2026-12-15 22:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-15/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.15 [PT-BR]</h1>
+<h3>⏱️ [2026-12-15 22:29] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>26076.75</strong> (+0.34%; desde a entrada anterior +51.75 pts, +0.20%) · parcela da amplitude média diária (ADR) utilizada <strong>73.15%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>-42.77 K</strong> [colapso do mercado] (desde a entrada anterior -0.44 K) · indicador de direção <strong>-40</strong> (escala ±100; +0)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista na quarta-feira às 15:30 (horário da Polônia).</li>
+</ul>
+<p>O valor do contrato NQ aumentou em comparação com a entrada anterior, com uma queda simultânea no indicador CVD. O indicador de direção é negativo, o que confirma a direção do fluxo CVD. O uso da amplitude média do dia está acima de setenta por cento.</p>
 <h3>⏱️ [2026-12-15 21:59] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>25745.76</strong> (-0.79%; desde a entrada anterior -186.76 pts) · NQ <strong>26025.00</strong> (+0.14%; -190.00 pts) · QQQ <strong>626.87 USD</strong> (-0.78%)</li>
