@@ -1,6 +1,6 @@
 # H1: 2026-12-15
 
-Data: 2026-12-15 10:09
+Data: 2026-12-15 11:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-15/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.15 [PT-BR]</h1>
+<h3>📈 [2026-12-15 11:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado e contratos NQ:</strong> Atualmente, a sessão de futuros está em andamento. Os contratos NQ estão sendo negociados no nível 26419.25 (+1.66%), com um fluxo acumulado (CVD) de 686, o que indica um teste de demanda no fora do pregão regular.</li>
+<li><strong>Dados do fechamento da sessão à vista (Spot):</strong> O índice NDX fechou a sessão no nível 25947.61 (-1.37%), e o ETF QQQ no nível 631.80 (-1.37%). Foi observada uma pressão de venda significativa no mercado à vista, onde o fluxo acumulado (CVD) para NDX foi de −252,14 mi de ações, e para QQQ −1,67 mi de ações.</li>
+<li><strong>Sentimento e fluxos:</strong> O indicador de direção de fluxos agregado é de -30, o que significa uma predominância de distribuição de capital. Desde o pico do dia 03.12 (27745.91), o índice NDX encontra-se em uma fase de correção de -6.48% (-1798 pts). Isso é um recuo comum, mais profundo do que em 40% dos casos históricos da base analisada.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 28.61%, e a razão Put/Call Volume é de 1.17, o que sugere uma predominância de posições de proteção (hedging) ou a expectativa de maior pressão de baixa. O alcance de movimento esperado pelo mercado é de 619.82 a 643.79 pontos.</li>
+<li><strong>Níveis técnicos:</strong> A zona de resistência mais próxima (nó de volume) encontra-se no intervalo 25970–25990.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-15 11:07</p>
 <h3>📈 [2026-12-15 10:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
