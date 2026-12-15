@@ -1,6 +1,6 @@
 # M15: 2026-12-15
 
-Data: 2026-12-15 20:29
+Data: 2026-12-15 20:44
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-15/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.15 [PT-BR]</h1>
+<h3>⏱️ [2026-12-15 20:44] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>25993.16</strong> (+0.16%; desde a entrada anterior +12.20 pts) · NQ <strong>26278.50</strong> (+1.14%; +9.75 pts) · QQQ <strong>632.95 USD</strong> (+0.18%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>-27.49 M</strong> [sell-off] · CVD NQ <strong>-21.91 K</strong> [sell-off] (desde a entrada anterior +0.84 K) · CVD QQQ <strong>-769.87 K</strong> [teste de oferta] · TICKQ <strong>-78</strong> [sell-off] · média SMA200 <strong>-141.24</strong> [colapso do mercado] (+2.26) · indicador de direção <strong>-17</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>36.27 trilhões de USD</strong> (desde a entrada anterior +0.00 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>65.0%</strong> (+0.0 p.p.) · preço médio das ações <strong>266.86 USD</strong> (-0.02 USD) · opções sobre QQQ: volatilidade implícita <strong>27.92%</strong>, put/call <strong>1.14</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>25970–25990</strong> (0.01% abaixo) · mais próxima acima do preço <strong>26020–26040</strong> (0.10% acima)</li>
+</ul>
+<p>O preço do NQ primeiro superou a resistência e, em seguida, rompeu o suporte em um nível inferior.</p>
 <h3>⏱️ [2026-12-15 20:29] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>25980.96</strong> (+0.11%; desde a entrada anterior +25.35 pts) · NQ <strong>26268.75</strong> (+1.08%; +23.00 pts) · QQQ <strong>632.67 USD</strong> (+0.14%)</li>
