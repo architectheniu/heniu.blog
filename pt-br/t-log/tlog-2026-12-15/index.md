@@ -1,6 +1,6 @@
 # M15: 2026-12-15
 
-Data: 2026-12-15 19:59
+Data: 2026-12-15 20:14
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-15/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.15 [PT-BR]</h1>
+<h3>⏱️ [2026-12-15 20:14] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>25955.61</strong> (+0.01%; desde a entrada anterior +75.49 pts) · NQ <strong>26245.75</strong> (+1.00%; +88.75 pts) · QQQ <strong>632.14 USD</strong> (+0.05%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>-30.44 M</strong> [sell-off] · CVD NQ <strong>-21.58 K</strong> [sell-off] (desde a entrada anterior +3.44 K) · CVD QQQ <strong>-829.22 K</strong> [teste de oferta] · TICKQ <strong>100</strong> [acumulação] · média SMA200 <strong>-141.66</strong> [colapso do mercado] (+1.73) · indicador de direção <strong>-17</strong> (escala ±100; +8)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>36.24 trilhões de USD</strong> (desde a entrada anterior +0.00 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>65.0%</strong> (+0.0 p.p.) · preço médio das ações <strong>266.57 USD</strong> (+0.43 USD) · opções sobre QQQ: volatilidade implícita <strong>28.25%</strong>, put/call <strong>1.15</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima acima do preço <strong>25970–25990</strong> (0.06% acima)</li>
+</ul>
+<p>O preço rompeu para cima o nível de alto volume do ecossistema US100. O indicador CVD para NQ mostra um sell-off adicional, apesar do aumento anterior do valor deste parâmetro.</p>
 <h3>⏱️ [2026-12-15 19:59] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>25880.12</strong> (-0.28%; desde a entrada anterior +1.50 pts) · NQ <strong>26157.00</strong> (+0.67%; -7.50 pts) · QQQ <strong>630.08 USD</strong> (-0.27%)</li>
