@@ -1,6 +1,6 @@
 # H1: 2026-12-15
 
-Date: 2026-12-15 13:08
+Date: 2026-12-15 14:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-15/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.15 [EN]</h1>
+<h3>📈 [2026-12-15 14:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market and contract status:</strong> The market is in the futures session. NQ contracts are trading at 26529.50 (+2.08%), with a cumulative CVD flow of 3.59 thousand [demand test].</li>
+<li><strong>Flow and sentiment analysis:</strong> The direction gauge is -30, indicating a dominance of capital distribution. Despite the rise in NQ contracts, a strong sell-off was recorded at the close of the cash session in NDX (CVD: -252.14 M) and QQQ (CVD: -1.67 M).</li>
+<li><strong>Technical levels and correction:</strong> NDX continues its correction from the peak on 03.12 (27745.91), which currently stands at -6.48% (-1798 pts). This is a movement of a regular pullback character, deeper than 40% of historical corrections. The nearest resistance zone (volume node) is located in the 25970–25990 range.</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 28.61%, and the Put/Call Volume ratio is 1.17, indicating a dominance of hedging positions or expectation of declines. The expected range of movement for QQQ is between 619.82 and 643.79 with an options volume of 9,022,423.</li>
+</ul>
+<p>H-Log Report: 2026-12-15 14:07</p>
 <h3>📈 [2026-12-15 13:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
