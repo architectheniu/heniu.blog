@@ -1,6 +1,6 @@
 # M15: 2026-12-15
 
-Date: 2026-12-15 16:59
+Date: 2026-12-15 17:14
 URL: https://heniu.blog/en/t-log/tlog-2026-12-15/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.15 [EN]</h1>
+<h3>⏱️ [2026-12-15 17:14] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>26076.59</strong> (+0.48%; since the previous entry +132.15 pts) · NQ <strong>26366.75</strong> (+1.46%; +134.50 pts) · QQQ <strong>635.00 USD</strong> (+0.51%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>6.01 M</strong> [demand test] · CVD NQ <strong>-17.43 K</strong> [sell-off] (since the previous entry +6.24 K) · CVD QQQ <strong>-768.65 K</strong> [supply test] · TICKQ <strong>18</strong> [demand test] · SMA200 average <strong>-135.59</strong> [market breakdown] (+1.35) · direction gauge <strong>0</strong> (±100 scale; +10)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>36.38 trillion USD</strong> (since the previous entry -0.16 trillion USD) · share of companies above 1 trillion USD <strong>65.2%</strong> (+0.0 pp) · average share price <strong>267.96 USD</strong> (+1.07 USD) · QQQ options: implied volatility <strong>28.42%</strong>, put/call <strong>1.27</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>26020–26040</strong> (0.14% lower) · nearest above the price <strong>26100–26120</strong> (0.09% higher)</li>
+</ul>
+<p>NQ price, after a series of upward HVN level breaks, recorded an increase. Simultaneously, CVD values for the NQ instrument improved, while negative CVD values for QQQ were maintained.</p>
 <h3>⏱️ [2026-12-15 16:59] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>25944.44</strong> (-0.03%; since the previous entry -34.78 pts) · NQ <strong>26232.25</strong> (+0.95%; -34.50 pts) · QQQ <strong>631.71 USD</strong> (-0.01%)</li>
