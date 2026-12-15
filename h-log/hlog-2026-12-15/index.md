@@ -1,6 +1,6 @@
 # H1: 2026-12-15
 
-Data: 2026-12-15 18:07
+Data: 2026-12-15 19:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-15/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.15</h1>
+<h3>📈 [2026-12-15 19:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>
+<p><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX rośnie o 0,52% do poziomu 26085,97, jednak skumulowany przepływ (CVD) na rynku kasowym wynosi -7,57 M, co wskazuje na testowanie podaży. Podobny scenariusz obserwujemy w ETF QQQ (cena 635,22, +0,54%; CVD -587,4 K) oraz w kontraktach NQ (cena 26374,00, +1,51%; CVD -15,99 K). Zbiorczy wskaźnik kierunku przepływów wynosi -7, co potwierdza przewagę dystrybucji kapitału w bieżącym momencie. Szeroki rynek (TICKQ) znajduje się na poziomie 611,00, co jest wartością znacznie powyżej średniej SMA200 (-139,04).</p>
+</li>
+<li>
+<p><strong>Analiza opcji:</strong> Na rynku opcji QQQ odnotowano wolumen 4 403 127 kontraktów przy zmienności implikowanej (IV) na poziomie 28,30%. Wskaźnik Put/Call Ratio wynosi 1,18, co sugeruje zwiększoną aktywność w obszarze zabezpieczeń przed spadkami (hedging) lub budowę pozycji krótkich. Oczekiwany przez rynek zasięg ruchu mieści się w przedziale od 624,44 do 641,38 punktów.</p>
+</li>
+<li>
+<p><strong>Kontekst techniczny i poziomy:</strong> Trwająca korekta od szczytu z dnia 03.12 (27745,91) wynosi obecnie -5,98% (-1660 pkt). Na tle historycznych danych jest to zwykłe cofnięcie, głębsze niż w 40% odnotowanych przypadków. Najbliższe węzły wolumenu stanowią: wsparcie w strefie 26020–26040 oraz opór w strefie 26100–26120.</p>
+</li>
+</ul>
+<p>Raport H-Log: 2026-12-15 19:07</p>
 <h3>📈 [2026-12-15 18:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
