@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Data: 2026-12-16 00:07
+Data: 2026-12-16 01:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-16/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.16</h1>
+<h3>📈 [2026-12-16 01:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Rynek znajduje się w sesji terminowej. Dane dla indeksu NDX, ETF QQQ oraz wskaźnika TICKQ odzwierciedlają zamknięcie sesji regularnej. Aktywny handel odbywa się na kontraktach NQ, których cena wynosi 25931.25 (-0.33%), przy czym odczyt CVD wskazuje na testowanie podaży.</li>
+<li><strong>Przepływy kapitałowe:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi -40, co potwierdza dominację dystrybucji kapitału. Na zamknięciu sesji regularnej odnotowano silne ujemne przepływy: NDX (CVD -300,36 M), QQQ (CVD -3,21 M) oraz NQ (CVD -2,48 K).</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) na poziomie 28.84% oraz wskaźnik Put/Call Ratio wynoszący 1.19 sugerują przewagę pozycji zabezpieczających (hedging) oraz rosnący sentyment spadkowy. Przy wolumenie opcji 8,302,175, oczekiwany zasięg ruchu wynosi od 614.89 do 638.18 punktów.</li>
+<li><strong>Kontekst techniczny:</strong> Indeks NDX znajduje się w trakcie korekty od szczytu z 03.12 (27745.91), która wynosi obecnie -7.27% (-2016 pkt). Jest to cofnięcie o charakterze zwykłym, mieszczące się w medianie historycznych korekt. Najbliższy istotny opór (węzeł wolumenu) znajduje się w strefie 25980–26000.</li>
+</ul>
+<p>Raport H-Log: 2026-12-16 01:07</p>
 <h3>📈 [2026-12-16 00:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
