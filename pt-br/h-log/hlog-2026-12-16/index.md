@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Data: 2026-12-16 20:08
+Data: 2026-12-16 21:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-16/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.16 [PT-BR]</h1>
+<h3>📈 [2026-12-16 21:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado e fluxos:</strong> O Índice NDX está subindo 2.25% para o nível 26307.68, no entanto, foi observada uma forte divergência nos fluxos de capital no mercado à vista (CVD NDX é -132.26 M), o que indica uma intensa pressão de venda apesar da alta do preço. Simultaneamente, os contratos NQ (+2.20%, CVD 22.42 K) e o ETF QQQ (+2.23%, CVD 1.75 M) mostram sinais de acumulação. O indicador de direção de fluxo agregado é -42, o que significa uma predominância de distribuição de capital em uma perspectiva geral.</li>
+<li><strong>Amplitude de mercado e sentimento:</strong> O indicador TICKQ é 220.00, o que, com a média SMA200 no nível -121.69, indica um forte deslocamento em direção a posições compradas na amplitude de mercado de ações Nasdaq.</li>
+<li><strong>Análise de opções sobre QQQ:</strong> Com um volume de opções de 7,457,231 e uma relação Put/Call Ratio no nível 1.23, o mercado mostra um viés em direção a posições de proteção (hedging) ou expectativas de quedas. A volatilidade implícita (IV) é de 27.46%, e o alcance de movimento esperado pelo mercado para QQQ está na faixa de 631.60 a 647.54.</li>
+<li><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico de 03.12 (27745.91) é de -5.18% (-1438 pts), o que classifica o movimento atual como um simples recuo. Nós de volume cruciais encontram-se na zona 26300–26320 (0.7% de volume). O suporte importante mais próximo está na faixa 26240–26260 (1.0% de volume), enquanto a resistência está na zona 26340–26360 (0.7% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-16 21:07</p>
 <h3>📈 [2026-12-16 20:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
