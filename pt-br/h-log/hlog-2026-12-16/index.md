@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Data: 2026-12-16 04:08
+Data: 2026-12-16 05:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-16/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.16 [PT-BR]</h1>
+<h3>📈 [2026-12-16 05:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado e do pregão regular:</strong> O pregão regular foi encerrado. O Índice NDX e o ETF QQQ estão nos níveis de fechamento: NDX 25725.86 (-0.86%) e QQQ 626.37 (-0.85%). Na sessão de futuros, os contratos NQ estão sendo negociados no nível 26270.00 (+0.98%), o que, com o fluxo acumulado CVD no nível de 2,38 K, indica um teste de demanda no fora do pregão regular.</li>
+<li><strong>Análise de fluxo e sentimento:</strong> O indicador de direção agregado de fluxo é -20, o que significa uma predominância de distribuição de capital. No fechamento da sessão à vista (Spot), foi observada uma forte pressão de venda no mercado à vista: o CVD para o NDX foi de -300,36 M, e para o QQQ -3,21 M.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 28.84%, com volume de opções no nível de 8,302,175. O Put/Call Ratio no nível de 1.19 sugere uma predominância de posições de proteção (hedging) ou a expectativa de maior pressão de baixa. O alcance de movimento esperado pelo mercado está na faixa de 614.89 a 638.18 pontos.</li>
+<li><strong>Contexto técnico:</strong> Desde o pico do dia 03.12 (27745.91), o índice NDX está em um recuo de -7.28% (-2020 pts). Este é um movimento de caráter de retrocesso comum, situando-se na mediana de recuos históricos. A resistência importante mais próxima encontra-se no nó de volume na zona 25980–26000.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-16 05:07</p>
 <h3>📈 [2026-12-16 04:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
