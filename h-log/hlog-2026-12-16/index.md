@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Data: 2026-12-16 06:07
+Data: 2026-12-16 07:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-16/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.16</h1>
+<h3>📈 [2026-12-16 07:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Analiza kontraktów NQ:</strong> Kontrakty terminowe NQ notowane są obecnie na poziomie 26293.75 (+1.07%), przy skumulowanym przepływie CVD wynoszącym 1,59 tys. [test popytu]. Ruch ten następuje po zamknięciu sesji regularnej, gdzie indeks NDX zamknął się na poziomie 25725.86 (-0.86%).</li>
+<li><strong>Rynek kasowy (dane z zamknięcia):</strong> Na zamknięciu sesji kasowej odnotowano silną presję sprzedażową na rynku akcji; skumulowany przepływ CVD dla NDX wyniósł -300,36 M, a dla ETF QQQ -3,21 M [załamanie rynku]. Wskaźnik kierunku przepływów rynkowych wynosi -20, co wskazuje na dominację dystrybucji kapitału.</li>
+<li><strong>Kontekst korekty:</strong> Obecny spadek indeksu NDX od szczytu z dnia 03.12 (27745.91) wynosi -7.28% (-2020 pkt). Jest to zwykłe cofnięcie, klasyfikowane jako korekta o charakterze mediany historycznych ruchów. Największa zarejestrowana korekta w badanym okresie wynosiła -12.85%.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższa strefa oporu (węzeł wolumenu) znajduje się w przedziale 25980–26000. Cena kontraktów NQ znajduje się obecnie powyżej tego poziomu, co może sugerować testowanie oporu z sesji kasowej.</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 28.84%, przy wolumenie opcji na poziomie 8,302,175. Wskaźnik Put/Call Ratio wynosi 1.19, co sugeruje przewagę pozycji zabezpieczających (hedging) lub oczekiwanie na dalszą presję podażową. Oczekiwany przez rynek zasięg ruchu mieści się w przedziale 614.89 do 638.18 punktów.</li>
+</ul>
+<p>Raport H-Log: 2026-12-16 07:07</p>
 <h3>📈 [2026-12-16 06:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
