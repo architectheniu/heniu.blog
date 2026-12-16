@@ -6,9 +6,9 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [M15: 2026-12-16](https://heniu.blog/t-log/tlog-2026-12-16/index.md) (2026-12-16)
 - [Fundamenty #0115: Transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-16-0115/index.md) (2026-12-16)
 - [H1: 2026-12-16](https://heniu.blog/h-log/hlog-2026-12-16/index.md) (2026-12-16)
-- [M15: 2026-12-16](https://heniu.blog/t-log/tlog-2026-12-16/index.md) (2026-12-16)
 - [H1: 2026-12-15](https://heniu.blog/h-log/hlog-2026-12-15/index.md) (2026-12-15)
 - [M15: 2026-12-15](https://heniu.blog/t-log/tlog-2026-12-15/index.md) (2026-12-15)
 - [Log #0254: Podsumowanie sesji 2026-12-15: NDX 25729.53 (-0.86%)](https://heniu.blog/posts/log-0254/index.md) (2026-12-15)
