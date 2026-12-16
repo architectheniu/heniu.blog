@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Data: 2026-12-16 10:09
+Data: 2026-12-16 11:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-16/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.16 [PT-BR]</h1>
+<h3>📈 [2026-12-16 11:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> o pregão regular está fechado. O Índice Nasdaq-100 (NDX) (25725.86, -0.86%) e o ETF QQQ (626.37, -0.83%) encontram-se nos níveis de fechamento da a sessão à vista (Spot). Os contratos NQ estão sendo negociados atualmente no nível 26286.00 (+1.04%), o que indica atividade de alta no fora do pregão regular.</li>
+<li><strong>Fluxos de capital:</strong> O indicador de direção agregado de fluxos é -20, o que significa uma predominância de distribuição de capital. Na a sessão à vista (Spot) foi registrada uma forte pressão de oferta (CVD NDX: -300,36 M), enquanto os contratos futuros NQ mostram atualmente um teste de demanda (CVD: 225).</li>
+<li><strong>Análise de opções:</strong> O mercado de opções sobre QQQ com volume de 8,302,175 indica expectativas de alta em relação à volatilidade (IV: 28.84%). O Put/Call Volume Ratio no nível de 1.19 sugere atividade aumentada em termos de hedge ou construção de posições vendidas. O alcance esperado do movimento situa-se no intervalo de 614.89 a 638.18 pontos.</li>
+<li><strong>Contexto técnico:</strong> O NDX está em meio a um Recuo desde o pico do Heniu de 03.12 (27745.91), que atualmente é de -7.28%. Trata-se de um recuo de natureza comum, situando-se na mediana das correções históricas. A resistência significativa mais próxima encontra-se na zona de volume 25980–26000.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-16 11:07</p>
 <h3>📈 [2026-12-16 10:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
