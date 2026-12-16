@@ -6,6 +6,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [Log #0255: Session summary 2026-12-16: NDX 26252.61 (+1.99%)](https://heniu.blog/en/posts/log-0255/index.md) (2026-12-16)
 - [M15: 2026-12-16](https://heniu.blog/en/t-log/tlog-2026-12-16/index.md) (2026-12-16)
 - [H1: 2026-12-16](https://heniu.blog/en/h-log/hlog-2026-12-16/index.md) (2026-12-16)
 - [Fundamentals #0115: Insider trades](https://heniu.blog/en/f-log/flog-2026-12-16-0115/index.md) (2026-12-16)
@@ -55,5 +56,4 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 - [Fundamentals #0103: Marvell Technology: 3Q2027 results](https://heniu.blog/en/f-log/flog-2026-12-02-0103/index.md) (2026-12-02)
 - [Fundamentals #0102: Company filings: Linde, Marvell Technology; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-02-0102/index.md) (2026-12-02)
 - [H1: 2026-12-01](https://heniu.blog/en/h-log/hlog-2026-12-01/index.md) (2026-12-01)
-- [M15: 2026-12-01](https://heniu.blog/en/t-log/tlog-2026-12-01/index.md) (2026-12-01)
 
