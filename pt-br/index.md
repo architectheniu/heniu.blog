@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [Fundamentos #0115: Transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-16-0115/index.md) (2026-12-16)
 - [H1: 2026-12-16](https://heniu.blog/pt-br/h-log/hlog-2026-12-16/index.md) (2026-12-16)
 - [M15: 2026-12-16](https://heniu.blog/pt-br/t-log/tlog-2026-12-16/index.md) (2026-12-16)
 - [H1: 2026-12-15](https://heniu.blog/pt-br/h-log/hlog-2026-12-15/index.md) (2026-12-15)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [Fundamentos #0102: Relatórios de empresas: Linde, Marvell Technology; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-02-0102/index.md) (2026-12-02)
 - [H1: 2026-12-01](https://heniu.blog/pt-br/h-log/hlog-2026-12-01/index.md) (2026-12-01)
 - [M15: 2026-12-01](https://heniu.blog/pt-br/t-log/tlog-2026-12-01/index.md) (2026-12-01)
-- [Log #0242: Resumo da sessão 2026-12-01: NDX 27524.84 (+1.69%)](https://heniu.blog/pt-br/posts/log-0242/index.md) (2026-12-01)
 

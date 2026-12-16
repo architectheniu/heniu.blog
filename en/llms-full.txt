@@ -7,6 +7,31 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0115: Insider trades
+
+Date: 2026-12-16 10:10
+URL: https://heniu.blog/en/f-log/flog-2026-12-16-0115/
+
+
+Insiders sold shares for 17.5 million USD, including 9.9 million USD from 10b5-1 plans; market purchases were 0. The largest sale was reported by CrowdStrike (CRWD) insiders: 4.7 million USD; second: Advanced Micro Devices (AMD): 3.2 million USD.
+
+Advanced Micro Devices (AMD) insiders sold shares for 58.2 million USD in the period 17.09–15.12; purchases were 0.
+
+CrowdStrike (CRWD) insiders sold shares for 242.3 million USD in the period 17.09–15.12; purchases were 0.
+
+CoreWeave (CRWV) insiders sold shares for 56.4 million USD in the period 17.09–15.12; purchases were 0.
+
+Datadog (DDOG) insiders sold shares for 68.0 million USD in the period 17.09–15.12; purchases were 0.
+
+KLA (KLAC) insiders sold shares for 13.9 million USD in the period 17.09–15.12; purchases were 0.
+
+MicroStrategy (MSTR) insiders sold shares for 1.3 million USD in the period 17.09–15.12; purchases were 0.
+
+Seagate Technology Holdings PLC (STX) insiders sold shares for 71.0 million USD in the period 17.09–15.12; purchases were 0.
+
+
+---
+
 ## Log #0254: SESSION REPORT 2026-12-15: NDX 25729.53 (-0.86%)
 
 Date: 2026-12-15 22:04
@@ -1410,100 +1435,5 @@ Ramon Parises Odems, senior vice president of operations and sales in northeaste
 Prabir Adarkar, CEO and COO of DoorDash (DASH), sold 16,323 shares worth 2.6 million USD as part of a 10b5-1 plan.
 
 11 other transactions were also reported.
-
-
----
-
-## Log #0240: Mass Expansion with Negative Breadth Radiation
-
-Date: 2026-11-29 09:01
-URL: https://heniu.blog/en/posts/log-0240/
-
-
-> ⚠️ **ERRATUM (2026-11-29, added 30.11)**  
-> The weekly price (Monday close → Friday close) was published with "[NO DATA]", because the November 27 closing telemetry had no prices (see the erratum in [Log #0239](/en/posts/log-0239/)). After filling it in:
-> - NDX: **26746.10 → 26726.39 (-19.71 pts | -0.07%)**, based on the official index closes;
-> - NQ: **26809.12 → 26761.00 (-48.12 pts | -0.18%)**;
-> - QQQ: **650.94 → 650.75 (-0.19 USD | -0.03%)**.
->
-> The weekly ranges and CVD in this entry do not include the November 27 session. NDX CVD "+0" means there were no NDX CVD readings in the sessions this entry covers, not zero flow. The rest of the entry stays the same.
-
-**Stardate:** 2026.11.29\
-**Systems Status:** External Observation\
-**Sector:** Inner Volatility Bands
-
----
-
-### Weekly Telemetry: Opening and Closing Balance
-
-> *The week was characterized by an increase in the total mass of the system by 5.83% with a simultaneous strong divergence between accumulation in the Dyson Sphere (QQQ) and sell-off on the NQ Probe. The system entered a phase of increased Core density with extremely negative TICKQ Background Radiation.*
-
-* **Subspace Scanner (Weekly Mass Balance):**
-    * *System T-Mass (Open → Close):* **35.65 trillion USD → 37.73 trillion USD**
-    * *Weekly Mass Delta:* **+2.08 trillion USD (+5.83%)**
-    * *Core Density (Heavy Nine):* **68.98% → 69.00%** (Delta: **+0.02 pp**)
-    * *Average Action (Periphery Temperature):* **$268.53 → $270.95** (Delta: **+$2.42 | +0.90%**)
-    * *Core Composition Fluctuation (>1 trillion USD):* **[NO DATA] for: Monday; unchanged in other sessions**
-
-* **the NDX Star (Sun — 4 Session Balance):**
-    * *Price (Monday Close → Friday Close):* **[NO DATA] → [NO DATA] ([NO DATA] pts | [NO DATA])**
-    * *Weekly Range (Extremes):* **25002.37 — 26650.81 (Amplitude: 1648.44 pts)**
-    * *Cumulative Energy Flow (Weekly CVD):* **+0 [demand test]**
-
-* **the NQ Probe (Mercury — 4 Session Balance):**
-    * *Price (Monday Close → Friday Close):* **[NO DATA] → [NO DATA] ([NO DATA] pts | [NO DATA])**
-    * *Weekly Range (Extremes):* **25077.75 — 26927.75 (Amplitude: 1850.00 pts)**
-    * *Cumulative Energy Flow (Weekly CVD):* **−38.03K [sell-off]**
-
-* **the Dyson Sphere (QQQ) (4 Session Balance):**
-    * *Price (Monday Close → Friday Close):* **[NO DATA] → [NO DATA] ([NO DATA] USD | [NO DATA])**
-    * *Weekly Range (Extremes):* **608.93 — 648.77 (Amplitude: 39.84 USD)**
-    * *Cumulative Population Flow (Weekly CVD):* **+1.14M [accumulation]**
-
-* **Background Radiation (TICKQ — Weekly Market Breadth):**
-    * *Weekly Average Radiation (TICKQ SMA200):* **-173.72 [extremely negative breadth]**
-    * *Weekly Radiation Range:* **Min -210.24 / Max -104.09**
-
-* **Gravitational Structure (Options — the Dyson Sphere (QQQ)):**
-    * *Implied Volatility (IV):* **29.99%** (Weekly Average: **33.98%** | Change from Tuesday: **-2.96 pp**)
-    * *Position Structure (Put/Call OI):* **1.09**
-
----
-
-### Logbook: Mass Expansion with Negative Breadth Radiation
-
-**1. Weekly Trajectory and Price Volatility (Session overview Monday–Friday)**
-In the studied cycle, the NDX Star operated within a wide amplitude band from 25002.37 to 26650.81 pts. NDX opening and closing data for Monday and Friday are incomplete [NO DATA]. The NQ Probe showed high oscillation amplitude (1850.00 pts), oscillating in the range 25077.75 — 26927.75. The QQQ Dyson Sphere showed stable expansion in the 608.93 — 648.77 USD channel. The entire system shifted toward higher orbits, despite the lack of full telemetry for the contact points of the beginning and end of the week.
-
-**2. Energy Balance and Cumulative Fuel (Weekly CVD and Volume)**
-In the cross-section of 4 sessions, a strong divergence of flows was observed. The QQQ Dyson Sphere showed strong accumulation with a total CVD at the level of +1.14M. Opposing forces were observed on the NQ Probe, where a sell-off was recorded (CVD: -38.03K). The NDX Star shows a neutral demand test balance (CVD: +0). The entire system operates under conditions of extremely negative market breadth, as confirmed by the TICKQ SMA200 average radiation at the level of -173.72 (weekly range: -210.24 to -104.09), indicating a concentration of energy in a narrow band of objects.
-
-**3. Mass Evolution, Core Densification, and Option Shields**
-The system's T-Mass underwent accretion, growing from 35.65 trillion USD to 37.73 trillion USD (+5.83%). Core Density increased slightly by 0.02 pp, reaching the level of 69.00%. Average action increased by 0.90% ($270.95). Regarding Core composition (>1 trillion USD), there was no data for Monday; in the remaining sessions of the week, the composition remained unchanged. Implied Volatility (IV) dynamics show a downward trend (weekly average 33.98% vs close 29.99%), with Put/Call OI at the level of 1.09.
-
-**Quantum Verdict:**
-The system is in a state of total mass growth accompanied by simultaneous degradation of breadth (negative TICKQ radiation). A process of energy centralization into high-mass objects is occurring, with a simultaneous outflow of fuel from the NQ Probe.
-
-**Status:** EXTERNAL OBSERVATION. Shields active.
-
-**End of log.**
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Quantum Market Cosmology: Logbook",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Algorithmic Trading, Order Flow Cosmology, Market Microstructure, macro, weekly-report"
-}
-</script>
 
 
