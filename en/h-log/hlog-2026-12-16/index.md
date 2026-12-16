@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Date: 2026-12-16 16:08
+Date: 2026-12-16 17:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-16/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.16 [EN]</h1>
+<h3>📈 [2026-12-16 17:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Flow and price analysis:</strong> The NDX index is rising by 0.59% to the level of 25881.56, however, the cumulative flow (CVD) is -148.05 M, which indicates strong selling pressure in the cash market. Contrasting behavior is observed in NQ contracts (+0.56%, CVD: 19) and QQQ ETF (+0.59%, CVD: 312.66 K), where demand is being tested. The flow direction gauge is -45, which means an advantage of capital distribution. Market breadth (TICKQ) is at -104.00, which remains above the SMA200 average (-156.81).</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 28.48%, and the Put/Call Volume Ratio is at 1.07 with a volume of 2 526 742. This suggests a slight advantage of hedging positions or expectation of higher volatility, with an expected movement range between 624.64 and 643.66 points.</li>
+<li><strong>Technical context and correction:</strong> The current drawdown from the peak on 03.12 (27745.91) is -6.72% (-1864 pts) and has been ongoing for 9 sessions. Based on historical data, this is a regular pullback, classified as deeper than 40% of previous corrections.</li>
+<li><strong>Resistance and support levels:</strong> The nearest resistance zone (volume node) is in the 25980–26000 range (0.9% volume), which represents a level difficult to break through at the current dynamics.</li>
+</ul>
+<p>H-Log Report: 2026-12-16 17:07</p>
 <h3>📈 [2026-12-16 16:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
