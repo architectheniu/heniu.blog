@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Date: 2026-12-16 02:07
+Date: 2026-12-16 03:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-16/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.16 [EN]</h1>
+<h3>📈 [2026-12-16 03:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status:</strong> The regular session is closed. Active trading is occurring on NQ contracts, which are trading at 25922.25 (-0.36%), showing a supply test.</li>
+<li><strong>Capital flows:</strong> The aggregate direction gauge of flows is -40, indicating a clear dominance of capital distribution. In the cash session, strong selling pressure was noted (CVD NDX: -300,36 M), which, combined with an index drop of 0.86%, confirms an intensive sell-off.</li>
+<li><strong>QQQ options analysis:</strong> The options market shows an increase in volatility expectations (IV: 28.84%) with a volume of 8,302,175 contracts. The Put/Call Ratio at 1.19 suggests a dominance of hedging positions against declines or the building of short positions. The market-expected movement range lies between 614.89 and 638.18 points.</li>
+<li><strong>Technical context:</strong> The current drawdown from the peak of 03.12 (27745.91) is -7.28% (-2020 pkt). This is a movement of a regular pullback character, deeper than in 40% of historical cases of analyzed corrections. The nearest significant resistance is located in the volume zone 25980–26000.</li>
+</ul>
+<p>H-Log Report: 2026-12-16 03:07</p>
 <h3>📈 [2026-12-16 02:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>

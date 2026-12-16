@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Data: 2026-12-16 02:08
+Data: 2026-12-16 03:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-16/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.16 [PT-BR]</h1>
+<h3>📈 [2026-12-16 03:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> o pregão regular está fechado. A negociação ativa ocorre nos contratos NQ, que são negociados a 25922.25 (-0.36%), mostrando um teste de oferta.</li>
+<li><strong>Fluxos de capital:</strong> O indicador de direção agregado de fluxos é de -40, o que significa uma clara vantagem de distribuição de capital. Na a sessão à vista foi observada uma forte pressão de venda (CVD NDX: -300,36 M), o que, com a queda do índice de 0.86%, confirma um sell-off intenso.</li>
+<li><strong>Análise de opções QQQ:</strong> O mercado de opções mostra um aumento nas expectativas de volatilidade (IV: 28.84%) com um volume de 8,302,175 contratos. O Put/Call Ratio no nível de 1.19 sugere uma vantagem de posições de hedge contra quedas ou a construção de posições vendidas. O alcance de movimento esperado pelo mercado situa-se no intervalo de 614.89 a 638.18 pontos.</li>
+<li><strong>Contexto técnico:</strong> O Recuo desde o pico do Heniu de 03.12 (27745.91) é de -7.28% (-2020 pkt). Este é um movimento de caráter de recuo comum, mais profundo do que em 40% dos casos históricos de correções analisadas. A resistência significativa mais próxima encontra-se na zona de volume 25980–26000.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-16 03:07</p>
 <h3>📈 [2026-12-16 02:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
