@@ -1,0 +1,18 @@
+# M15: 2026-12-17
+
+Data: 2026-12-17 00:29
+Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-17/
+Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+---
+
+
+<h1>T-LOG 2026.12.17 [PT-BR]</h1>
+<h3>⏱️ [2026-12-17 00:29] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>26607.75</strong> (+0.33%; desde a entrada anterior +39.75 pts, +0.15%) · parcela da amplitude média diária (ADR) utilizada <strong>10.24%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>-766</strong> [teste de oferta] · indicador de direção <strong>-35</strong> (escala ±100; desde a entrada anterior -20)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
+</ul>
+<p>O contrato NQ registrou alta e rompeu a barreira HVN do ecossistema US100.</p>
+
