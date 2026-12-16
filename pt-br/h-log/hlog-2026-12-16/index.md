@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Data: 2026-12-16 15:08
+Data: 2026-12-16 16:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-16/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.16 [PT-BR]</h1>
+<h3>📈 [2026-12-16 16:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Análise de fluxos e preços:</strong> o Índice Nasdaq-100 (NDX) está subindo 1.24% para o nível 26046.54, no entanto, foi registrada uma forte pressão de venda no mercado à vista (fluxo CVD NDX: -91.39 M), o que sugere distribuição com preço crescente. os contratos NQ mostram uma leve vantagem dos compradores (CVD: 3.97 K), enquanto o ETF QQQ mostra um teste de oferta (CVD: -56.77 K). o indicador de direção de fluxo agregado é -55, o que significa a dominância de saída de capital do mercado.</li>
+<li><strong>Amplitude de mercado e sentimento:</strong> o indicador TICKQ é -38.00, o que, com a média SMA200 no nível -150.79, indica um sentimento moderadamente negativo na amplitude de mercado Nasdaq.</li>
+<li><strong>Mercado de opções:</strong> a volatilidade implícita (IV) é de 27.95%, e o Put/Call Volume Ratio no nível 0.97 sugere uma aproximação de um sentimento neutro, com uma leve vantagem de opções de venda. o alcance de movimento esperado pelo mercado para o QQQ está na faixa de 623.86 a 643.10 pontos.</li>
+<li><strong>Contexto técnico:</strong> o Recuo desde o pico do Heniu de 03.12 (27745.91) é de -6.12% (-1699 pkt). Este é um movimento de caráter de recuo comum, situando-se dentro dos parâmetros históricos de correções. As zonas de volume mais próximas são suporte na zona 26020–26040 e resistência na zona 26050–26070.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-16 16:07</p>
 <h3>📈 [2026-12-16 15:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
