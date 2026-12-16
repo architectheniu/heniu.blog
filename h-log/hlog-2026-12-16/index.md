@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Data: 2026-12-16 05:07
+Data: 2026-12-16 06:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-16/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.16</h1>
+<h3>📈 [2026-12-16 06:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Rynek terminowy i kasowy:</strong> Kontrakty NQ notowane są obecnie na poziomie 26304.50 (+1.11%) przy dodatnim przepływie CVD (3,33 K), co wskazuje na testowanie popytu w sesji nocnej.</li>
+<li><strong>Przepływy kapitałowe:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi -20, co oznacza przewagę dystrybucji kapitału. Na zamknięciu sesji kasowej odnotowano silną presję sprzedażową na rynku kasowym (CVD NDX: -300,36 M oraz CVD QQQ: -3,21 M).</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 28.84%, a wskaźnik Put/Call Volume Ratio na poziomie 1.19 sugeruje przewagę pozycji zabezpieczających (hedging) lub oczekiwanie na dalszą presję spadkową. Oczekiwany zasięg ruchu wynosi od 614.89 do 638.18 punktów przy wolumenie opcji 8,302,175.</li>
+<li><strong>Kontekst techniczny:</strong> Trwająca korekta od szczytu z dnia 03.12 (27745.91) wynosi obecnie -7.28% (-2020 pkt). Jest to ruch o charakterze zwykłego cofnięcia, mieszczący się w medianie historycznych korekt. Najbliższa strefa oporu (węzeł wolumenu) znajduje się w przedziale 25980–26000.</li>
+</ul>
+<p>Raport H-Log: 2026-12-16 06:07</p>
 <h3>📈 [2026-12-16 05:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
