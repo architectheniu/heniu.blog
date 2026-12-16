@@ -1,6 +1,6 @@
 # M15: 2026-12-16
 
-Data: 2026-12-16 13:29
+Data: 2026-12-16 13:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-16/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.16 [PT-BR]</h1>
+<h3>⏱️ [2026-12-16 13:59] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>26386.25</strong> (+1.42%; desde a entrada anterior +59.25 pts, +0.23%) · parcela da amplitude média diária (ADR) utilizada <strong>78.04%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>2.93 K</strong> [teste de demanda] (desde a entrada anterior +1.93 K) · indicador de direção <strong>-20</strong> (escala ±100; +0)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
+</ul>
+<p>O preço do contrato NQ subiu, apesar de que nas proximidades do nível HVN ocorreu um duplo rompimento da zona, o que primeiro resultou no rompimento da resistência e, em seguida, na quebra do suporte. Simultaneamente, houve uma mudança no fluxo CVD que resulta atualmente em um teste de demanda.</p>
 <h3>⏱️ [2026-12-16 13:29] · Futuros (fora do pregão regular)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>26327.00</strong> (+1.19%; desde a entrada anterior +42.50 pts, +0.16%) · parcela da amplitude média diária (ADR) utilizada <strong>72.82%</strong></li>
