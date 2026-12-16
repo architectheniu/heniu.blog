@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Date: 2026-12-16 18:08
+Date: 2026-12-16 19:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-16/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.16 [EN]</h1>
+<h3>📈 [2026-12-16 19:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Price situation and flows:</strong> The NDX index is rising by 1.21% to the level of 26038.53, however, a strong anomaly in flows was recorded – cumulative flow (CVD) for NDX is -141.81 M, which indicates high selling pressure in the cash market despite the price increase. A contrasting situation occurs in NQ futures contracts (26318.25; +1.17%) and QQQ ETF (634.00; +1.19%), where CVD indicates demand testing (9.72 K and 776.02 K respectively). The aggregate direction gauge of flows is -37, which means an advantage of capital distribution.</li>
+<li><strong>Broad market and options:</strong> The TICKQ indicator is 156.00, which, given the SMA200 average at -141.59, testifies to a strong shift towards buying instruments. In the QQQ options market with a volume of 5 042 393, a Put/Call ratio of 1.19 was recorded, suggesting the building of hedging positions or the dominance of bearish expectations. Implied volatility (IV) is 27.79%, and the market-expected range of movement is within the 623.19 – 641.04 pts interval.</li>
+<li><strong>Technical analysis and levels:</strong> The current drawdown from the peak of 03.12 (27745.91) is -6.15% (-1707 pts) and falls into the category of a regular pullback. Key volume nodes are located in the 26020–26040 zone (current price). The nearest significant support with volume concentration (0.9%) is in the 25980–26000 range, while resistance (0.9% volume) is located above the current price, in the 26050–26070 zone.</li>
+</ul>
+<p>H-Log Report: 2026-12-16 19:07</p>
 <h3>📈 [2026-12-16 18:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
