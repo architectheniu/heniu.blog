@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Data: 2026-12-16 06:08
+Data: 2026-12-16 07:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-16/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.16 [PT-BR]</h1>
+<h3>📈 [2026-12-16 07:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Análise do contrato NQ:</strong> O contrato futuro NQ está sendo negociado atualmente em 26293.75 (+1.07%), com um fluxo acumulado CVD de 1,59 mil [teste de demanda]. Este movimento ocorre após o fechamento do pregão regular, onde o índice NDX fechou em 25725.86 (-0.86%).</li>
+<li><strong>Mercado à vista (dados de fechamento):</strong> No fechamento da sessão à vista (Spot), foi observada uma forte pressão de venda no mercado de ações; o fluxo acumulado CVD para o NDX foi de -300,36 M, e para o ETF QQQ foi de -3,21 M [colapso do mercado]. O indicador de direção do fluxo de mercado é de -20, o que indica a dominância da distribuição de capital.</li>
+<li><strong>Contexto de correção:</strong> O recuo atual do índice NDX desde o pico do dia 03.12 (27745.91) é de -7.28% (-2020 pts). Trata-se de um recuo comum, classificado como uma correção de natureza mediana das variações históricas. A maior correção registrada no período analisado foi de -12.85%.</li>
+<li><strong>Níveis técnicos:</strong> A zona de resistência mais próxima (nó de volume) encontra-se no intervalo de 25980–26000. O preço dos contratos NQ está atualmente acima deste nível, o que pode sugerir o teste da resistência da sessão à vista (Spot).</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 28.84%, com um volume de opções em 8,302,175. O Put/Call Ratio é de 1.19, o que sugere uma predominância de posições de proteção (hedging) ou a expectativa de maior pressão de oferta. O alcance de movimento esperado pelo mercado situa-se no intervalo de 614.89 a 638.18 pontos.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-16 07:07</p>
 <h3>📈 [2026-12-16 06:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>

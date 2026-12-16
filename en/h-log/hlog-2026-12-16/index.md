@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Date: 2026-12-16 06:07
+Date: 2026-12-16 07:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-16/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.16 [EN]</h1>
+<h3>📈 [2026-12-16 07:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>NQ contract analysis:</strong> NQ futures contracts are currently trading at 26293.75 (+1.07%), with a cumulative CVD flow of 1.59k [demand test]. This movement follows the close of the regular session, where the NDX index closed at 25725.86 (-0.86%).</li>
+<li><strong>the cash session (Spot) (closing data):</strong> At the close of the cash session, strong selling pressure was recorded in the equity market; the cumulative CVD flow for NDX was -300.36 M, and for the QQQ ETF it was -3.21 M [market collapse]. The market flow direction gauge is -20, indicating a dominance of capital distribution.</li>
+<li><strong>Correction context:</strong> The current drawdown of the NDX index from the peak on 03.12 (27745.91) is -7.28% (-2020 pts). This is a standard pullback, classified as a correction of the character of the median of historical movements. The largest recorded correction in the studied period was -12.85%.</li>
+<li><strong>Technical levels:</strong> The nearest resistance zone (volume node) is located in the 25980–26000 range. The NQ contract price is currently above this level, which may suggest testing resistance from the cash session.</li>
+<li><strong>QQQ options market:</strong> Implied volatility (IV) is 28.84%, with options volume at 8,302,175. The Put/Call Ratio is 1.19, suggesting a prevalence of hedging positions or anticipation of further supply pressure. The market-expected range of movement is between 614.89 and 638.18 points.</li>
+</ul>
+<p>H-Log Report: 2026-12-16 07:07</p>
 <h3>📈 [2026-12-16 06:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
