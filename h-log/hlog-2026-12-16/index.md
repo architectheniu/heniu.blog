@@ -1,6 +1,6 @@
 # H1: 2026-12-16
 
-Data: 2026-12-16 03:07
+Data: 2026-12-16 04:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-16/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.16</h1>
+<h3>📈 [2026-12-16 04:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku i kontrakty NQ</strong>: Rynek znajduje się w sesji terminowej. Kontrakty NQ notowane są na poziomie 26178.00 (+0.62%), co stanowi odbicie względem zamknięcia sesji regularnej. Skumulowany przepływ (CVD) dla NQ wynosi -1,21 tys., co wskazuje na testowanie podaży w obecnym ruchu wzrostowym.</li>
+<li><strong>Dane z zamknięcia sesji kasowej</strong>: Indeks NDX zamknął sesję na poziomie 25725.86 (-0.86%) z silnym ujemnym przepływem skumulowanym (CVD) wynoszącym -300,36 M, co sugeruje panikę sprzedażową na rynku kasowym. ETF QQQ zamknął się na poziomie 626.37 (-0.85%) z CVD na poziomie -3,21 M.</li>
+<li><strong>Sentyment i opcje</strong>: Zbiorczy wskaźnik kierunku przepływów wynosi -40, co oznacza wyraźną przewagę dystrybucji kapitału. Na rynku opcji QQQ odnotowano wolumen 8,302,175 przy współczynniku Put/Call Ratio na poziomie 1.19, co wskazuje na dominację pozycji zabezpieczających (hedgingu) lub oczekiwań na dalszą presję spadkową. Zmienność implikowana (IV) wynosi 28.84%, a oczekiwany zasięg ruchu mieści się w przedziale 614.89 do 638.18 punktów.</li>
+<li><strong>Kontekst techniczny</strong>: Bieżąca korekta NDX od szczytu z 03.12 (27745.91) wynosi -7.28% (-2020 pkt). Jest to ruch o charakterze zwykłego cofnięcia, mieszczący się w medianie historycznych korekt. Najbliższa strefa oporu (węzeł wolumenu) znajduje się powyżej ceny w przedziale 25980–26000.</li>
+</ul>
+<p>Raport H-Log: 2026-12-16 04:07</p>
 <h3>📈 [2026-12-16 03:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
