@@ -1,6 +1,6 @@
 # M15: 2026-12-17
 
-Data: 2026-12-17 20:44
+Data: 2026-12-17 20:59
 Adres: https://heniu.blog/t-log/tlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.17</h1>
+<h3>⏱️ [2026-12-17 20:59] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27352.91</strong> (+4.19%; od poprzedniego wpisu +42.37 pkt) · NQ <strong>27647.00</strong> (+4.25%; +42.75 pkt) · QQQ <strong>666.05 USD</strong> (+4.24%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>305.33 M</strong> [euforia] · CVD NQ <strong>79.17 K</strong> [euforia] (od poprzedniego wpisu +4.27 K) · CVD QQQ <strong>4.44 M</strong> [wystrzał rynku] · TICKQ <strong>515</strong> [wystrzał rynku] · średnia SMA200 <strong>-55.59</strong> [załamanie rynku] (+1.57) · wskaźnik kierunku <strong>38</strong> (skala ±100; -10)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>38.14 bln USD</strong> (od poprzedniego wpisu +0.04 bln USD) · udział spółek powyżej 1 bln USD <strong>64.8%</strong> (+0.0 pp) · średnia cena akcji <strong>281.76 USD</strong> (+0.25 USD) · opcje QQQ: zmienność implikowana <strong>24.20%</strong>, put/call <strong>1.14</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27300–27320</strong> (0.12% niżej) · najbliższa powyżej ceny <strong>27380–27400</strong> (0.10% wyżej)</li>
+</ul>
+<p>Przepływ CVD dla NQ wzrósł w porównaniu do poprzedniego wpisu, co idzie w parze ze wzrostem ceny tego indeksu. Wskaźnik kierunku również odnotował zmianę na wyższy poziom, co potwierdza trend obserwowany w notowaniach.</p>
 <h3>⏱️ [2026-12-17 20:44] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27310.54</strong> (+4.03%; od poprzedniego wpisu +56.98 pkt) · NQ <strong>27604.25</strong> (+4.09%; +59.50 pkt) · QQQ <strong>665.01 USD</strong> (+4.08%)</li>
