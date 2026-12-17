@@ -1,6 +1,6 @@
 # H1: 2026-12-17
 
-Data: 2026-12-17 15:08
+Data: 2026-12-17 16:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.17 [PT-BR]</h1>
+<h3>📈 [2026-12-17 16:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado:</strong> O Índice NDX está subindo 3,07% para o nível de 27058,72 pts. O fluxo acumulado (CVD) para o NDX é de 217,43 M, o que, com a dinâmica atual, indica uma forte pressão de compra. O contrato NQ (+3,11%) e o ETF QQQ (+3,12%) mostram alta correlação com o índice, confirmando a tendência de alta durante a sessão. O indicador de direção do fluxo é 48, o que significa uma vantagem moderada na entrada de capital.</li>
+<li><strong>Amplitude de mercado e sentimento:</strong> O indicador TICKQ é 465,00, o que, com a média SMA200 no nível de -94,40, indica um forte poder de compra na amplitude de mercado de ações da Nasdaq.</li>
+<li><strong>Análise de opções sobre QQQ:</strong> A volatilidade implícita (IV) é de 25,64%, com volume de opções no nível de 668,560. O Put/Call Volume Ratio é 0,82, o que sugere a dominância de posições compradas (call) e um sentimento de alta moderado. O alcance de movimento esperado pelo mercado para o QQQ está na faixa de 644,92 a 663,44 pts.</li>
+<li><strong>Níveis técnicos:</strong> O Recuo desde o pico de 03.12 (27745,91) é de -2,48% (-687 pts), o que classifica o movimento atual como um simples recuo. A zona de volume mais próxima atuando como resistência está na zona de 27120–27140 (0,8% de volume, 0,23% acima do preço). O suporte próximo está localizado na zona de 27020–27040 (0,7% de volume, 0,07% abaixo do preço).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-17 16:07</p>
 <h3>📈 [2026-12-17 15:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
