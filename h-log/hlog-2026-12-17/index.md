@@ -1,6 +1,6 @@
 # H1: 2026-12-17
 
-Data: 2026-12-17 18:07
+Data: 2026-12-17 19:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.17</h1>
+<h3>📈 [2026-12-17 19:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>Indeks NDX osiągnął poziom 27297.09 (+3.98%), znajdując się obecnie przy szczycie swingu z dnia 17.12. Silny wzrost ceny idzie w parze z wysokim napływem kapitału na rynku kasowym (CVD NDX = 293,95 M) oraz na rynku ETF (CVD QQQ = 4,04 M). Kontrakty NQ notowane są na poziomie 27586.00 (+4.02%).</li>
+<li>Wskaźnik kierunku przepływów wynosi 48, co wskazuje na przewagę napływu kapitału do rynku. Szeroki rynek (TICKQ) wykazuje wartość 176.00, co przy średniej SMA200 na poziomie -62.69 potwierdza silną siłę relatywną kupujących.</li>
+<li>W obszarze opcji QQQ odnotowano wolumen 5,569,355 przy współczynniku Put/Call Ratio na poziomie 1.15. Przewaga opcji typu Put przy jednoczesnym wzroście indeksu sugeruje budowę pozycji zabezpieczających (hedging) przez inwestorów. Zmienność implikowana (IV) wynosi 24.76%, a oczekiwany zasięg ruchu mieści się w przedziale 654.34 do 670.98.</li>
+<li>Analiza poziomów: najbliższy opór znajduje się w strefie 27300–27320 (wolumen 0.6%), natomiast najbliższe wsparcie zidentyfikowano w strefie 27160–27180 (wolumen 0.9%). Obecna korekta jest klasyfikowana jako zwykłe cofnięcie, będąc płytszą niż dotychczasowe 11 korekt odnotowanych w pamięci systemu.</li>
+</ul>
+<p>Raport H-Log: 2026-12-17 19:07</p>
 <h3>📈 [2026-12-17 18:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
