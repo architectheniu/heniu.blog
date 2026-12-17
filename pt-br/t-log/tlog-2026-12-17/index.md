@@ -1,6 +1,6 @@
 # M15: 2026-12-17
 
-Data: 2026-12-17 21:59
+Data: 2026-12-17 22:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.17 [PT-BR]</h1>
+<h3>⏱️ [2026-12-17 22:29] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>27574.25</strong> (+3.97%; desde a entrada anterior -114.25 pts, -0.41%) · parcela da amplitude média diária (ADR) utilizada <strong>169.39%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>100.11 K</strong> [euforia] (desde a entrada anterior +15.98 K) · indicador de direção <strong>40</strong> (escala ±100; +2)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista na sexta-feira às 15:30 (horário da Polônia).</li>
+</ul>
+<p>Após a última entrada, houve um aumento repentino no fluxo e um movimento brusco de preço do contrato NQ para cima. O valor do CVD aumentou, o que está relacionado à ignição de fluxo registrada anteriormente. O nível atual do contrato encontra-se abaixo do comparativo anterior.</p>
+<p><strong>Alarmes de fluxo desde o Log anterior:</strong> 22:00 fluxo repentino de NQ para cima; ignição do fluxo de NQ.</p>
 <h3>⏱️ [2026-12-17 21:59] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27395.28</strong> (+4.36%; desde a entrada anterior +75.13 pts) · NQ <strong>27688.50</strong> (+4.39%; +77.25 pts) · QQQ <strong>667.10 USD</strong> (+4.41%)</li>
