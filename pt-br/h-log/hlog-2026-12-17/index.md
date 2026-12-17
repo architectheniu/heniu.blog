@@ -1,6 +1,6 @@
 # H1: 2026-12-17
 
-Data: 2026-12-17 12:08
+Data: 2026-12-17 13:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.17 [PT-BR]</h1>
+<h3>📈 [2026-12-17 13:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado e contratos NQ:</strong> A sessão de futuros está em andamento. Os contratos NQ estão sendo negociados no nível 27013.50 (+1.85%), com um fluxo acumulado (CVD) de 9,8k, o que indica um teste de demanda.</li>
+<li><strong>Análise de fluxos e sentimento:</strong> O indicador de direção de fluxos agregado é de -15, o que significa uma predominância de distribuição de capital. Na sessão à vista (Spot), foi observada uma forte pressão de oferta (CVD NDX = −333,79 M e CVD QQQ = −393,52 K), o que, junto com o aumento simultâneo dos preços na sessão de futuros, pode sugerir uma divergência entre a atividade dos contratos e o fechamento da sessão à vista (Spot).</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 27.52%, e o Put/Call Volume Ratio no nível de 1.23 sugere uma predominância de posições de proteção (hedging) ou a expectativa de um movimento de queda. O alcance do movimento esperado pelo mercado situa-se no intervalo de 627.41 a 650.47 pontos com volume de 9,159,287.</li>
+<li><strong>Níveis técnicos:</strong> O preço atual do NDX (26252.61) encontra-se em um nó de volume na zona 26240–26260. O suporte importante mais próximo está na zona 26190–26210 (volume 1.1%), enquanto a resistência mais próxima é a zona 26300–26320 (volume 0.9%).</li>
+<li><strong>Contexto de correção:</strong> Desde o pico do dia 03.12 (27745.91), o índice registrou uma queda de 5.38% (-1493 pts). Trata-se de um recuo comum, mais profundo do que em 40% dos casos históricos analisados na memória do sistema.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-17 13:07</p>
 <h3>📈 [2026-12-17 12:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>

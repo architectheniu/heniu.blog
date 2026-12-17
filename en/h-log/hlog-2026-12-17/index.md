@@ -1,6 +1,6 @@
 # H1: 2026-12-17
 
-Date: 2026-12-17 12:07
+Date: 2026-12-17 13:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-17/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.17 [EN]</h1>
+<h3>📈 [2026-12-17 13:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status and NQ contracts:</strong> The futures session is ongoing. NQ contracts are trading at 27013.50 (+1.85%), with a cumulative flow (CVD) of 9.8k, indicating a demand test.</li>
+<li><strong>Flow and sentiment analysis:</strong> The aggregate flow direction gauge is -15, which signifies an dominance of capital distribution. In the cash session, strong supply pressure was recorded (CVD NDX = −333.79 M and CVD QQQ = −393.52 K), which, combined with rising prices in the futures session, may suggest a divergence between contract activity and the cash session close.</li>
+<li><strong>QQQ options market:</strong> Implied volatility (IV) is 27.52%, and the Put/Call Volume Ratio at 1.23 suggests a prevalence of hedging positions or anticipation of a downward move. The market-expected move range is between 627.41 and 650.47 points with a volume of 9,159,287.</li>
+<li><strong>Technical levels:</strong> The current NDX price (26252.61) is located in a volume node in the 26240–26260 zone. The nearest significant support is in the 26190–26210 zone (volume 1.1%), while the nearest resistance is the 26300–26320 zone (volume 0.9%).</li>
+<li><strong>Correction context:</strong> From the peak on 03.12 (27745.91), the index has recorded a drawdown of 5.38% (-1493 pts). This is a standard pullback, deeper than in 40% of historical cases analyzed in the system memory.</li>
+</ul>
+<p>H-Log Report: 2026-12-17 13:07</p>
 <h3>📈 [2026-12-17 12:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
