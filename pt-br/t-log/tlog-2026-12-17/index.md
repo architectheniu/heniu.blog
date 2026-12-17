@@ -1,6 +1,6 @@
 # M15: 2026-12-17
 
-Data: 2026-12-17 00:59
+Data: 2026-12-17 01:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.17 [PT-BR]</h1>
+<h3>⏱️ [2026-12-17 01:29] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>26563.75</strong> (+0.16%; desde a entrada anterior -33.75 pts, -0.13%) · parcela da amplitude média diária (ADR) utilizada <strong>18.24%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>-1.54 K</strong> [teste de oferta] (desde a entrada anterior -0.94 K) · indicador de direção <strong>-35</strong> (escala ±100; +0)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
+</ul>
+<p>O contrato NQ registrou uma queda, enquanto o fluxo CVD aprofundou a leitura negativa, indicando uma maior pressão de venda.</p>
 <h3>⏱️ [2026-12-17 00:59] · Futuros (fora do pregão regular)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>26597.50</strong> (+0.30%; desde a entrada anterior -10.25 pts, -0.04%) · parcela da amplitude média diária (ADR) utilizada <strong>11.42%</strong></li>
