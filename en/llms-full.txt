@@ -7,6 +7,84 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Log #0256: Session summary 2026-12-17: NDX 27411.13 (+4.39%)
+
+Date: 2026-12-17 22:04
+URL: https://heniu.blog/en/posts/log-0256/
+
+
+**Session date:** 2026-12-17
+
+> *Session close 2026-12-17: NDX 27411.13 (+4.39%), NQ 27641.50 (+4.24%), QQQ 667.51 (+4.49%).*
+
+---
+
+### Session overview
+
+**Opening and main move of the day.** The session began at 9:30 ET (15:30 PL) at NDX level 26735.90 and NQ 27002.00. During the first 30 minutes, NDX rose by 272.32 pts (+1.02%) to 27008.22, and NQ rose by 284.50 pts (+1.05%) to 27286.50. The session minimum was recorded at 9:30 ET (15:30 PL) at NDX level 26732.77 and NQ 27002.00, while the maximum occurred at 16:00 ET (22:00 PL) at NDX level 27411.13. The NDX close at 27411.13 constituted the session maximum with a range of 678.36 pts.
+
+**Flows and market breadth.** The direction of cumulative flow (CVD) was positive for NDX, NQ, and QQQ, indicating alignment of directions across these instruments. The TICKQ indicator at close was -229.00, and its SMA200 was -55.72. The share of companies with a capitalization above 1 trillion USD in the basket was 64.79%.
+
+**End of session, options, and companies.** In the last hour of the session, NDX rose by 60.11 pts (+0.22%) to the level of 27411.13. The MOC Anomaly at close was -46.74 M. Implied volatility (IV) for options on QQQ was 24.10%, and the put/call ratio was 1.07.
+
+**Day's balance.** The Nasdaq-100 index closed at 27411.13, representing an increase of 4.39%.
+
+---
+
+### Closing Telemetry
+
+* **Nasdaq-100 index (NDX):** close **27411.13 (+4.39%)**
+    * Cumulative flow (CVD): **641,54 M [extreme euphoria]**
+    * Closing anomaly (MOC): **-46.74 M**
+    * Average daily range (ADR) utilization: **133.37%**
+    * Drawdown from Heniu's highest close: **-12.22%** (highest close: **31226.82**, 2026-10-06)
+
+* **NQ futures contract:** close **27641.50 (+4.24%)**
+    * Cumulative flow (CVD): **102,08 K [euphoria]**
+    * Average daily range (ADR) utilization: **169.39%**
+
+* **QQQ ETF:** close **667.51 (+4.49%)**
+    * Cumulative flow (CVD): **8,14 M [euphoria]**
+    * Average daily range (ADR) utilization: **135.79%**
+
+* **Market breadth (TICKQ):** reading at close **-229.00 [market collapse]**
+    * 200-reading average (SMA200): **-55.72 [market collapse]**
+
+* **Options on QQQ:**
+    * Implied volatility (IV): **24.10%**
+    * Put/call ratio (open interest, OI): **1.07**
+
+* **Nasdaq-100 basket:**
+    * Total capitalization: **38.23 trillion USD** (change from previous close: **+1.51 trillion USD**)
+    * Share of companies above 1 trillion USD in basket capitalization: **64.79%** (change: **+0.17 pp**)
+    * Average share price in the basket: **$282.07** (change: **+$10.90**)
+    * Changes in the group of companies above 1 trillion USD: **no change**
+
+---
+
+[See this day as a Cosmic Tale →](/en/kosmiczna-opowiesc/opowiesc-0256/)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Nasdaq-100 session summary 2026-12-17",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
+}
+</script>
+
+
+---
+
 ## Fundamentals #0116: Company filings: Applovin, Broadcom; insider transactions
 
 Date: 2026-12-17 10:10
@@ -1414,74 +1492,6 @@ URL: https://heniu.blog/en/posts/log-0242/
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "Nasdaq-100 session summary 2026-12-01",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
-
-
----
-
-## Log #0241: Session summary 2026-11-30: NDX 27065.43 (+1.27%)
-
-Date: 2026-12-01 10:28
-URL: https://heniu.blog/en/posts/log-0241/
-
-
-**Session date:** 2026-11-30
-
-> *Session close 2026-11-30: NDX 27065.43 (+1.27%), QQQ +1.10%.*
-
----
-
-### Session overview
-
-**Opening.** At 9:00 ET (15:00 PL) the NQ contract stood at 26918.75 and at 9:30 ET at 26937.00. The first NDX reading of the session, at 9:31 ET (15:31 PL), was 26999.57, 273.18 pts (+1.02%) above the close of Friday 27.11 (26726.39).
-
-**Morning low.** At 9:43 ET NDX fell to 26920.50, and at 10:32 ET (16:32 PL) to 26856.19, 143.38 pts below the first reading. NQ (26899.75) and QQQ (653.50) also hit their lows in the same minute.
-
-**Rise to 13:19 ET.** After the low NDX recovered: at 11:00 ET it stood at 26987.53, at 12:00 ET at 27011.95 and at 13:00 ET at 27150.70. At 13:19 ET (19:19 PL) it reached 27186.51, 330.32 pts above the 10:32 ET low. NQ (27234.50) and QQQ (661.66) also hit their highs in the same minute.
-
-**Final hours.** The course of the session from 13:26 ET (19:26 PL) to the close was not recorded. At 13:26 ET NDX stood at 27156.00; it closed at 27065.43, 90.57 pts lower.
-
-**Flows and market breadth.** NDX cumulative flow (CVD) was positive at 13:26 ET (83,39 M) and negative at the close (−319,78 M). TICKQ market breadth at the close was 885.00.
-
-**Day's balance.** The Nasdaq-100 index closed with an increase of 1.27%, 339.04 pts above the 27.11 close.
-
----
-
-### Closing Telemetry
-
-* **Nasdaq-100 index (NDX):** close **27065.43 (+1.27%)**
-    * First session reading (9:31 ET): **26999.57**; highest and lowest reading until 13:26 ET: **27186.51** and **26856.19**
-    * Cumulative flow (CVD): **−319,78 M**
-    * Average Daily Range (ADR) utilization: **45.89%**
-    * Drawdown from Heniu's highest close: **-13.33%** (highest close: **31226.82**, 2026-10-06)
-
-* **NQ futures contract:** at 13:26 ET **27201.75**
-    * Highest and lowest cash-session reading until 13:26 ET: **27234.50** and **26899.75**
-
-* **QQQ ETF:** daily change **+1.10%**
-
-* **Market breadth (TICKQ):** reading at close **885.00**
-
----
-
-*This summary was prepared from a non-standard data set. The course of the session after 13:26 ET was not recorded.*
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Nasdaq-100 session summary 2026-11-30",
   "author": {
     "@type": "Person",
     "name": "Marcin Marek Lewandowski",

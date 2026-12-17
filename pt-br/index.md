@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [Log #0256: Resumo da sessão 2026-12-17: NDX 27411.13 (+4.39%)](https://heniu.blog/pt-br/posts/log-0256/index.md) (2026-12-17)
 - [M15: 2026-12-17](https://heniu.blog/pt-br/t-log/tlog-2026-12-17/index.md) (2026-12-17)
 - [H1: 2026-12-17](https://heniu.blog/pt-br/h-log/hlog-2026-12-17/index.md) (2026-12-17)
 - [Fundamentos #0116: Notificações de empresas: Applovin, Broadcom; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-17-0116/index.md) (2026-12-17)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [Fundamentos #0104: Transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-03-0104/index.md) (2026-12-03)
 - [H1: 2026-12-02](https://heniu.blog/pt-br/h-log/hlog-2026-12-02/index.md) (2026-12-02)
 - [M15: 2026-12-02](https://heniu.blog/pt-br/t-log/tlog-2026-12-02/index.md) (2026-12-02)
-- [Log #0243: Resumo da sessão 2026-12-02: NDX 27367.31 (-0.57%)](https://heniu.blog/pt-br/posts/log-0243/index.md) (2026-12-02)
 
