@@ -1,6 +1,6 @@
 # H1: 2026-12-17
 
-Data: 2026-12-17 17:07
+Data: 2026-12-17 18:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.17</h1>
+<h3>📈 [2026-12-17 18:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>Indeks NDX osiągnął poziom 27270.16 (+3.88%), ustanawiając nowy szczyt swingu z dnia 17.12. Równolegle kontrakty NQ (27559.00, +3.92%) oraz ETF QQQ (663.98, +3.92%) wykazują silną korelację wzrostową. Skumulowany przepływ (CVD) dla NDX wynosi 282,63 M, co przy obecnych wzrostach cenowych potwierdza silną presję zakupową na rynku kasowym.</li>
+<li>Wskaźnik kierunku przepływów wynosi 48, co wskazuje na dodatni bilans napływu kapitału do rynku. Szeroki rynek Nasdaq (TICKQ) znajduje się na poziomie 407.00, co stanowi istotne odchylenie od średniej SMA200 wynoszącej -68.33.</li>
+<li>Analiza opcji QQQ przy wolumenie 4,473,220 wskazuje na dominację pozycji długich (Put/Call Ratio = 1.19), co sugeruje budowę zabezpieczeń (hedging) w obliczu wysokich wzrostów. Zmienność implikowana (IV) wynosi 24.89%, a oczekiwany zakres ruchu w najbliższym cyklu mieści się w przedziale 652.74 do 670.58 punktów.</li>
+<li>Kluczowe poziomy techniczne: najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27160–27180. Opór w postaci węzła wolumenu zlokalizowany jest powyżej aktualnej ceny, w strefie 27300–27320.</li>
+<li>Bieżące cofnięcie należy klasyfikować jako zwykłe cofnięcie, o charakterystyce płytszej niż dotychczasowe 11 korekt odnotowanych w bazie danych.</li>
+</ul>
+<p>Raport H-Log: 2026-12-17 18:07</p>
 <h3>📈 [2026-12-17 17:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
