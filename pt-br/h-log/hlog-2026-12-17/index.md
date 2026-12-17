@@ -1,6 +1,6 @@
 # H1: 2026-12-17
 
-Data: 2026-12-17 18:08
+Data: 2026-12-17 19:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.17 [PT-BR]</h1>
+<h3>📈 [2026-12-17 19:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li>O índice NDX atingiu o nível 27297.09 (+3.98%), encontrando-se atualmente no pico do swing do dia 17.12. O forte aumento de preço caminha junto com um alto influxo de capital no mercado à vista (CVD NDX = 293,95 M) e no mercado de ETF (CVD QQQ = 4,04 M). Os contratos NQ estão sendo negociados no nível 27586.00 (+4.02%).</li>
+<li>O indicador de direção de fluxos é 48, o que indica a predominância de influxo de capital para o mercado. A Amplitude de mercado (TICKQ) apresenta o valor 176.00, o que, com a média SMA200 no nível -62.69, confirma a forte força relativa dos compradores.</li>
+<li>Na área de opções sobre QQQ, foi registrado um volume de 5,569,355 com uma relação Put/Call Ratio no nível 1.15. A predominância de opções do tipo Put, simultaneamente ao aumento do índice, sugere a construção de posições de proteção (hedging) pelos investidores. A volatilidade implícita (IV) é de 24.76%, e o alcance esperado de movimento situa-se no intervalo de 654.34 a 670.98.</li>
+<li>Análise de níveis: a resistência mais próxima encontra-se na zona 27300–27320 (volume 0.6%), enquanto o suporte mais próximo foi identificado na zona 27160–27180 (volume 0.9%). A correção atual é classificada como um recuo comum, sendo mais rasa do que as 11 correções registradas até agora na memória do sistema.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-17 19:07</p>
 <h3>📈 [2026-12-17 18:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
