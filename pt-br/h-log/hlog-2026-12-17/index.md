@@ -1,6 +1,6 @@
 # H1: 2026-12-17
 
-Data: 2026-12-17 20:08
+Data: 2026-12-17 21:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.17 [PT-BR]</h1>
+<h3>📈 [2026-12-17 21:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de preços e fluxos:</strong> O Índice NDX atingiu o nível 27330.51 (+4.10%), estabelecendo um novo pico de swing do dia 17.12. Foi observada uma forte correlação de alta entre o NDX, os contratos NQ (27622.75, +4.16%) e o ETF QQQ (665.45, +4.15%). O fluxo acumulado (CVD) para o NDX é de 304,31 mi, o que, com o aumento simultâneo dos preços, indica uma forte pressão de compra. O indicador de direção dos fluxos de mercado é 38, o que confirma a dominância do influxo de capital.</li>
+<li><strong>Mercado amplo e sentimento:</strong> O indicador TICKQ é -19.00, o que, com a média SMA200 no nível -58.34, indica a presença de demanda, apesar do valor atual negativo.</li>
+<li><strong>Análise de opções QQQ:</strong> Com um volume de opções de 7,602,249 e volatilidade implícita (IV) no nível 24.14%, o mercado precifica o alcance esperado do movimento no intervalo de 655.55 a 671.45. O Put/Call Volume Ratio é 1.14, o que sugere uma leve vantagem de posições de proteção (hedging) ou a expectativa de maior volatilidade em direção à baixa na estrutura de opções.</li>
+<li><strong>Níveis técnicos:</strong> A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 27300–27320 (0.6% do volume). A zona de resistência encontra-se acima do preço atual, no intervalo 27380–27400 (0.8% do volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-17 21:07</p>
 <h3>📈 [2026-12-17 20:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
