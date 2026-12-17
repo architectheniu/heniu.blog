@@ -6,6 +6,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [Fundamentals #0116: Company filings: Applovin, Broadcom; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-17-0116/index.md) (2026-12-17)
 - [H1: 2026-12-17](https://heniu.blog/en/h-log/hlog-2026-12-17/index.md) (2026-12-17)
 - [M15: 2026-12-17](https://heniu.blog/en/t-log/tlog-2026-12-17/index.md) (2026-12-17)
 - [H1: 2026-12-16](https://heniu.blog/en/h-log/hlog-2026-12-16/index.md) (2026-12-16)
@@ -55,5 +56,4 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 - [H1: 2026-12-02](https://heniu.blog/en/h-log/hlog-2026-12-02/index.md) (2026-12-02)
 - [M15: 2026-12-02](https://heniu.blog/en/t-log/tlog-2026-12-02/index.md) (2026-12-02)
 - [Log #0243: Session summary 2026-12-02: NDX 27367.31 (-0.57%)](https://heniu.blog/en/posts/log-0243/index.md) (2026-12-02)
-- [Fundamentals #0103: Marvell Technology: 3Q2027 results](https://heniu.blog/en/f-log/flog-2026-12-02-0103/index.md) (2026-12-02)
 
