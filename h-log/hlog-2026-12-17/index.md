@@ -1,6 +1,6 @@
 # H1: 2026-12-17
 
-Data: 2026-12-17 09:07
+Data: 2026-12-17 10:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.17</h1>
+<h3>📈 [2026-12-17 10:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li>Kontrakty NQ notowane są obecnie na poziomie 26921.75 (+1.51%) przy dodatnim przepływie skumulowanym (CVD) wynoszącym 6,96 K, co wskazuje na testowanie popytu w handlu poza sesją.</li>
+<li><strong>Przepływy kapitałowe i sentyment:</strong> Wskaźnik kierunku przepływów wynosi -15, co oznacza przewagę dystrybucji kapitału. Odnotowano istotną rozbieżność: mimo wzrostu ceny indeksu NDX o 2.04%, skumulowany przepływ na rynku kasowym (CVD NDX) wynosi -333,79 M, co wskazuje na silną presję podażową na zamknięciu. QQQ wykazuje test podaży z CVD na poziomie -393,52 K.</li>
+<li><strong>Analiza opcji QQQ:</strong> Implikowana zmienność (IV) wynosi 27.52%, a współczynnik Put/Call Ratio na poziomie 1.23 sugeruje przewagę pozycji zabezpieczających (hedging) lub oczekiwanie na większą presję spadkową. Oczekiwany zasięg ruchu mieści się w przedziale 627.41 do 650.47 przy wolumenie opcji 9,159,287.</li>
+<li><strong>Poziomy techniczne i kontekst:</strong> Bieżąca korekta od szczytu z 03.12 (27745.91) wynosi -5.38% (-1493 pkt), co klasyfikuje ten ruch jako zwykłe cofnięcie. Kluczowe węzły wolumenu znajdują się w strefie 26240–26260 (obecna cena). Najbliższe wsparcie (strefa wolumenu 1.1%) znajduje się w przedziale 26190–26210, natomiast opór (strefa wolumenu 0.9%) w przedziale 26300–26320.</li>
+</ul>
+<p>Raport H-Log: 2026-12-17 10:07</p>
 <h3>📈 [2026-12-17 09:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
