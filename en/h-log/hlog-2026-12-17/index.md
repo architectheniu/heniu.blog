@@ -1,6 +1,6 @@
 # H1: 2026-12-17
 
-Date: 2026-12-17 01:07
+Date: 2026-12-17 02:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-17/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.17 [EN]</h1>
+<h3>📈 [2026-12-17 02:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market situation:</strong> The market is in the futures session. NQ contracts are trading at 26594.25 (+0.28%), while the NDX index and QQQ ETF stand at the regular session closing levels: 26252.61 (+2.04%) and 638.85 (+1.96%) respectively.</li>
+<li><strong>Flow analysis:</strong> The direction gauge is -15, indicating a slight advantage in capital distribution. At the close of the cash session (Spot), high selling pressure was recorded on NDX (CVD: -333,79 M), which, combined with a 2.04% price increase, suggests strong distribution at the end of the session. NQ contracts are currently showing a demand test (CVD: 67), which may suggest an attempt at stabilization in after-hours trading.</li>
+<li><strong>Options market:</strong> Put/Call Volume Ratio at 1.23 indicates a prevalence of Put positions, suggesting hedging or anticipation of further downward pressure. Implied volatility (IV) is 27.52%, and the expected range of movement for QQQ lies between 627.41 and 650.47 points.</li>
+<li><strong>Technical levels:</strong> The current NDX price (26252.61) is in a high volume zone (26240–26260). The nearest support is in the 26190–26210 zone (0.16% below price), while the nearest resistance is the 26300–26320 zone (0.18% above price). From the peak on 03.12 (27745.91), the index is in a drawdown of -5.38%.</li>
+</ul>
+<p>H-Log Report: 2026-12-17 02:07</p>
 <h3>📈 [2026-12-17 01:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
