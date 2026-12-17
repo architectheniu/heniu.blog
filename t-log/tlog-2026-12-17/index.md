@@ -1,6 +1,6 @@
 # M15: 2026-12-17
 
-Data: 2026-12-17 19:29
+Data: 2026-12-17 19:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.17</h1>
+<h3>⏱️ [2026-12-17 19:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27302.74</strong> (+4.00%; od poprzedniego wpisu -27.68 pkt) · NQ <strong>27590.50</strong> (+4.04%; -31.00 pkt) · QQQ <strong>664.73 USD</strong> (+4.04%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>298.08 M</strong> [euforia] · CVD NQ <strong>71.12 K</strong> [euforia] (od poprzedniego wpisu -0.53 K) · CVD QQQ <strong>4.02 M</strong> [wystrzał rynku] · TICKQ <strong>32</strong> [test popytu] · średnia SMA200 <strong>-59.95</strong> [załamanie rynku] (+0.31) · wskaźnik kierunku <strong>48</strong> (skala ±100; +0)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>38.13 bln USD</strong> (od poprzedniego wpisu +0.00 bln USD) · udział spółek powyżej 1 bln USD <strong>64.8%</strong> (+0.0 pp) · średnia cena akcji <strong>281.69 USD</strong> (-0.33 USD) · opcje QQQ: zmienność implikowana <strong>24.59%</strong>, put/call <strong>1.14</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>27300–27320</strong> · najbliższa poniżej ceny <strong>27160–27180</strong> (0.45% niżej) · najbliższa powyżej ceny <strong>27380–27400</strong> (0.28% wyżej)</li>
+</ul>
+<p>Występuje rozbieżność między kierunkiem zmian indeksu NDX a zachowaniem wskaźnika TICKQ, który wskazuje na testowanie popytu. Cena znajduje się obecnie pomiędzy najbliższym wsparciem a oporem.</p>
 <h3>⏱️ [2026-12-17 19:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27330.42</strong> (+4.11%; od poprzedniego wpisu +33.54 pkt) · NQ <strong>27621.50</strong> (+4.15%; +34.50 pkt) · QQQ <strong>665.44 USD</strong> (+4.15%)</li>
