@@ -6,9 +6,9 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [H1: 2026-12-17](https://heniu.blog/pt-br/h-log/hlog-2026-12-17/index.md) (2026-12-17)
 - [M15: 2026-12-17](https://heniu.blog/pt-br/t-log/tlog-2026-12-17/index.md) (2026-12-17)
 - [Fundamentos #0116: Notificações de empresas: Applovin, Broadcom; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-17-0116/index.md) (2026-12-17)
-- [H1: 2026-12-17](https://heniu.blog/pt-br/h-log/hlog-2026-12-17/index.md) (2026-12-17)
 - [H1: 2026-12-16](https://heniu.blog/pt-br/h-log/hlog-2026-12-16/index.md) (2026-12-16)
 - [M15: 2026-12-16](https://heniu.blog/pt-br/t-log/tlog-2026-12-16/index.md) (2026-12-16)
 - [Log #0255: Resumo da sessão 2026-12-16: NDX 26252.61 (+1.99%)](https://heniu.blog/pt-br/posts/log-0255/index.md) (2026-12-16)
