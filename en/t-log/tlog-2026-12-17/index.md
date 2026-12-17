@@ -1,6 +1,6 @@
 # M15: 2026-12-17
 
-Date: 2026-12-17 18:29
+Date: 2026-12-17 18:44
 URL: https://heniu.blog/en/t-log/tlog-2026-12-17/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.17 [EN]</h1>
+<h3>⏱️ [2026-12-17 18:44] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27268.51</strong> (+3.87%; since the previous entry +41.05 pts) · NQ <strong>27559.50</strong> (+3.91%; +41.25 pts) · QQQ <strong>663.96 USD</strong> (+3.92%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>275.59 M</strong> [euphoria] · CVD NQ <strong>61.88 K</strong> [euphoria] (since the previous entry +3.86 K) · CVD QQQ <strong>3.5 M</strong> [market surge] · TICKQ <strong>232</strong> [market surge] · SMA200 average <strong>-64.47</strong> [market breakdown] (+1.42) · direction gauge <strong>48</strong> (±100 scale; +0)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>38.06 trillion USD</strong> (since the previous entry +0.01 trillion USD) · share of companies above 1 trillion USD <strong>64.8%</strong> (+0.0 pp) · average share price <strong>281.40 USD</strong> (+0.39 USD) · QQQ options: implied volatility <strong>24.80%</strong>, put/call <strong>1.15</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27160–27180</strong> (0.32% lower) · nearest above the price <strong>27300–27320</strong> (0.12% higher)</li>
+</ul>
+<p>CVD flow for NQ increased, and the direction gauge remained unchanged, which is reflected in the rising NQ price. The NQ contract is currently above support, but still remains below resistance.</p>
 <h3>⏱️ [2026-12-17 18:29] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27227.46</strong> (+3.71%; since the previous entry +3.98 pts) · NQ <strong>27518.25</strong> (+3.76%; +4.25 pts) · QQQ <strong>662.98 USD</strong> (+3.76%)</li>
