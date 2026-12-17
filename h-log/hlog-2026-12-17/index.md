@@ -1,6 +1,6 @@
 # H1: 2026-12-17
 
-Data: 2026-12-17 08:07
+Data: 2026-12-17 09:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.17</h1>
+<h3>📈 [2026-12-17 09:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku i kontrakty NQ:</strong> Rynek znajduje się w sesji terminowej. Kontrakty NQ notowane są po cenie 26829.25 (+1.17%), przy skumulowanym przepływie (CVD) na poziomie 5,45 K, co wskazuje na testowanie popytu.</li>
+<li><strong>Analiza przepływów i sentymentu:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi -15, co oznacza przewagę dystrybucji kapitału. Mimo wzrostu ceny kontraktów NQ, dane z zamknięcia sesji kasowej wykazują silną presję sprzedażową na rynku akcji: CVD dla NDX wyniosło -333,79 M, a dla QQQ -393,52 K, co sugeruje występowanie podaży mimo wzrostowych notowań.</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 27.52%, a wskaźnik Put/Call Volume Ratio na poziomie 1.23 wskazuje na przewagę pozycji zabezpieczających (hedging) lub oczekiwanie na spadki. Przy wolumenie opcji 9,159,287, rynek wycenia oczekiwany zasięg ruchu w przedziale od 627.41 do 650.47 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Bieżąca cena NDX (26252.61) znajduje się w węźle wolumenu w strefie 26240–26260. Najbliższe wsparcie (strefa wolumenu) znajduje się w przedziale 26190–26210 (0.16% poniżej ceny), natomiast najbliższy opór w strefie 26300–26320 (0.18% powyżej ceny).</li>
+</ul>
+<p>Raport H-Log: 2026-12-17 09:07</p>
 <h3>📈 [2026-12-17 08:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
