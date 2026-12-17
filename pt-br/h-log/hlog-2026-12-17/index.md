@@ -1,6 +1,6 @@
 # H1: 2026-12-17
 
-Data: 2026-12-17 02:08
+Data: 2026-12-17 03:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-17/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.17 [PT-BR]</h1>
+<h3>📈 [2026-12-17 03:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado e contratos NQ:</strong> o pregão regular está encerrado. A negociação ativa ocorre nos contratos NQ, cujo preço é 26726.00 (+0.77%), com o fluxo acumulado (CVD) em 4,05 K, o que indica um teste de demanda na sessão noturna.</li>
+<li><strong>Fluxos de capital e sentimento:</strong> o indicador de direção de fluxos é -15, o que significa uma predominância de distribuição de capital. Foi observada uma divergência significativa no mercado à vista (Spot): apesar do aumento do preço do índice NDX em 2.04%, o fluxo acumulado (CVD) para NDX é de -333,79 M, o que indica uma forte pressão de venda durante o pregão regular.</li>
+<li><strong>Análise de opções QQQ:</strong> o mercado de opções mostra dominância de posições vendidas (Put/Call Volume Ratio = 1.23). Com a volatilidade implícita (IV) em 27.52% e volume de 9,159,287, o alcance esperado de movimento é de 627.41 a 650.47 pontos. Esses dados sugerem a construção de hedge contra potenciais quedas.</li>
+<li><strong>Níveis técnicos:</strong> o preço atual do NDX (26252.61) encontra-se em um nó de volume na zona 26240–26260. O suporte importante mais próximo está na zona 26190–26210, enquanto a resistência está na zona 26300–26320. O Recuo desde o pico de 03.12 (27745.91) é atualmente de -5.38% (-1493 pts), o que classifica o movimento atual como um simples recuo.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-17 03:07</p>
 <h3>📈 [2026-12-17 02:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
