@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Data: 2026-12-18 03:07
+Data: 2026-12-18 04:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-18/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.18</h1>
+<h3>📈 [2026-12-18 04:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku i kontrakty NQ:</strong> Sesja regularna jest zamknięta. Kontrakty NQ notowane są obecnie na poziomie 27426.50 (-0.87%), co przy ujemnym przepływie skumulowanym (CVD = -1,62 K) wskazuje na testowanie podaży w handlu poza sesją.</li>
+<li><strong>Dane z zamknięcia sesji regularnej:</strong> Indeks NDX zamknął się na poziomie 27410.46 (+4.39%) z ekstremalnym napływem kapitału (CVD = 641,54 M), natomiast ETF QQQ na poziomie 667.51 (+4.49%) z silną euforią (CVD = 8,14 M). Wskaźnik kierunku przepływów wynosi 20, co potwierdza ogólną przewagę napływu kapitału.</li>
+<li><strong>Analiza opcji QQQ:</strong> Wolumen opcji wyniósł 9,547,122 przy zmienności implikowanej (IV) na poziomie 23.83%. Put/Call Volume Ratio wynosi 1.20, co sugeruje zwiększone zainteresowanie zabezpieczeniami (hedgingiem) lub budową pozycji krótkich w obliczu wysokich poziomów cenowych. Oczekiwany zasięg ruchu oscyluje w granicach 656.13 do 678.65 punktów.</li>
+<li><strong>Poziomy techniczne i wsparcie/opór:</strong> Cena NDX znajduje się przy szczycie swingu z 17.12 (27411.13). Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27380–27400 (0.8% wolumenu), natomiast opór w przedziale 27440–27460 (1.0% wolumenu). Obecne cofnięcie ma charakter zwykłego cofnięcia, będąc płytszym od poprzednich 11 korekt odnotowanych w pamięci systemu.</li>
+</ul>
+<p>Raport H-Log: 2026-12-18 04:07</p>
 <h3>📈 [2026-12-18 03:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
