@@ -1,6 +1,6 @@
 # M15: 2026-12-18
 
-Date: 2026-12-18 17:59
+Date: 2026-12-18 18:14
 URL: https://heniu.blog/en/t-log/tlog-2026-12-18/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.18 [EN]</h1>
+<h3>⏱️ [2026-12-18 18:14] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27762.52</strong> (+1.30%; since the previous entry +17.07 pts) · NQ <strong>28050.25</strong> (+1.38%; +17.25 pts) · QQQ <strong>675.97 USD</strong> (+1.28%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>-56.02 M</strong> [sell-off] · CVD NQ <strong>62.34 K</strong> [euphoria] (since the previous entry +0.55 K) · CVD QQQ <strong>3.33 M</strong> [market surge] · TICKQ <strong>247</strong> [market surge] · SMA200 average <strong>-47.97</strong> [sell-off] (+1.71) · direction gauge <strong>-52</strong> (±100 scale; +5)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>38.79 trillion USD</strong> (since the previous entry +0.19 trillion USD) · share of companies above 1 trillion USD <strong>64.8%</strong> (+0.0 pp) · average share price <strong>285.59 USD</strong> (+0.14 USD) · QQQ options: implied volatility <strong>21.17%</strong>, put/call <strong>0.87</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27730–27750</strong> (0.05% lower) · nearest above the price <strong>27920–27940</strong> (0.57% higher)</li>
+</ul>
+<p>All three indices recorded gains, with NQ gaining the most since the previous entry. The nearest support is located just below the current level, while resistance occurs above.</p>
 <h3>⏱️ [2026-12-18 17:59] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27745.45</strong> (+1.24%; since the previous entry +30.45 pts) · NQ <strong>28033.00</strong> (+1.32%; +27.75 pts) · QQQ <strong>675.53 USD</strong> (+1.22%)</li>
