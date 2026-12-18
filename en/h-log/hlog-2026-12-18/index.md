@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Date: 2026-12-18 11:08
+Date: 2026-12-18 12:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-18/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.18 [EN]</h1>
+<h3>📈 [2026-12-18 12:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market and NQ contract status:</strong> The market is in the futures session. NQ contracts are trading at 27525.25 (-0.52%), which, with a cumulative CVD flow at -608, indicates a supply test in current trading.</li>
+<li><strong>Reference levels from the cash session close:</strong> The NDX index closed the session at 27406.29 (+4.39%) with extreme capital inflow (NDX CVD = 641,48 M). The nearest support zone (volume node) is in the 27380–27400 range. Resistance was identified in the 27440–27460 zone.</li>
+<li><strong>QQQ options analysis:</strong> The options market shows a dominance of short positions (Put/Call Volume Ratio = 1.20), suggesting hedging or anticipation of a correction. Implied volatility (IV) is 23.83%, and the expected range of movement for QQQ is between 656.13 and 678.65 points.</li>
+<li><strong>Sentiment and flows:</strong> The aggregate direction gauge is 20, indicating a moderate dominance of capital inflow into the market. Despite the decline in NQ contract prices, data from the cash session close (NDX CVD = 641,48 M) confirms strong accumulation in the equity market before the close.</li>
+</ul>
+<p>H-Log Report: 2026-12-18 12:07</p>
 <h3>📈 [2026-12-18 11:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
