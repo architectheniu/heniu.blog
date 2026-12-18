@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [Log #0257: Resumo da sessão 2026-12-18: NDX 27827.78 (+1.56%)](https://heniu.blog/pt-br/posts/log-0257/index.md) (2026-12-18)
 - [M15: 2026-12-18](https://heniu.blog/pt-br/t-log/tlog-2026-12-18/index.md) (2026-12-18)
 - [H1: 2026-12-18](https://heniu.blog/pt-br/h-log/hlog-2026-12-18/index.md) (2026-12-18)
 - [Fundamentos #0117: Notificações de empresas: Rocket Lab, Vertex Pharmaceuticals; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-18-0117/index.md) (2026-12-18)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [Fundamentos #0105: Relatórios de empresas: Alnylam Pharmaceuticals, Cintas; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-04-0105/index.md) (2026-12-04)
 - [H1: 2026-12-03](https://heniu.blog/pt-br/h-log/hlog-2026-12-03/index.md) (2026-12-03)
 - [M15: 2026-12-03](https://heniu.blog/pt-br/t-log/tlog-2026-12-03/index.md) (2026-12-03)
-- [Log #0244: Resumo da sessão 2026-12-03: NDX 27618.89 (+0.89%)](https://heniu.blog/pt-br/posts/log-0244/index.md) (2026-12-03)
 
