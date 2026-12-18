@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Data: 2026-12-18 20:08
+Data: 2026-12-18 21:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-18/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.18 [PT-BR]</h1>
+<h3>📈 [2026-12-18 21:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li>O Índice NDX atingiu o nível 27789.85 (+1.40%), testando o pico do swing do dia 18.12. Apesar do aumento do preço, foi registrado um sell-off no mercado à vista (CVD NDX: −58,53 M), o que, com o aumento simultâneo dos contratos NQ (+1.51%) e do ETF QQQ (+1.39%), sugere uma divergência de fluxos entre os instrumentos. O indicador de direção de fluxo agregado é de -52, o que significa uma predominância de distribuição de capital em todo o setor.</li>
+<li>A Amplitude de mercado (TICKQ) da Nasdaq está no nível -4.00, o que, com uma média SMA200 de -20.77, indica uma pressão de oferta moderada, mas sem um oversell extremo.</li>
+<li>O mercado de opções sobre QQQ, com volume de 7,781,897, indica uma Put/Call Ratio no nível 0.91, o que sugere um equilíbrio próximo entre a demanda por opções de compra e de venda, com um leve deslocamento em direção a proteções contra quedas. A volatilidade implícita (IV) é de 20.25%, e o alcance esperado de movimento para o QQQ está na faixa de 670.28 a 681.48.</li>
+<li>Análise técnica de níveis: a zona de suporte mais próxima (nó de volume) está na faixa de 27730–27750 (0.5% de volume). A resistência está acima, na zona de 27920–27940 (0.5% de volume). A correção atual é classificada como um recuo comum, com características mais rasas do que as 11 correções anteriores no ciclo atual.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-18 21:07</p>
 <h3>📈 [2026-12-18 20:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
