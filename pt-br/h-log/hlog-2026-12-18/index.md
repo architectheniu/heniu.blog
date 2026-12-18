@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Data: 2026-12-18 04:08
+Data: 2026-12-18 05:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-18/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.18 [PT-BR]</h1>
+<h3>📈 [2026-12-18 05:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> o pregão regular está encerrado. O Índice Nasdaq-100 (NDX) (27410.46, +4.39%) e o ETF QQQ (667.51, +4.49%) registraram fechamento com forte predominância de compradores, com o fluxo acumulado (CVD) no mercado à vista (Spot) para o NDX em 641,54 M. Os contratos NQ estão sendo negociados atualmente no nível de 27428.50 (-0.86%), o que, com um CVD negativo (-540), indica um teste de oferta no after-hours.</li>
+<li><strong>Sentimento e opções:</strong> O indicador de direção agregado de fluxos é 20, o que significa uma vantagem moderada de entrada de capital. O mercado de opções sobre QQQ mostra dominância de posições vendidas (Put/Call Ratio = 1.20) com a volatilidade implícita no nível de 23.83%, sugerindo a construção de proteção (hedging) contra uma potencial correção. O alcance de movimento esperado pelo mercado é de 656.13 a 678.65 pontos.</li>
+<li><strong>Análise técnica e níveis:</strong> O NDX encontra-se próximo ao pico do swing de 17.12 (27411.13). A zona de suporte mais próxima (nó de volume) está no intervalo de 27380–27400 (0.8% de volume). A zona de resistência está acima, no intervalo de 27440–27460 (1.0% de volume). O recuo atual é classificado como um recuo comum, sendo um desvio da tendência mais raso do que correções históricas.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-18 05:07</p>
 <h3>📈 [2026-12-18 04:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
