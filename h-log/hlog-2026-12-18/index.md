@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Data: 2026-12-18 15:07
+Data: 2026-12-18 16:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-18/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.18</h1>
+<h3>📈 [2026-12-18 16:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX znajduje się obecnie w fazie cofnięcia od szczytu z dnia 17.12 (27411.13) o -0.40% (-110 pkt), co stanowi płytką korektę w porównaniu do historycznych ruchów (największa odnotowana to -12.85%). Mimo spadku ceny NDX o -0.40%, skumulowany przepływ (CVD) dla indeksu wynosi -181,8 M, co wskazuje na silną presję sprzedażową na rynku kasowym. Z kolei kontrakty NQ (27584.50, -0.29%) oraz ETF QQQ (664.83, -0.38%) wykazują skumulowaną akumulację (CVD odpowiednio 28,77 K oraz 1,74 M). Zbiorczy wskaźnik kierunku przepływów wynosi -47, co oznacza przewagę dystrybucji kapitału w ujęciu ogólnym.</li>
+<li><strong>Szeroki rynek:</strong> Wskaźnik TICKQ wynosi 93.00, co przy średniej SMA200 na poziomie -56.87 wskazuje na obecną silną dynamikę wzrostową komponentów indeksu.</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) dla QQQ wynosi 23.04%, a stosunek wolumenu Put/Call (PCR) kształtuje się na poziomie 0.83 przy całkowitym wolumenie 849,912 kontraktów. Dane te sugerują umiarkowany sentyment z lekką przewagą pozycji Call, przy oczekiwanym przez rynek zasięgu ruchu w przedziale 659.20 do 675.06 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Kluczowa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27270–27290 (0.8% wolumenu), natomiast najbliższy opór zlokalizowany jest w strefie 27350–27370 (0.8% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-18 16:07</p>
 <h3>📈 [2026-12-18 15:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
