@@ -1,6 +1,6 @@
 # M15: 2026-12-18
 
-Data: 2026-12-18 21:59
+Data: 2026-12-18 22:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-18/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.18</h1>
+<h3>⏱️ [2026-12-18 22:29] · Kontrakty terminowe (poza sesją regularną)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>28119.75</strong> (+1.63%; od poprzedniego wpisu +7.75 pkt, +0.03%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>104.63%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>103.16 K</strong> [euforia] (od poprzedniego wpisu +31.84 K) · wskaźnik kierunku <strong>40</strong> (skala ±100; +92)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej w poniedziałek o 15:30 czasu polskiego.</li>
+</ul>
+<p>Cena kontraktu NQ wzrosła, co przełożyło się na zwiększenie wartości CVD. W międzyczasie w ekosystemie US100 utworzył się nowy węzeł wolumenowy na poziomie niższym od aktualnej ceny.</p>
 <h3>⏱️ [2026-12-18 21:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27822.03</strong> (+1.52%; od poprzedniego wpisu +43.74 pkt) · NQ <strong>28112.00</strong> (+1.60%; +38.75 pkt) · QQQ <strong>677.42 USD</strong> (+1.50%)</li>

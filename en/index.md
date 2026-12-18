@@ -6,8 +6,8 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
-- [Log #0257: SESSION REPORT 2026-12-18: NDX 27827.78 (+1.56%)](https://heniu.blog/en/posts/log-0257/index.md) (2026-12-18)
 - [M15: 2026-12-18](https://heniu.blog/en/t-log/tlog-2026-12-18/index.md) (2026-12-18)
+- [Log #0257: SESSION REPORT 2026-12-18: NDX 27827.78 (+1.56%)](https://heniu.blog/en/posts/log-0257/index.md) (2026-12-18)
 - [H1: 2026-12-18](https://heniu.blog/en/h-log/hlog-2026-12-18/index.md) (2026-12-18)
 - [Fundamentals #0117: Company filings: Rocket Lab, Vertex Pharmaceuticals; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-18-0117/index.md) (2026-12-18)
 - [H1: 2026-12-17](https://heniu.blog/en/h-log/hlog-2026-12-17/index.md) (2026-12-17)
