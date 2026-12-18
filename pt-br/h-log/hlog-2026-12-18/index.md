@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Data: 2026-12-18 08:08
+Data: 2026-12-18 09:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-18/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.18 [PT-BR]</h1>
+<h3>📈 [2026-12-18 09:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação nos contratos NQ:</strong> Os contratos futuros NQ estão sendo negociados atualmente ao preço de 27478.25 (-0.69%), o que, com o fluxo acumulado negativo (CVD = -1,04 K), indica um teste de oferta fora do pregão regular.</li>
+<li><strong>Referência ao fechamento do pregão regular:</strong> O índice NDX fechou a sessão no nível de 27410.46 (+4.39%) com uma entrada de capital extremamente alta (CVD NDX = 641,54 M), o que demonstra uma forte acumulação no mercado à vista antes do fechamento. O ETF QQQ fechou ao preço de 667.51 (+4.45%) com um fluxo positivo de 8,14 M.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 23.83%, e o Put/Call Volume Ratio no nível de 1.20 sugere um aumento na atividade em direção a proteções (hedging) ou construção de posições vendidas. O alcance esperado de movimento no próximo ciclo é a faixa de 656.13 a 678.65 pontos.</li>
+<li><strong>Níveis técnicos e suporte/resistência:</strong> O preço do NDX encontra-se atualmente próximo ao pico do swing de 17.12 (27411.13). A zona de suporte mais próxima (nó de volume) está na faixa de 27380–27400, enquanto a zona de resistência é 27440–27460.</li>
+<li><strong>Sentimento de mercado:</strong> O indicador de direção de fluxos é 20, o que significa uma vantagem moderada na entrada de capital no mercado.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-18 09:07</p>
 <h3>📈 [2026-12-18 08:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
