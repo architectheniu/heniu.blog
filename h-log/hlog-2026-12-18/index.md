@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Data: 2026-12-18 00:07
+Data: 2026-12-18 01:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-18/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.18</h1>
+<h3>📈 [2026-12-18 01:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku i kontrakty NQ:</strong> Sesja regularna jest zamknięta; dane dla NDX, QQQ oraz TICKQ odzwierciedlają zamknięcie sesji kasowej. Kontrakty NQ notowane są obecnie na poziomie 27442.00 (-0.82%), co przy skumulowanym przepływie (CVD) wynoszącym -3,15 K wskazuje na testowanie podaży w handlu poza sesją.</li>
+<li><strong>Analiza zamknięcia sesji kasowej:</strong> Indeks NDX zamknął się na poziomie 27411.13 (+4.39%) z ekstremalnie wysokim napływem kapitału (CVD 641,54 M), co przy jednoczesnym wzroście ETF QQQ o 4.49% (CVD 8,14 M) świadczy o silnej akumulacji w trakcie sesji. Wskaźnik kierunku przepływów wynosi 20, co potwierdza umiarkowaną przewagę napływu kapitału.</li>
+<li><strong>Poziomy techniczne i węzły wolumenu:</strong> Cena NDX znajduje się przy szczycie swingu z 17.12. Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27380–27400 (0.8% wolumenu), natomiast opór (węzeł wolumenu) zlokalizowany jest powyżej ceny w przedziale 27440–27460 (1.0% wolumenu).</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 23.83%, a stosunek Put/Call Volume Ratio kształtuje się na poziomie 1.20, co sugeruje budowę pozycji zabezpieczających (hedging) lub zwiększoną aktywność w opcjach sprzedaży. Oczekiwany przez rynek zasięg ruchu mieści się w przedziale od 656.13 do 678.65 punktów.</li>
+</ul>
+<p>Raport H-Log: 2026-12-18 01:07</p>
 <h3>📈 [2026-12-18 00:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
