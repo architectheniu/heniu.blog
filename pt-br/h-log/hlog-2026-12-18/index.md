@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Data: 2026-12-18 05:08
+Data: 2026-12-18 06:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-18/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.18 [PT-BR]</h1>
+<h3>📈 [2026-12-18 06:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> O pregão regular está encerrado. A negociação ativa ocorre nos contratos NQ, cujo preço é 27421.25 (-0.89%), o que indica um teste de oferta na sessão noturna (CVD NQ: -822).</li>
+<li><strong>Fluxos de capital:</strong> No fechamento da sessão à vista (Spot), foi observado um influxo extremo de capital no mercado NDX (CVD: 641,54 M). O indicador de direção agregado dos fluxos é 20, o que significa uma vantagem moderada de influxo de capital para o mercado.</li>
+<li><strong>Análise de opções QQQ:</strong> O volume de opções foi de 9,547,122 com a volatilidade implícita (IV) no nível de 23.83%. O Put/Call Volume Ratio é de 1.20, o que sugere a construção de posições de hedge ou uma vantagem de expectativas de queda nos portfólios de opções. O alcance esperado do movimento situa-se no intervalo de 656.13 a 678.65 pontos.</li>
+<li><strong>Níveis técnicos:</strong> O preço do NDX encontra-se atualmente próximo ao pico do swing do dia 17.12 (27411.13). A zona de suporte mais próxima (nó de volume) está no intervalo de 27380–27400. A resistência (nó de volume) está localizada na zona de 27440–27460.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-18 06:07</p>
 <h3>📈 [2026-12-18 05:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>

@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Date: 2026-12-18 05:08
+Date: 2026-12-18 06:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-18/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.18 [EN]</h1>
+<h3>📈 [2026-12-18 06:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status:</strong> The regular session is closed. Active trading is occurring on NQ contracts, priced at 27421.25 (-0.89%), indicating a supply test in the overnight session (CVD NQ: -822).</li>
+<li><strong>Capital flows:</strong> At the close of the cash session, an extreme capital inflow was recorded in the NDX market (CVD: 641,54 M). The aggregate direction gauge of flows is 20, signifying a moderate advantage of capital inflow into the market.</li>
+<li><strong>QQQ options analysis:</strong> Options volume was 9,547,122 with implied volatility (IV) at 23.83%. The Put/Call Volume Ratio is 1.20, suggesting the building of hedging positions or a dominance of bearish expectations in option portfolios. The expected range of movement is between 656.13 and 678.65 points.</li>
+<li><strong>Technical levels:</strong> The NDX price is currently at the swing high from 17.12 (27411.13). The nearest support zone (volume node) is located in the 27380–27400 range. Resistance (volume node) is located in the 27440–27460 zone.</li>
+</ul>
+<p>H-Log Report: 2026-12-18 06:07</p>
 <h3>📈 [2026-12-18 05:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
