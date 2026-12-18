@@ -7,6 +7,25 @@ Sekcje: M15 (dawniej T-Log, /t-log/), H1 (dawniej H-Log, /h-log/), Fundamenty (d
 
 ---
 
+## Fundamenty #0117: Zgłoszenia spółek: Rocket Lab, Vertex Pharmaceuticals; transakcje insiderów
+
+Data: 2026-12-18 10:20
+Adres: https://heniu.blog/f-log/flog-2026-12-18-0117/
+
+
+Rocket Lab (RKLB) złożyła raporty dotyczące zawarcia istotnej umowy, nabycia lub zbycia aktywów, zobowiązania finansowego oraz przekazania informacji o istotnych faktach.
+
+Vertex Pharmaceuticals (VRTX) złożyła raport o zmianach w zarządzie dotyczący warunków wynagrodzenia prezesa zarządu (CEO).
+
+Insiderzy 17.12 sprzedali akcje za 84,0 mln USD, w tym 63,1 mln USD z planów 10b5-1; zakupy na rynku wyniosły 0. Największą sprzedaż zgłosili insiderzy Palo Alto Networks (PANW): 20,7 mln USD.
+
+Rocket Lab (RKLB): 8-K: 1.01 istotna umowa, 2.01 przejęcie/zbycie aktywów, 2.03 zobowiązanie finansowe, 7.01 Reg FD (Dokument: 8-K 1.01,2.01,2.03,7.01,9.01; Data złożenia (czas USA): 17.12; Treść 8-K 1.01 (zawarcie istotnej umowy): umowa: Material Definitive Agreement; cytat (EN): „On the Closing Date, Rocket Lab USA, Inc. (“RL USA”), Rocket Lab’s primary operating subsidiary, entered into the unsecured Parent Guaranty Agreement (the “RL Downstream Guaranty”), pursuant to which RL USA guaranteed the obligations under the Legacy Iridium Credit Agreement (as defined below).”; Treść 8-K 2.01 (nabycie lub zbycie aktywów): wartość: niepodana w dokumencie; cytat (EN): „Completion of Acquisition or Disposition of Assets The information set forth in the Introductory Note of this Current Report on Form 8-K is incorporated herein by reference.”; Treść 8-K 2.03 (nowe zobowiązanie finansowe): cytat (EN): „On the Closing Date, RL USA entered into the RL Downstream Guaranty, pursuant to which RL USA guaranteed the obligations under the Legacy Iridium Credit Agreement.”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm).
+
+Vertex Pharmaceuticals (VRTX): 8-K: 5.02 zmiany w zarządzie/radzie (Dokument: 8-K 5.02,9.01; Data złożenia (czas USA): 17.12; Treść 8-K 5.02 (zmiana w zarządzie lub radzie): stanowisko: prezes zarządu (CEO); rodzaj zmiany: warunki wynagrodzenia; data: 15.12.2026; następca: nie dotyczy; cytat (EN): „On December 15, 2026, the Board of Directors (the “Board”) of Vertex Pharmaceuticals Incorporated (the “Company”), upon the recommendation of the Management Development and Compensation Committee of the Board, granted special equity awards to Dr. Reshma Kewalramani, our Chief Executive Officer and President, and Dr.…”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/0000875320-26-000319-index.htm).
+
+
+---
+
 ## Log #0256: Podsumowanie sesji 2026-12-17: NDX 27411.13 (+4.39%)
 
 Data: 2026-12-17 22:04
@@ -1426,83 +1445,5 @@ Insiderzy Walmart (WMT) sprzedali akcje za 33,7 mln USD w okresie 3.09–1.12; z
 Linde (LIN): 8-K: 1.01 istotna umowa, 2.03 zobowiązanie finansowe (Dokument: 8-K 1.01,2.03,9.01; Data złożenia (czas USA): 1.12; Treść 8-K 1.01 (zawarcie istotnej umowy): umowa: Material Definitive Agreement; cytat (EN): „On December 1, 2026, Linde plc (the “Company”) and certain of its subsidiaries entered into an amended and restated unsecured five-year revolving credit agreement (the “Five Year Credit Agreement”) with Bank of America, N.A., as administrative agent, and a syndicate of banking institutions as lenders.”; Treść 8-K 2.03 (nowe zobowiązanie finansowe): cytat (EN): „The information set forth above under “.”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/0001193125-26-483696-index.htm).
 
 Marvell Technology (MRVL): rejestracja akcji do fuzji (S-4) (Dokument: S-4; Data złożenia (czas USA): 1.12).
-
-
----
-
-## Log #0242: Podsumowanie sesji 2026-12-01: NDX 27524.84 (+1.69%)
-
-Data: 2026-12-01 22:04
-Adres: https://heniu.blog/posts/log-0242/
-
-
-**Data sesji:** 2026-12-01
-
-> *Zamknięcie sesji 2026-12-01: NDX 27524.84 (+1.69%), NQ 27576.00 (+1.75%), QQQ 670.01 (+1.82%).*
-
----
-
-### Przebieg sesji
-
-**Otwarcie i główny ruch dnia.** Sesja rozpoczęła się o 9:30 ET (15:30 PL) na poziomie 27111.13 pkt dla NDX i 27255.75 pkt dla NQ. W ciągu pierwszych 30 minut NDX wzrósł o 261.81 pkt do 27372.94, a NQ wzrósł o 159.50 pkt do 27415.25. Najpierw o 9:40 ET (15:40 PL) odnotowano minimum NDX na poziomie 27103.39, a następnie o 15:48 ET (21:48 PL) maksimum na poziomie 27570.37. Zamknięcie NDX na poziomie 27524.84 znajduje się 45.53 pkt poniżej maksimum i 421.45 pkt powyżej minimum.
-
-**Przepływy i szerokość rynku.** Kierunki skumulowanego przepływu (CVD) były rozbieżne: dla NDX był ujemny panika, natomiast dla NQ i QQQ dodatni akumulacja. Szerokość rynku TICKQ na zamknięciu wyniosła -302.00 załamanie rynku, przy średniej SMA200 na poziomie -17.98 test podaży. Udział spółek powyżej 1 bln USD w kapitalizacji koszyka wyniósł 68.65%.
-
-**Końcówka sesji, opcje i spółki.** W ostatniej godzinie sesji NDX wzrósł o 9.83 pkt do zamknięcia. Na zamknięciu wystąpiła anomalia MOC w wysokości +29,99 M. Zmienność implikowana (IV) dla opcji na QQQ wyniosła 24.15%, a stosunek put/call wynosił 1.15. W spółkach HON nastąpiła zmiana w zarządzie, a WMT pozyskało kapitał.
-
-**Bilans dnia.** Indeks Nasdaq-100 zamknął się z wynikiem +1.69% na poziomie 27524.84.
-
----
-
-### Telemetria Zamknięcia
-
-* **Indeks Nasdaq-100 (NDX):** zamknięcie **27524.84 (+1.69%)**
-    * Przepływ skumulowany (CVD): **−177,54 M [panika]**
-    * Anomalia na zamknięciu (MOC): **+29,99 M**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **66.47%**
-    * Zejście od najwyższego zamknięcia zapisanego przez Henia: **-11.86%** (najwyższe zamknięcie: **31226.82**, 2026-10-06)
-
-* **Kontrakt terminowy NQ:** zamknięcie **27576.00 (+1.75%)**
-    * Przepływ skumulowany (CVD): **33,15 K [akumulacja]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **57.62%**
-
-* **ETF QQQ:** zamknięcie **670.01 (+1.82%)**
-    * Przepływ skumulowany (CVD): **1,37 M [akumulacja]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **65.07%**
-
-* **Szerokość rynku (TICKQ):** odczyt na zamknięciu **-302.00 [załamanie rynku]**
-    * Średnia 200 odczytów (SMA200): **-17.98 [test podaży]**
-
-* **Opcje na QQQ:**
-    * Zmienność implikowana (IV): **24.15%**
-    * Stosunek put/call (otwarte pozycje, OI): **1.15**
-
-* **Koszyk Nasdaq-100:**
-    * Łączna kapitalizacja: **38.96 bln USD** (zmiana od poprzedniego zamknięcia: **+0.60 bln USD**)
-    * Udział spółek powyżej 1 bln USD w kapitalizacji koszyka: **68.65%** (zmiana: **-0.21 pkt proc.**)
-    * Średnia cena akcji w koszyku: **$279.06** (zmiana: **+$5.61**)
-    * Zmiany w grupie spółek powyżej 1 bln USD: **bez zmian**
-
----
-
-[Zobacz ten dzień jako Kosmiczną opowieść →](/kosmiczna-opowiesc/opowiesc-0242/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Podsumowanie sesji Nasdaq-100 2026-12-01",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 
