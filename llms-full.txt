@@ -7,6 +7,84 @@ Sekcje: M15 (dawniej T-Log, /t-log/), H1 (dawniej H-Log, /h-log/), Fundamenty (d
 
 ---
 
+## Log #0257: Podsumowanie sesji 2026-12-18: NDX 27827.78 (+1.56%)
+
+Data: 2026-12-18 22:04
+Adres: https://heniu.blog/posts/log-0257/
+
+
+**Data sesji:** 2026-12-18
+
+> *Zamknięcie sesji 2026-12-18: NDX 27827.78 (+1.56%), NQ 28128.75 (+1.67%), QQQ 677.80 (+1.55%).*
+
+---
+
+### Przebieg sesji
+
+**Otwarcie i główny ruch dnia.** Sesja rozpoczęła się o 9:30 ET (15:30 PL) od poziomu NDX 27336.37. W pierwszych 30 minutach indeksy odnotowały wzrosty, osiągając do 10:00 ET (16:00 PL) poziomy NDX 27354.25 oraz NQ 27635.50. Najniższy poziom NDX 27247.57 wystąpił o 9:34 ET (15:34 PL), a maksimum 27832.91 o 15:55 ET (21:55 PL). Zamknięcie na poziomie 27827.78 znajduje się 5.13 pkt poniżej maksimum i 580.21 pkt powyżej minimum.
+
+**Przepływy i szerokość rynku.** Kierunek przepływu skumulowanego (CVD) dla NDX, NQ oraz QQQ był dodatni i zgodny na wszystkich trzech instrumentach. Wskaźnik TICKQ na zamknięciu wyniósł -175.00, a średnia SMA200 osiągnęła poziom -19.52. Spółki powyżej 1 bln USD stanowiły 64.90% kapitalizacji koszyka.
+
+**Końcówka sesji, opcje i spółki.** W ostatniej godzinie sesji NDX wzrósł o 26.97 pkt do poziomu 27827.78. Anomalia na zamknięciu (MOC) wyniosła -35,96 M. Zmienność implikowana (IV) dla opcji na QQQ wynosiła 20.17%, a stosunek put/call wyniósł 1.11. Spółka MU przedstawiła wyniki finansowe, wytyczne zarządu oraz pozyskała kapitał.
+
+**Bilans dnia.** Indeks Nasdaq-100 zamknął się z wynikiem +1.56% na poziomie 27827.78.
+
+---
+
+### Telemetria Zamknięcia
+
+* **Indeks Nasdaq-100 (NDX):** zamknięcie **27827.78 (+1.56%)**
+    * Przepływ skumulowany (CVD): **458,13 M [euforia]**
+    * Anomalia na zamknięciu (MOC): **-35,96 M**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **112.13%**
+    * Zejście od najwyższego zamknięcia zapisanego przez Henia: **-10.89%** (najwyższe zamknięcie: **31226.82**, 2026-10-06)
+
+* **Kontrakt terminowy NQ:** zamknięcie **28128.75 (+1.67%)**
+    * Przepływ skumulowany (CVD): **100,19 K [euforia]**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **104.63%**
+
+* **ETF QQQ:** zamknięcie **677.80 (+1.55%)**
+    * Przepływ skumulowany (CVD): **5,15 M [euforia]**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **112.07%**
+
+* **Szerokość rynku (TICKQ):** odczyt na zamknięciu **-175.00 [wyprzedaż]**
+    * Średnia 200 odczytów (SMA200): **-19.52 [test podaży]**
+
+* **Opcje na QQQ:**
+    * Zmienność implikowana (IV): **20.17%**
+    * Stosunek put/call (otwarte pozycje, OI): **1.11**
+
+* **Koszyk Nasdaq-100:**
+    * Łączna kapitalizacja: **38.87 bln USD** (zmiana od poprzedniego zamknięcia: **+0.64 bln USD**)
+    * Udział spółek powyżej 1 bln USD w kapitalizacji koszyka: **64.90%** (zmiana: **+0.10 pkt proc.**)
+    * Średnia cena akcji w koszyku: **$285.72** (zmiana: **+$3.84**)
+    * Zmiany w grupie spółek powyżej 1 bln USD: **bez zmian**
+
+---
+
+[Zobacz ten dzień jako Kosmiczną opowieść →](/kosmiczna-opowiesc/opowiesc-0257/)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Podsumowanie sesji Nasdaq-100 2026-12-18",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
+}
+</script>
+
+
+---
+
 ## Fundamenty #0117: Zgłoszenia spółek: Rocket Lab, Vertex Pharmaceuticals; transakcje insiderów
 
 Data: 2026-12-18 10:20
@@ -1416,34 +1494,5 @@ Spółka prognozuje w IV kwartale roku obrotowego 2027 przychody w przedziale 3,
 ### Co mówi zarząd
 
 Zarząd podkreślał, że łączność stanowi kluczowy czynnik poprawy wydajności AI, z którego spółka jest dobrze przygotowana, aby skorzystać. Według zarządu popyt na rozwiązania do łączenia i przełączania przyspieszył, szczególnie w zastosowaniach scale-up, gdzie najwięksi klienci przechodzą na architektury oparte na Ethernecie. Zarząd zaznaczył, że mimo obaw o trwałość popytu na AI, widzi zjawisko odwrotne, co przejawia się w podniesieniu planów. Według zarządu klienci i partnerzy popierają planowane połączenie z Lumentum, a pewność co do osiągnięcia korzyści z tego połączenia wzrosła. Zarząd stwierdził również, że na podstawie zdobytych kontraktów i pewności co do trwałego popytu spółka intensywnie zabezpiecza dodatkowe moce produkcyjne.
-
-
----
-
-## Fundamenty #0102: Zgłoszenia spółek: Linde, Marvell Technology; transakcje insiderów
-
-Data: 2026-12-02 10:10
-Adres: https://heniu.blog/f-log/flog-2026-12-02-0102/
-
-
-Linde (LIN) złożyła raport o zawarciu istotnej umowy oraz o zobowiązaniu finansowym.
-
-Marvell Technology (MRVL) złożyła rejestrację akcji do fuzji.
-
-Insiderzy 1.12 sprzedali akcje za 6,6 mln USD, w tym 5,4 mln USD z planów 10b5-1; zakupy na rynku wyniosły 0. Największą sprzedaż zgłosili insiderzy Walmart (WMT): 4,4 mln USD.
-
-Insiderzy DexCom (DXCM) sprzedali akcje za 1,0 mln USD w okresie 3.09–1.12; zakupy wyniosły 0.
-
-Insiderzy Fortinet (FTNT) sprzedali akcje za 21,4 mln USD w okresie 3.09–1.12; zakupy wyniosły 0.
-
-Insiderzy Regeneron Pharmaceuticals (REGN) sprzedali akcje za 58,0 mln USD w okresie 3.09–1.12; zakupy wyniosły 0.
-
-Insiderzy Vertex Pharmaceuticals (VRTX) sprzedali akcje za 20,1 mln USD w okresie 3.09–1.12; zakupy wyniosły 0.
-
-Insiderzy Walmart (WMT) sprzedali akcje za 33,7 mln USD w okresie 3.09–1.12; zakupy wyniosły 0.
-
-Linde (LIN): 8-K: 1.01 istotna umowa, 2.03 zobowiązanie finansowe (Dokument: 8-K 1.01,2.03,9.01; Data złożenia (czas USA): 1.12; Treść 8-K 1.01 (zawarcie istotnej umowy): umowa: Material Definitive Agreement; cytat (EN): „On December 1, 2026, Linde plc (the “Company”) and certain of its subsidiaries entered into an amended and restated unsecured five-year revolving credit agreement (the “Five Year Credit Agreement”) with Bank of America, N.A., as administrative agent, and a syndicate of banking institutions as lenders.”; Treść 8-K 2.03 (nowe zobowiązanie finansowe): cytat (EN): „The information set forth above under “.”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/0001193125-26-483696-index.htm).
-
-Marvell Technology (MRVL): rejestracja akcji do fuzji (S-4) (Dokument: S-4; Data złożenia (czas USA): 1.12).
 
 
