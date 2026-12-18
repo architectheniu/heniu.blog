@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Data: 2026-12-18 19:07
+Data: 2026-12-18 20:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-18/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.18</h1>
+<h3>📈 [2026-12-18 20:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX osiągnął poziom 27781.28 (+1.37%), co stanowi szczyt swingu z dnia 18.12. Mimo wzrostu ceny, na rynku kasowym odnotowano dystrybucję – skumulowany przepływ (CVD) dla NDX wynosi -51,87 M, co wskazuje na presję sprzedażową. Kontrastywny obraz widać w kontraktach NQ (28070.25, +1.45%) z dodatnim CVD na poziomie 65 K oraz w ETF QQQ (676.38, +1.35%) z napływem 3,59 M. Zbiorczy wskaźnik kierunku przepływów wynosi -52, co oznacza przewagę odpływu kapitału z rynku.</li>
+<li><strong>Szeroki rynek i sentyment:</strong> Wskaźnik TICKQ wynosi -37.00, co plasuje go poniżej średniej SMA200 (-31.02) i wskazuje na negatywną dynamikę szerokiego rynku Nasdaq.</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 20.79%, przy wolumenie opcji na poziomie 6,934,847. Wskaźnik Put/Call Volume Ratio wynosi 0.90, co sugeruje umiarkowane nastawienie rynku i brak skrajnego pesymizmu. Oczekiwany przez rynek zasięg ruchu dla QQQ mieści się w przedziale od 669.44 do 681.28.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27730–27750 (0.5% wolumenu). Opór zidentyfikowano w strefie 27920–27940 (0.5% wolumenu). Bieżąca korekta jest klasyfikowana jako zwykłe cofnięcie, o charakterystyce płytszej niż dotychczasowe 11 korekt w badanym okresie.</li>
+</ul>
+<p>Raport H-Log: 2026-12-18 20:07</p>
 <h3>📈 [2026-12-18 19:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
