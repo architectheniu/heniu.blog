@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Data: 2026-12-18 05:07
+Data: 2026-12-18 06:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-18/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.18</h1>
+<h3>📈 [2026-12-18 06:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Sesja regularna jest zamknięta. Aktywny handel odbywa się na kontraktach NQ, których cena wynosi 27421.25 (-0.89%), co wskazuje na testowanie podaży w sesji nocnej (CVD NQ: -822).</li>
+<li><strong>Przepływy kapitałowe:</strong> Na zamknięciu sesji kasowej odnotowano ekstremalny napływ kapitału na rynku NDX (CVD: 641,54 M). Zbiorczy wskaźnik kierunku przepływów wynosi 20, co oznacza umiarkowaną przewagę napływu kapitału do rynku.</li>
+<li><strong>Analiza opcji QQQ:</strong> Wolumen opcji wyniósł 9,547,122 przy zmienności implikowanej (IV) na poziomie 23.83%. Put/Call Volume Ratio wynosi 1.20, co sugeruje budowę pozycji zabezpieczających (hedging) lub przewagę oczekiwań spadkowych w portfelach opcyjnych. Oczekiwany zasięg ruchu mieści się w przedziale 656.13 do 678.65 punktów.</li>
+<li><strong>Poziomy techniczne:</strong> Cena NDX znajduje się obecnie przy szczycie swingu z dnia 17.12 (27411.13). Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27380–27400. Opór (węzeł wolumenu) zlokalizowany jest w strefie 27440–27460.</li>
+</ul>
+<p>Raport H-Log: 2026-12-18 06:07</p>
 <h3>📈 [2026-12-18 05:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
