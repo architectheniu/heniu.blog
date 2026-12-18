@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Data: 2026-12-18 09:08
+Data: 2026-12-18 10:09
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-18/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.18 [PT-BR]</h1>
+<h3>📈 [2026-12-18 10:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação nos contratos NQ:</strong> Os contratos futuros NQ estão sendo negociados a um preço de 27490.75 (-0.64%), o que, com o fluxo acumulado (CVD) em -611, indica um teste de oferta no comércio atual fora do pregão regular.</li>
+<li><strong>Níveis de referência da sessão à vista (Spot):</strong> O índice NDX encerrou a sessão no nível 27406.29 (+4.39%) com um influxo de capital acumulado muito alto (CVD NDX = 427,92 mi). A zona de suporte mais próxima está no intervalo 27380–27400 (0.8% de volume), enquanto a resistência foi identificada na zona 27440–27460 (1.0% de volume).</li>
+<li><strong>Análise de opções QQQ:</strong> O mercado de opções mostra dominância de posições vendidas (Put/Call Volume Ratio = 1.20), o que sugere a construção de proteções ou a expectativa de maior volatilidade. A volatilidade implícita (IV) é de 23.83%, e o alcance esperado do movimento está no intervalo de 656.13 a 678.65 pontos. O volume de negociação em opções é de 9,547,122.</li>
+<li><strong>Sentimento e contexto de mercado:</strong> O indicador de direção de fluxos é 20, o que indica uma vantagem moderada no influxo de capital. O recuo de preço atual é classificado como um recuo comum, de natureza mais rasa do que as correções históricas. O preço está próximo ao pico do swing do dia 17.12 (27411.13).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-18 10:07</p>
 <h3>📈 [2026-12-18 09:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>

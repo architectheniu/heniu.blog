@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Date: 2026-12-18 09:08
+Date: 2026-12-18 10:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-18/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.18 [EN]</h1>
+<h3>📈 [2026-12-18 10:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>NQ contract situation:</strong> NQ futures contracts are trading at 27490.75 (-0.64%), which, with cumulative flow (CVD) at -611, indicates a supply test in the current outside regular trading hours.</li>
+<li><strong>Reference levels from the cash session (Spot):</strong> The NDX index closed the session at 27406.29 (+4.39%) with a very high cumulative capital inflow (CVD NDX = 427,92 M). The nearest support zone is in the 27380–27400 range (0.8% volume), while resistance was identified in the 27440–27460 zone (1.0% volume).</li>
+<li><strong>QQQ options analysis:</strong> The options market shows a dominance of short positions (Put/Call Volume Ratio = 1.20), suggesting hedging or anticipation of higher volatility. Implied volatility (IV) is 23.83%, and the expected move range is between 656.13 and 678.65 points. Options trading volume is 9,547,122.</li>
+<li><strong>Sentiment and market context:</strong> The direction gauge is 20, indicating a moderate advantage in capital inflow. The current price retracement is classified as a regular retracement, shallower in nature than historical corrections. The price is near the swing high from 17.12 (27411.13).</li>
+</ul>
+<p>H-Log Report: 2026-12-18 10:07</p>
 <h3>📈 [2026-12-18 09:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
