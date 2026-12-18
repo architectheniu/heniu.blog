@@ -1,6 +1,6 @@
 # H1: 2026-12-18
 
-Date: 2026-12-18 14:08
+Date: 2026-12-18 15:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-18/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.18 [EN]</h1>
+<h3>📈 [2026-12-18 15:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market and contract status:</strong> The futures session is currently underway. NQ contracts are trading at 27476.25 (-0.52%), indicating a supply test.</li>
+<li><strong>Capital flows and sentiment:</strong> The aggregate direction gauge of flows is 20, indicating a moderate advantage in capital inflow. In the cash session, strong accumulation was recorded at the session close (CVD NDX: 427,92 M; CVD QQQ: 8,15 M), while NQ contracts currently show negative flow (CVD: -1,34 K).</li>
+<li><strong>Options analysis:</strong> Implied volatility (IV) is 24.62%, and the Put/Call Volume Ratio at 1.17 suggests increased activity in the hedging sector or the building of short positions. The expected movement range for QQQ is within the 656.13 – 678.65 range.</li>
+<li><strong>Technical levels:</strong> The NDX index is near the swing high from 17.12 (27411.13). The nearest support zone (volume node) is in the 27380–27400 range, while resistance (volume node) is located in the 27440–27460 range. The current NQ contract price is near the resistance zone.</li>
+</ul>
+<p>H-Log Report: 2026-12-18 15:07</p>
 <h3>📈 [2026-12-18 14:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
