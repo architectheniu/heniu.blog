@@ -1,6 +1,6 @@
 # M15: 2026-12-18
 
-Date: 2026-12-18 17:44
+Date: 2026-12-18 17:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-18/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.18 [EN]</h1>
+<h3>⏱️ [2026-12-18 17:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27745.45</strong> (+1.24%; since the previous entry +30.45 pts) · NQ <strong>28033.00</strong> (+1.32%; +27.75 pts) · QQQ <strong>675.53 USD</strong> (+1.22%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>-62.39 M</strong> [market breakdown] · CVD NQ <strong>61.79 K</strong> [euphoria] (since the previous entry +2.84 K) · CVD QQQ <strong>3.45 M</strong> [market surge] · TICKQ <strong>225</strong> [market surge] · SMA200 average <strong>-49.68</strong> [sell-off] (+0.68) · direction gauge <strong>-57</strong> (±100 scale; +0)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>38.59 trillion USD</strong> (since the previous entry -0.08 trillion USD) · share of companies above 1 trillion USD <strong>64.9%</strong> (+0.0 pp) · average share price <strong>285.46 USD</strong> (+0.41 USD) · QQQ options: implied volatility <strong>21.33%</strong>, put/call <strong>0.88</strong></li>
+<li><strong>Volume zones from session profiles:</strong> price inside the zone <strong>27730–27750</strong> · nearest below the price <strong>27680–27700</strong> (0.16% lower) · nearest above the price <strong>27920–27940</strong> (0.63% higher)</li>
+</ul>
+<p>NQ CVD flow increased, which is reflected in the rising price of this index. The direction gauge did not record a change, remaining at the previous level.</p>
 <h3>⏱️ [2026-12-18 17:44] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27715.00</strong> (+1.13%; since the previous entry +47.42 pts) · NQ <strong>28005.25</strong> (+1.22%; +51.75 pts) · QQQ <strong>674.88 USD</strong> (+1.12%)</li>
