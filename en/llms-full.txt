@@ -7,6 +7,92 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Log #0258: Gravitational Expansion and Mass Accretion in the Euphoria Phase
+
+Date: 2026-12-20 09:00
+URL: https://heniu.blog/en/posts/log-0258/
+
+
+**Stardate:** 2026.12.20\
+**Systems Status:** External Observation\
+**Sector:** Inner Volatility Belts
+
+---
+
+### Weekly Telemetry: Opening and Closing Balance
+
+> *The system underwent rapid expansion, increasing T-Mass by 5.33% with a simultaneous increase in energy within the Dyson Sphere (QQQ) and the Central Star. The cumulative CVD balance indicates the dominance of aggressive demand throughout the five-session cycle.*
+
+* **Subspace Scanner (Weekly Mass Balance):**
+    * *System T-Mass (Open → Close):* **36.89 trillion USD → 38.86 trillion USD**
+    * *Weekly Mass Delta:* **+1.97 trillion USD (+5.33%)**
+    * *Core Density (Heavy Nine):* **65.07% → 64.90%** (Delta: **-0.17 pp**)
+    * *Average Action (Periphery Temperature):* **$270.11 → $285.72** (Delta: **+$15.61 | +5.78%**)
+    * *Core Composition Fluctuation (>1 trillion USD):* **no change in any session of the week**
+
+* **the NDX Star (Sun — 5-Session Balance):**
+    * *Price (Previous Friday Close → Friday Close):* **26311.48 → 27827.78 (+1516.30 pts | +5.76%)**
+    * *Weekly Range (Extremes):* **25729.53 — 27827.78 (Amplitude: 2098.25 pts)**
+    * *Cumulative Energy Flow (Weekly CVD):* **+213.38 M [euphoria]**
+
+* **the NQ Probe (Mercury — 5-Session Balance):**
+    * *Friday Close:* **28128.75** (This week, NQ trading transitioned to the March contract, therefore the weekly contract change is not provided.)
+    * *Cumulative Energy Flow (Weekly CVD):* **+141.31 K [euphoria]**
+
+* **the Dyson Sphere (QQQ — 5-Session Balance):**
+    * *Price (Previous Friday Close → Friday Close):* **640.45 → 677.80 (+37.35 USD | +5.83%)**
+    * *Weekly Range (Extremes):* **626.37 — 677.80 (Amplitude: 51.43 USD)**
+    * *Cumulative Population Flow (Weekly CVD):* **+8.02 M [euphoria]**
+
+* **Background Radiation (TICKQ — Weekly Market Breadth):**
+    * *Weekly Average Radiation (TICKQ SMA200):* **-102.40 [market breakdown]**
+    * *Weekly Radiation Range:* **Min -159.14 / Max -15.20**
+
+* **Gravitational Structure (Options — the Dyson Sphere (QQQ)):**
+    * *Implied Volatility (IV):* **20.17%** (Weekly Average: **25.86%** | Change since Monday: **-7.61 pp**)
+    * *Position Structure (Put/Call OI):* **1.11**
+
+---
+
+### Logbook: Gravitational Expansion and Mass Accretion in Euphoria Phase
+
+**1. Weekly Trajectory and Price Volatility (Session overview Monday–Friday)**
+During the past 5-session cycle, the NDX Central Star moved from a state of 26311.48 to 27827.78, representing an increase of 1516.30 pts (+5.76%). The trajectory was characterized by high oscillation amplitude (2098.25 pts), oscillating within a range from a low extreme of 25729.53 to a high extreme of 27827.78. the Dyson Sphere (QQQ) reflected this movement, evolving from the 640.45 level to 677.80 (+5.83%), with a weekly amplitude of 51.43 USD. The entire system transitioned from a compression phase to rapid thermal expansion.
+
+**2. Energy Balance and Cumulative Fuel (Weekly CVD and Volume)**
+The cumulative flow of aggressive volume across the entire system indicates a state of euphoria. CVD for the NDX Star was +213.38M, for the NQ Probe +141.31K, while the Dyson Sphere (QQQ) recorded a cumulative energy inflow at the level of +8.02M. These data confirm the dominance of demand and strong fuel accretion along the upward trajectory throughout the entire week.
+
+**3. Mass Evolution, Core Density, and Option Shields**
+The total mass of the system (T-Mass) increased from 36.89 trillion USD to 38.86 trillion USD (+5.33%). Core density showed a slight fluctuation, dropping from 65.07% to 64.90% (-0.17 pp), while the "Core Composition Fluctuation" line indicates no changes in the composition of Class 0 objects in any session of the week. Average action increased by 5.78% ($285.72). In the area of option shields, significant volatility compression was noted — the weekly average IV was 25.86%, however, at the moment of cycle closure, it fell to 20.17% (a change of -7.61 pp since Monday). The Put/Call OI indicator stabilized at the 1.11 level. Background Radiation TICKQ (SMA200) remains in a deep deficit zone at the level of -102.40.
+
+**Quantum Verdict:**
+The system is in a state of strong mass accretion and price expansion, driven by cumulative, aggressive volume. Despite low TICKQ radiation, the physics of the system is dominated by rising energy and the compression of implied volatility.
+
+**Status:** EXTERNAL OBSERVATION. Shields active.
+
+**End of log.**
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Quantum Market Cosmology: Logbook",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Algorithmic Trading, Order Flow Cosmology, Market Microstructure, macro, weekly-report"
+}
+</script>
+
+
+---
+
 ## Log #0257: SESSION REPORT 2026-12-18: NDX 27827.78 (+1.56%)
 
 Date: 2026-12-18 22:04
@@ -1471,28 +1557,5 @@ URL: https://heniu.blog/en/posts/log-0243/
   "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
 }
 </script>
-
-
----
-
-## Fundamentals #0103: Marvell Technology: 3Q2027 results
-
-Date: 2026-12-02 13:48
-URL: https://heniu.blog/en/f-log/flog-2026-12-02-0103/
-
-
-Marvell Technology (MRVL) revenue increased by 52.1% year over year in the third quarter of fiscal year 2027 to 3.16 billion USD, while net income fell by 63.5% year over year to 693.10 million USD.
-
-### Quarterly results
-
-Operating income was 643.90 million USD compared to 357.80 million USD a year earlier (+80.0% year over year). Earnings per share was 0.75 USD compared to 2.20 USD a year earlier (−65.9% year over year), and adjusted earnings per share was 1.11 USD compared to 0.76 USD a year earlier (+46.1% year over year). In the Data center segment, revenue was 2.65 billion USD compared to 1.52 billion USD a year earlier (+74.6% year over year), while in the Communications and other segment, it was 504.80 million USD compared to 556.60 million USD a year earlier (−9.3% year over year).
-
-### Company guidance
-
-The company forecasts revenue in the range of 3.705 billion USD – 4.095 billion USD and adjusted earnings per share at the level of 1.38–1.56 USD in the fourth quarter of fiscal year 2027. The company also expects earnings per share (GAAP) to be 0.80–0.98 USD, gross margin (GAAP) to be in the range of 55.3% – 56.3%, and adjusted gross margin to be 59.0% – 60.0%.
-
-### Management commentary
-
-Management emphasized that connectivity is a key factor in improving AI performance, from which the company is well-positioned to benefit. According to management, demand for interconnect and switching solutions has accelerated, especially in scale-up applications, where the largest customers are migrating to Ethernet-based architectures. Management noted that despite concerns regarding the sustainability of AI demand, they see the opposite phenomenon, which is reflected in the upward revision of plans. According to management, customers and partners support the planned merger with Lumentum, and confidence in achieving the benefits of this merger has increased. Management also stated that based on secured contracts and confidence in sustained demand, the company is intensively securing additional manufacturing capacity.
 
 
