@@ -7,6 +7,29 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0118: Adobe: 4Q2026 results
+
+Date: 2026-12-20 11:17
+URL: https://heniu.blog/en/f-log/flog-2026-12-20-0118/
+
+
+Adobe (ADBE) revenue grew 10.8% year over year to 6.87 billion USD, and earnings per share grew 7.9% year over year to 4.80 USD.
+
+### Quarterly results
+
+Operating income was 2.42 billion USD compared to 2.26 billion USD a year earlier (+6.9% year over year), and net income reached 1.87 billion USD compared to 1.86 billion USD a year earlier (+0.5% year over year). Adjusted earnings per share was 6.38 USD compared to 5.50 USD a year earlier (+16.0% year over year). In the Subscription segment, revenue was 6.68 billion USD compared to 5.99 billion USD a year earlier (+11.5% year over year), while in the Product segment, revenue was 87.00 million USD compared to 74.00 million USD a year earlier (+17.6% year over year). In the Services and other segment, revenue was 104.00 million USD compared to 131.00 million USD a year earlier (−20.6% year over year).
+
+### Company guidance
+
+The company expects revenue in the first quarter of fiscal year 2027 to be at the level of 7.30 billion USD – 7.35 billion USD and for the full fiscal year 2027 in the range of 27.90 billion USD – 28.10 billion USD. The company forecasts adjusted earnings per share in the first quarter of fiscal year 2027 at the level of 7.30–7.35 USD and for the full fiscal year 2027 in the range of 28.00–28.20 USD.
+
+### Management commentary
+
+Management emphasized the opportunity to become a global leader in the areas of creativity, productivity, and customer experience management in the era of agentic artificial intelligence. According to management, recurring revenue growth was lower than expected due to the level of individual customer acquisition and the scale of corporate contract expansions. Management indicated that customers are looking for agentic software that combines the ease of use of AI with reliability and security. According to management, the company's trusted and connected approach serves as a differentiator in the face of increasing use of AI-based tools. Management expressed conviction that the adopted strategy will ensure the next phase of profitable growth.
+
+
+---
+
 ## Log #0258: Gravitational Expansion and Mass Accretion in the Euphoria Phase
 
 Date: 2026-12-20 09:00
@@ -1479,83 +1502,5 @@ URL: https://heniu.blog/en/f-log/flog-2026-12-03-0104/
 
 
 Insiders of Nasdaq-100 companies sold shares for 118.0 million USD, including 78.6 million USD from 10b5-1 plans; market purchases amounted to 0. The largest sale was reported by Palo Alto Networks (PANW) insiders in the amount of 38.2 million USD, and the second largest sale concerned Gilead Sciences (GILD) insiders and amounted to 35.5 million USD.
-
-
----
-
-## Log #0243: Session summary 2026-12-02: NDX 27367.31 (-0.57%)
-
-Date: 2026-12-02 22:04
-URL: https://heniu.blog/en/posts/log-0243/
-
-
-**Session date:** 2026-12-02
-
-> *Session close 2026-12-02: NDX 27367.31 (-0.57%), NQ 27384.50 (-0.65%), QQQ 666.24 (-0.57%).*
-
----
-
-### Session overview
-
-**Opening and main move of the day.** The session started at 9:30 ET (15:30 PL) at the level of 27374.31 pts. In the first 30 minutes until 10:00 ET (16:00 PL), the NDX index rose by 22.03 pts to 27396.34 pts. The session maximum was 27509.39 pts at 9:56 ET (15:56 PL), and the minimum was 27207.01 pts at 10:25 ET (16:25 PL). The close at 27367.31 pts is 142.08 pts below the maximum and 160.30 pts above the minimum.
-
-**Flows and market breadth.** Cumulative flow (CVD) for NDX, NQ, and QQQ was negative, indicating a consistent direction across all three instruments. Market breadth (TICKQ) at the close was 113.00, while the SMA200 average was 56.09. The share of companies with a capitalization above 1 trillion USD in the basket was 68.50%.
-
-**End of session, options, and companies.** In the last hour of the session from 15:00 ET (21:00 PL) to the close at 16:00 ET (22:00 PL), the NDX index fell by 100.74 pts. The MOC Anomaly at the close was -31.10 M. Implied volatility (IV) for options on QQQ was 23.26%, and the put/call ratio was 1.17.
-
-**Day's balance.** The Nasdaq-100 index closed with a result of -0.57%.
-
----
-
-### Closing Telemetry
-
-* **Nasdaq-100 index (NDX):** close **27367.31 (-0.57%)**
-    * Cumulative flow (CVD): **−120,11 M [panic]**
-    * MOC Anomaly: **-31,10 M**
-    * Average Daily Range (ADR) utilization: **44.40%**
-    * Drawdown from Heniu's peak / highest close: **-12.36%** (highest close: **31226.82**, 2026-10-06)
-
-* **NQ futures contract:** close **27384.50 (-0.65%)**
-    * Cumulative flow (CVD): **−29,04 K [sell-off]**
-    * Average Daily Range (ADR) utilization: **31.94%**
-
-* **QQQ ETF:** close **666.24 (-0.57%)**
-    * Cumulative flow (CVD): **−876,01 K [supply test]**
-    * Average Daily Range (ADR) utilization: **43.38%**
-
-* **Market breadth (TICKQ):** reading at close **113.00 [accumulation]**
-    * 200-reading average (SMA200): **56.09 [market flare]**
-
-* **Options on QQQ:**
-    * Implied volatility (IV): **23.26%**
-    * Put/call ratio (open interest, OI): **1.17**
-
-* **Nasdaq-100 basket:**
-    * Total capitalization: **38.85 trillion USD** (change from previous close: **-0.11 trillion USD**)
-    * Share of companies above 1 trillion USD in basket capitalization: **68.50%** (change: **-0.15 pp**)
-    * Average share price in the basket: **$277.72** (change: **$-1.37**)
-    * Changes in the group of companies above 1 trillion USD: **no change**
-
----
-
-[See this day as a Cosmic Tale →](/en/kosmiczna-opowiesc/opowiesc-0243/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Nasdaq-100 session summary 2026-12-02",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 

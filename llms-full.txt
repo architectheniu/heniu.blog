@@ -7,6 +7,29 @@ Sekcje: M15 (dawniej T-Log, /t-log/), H1 (dawniej H-Log, /h-log/), Fundamenty (d
 
 ---
 
+## Fundamenty #0118: Adobe: wyniki za 4Q2026
+
+Data: 2026-12-20 11:17
+Adres: https://heniu.blog/f-log/flog-2026-12-20-0118/
+
+
+Przychody Adobe (ADBE) wzrosły w kwartale o 10,8% r/r do 6,87 mld USD, a zysk na akcję wzrósł o 7,9% r/r do 4,80 USD.
+
+### Wyniki kwartału
+
+Zysk operacyjny wyniósł 2,42 mld USD wobec 2,26 mld USD rok wcześniej (+6,9% r/r), a zysk netto osiągnął 1,87 mld USD wobec 1,86 mld USD rok wcześniej (+0,5% r/r). Skorygowany zysk na akcję wyniósł 6,38 USD wobec 5,50 USD rok wcześniej (+16,0% r/r). W segmencie Subscription przychody wyniosły 6,68 mld USD wobec 5,99 mld USD rok wcześniej (+11,5% r/r), natomiast w segmencie Product wyniosły 87,00 mln USD wobec 74,00 mln USD rok wcześniej (+17,6% r/r). W segmencie Services and other przychody wyniosły 104,00 mln USD wobec 131,00 mln USD rok wcześniej (−20,6% r/r).
+
+### Prognoza spółki
+
+Spółka spodziewa się przychodów w I kwartale roku obrotowego 2027 na poziomie 7,30 mld USD – 7,35 USD oraz w całym roku obrotowym 2027 w przedziale 27,90 mld USD – 28,10 mld USD. Spółka prognozuje skorygowany zysk na akcję w I kwartale roku obrotowego 2027 na poziomie 7,30–7,35 USD oraz w całym roku obrotowym 2027 w przedziale 28,00–28,20 USD.
+
+### Co mówi zarząd
+
+Zarząd podkreślał szansę na zostanie globalnym liderem w obszarze kreatywności, produktywności i zarządzania doświadczeniem klienta w erze agentowej sztucznej inteligencji. Według zarządu wzrost przychodów powtarzalnych był niższy od oczekiwań ze względu na poziom pozyskiwania klientów indywidualnych oraz skalę rozszerzeń umów korporacyjnych. Zarząd wskazywał, że klienci poszukują oprogramowania agentowego łączącego łatwość użycia AI z niezawodnością i bezpieczeństwem. Według zarządu zaufane i połączone podejście spółki stanowi wyróżnik oferty w obliczu rosnącego wykorzystania narzędzi opartych na AI. Zarząd wyraził przekonanie, że przyjęta strategia zapewni kolejną fazę rentownego wzrostu.
+
+
+---
+
 ## Log #0258: Ekspansja Grawitacyjna i Akrecja Masy w Fazie Euforii
 
 Data: 2026-12-20 09:00
@@ -1479,83 +1502,5 @@ Adres: https://heniu.blog/f-log/flog-2026-12-03-0104/
 
 
 Insiderzy spółek z Nasdaq-100 sprzedali akcje za 118,0 mln USD, w tym 78,6 mln USD z planów 10b5-1; zakupy na rynku wyniosły 0. Największą sprzedaż zgłosili insiderzy Palo Alto Networks (PANW) w wysokości 38,2 mln USD, a druga największa sprzedaż dotyczyła insiderów Gilead Sciences (GILD) i wyniosła 35,5 mln USD.
-
-
----
-
-## Log #0243: Podsumowanie sesji 2026-12-02: NDX 27367.31 (-0.57%)
-
-Data: 2026-12-02 22:04
-Adres: https://heniu.blog/posts/log-0243/
-
-
-**Data sesji:** 2026-12-02
-
-> *Zamknięcie sesji 2026-12-02: NDX 27367.31 (-0.57%), NQ 27384.50 (-0.65%), QQQ 666.24 (-0.57%).*
-
----
-
-### Przebieg sesji
-
-**Otwarcie i główny ruch dnia.** Sesja rozpoczęła się o 9:30 ET (15:30 PL) na poziomie 27374.31 pkt. W pierwszych 30 minutach do 10:00 ET (16:00 PL) indeks NDX wzrósł o 22.03 pkt do 27396.34 pkt. Maksimum sesji wyniosło 27509.39 pkt o 9:56 ET (15:56 PL), a minimum 27207.01 pkt o 10:25 ET (16:25 PL). Zamknięcie na poziomie 27367.31 pkt znajduje się 142.08 pkt poniżej maksimum i 160.30 pkt powyżej minimum.
-
-**Przepływy i szerokość rynku.** Skumulowany przepływ (CVD) dla NDX, NQ oraz QQQ był ujemny, co oznacza zgodny kierunek na wszystkich trzech instrumentach. Szerokość rynku TICKQ na zamknięciu wyniosła 113.00, podczas gdy średnia SMA200 wynosiła 56.09. Udział spółek o kapitalizacji powyżej 1 bln USD w koszyku wyniósł 68.50%.
-
-**Końcówka sesji, opcje i spółki.** W ostatniej godzinie sesji od 15:00 ET (21:00 PL) do zamknięcia o 16:00 ET (22:00 PL) indeks NDX spadł o 100.74 pkt. Anomalia na zamknięciu (MOC) wyniosła -31.10 M. Zmienność implikowana (IV) dla opcji na QQQ wyniosła 23.26%, a stosunek put/call wynosił 1.17.
-
-**Bilans dnia.** Indeks Nasdaq-100 zamknął się z wynikiem -0.57%.
-
----
-
-### Telemetria Zamknięcia
-
-* **Indeks Nasdaq-100 (NDX):** zamknięcie **27367.31 (-0.57%)**
-    * Przepływ skumulowany (CVD): **−120,11 M [panika]**
-    * Anomalia na zamknięciu (MOC): **-31,10 M**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **44.40%**
-    * Zejście od najwyższego zamknięcia zapisanego przez Henia: **-12.36%** (najwyższe zamknięcie: **31226.82**, 2026-10-06)
-
-* **Kontrakt terminowy NQ:** zamknięcie **27384.50 (-0.65%)**
-    * Przepływ skumulowany (CVD): **−29,04 K [wyprzedaż]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **31.94%**
-
-* **ETF QQQ:** zamknięcie **666.24 (-0.57%)**
-    * Przepływ skumulowany (CVD): **−876,01 K [test podaży]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **43.38%**
-
-* **Szerokość rynku (TICKQ):** odczyt na zamknięciu **113.00 [akumulacja]**
-    * Średnia 200 odczytów (SMA200): **56.09 [wystrzał rynku]**
-
-* **Opcje na QQQ:**
-    * Zmienność implikowana (IV): **23.26%**
-    * Stosunek put/call (otwarte pozycje, OI): **1.17**
-
-* **Koszyk Nasdaq-100:**
-    * Łączna kapitalizacja: **38.85 bln USD** (zmiana od poprzedniego zamknięcia: **-0.11 bln USD**)
-    * Udział spółek powyżej 1 bln USD w kapitalizacji koszyka: **68.50%** (zmiana: **-0.15 pkt proc.**)
-    * Średnia cena akcji w koszyku: **$277.72** (zmiana: **$-1.37**)
-    * Zmiany w grupie spółek powyżej 1 bln USD: **bez zmian**
-
----
-
-[Zobacz ten dzień jako Kosmiczną opowieść →](/kosmiczna-opowiesc/opowiesc-0243/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Podsumowanie sesji Nasdaq-100 2026-12-02",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 
