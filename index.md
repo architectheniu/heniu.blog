@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [Log #0258: Ekspansja Grawitacyjna i Akrecja Masy w Fazie Euforii](https://heniu.blog/posts/log-0258/index.md) (2026-12-20)
 - [H1: 2026-12-18](https://heniu.blog/h-log/hlog-2026-12-18/index.md) (2026-12-18)
 - [M15: 2026-12-18](https://heniu.blog/t-log/tlog-2026-12-18/index.md) (2026-12-18)
 - [Log #0257: Podsumowanie sesji 2026-12-18: NDX 27827.78 (+1.56%)](https://heniu.blog/posts/log-0257/index.md) (2026-12-18)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Log #0245: Podsumowanie sesji 2026-12-04: NDX 26895.92 (-2.59%)](https://heniu.blog/posts/log-0245/index.md) (2026-12-04)
 - [Fundamenty #0105: Zgłoszenia spółek: Alnylam Pharmaceuticals, Cintas; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-04-0105/index.md) (2026-12-04)
 - [H1: 2026-12-03](https://heniu.blog/h-log/hlog-2026-12-03/index.md) (2026-12-03)
-- [M15: 2026-12-03](https://heniu.blog/t-log/tlog-2026-12-03/index.md) (2026-12-03)
 
