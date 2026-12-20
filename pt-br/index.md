@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [M15: 2026-12-21](https://heniu.blog/pt-br/t-log/tlog-2026-12-21/index.md) (2026-12-21)
 - [H1: 2026-12-21](https://heniu.blog/pt-br/h-log/hlog-2026-12-21/index.md) (2026-12-21)
 - [Fundamentos #0119: Broadcom: resultados do 4Q2026](https://heniu.blog/pt-br/f-log/flog-2026-12-20-0119/index.md) (2026-12-20)
 - [Fundamentos #0118: Adobe: resultados do 4Q2026](https://heniu.blog/pt-br/f-log/flog-2026-12-20-0118/index.md) (2026-12-20)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [Fundamentos #0106: Notificações de empresas: Space Exploration Technologies, Amazon.com, Tesla; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-07-0106/index.md) (2026-12-07)
 - [Log #0246: Redução de Massa e Flutuação de Densidade do Núcleo](https://heniu.blog/pt-br/posts/log-0246/index.md) (2026-12-06)
 - [H1: 2026-12-04](https://heniu.blog/pt-br/h-log/hlog-2026-12-04/index.md) (2026-12-04)
-- [M15: 2026-12-04](https://heniu.blog/pt-br/t-log/tlog-2026-12-04/index.md) (2026-12-04)
 
