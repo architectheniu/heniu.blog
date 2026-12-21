@@ -1,6 +1,6 @@
 # H1: 2026-12-21
 
-Data: 2026-12-21 09:08
+Data: 2026-12-21 10:09
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.21 [PT-BR]</h1>
+<h3>📈 [2026-12-21 10:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação nos contratos e índices:</strong> Os contratos NQ estão sendo negociados ao preço de 28295.75 (+0.63%) com fluxo CVD positivo no nível de 7,97 K, o que indica um teste de demanda na sessão de futuros. O Índice NDX (no fechamento da sessão à vista (Spot)) está no nível de 27827.78 (+1.53%), no entanto, foi registrada uma forte distribuição nele (CVD NDX: −342,97 M). O ETF QQQ fechou a sessão no nível de 677.80 (-0.17%) com fluxo positivo de 5,15 M.</li>
+<li><strong>Indicador de direção de fluxo:</strong> O sentimento agregado do fluxo de capital é de -20, o que significa a predominância de distribuição e a saída de capital do mercado.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 20.79%, e a relação Put/Call (PCR) é de 0.93. Com um volume de opções de 9,726,629, o mercado precifica o alcance esperado do movimento no intervalo de 672.72 a 683.08. O nível de PCR sugere uma estrutura de hedge neutra a levemente otimista.</li>
+<li><strong>Níveis técnicos:</strong> O NDX encontra-se atualmente próximo ao pico do swing de 18.12 (27832.91). A resistência mais próxima (nó de volume) está na zona de 27920–27940 (0.5% do volume). O suporte próximo está na zona de 27770–27790 (0.7% do volume). O recuo atual é classificado como comum, de caráter raso em comparação com correções históricas.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-21 10:07</p>
 <h3>📈 [2026-12-21 09:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>A sessão de futuros</strong></p>
