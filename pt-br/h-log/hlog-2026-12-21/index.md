@@ -1,6 +1,6 @@
 # H1: 2026-12-21
 
-Data: 2026-12-21 11:08
+Data: 2026-12-21 12:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.21 [PT-BR]</h1>
+<h3>📈 [2026-12-21 12:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação nos contratos e no mercado à vista:</strong> Atualmente está ocorrendo a sessão de futuros. Os contratos NQ estão sendo negociados em 28283.25 (+0.58%) com fluxo CVD positivo (7,96 K), o que indica um teste de demanda. Foi observada uma divergência significativa: apesar do aumento de preço do NDX de 1.53%, o fluxo CVD acumulado neste índice é de -342,97 mi, o que indica uma forte pressão de venda no mercado à vista.</li>
+<li><strong>Sentimento e fluxos:</strong> O indicador de direção agregado de fluxos é de -20, o que significa uma predominância de distribuição de capital. Existe uma forte divergência entre o aumento do preço dos contratos NQ e o fluxo negativo no NDX e QQQ.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 20.79%. Com a razão Put/Call Volume em 0.93 e um volume de 9,726,629, o mercado precifica o alcance esperado do movimento no intervalo de 672.72 a 683.08. O nível de PCR sugere um equilíbrio próximo entre as proteções de venda (puts) e de compra (calls).</li>
+<li><strong>Níveis técnicos:</strong> O NDX encontra-se próximo ao pico do swing do dia 18.12 (27832.91). A zona de suporte mais próxima (nó de volume) está no intervalo de 27770–27790 (0.7% do volume), enquanto a resistência está na zona de 27920–27940 (0.5% do volume). O recuo atual tem o caráter de um movimento corretivo comum.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-21 12:07</p>
 <h3>📈 [2026-12-21 11:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
