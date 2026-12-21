@@ -1,6 +1,6 @@
 # M15: 2026-12-21
 
-Data: 2026-12-21 21:59
+Data: 2026-12-21 22:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.21</h1>
+<h3>⏱️ [2026-12-21 22:29] · Kontrakty terminowe (poza sesją regularną)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>28173.75</strong> (+0.20%; od poprzedniego wpisu +0.00 pkt, +0.00%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>48.03%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>-39</strong> [test podaży] (od poprzedniego wpisu -12.94 K) · wskaźnik kierunku <strong>5</strong> (skala ±100; -55)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej we wtorek o 15:30 czasu polskiego.</li>
+</ul>
+<p>Jednocześnie odnotowano spadek wartości CVD oraz ujemny wskaźnik kierunku, co wskazuje na testowanie podaży.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 22:00 nagły przepływ NQ w dół; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-21 21:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27887.84</strong> (+0.21%; od poprzedniego wpisu +61.90 pkt) · NQ <strong>28173.75</strong> (+0.20%; +50.50 pkt) · QQQ <strong>677.77 USD</strong> (-0.02%)</li>

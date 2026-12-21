@@ -6,8 +6,8 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
-- [Log #0259: SESSION REPORT 2026-12-21: NDX 27894.48 (+0.25%)](https://heniu.blog/en/posts/log-0259/index.md) (2026-12-21)
 - [M15: 2026-12-21](https://heniu.blog/en/t-log/tlog-2026-12-21/index.md) (2026-12-21)
+- [Log #0259: SESSION REPORT 2026-12-21: NDX 27894.48 (+0.25%)](https://heniu.blog/en/posts/log-0259/index.md) (2026-12-21)
 - [H1: 2026-12-21](https://heniu.blog/en/h-log/hlog-2026-12-21/index.md) (2026-12-21)
 - [Fundamentals #0120: Company filings: Micron Technology, KLA, Copart and others; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-21-0120/index.md) (2026-12-21)
 - [Fundamentals #0119: Broadcom: 4Q2026 results](https://heniu.blog/en/f-log/flog-2026-12-20-0119/index.md) (2026-12-20)
