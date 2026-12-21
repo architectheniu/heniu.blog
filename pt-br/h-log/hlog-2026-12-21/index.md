@@ -1,6 +1,6 @@
 # H1: 2026-12-21
 
-Data: 2026-12-21 15:08
+Data: 2026-12-21 16:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.21 [PT-BR]</h1>
+<h3>📈 [2026-12-21 16:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Análise de fluxos e preço:</strong> O Índice NDX registra uma queda de -0.43% (27708.08), no entanto, com o fluxo acumulado (CVD) no nível de 76,5 mi de ações, observa-se uma forte divergência entre preço e volume, o que sugere uma absorção passiva de demanda no mercado à vista. Simultaneamente, o contrato NQ (-0.40%, CVD -2,27 K) e o ETF QQQ (-0.63%, CVD -187,95 K) exibem um teste de oferta. O indicador de direção dos fluxos é 45, o que indica uma vantagem moderada na entrada de capital.</li>
+<li><strong>Amplitude de mercado e sentimento:</strong> O indicador TICKQ é -346.00, o que, com a média SMA200 no nível de -25.84, indica uma forte pressão de venda na amplitude de mercado de ações da Nasdaq.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 21.19%, e o Put/Call Volume Ratio no nível de 1.00 indica um sentimento equilibrado entre os participantes do mercado. O alcance de movimento esperado pelo mercado para o QQQ situa-se no intervalo de 670.48 a 683.00 com volume de opções de 822,612.</li>
+<li><strong>Níveis técnicos:</strong> O Recuo desde o pico de 18.12 (27832.91) atual é de -0.45% (-125 pts), o que classifica a correção atual como um recuo comum, significativamente mais raso do que as correções anteriores no ciclo atual. A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 27680–27700, enquanto a zona de resistência é 27770–27790.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-21 16:07</p>
 <h3>📈 [2026-12-21 15:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
