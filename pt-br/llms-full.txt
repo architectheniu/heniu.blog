@@ -7,6 +7,85 @@ Seções: M15 (antes T-Log, /t-log/), H1 (antes H-Log, /h-log/), Fundamentos (an
 
 ---
 
+## Log #0259: Resumo da sessão 2026-12-21: NDX 27894.48 (+0.25%)
+
+Data: 2026-12-21 22:04
+Endereço: https://heniu.blog/pt-br/posts/log-0259/
+
+
+**Data da sessão:** 2026-12-21
+
+> *Fechamento da sessão 2026-12-21: NDX 27894.48 (+0.25%), NQ 28192.00 (+0.26%), QQQ 678.04 (+0.02%).*
+
+---
+
+### Visão geral da sessão
+
+**Abertura e movimento principal do dia.** A sessão começou às 9:30 ET (15:30 PL) no nível de 27916.17 pts para o NDX e 28228.00 pts para o NQ. Nos primeiros 30 minutos até as 10:00 ET (16:00 PL), o NDX caiu 183.28 pts para 27732.89, e o NQ caiu 201.75 pts para 28026.25. O máximo da sessão foi registrado às 9:32 ET (15:32 PL) no nível de 28035.08 para o NDX e 28321.25 para o NQ, enquanto o mínimo ocorreu às 10:08 ET (16:08 PL) no nível de 27684.70 para o NDX e 27975.25 para o NQ. O fechamento no nível de 27894.48 pts está 140.60 pts abaixo do máximo e 209.78 pts acima do mínimo.
+
+**Fluxos e amplitude de mercado.** A direção do fluxo acumulado (CVD) foi positiva para NDX, NQ e QQQ, o que significa a convergência de direções nesses instrumentos. A amplitude de mercado (TICKQ) no fechamento foi de -49.00, o que é um teste de oferta, enquanto a média de 200 leituras SMA200 era de 12.03, o que é um teste de demanda. Empresas acima de 1 trilhão de USD representaram 66.74% da capitalização da cesta.
+
+**Final da sessão, opções e empresas.** Na última hora da sessão, a partir das 15:00 ET (21:00 PL), o NDX subiu 85.09 pts para o nível de 27894.48. A Anomalia MOC no fechamento foi de -32,60 M. A volatilidade implícita IV para as opções sobre QQQ era de 19.75%, e a relação put/call (OI) foi de 1.23. A empresa MU realizou registro ou emissão de valores mobiliários.
+
+**Balanço do dia.** O Índice Nasdaq-100 fechou com resultado de +0.25%.
+
+---
+
+### Telemetria de Fechamento
+
+* **Índice Nasdaq-100 (NDX):** fechamento **27894.48 (+0.25%)**
+    * Fluxo acumulado (CVD): **1,95 M [teste de demanda]**
+    * Anomalia no fechamento (MOC): **-32,60 M**
+    * Utilização da amplitude média diária (ADR): **65.09%**
+    * Recuo desde o maior fechamento registrado pelo Heniu: **-10.67%** (maior fechamento: **31226.82**, 2026-10-06)
+
+* **Contrato futuro NQ:** fechamento **28192.00 (+0.26%)**
+    * Fluxo acumulado (CVD): **1,57 K [teste de demanda]**
+    * Utilização da amplitude média diária (ADR): **48.03%**
+
+* **ETF QQQ:** fechamento **678.04 (+0.02%)**
+    * Fluxo acumulado (CVD): **37,75 K [teste de demanda]**
+    * Utilização da amplitude média diária (ADR): **64.03%**
+
+* **Amplitude de mercado (TICKQ):** leitura no fechamento **-49.00 [teste de oferta]**
+    * Média de 200 leituras (SMA200): **12.03 [teste de demanda]**
+
+* **Opções sobre QQQ:**
+    * Volatilidade implícita (IV): **19.75%**
+    * Relação put/call (posições abertas, OI): **1.23**
+
+* **Cesta Nasdaq-100:**
+    * Capitalização total: **41.25 tri USD** (mudança desde o fechamento anterior: **[SEM DADOS]**)
+    * Participação de empresas acima de 1 trilhão de USD na capitalização da cesta: **66.74%** (mudança: **[SEM DADOS]**)
+    * Preço médio das ações na cesta: **$287.67** (mudança: **[SEM DADOS]**)
+    * Mudanças no grupo de empresas acima de 1 trilhão de USD: **[SEM DADOS]**
+    * Mudança na composição do índice: **entraram: ANT, GM, HLT, KMB, MDLN; saíram: ALNY, CRWV, DXCM, MCHP, ODFL**. A cesta com a nova composição tem uma capitalização total diferente mesmo sem movimento de preços, por isso não informamos suas mudanças desde o fechamento anterior.
+
+---
+
+[Veja este dia como um Conto Cósmico →](/pt-br/kosmiczna-opowiesc/opowiesc-0259/)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Resumo da sessão Nasdaq-100 2026-12-21",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
+}
+</script>
+
+
+---
+
 ## Fundamentos #0120: Relatórios de empresas: Micron Technology, KLA, Copart e outras; transações de insiders
 
 Data: 2026-12-21 10:11
@@ -1450,20 +1529,5 @@ Endereço: https://heniu.blog/pt-br/posts/log-0245/
   "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
 }
 </script>
-
-
----
-
-## Fundamentos #0105: Relatórios de empresas: Alnylam Pharmaceuticals, Cintas; transações de insiders
-
-Data: 2026-12-04 10:11
-Endereço: https://heniu.blog/pt-br/f-log/flog-2026-12-04-0105/
-
-
-Alnylam Pharmaceuticals (ALNY): 8-K: 5.02 mudanças na diretoria/conselho (Documento: 8-K 5.02; Data de submissão (horário dos EUA): 3.12; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: presidente (President); tipo de mudança: saída (renúncia); data: 14.12.2026; pessoas: Alisha A. Alaimo; sucessor: não indicado; citação (EN): „Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers On December 3, 2026, Alnylam Pharmaceuticals, Inc. (the “Company”) announced that the Board of Directors of the Company appointed Alisha A. Alaimo as Executive Vice…”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1178670/000117867026000095/0001178670-26-000095-index.htm).
-
-Cintas (CTAS): 8-K: 5.02 mudanças na diretoria/conselho (Documento: 8-K 5.02; Data de submissão (horário dos EUA): 3.12; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: membro do conselho de administração; tipo de mudança: saída (renúncia); data: 1.12.2026; pessoas: Matthew Flannery; sucessor: indicado no documento; citação (EN): „On December 1, 2026, the Board of Directors (the Board) of Cintas Corporation (the Company or Cintas), upon the recommendation of the Nominating and Corporate Governance Committee of the Board, expanded the Board from eight members to nine members and appointed Matthew Flannery to the Board, effective immediately.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/723254/000095010326018810/0000950103-26-018810-index.htm).
-
-Insiders em 3.12 venderam ações por 127,8 mi USD, incluindo 127,1 mi USD de planos 10b5-1; compras no mercado foram 0. A maior venda foi reportada pelos insiders da Airbnb (ABNB): 44,2 mi USD, a segunda: Astera Labs (ALAB): 41,5 mi USD.
 
 
