@@ -1,6 +1,6 @@
 # H1: 2026-12-21
 
-Data: 2026-12-21 03:07
+Data: 2026-12-21 04:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.21</h1>
+<h3>📈 [2026-12-21 04:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku i kontrakty NQ</strong>: Rynek znajduje się w sesji terminowej. Kontrakty NQ notowane są po cenie 28201.00 (+0.30%), przy skumulowanym przepływie (CVD) na poziomie 1,52 K, co wskazuje na testowanie popytu.</li>
+<li><strong>Analiza przepływów i sentymentu</strong>: Zbiorczy wskaźnik kierunku przepływów wynosi -20, co oznacza przewagę dystrybucji kapitału. Mimo wzrostu indeksu NDX o +1.53% na zamknięciu, odnotowano silną presję sprzedażową na rynku kasowym (CVD NDX = −342,97 M). Wskaźnik Put/Call Ratio dla opcji QQQ wynosi 0.93 przy wolumenie 9,726,629, co sugeruje zbliżenie się do neutralnych nastrojów z lekką przewagą opcji sprzedaży. Zmienność implikowana (IV) wynosi 20.79%, a oczekiwany przez rynek zasięg ruchu dla QQQ to przedział 672.72 – 683.08.</li>
+<li><strong>Poziomy techniczne</strong>: Indeks NDX znajduje się obecnie przy szczycie swingu z dnia 18.12 (27832.91). Bieżące cofnięcie jest klasyfikowane jako zwykłe, o charakterze płytkiej korekty.</li>
+<li><strong>Węzły wolumenu (Support/Resistance)</strong>:<ul>
+<li><strong>Opór</strong>: Strefa 27920–27940 (0.5% wolumenu, cena ostatnio 13.11).</li>
+<li><strong>Wsparcie</strong>: Strefa 27770–27790 (0.7% wolumenu, cena ostatnio 18.12).</li>
+<li><strong>Bliskie wsparcie</strong>: Obecna cena znajduje się w strefie węzła 27820–27840 (0.5% wolumenu).</li>
+</ul>
+</li>
+</ul>
+<p>Raport H-Log: 2026-12-21 04:07</p>
 <h3>📈 [2026-12-21 03:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
