@@ -1,6 +1,6 @@
 # M15: 2026-12-21
 
-Data: 2026-12-21 21:29
+Data: 2026-12-21 21:44
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.21 [PT-BR]</h1>
+<h3>⏱️ [2026-12-21 21:44] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27825.94</strong> (+0.00%; desde a entrada anterior -10.44 pts) · NQ <strong>28123.25</strong> (+0.01%; -7.75 pts) · QQQ <strong>676.48 USD</strong> (-0.21%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>130 M</strong> [euforia] · CVD NQ <strong>8.96 K</strong> [teste de demanda] (desde a entrada anterior -1.12 K) · CVD QQQ <strong>257.97 K</strong> [teste de demanda] · TICKQ <strong>-149</strong> [sell-off] · média SMA200 <strong>6.35</strong> [teste de demanda] (+0.93) · indicador de direção <strong>60</strong> (escala ±100; +0)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>41.21 trilhões de USD</strong> (desde a entrada anterior +0.05 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>66.7%</strong> (+0.0 p.p.) · preço médio das ações <strong>286.67 USD</strong> (-0.30 USD) · opções sobre QQQ: volatilidade implícita <strong>19.66%</strong>, put/call <strong>0.89</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> preço dentro da zona <strong>27820–27840</strong> · mais próxima abaixo do preço <strong>27770–27790</strong> (0.13% abaixo) · mais próxima acima do preço <strong>27920–27940</strong> (0.34% acima)</li>
+</ul>
+<p>O preço NQ reagiu a um fluxo repentino para cima após uma quebra anterior do suporte do ecossistema US100. Desde a entrada anterior, foi registrada uma queda no valor do CVD para NQ e um teste de demanda no nível QQQ.</p>
+<p><strong>Alarmes de fluxo desde a entrada anterior:</strong> 21:41 fluxo repentino de NQ para cima; ignição de fluxo NQ.</p>
 <h3>⏱️ [2026-12-21 21:29] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27836.38</strong> (+0.04%; desde a entrada anterior -23.57 pts) · NQ <strong>28131.00</strong> (+0.05%; -25.25 pts) · QQQ <strong>676.68 USD</strong> (-0.18%)</li>
