@@ -1,6 +1,6 @@
 # H1: 2026-12-21
 
-Data: 2026-12-21 10:09
+Data: 2026-12-21 11:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.21 [PT-BR]</h1>
+<h3>📈 [2026-12-21 11:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado e contratos futuros:</strong> A sessão de futuros está em andamento. Os contratos NQ estão sendo negociados no nível 28298.00 (+0.64%), com um fluxo acumulado (CVD) de 8,3 K, o que indica um teste de demanda.</li>
+<li><strong>Análise de fluxos e sentimento:</strong> O indicador de direção de fluxos agregado é de -20, o que significa uma predominância de distribuição de capital. Foi observada uma anomalia significativa no mercado à vista (Spot): apesar do aumento no preço do índice NDX de 1.53%, o fluxo acumulado (CVD) é de -342,97 M, o que demonstra uma forte pressão de venda nos componentes do índice.</li>
+<li><strong>Níveis técnicos e nós de volume:</strong> O índice NDX encontra-se atualmente próximo ao pico do swing de 18.12 (27832.91). A resistência mais próxima (nó de volume) está na zona 27920–27940 (0.5% de volume), enquanto o suporte mais próximo é a zona 27770–27790 (0.7% de volume). A correção atual é rasa em comparação com os movimentos históricos.</li>
+<li><strong>Mercado de opções:</strong> O volume de opções QQQ é de 9,726,629 com a volatilidade implícita (IV) no nível de 20.79%. O Put/Call Volume Ratio é de 0.93, o que sugere um equilíbrio próximo entre a demanda por proteção e por exposição de alta. O alcance de movimento esperado pelo mercado para QQQ está na faixa de 672.72 a 683.08.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-21 11:07</p>
 <h3>📈 [2026-12-21 10:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>

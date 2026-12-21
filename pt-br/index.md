@@ -6,9 +6,9 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [H1: 2026-12-21](https://heniu.blog/pt-br/h-log/hlog-2026-12-21/index.md) (2026-12-21)
 - [M15: 2026-12-21](https://heniu.blog/pt-br/t-log/tlog-2026-12-21/index.md) (2026-12-21)
 - [Fundamentos #0120: Relatórios de empresas: Micron Technology, KLA, Copart e outras; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-21-0120/index.md) (2026-12-21)
-- [H1: 2026-12-21](https://heniu.blog/pt-br/h-log/hlog-2026-12-21/index.md) (2026-12-21)
 - [Fundamentos #0119: Broadcom: resultados do 4Q2026](https://heniu.blog/pt-br/f-log/flog-2026-12-20-0119/index.md) (2026-12-20)
 - [Fundamentos #0118: Adobe: resultados do 4Q2026](https://heniu.blog/pt-br/f-log/flog-2026-12-20-0118/index.md) (2026-12-20)
 - [Log #0258: Expansão Gravitacional e Acreção de Massa na Fase de Euforia](https://heniu.blog/pt-br/posts/log-0258/index.md) (2026-12-20)
