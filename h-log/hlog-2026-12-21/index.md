@@ -1,6 +1,6 @@
 # H1: 2026-12-21
 
-Data: 2026-12-21 19:07
+Data: 2026-12-21 20:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.21</h1>
+<h3>📈 [2026-12-21 20:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa i przepływy:</strong> Indeks NDX notowany jest na poziomie 27793.59 (-0.12%), przy skumulowanym przepływie (CVD) wynoszącym 117,78 M. Mimo lekkiej przeceny, wysoki poziom CVD wskazuje na silną presję zakupową na rynku kasowym. Kontrakty NQ (28092.00, -0.09%) oraz ETF QQQ (675.64, -0.33%) wykazują testowanie popytu. Zbiorczy wskaźnik kierunku przepływów wynosi 48, co oznacza umiarkowaną przewagę napływu kapitału.</li>
+<li><strong>Szeroki rynek i sentyment:</strong> Wskaźnik TICKQ wynosi -254.00, co przy średniej SMA200 na poziomie -10.06 wskazuje na obecność presji podaży w szerokim rynku akcji Nasdaq.</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 19.84%, a stosunek wolumenu Put/Call (PCR) kształtuje się na poziomie 0.88. Przy wolumenie opcji 5,603,401, rynek pozycjonuje się w oczekiwaniu na ruch w przedziale 671.67 do 680.97 punktów dla QQQ.</li>
+<li><strong>Poziomy techniczne:</strong> Bieżące cofnięcie od szczytu z 18.12 (27832.91) wynosi -0.14% (-39 pkt), co klasyfikuje ruch jako zwykłe cofnięcie, znacznie płytsze od historycznych korekt. Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27770–27790. Strefa oporu znajduje się powyżej, w przedziale 27820–27840.</li>
+</ul>
+<p>Raport H-Log: 2026-12-21 20:07</p>
 <h3>📈 [2026-12-21 19:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
