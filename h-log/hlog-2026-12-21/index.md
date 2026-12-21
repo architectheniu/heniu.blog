@@ -1,6 +1,6 @@
 # H1: 2026-12-21
 
-Data: 2026-12-21 02:07
+Data: 2026-12-21 03:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.21</h1>
+<h3>📈 [2026-12-21 03:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja na kontraktach NQ:</strong> Kontrakty terminowe NQ notowane są przy cenie 28120.25 (+0.01%), przy skumulowanym przepływie CVD na poziomie 101, co wskazuje na testowanie popytu w obecnej sesji.</li>
+<li><strong>Dane z zamknięcia sesji regularnej:</strong> Indeks NDX zamknął się na poziomie 27827.78 (+1.53%), przy skumulowanym przepływie CVD wynoszącym -342,97 M, co odnotowano jako presję sprzedażową. ETF QQQ zamknął się przy cenie 677.80 (+1.57%) z dodatnim przepływem CVD rzędu 5,15 M.</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 20.79%, a stosunek wolumenu Put/Call to 0.93 przy całkowitym wolumenie opcji 9,726,629. Dane te sugerują zbliżoną równowagę między zabezpieczeniami a pozycjami wzrostowymi, z oczekiwanym przez rynek zakresem ruchu instrumentu QQQ w przedziale od 672.72 do 683.08.</li>
+<li><strong>Sentyment i poziomy techniczne:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi -20, co oznacza przewagę dystrybucji kapitału. Cena NDX znajduje się obecnie przy szczycie swingu z dnia 18.12 (27832.91). Najbliższy opór (węzeł wolumenu) znajduje się w strefie 27920–27940 (0.5% wolumenu), natomiast najbliższe wsparcie to strefa 27770–27790 (0.7% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-21 03:07</p>
 <h3>📈 [2026-12-21 02:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
