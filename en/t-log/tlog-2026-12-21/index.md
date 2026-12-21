@@ -1,6 +1,6 @@
 # M15: 2026-12-21
 
-Date: 2026-12-21 18:29
+Date: 2026-12-21 18:44
 URL: https://heniu.blog/en/t-log/tlog-2026-12-21/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.21 [EN]</h1>
+<h3>⏱️ [2026-12-21 18:44] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27829.22</strong> (+0.01%; since the previous entry +71.59 pts) · NQ <strong>28129.25</strong> (+0.04%; +72.00 pts) · QQQ <strong>676.54 USD</strong> (-0.20%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>125.76 M</strong> [euphoria] · CVD NQ <strong>5.46 K</strong> [demand test] (since the previous entry +6.04 K) · CVD QQQ <strong>365.38 K</strong> [demand test] · TICKQ <strong>13</strong> [demand test] · SMA200 average <strong>-18.12</strong> [supply test] (+2.21) · direction gauge <strong>48</strong> (±100 scale; -5)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>41.08 trillion USD</strong> (since the previous entry +0.06 trillion USD) · share of companies above 1 trillion USD <strong>66.8%</strong> (+0.0 pp) · average share price <strong>287.04 USD</strong> (+0.65 USD) · QQQ options: implied volatility <strong>20.19%</strong>, put/call <strong>0.89</strong></li>
+<li><strong>Volume zones from session profiles:</strong> price inside the zone <strong>27820–27840</strong> · nearest below the price <strong>27770–27790</strong> (0.14% lower) · nearest above the price <strong>27920–27940</strong> (0.33% higher)</li>
+</ul>
+<p>NQ price rose after breaking through a volume zone upwards, which influenced an increase in the CVD value for this instrument. Currently, the indices are in a volume zone, with resistance positioned closer to the current price than support.</p>
 <h3>⏱️ [2026-12-21 18:29] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27757.63</strong> (-0.25%; since the previous entry +48.51 pts) · NQ <strong>28057.25</strong> (-0.22%; +52.75 pts) · QQQ <strong>674.81 USD</strong> (-0.45%)</li>
