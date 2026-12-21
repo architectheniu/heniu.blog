@@ -1,6 +1,6 @@
 # H1: 2026-12-21
 
-Data: 2026-12-21 01:07
+Data: 2026-12-21 02:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.21</h1>
+<h3>📈 [2026-12-21 02:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja na kontraktach NQ:</strong> Kontrakty terminowe NQ notowane są przy cenie 28059.00 (-0.21%), wykazując test podaży przy skumulowanym przepływie CVD na poziomie -2,46 K. Rynek znajduje się w fazie testowania poziomów po zamknięciu sesji regularnej.</li>
+<li><strong>Dane z zamknięcia sesji kasowej:</strong> Indeks NDX zamknął się na poziomie 27827.78 (+1.53%), jednak odnotowano ekstremalną anomalię w przepływach: CVD NDX wyniosło -342,97 M akcji, co wskazuje na silną presję sprzedażową (panikę) mimo wzrostu ceny. ETF QQQ zamknął się przy 677.80 (+1.57%) z euforią w przepływach (CVD: 5,15 M).</li>
+<li><strong>Sentyment i opcje:</strong> Zbiorczy wskaźnik kierunku przepływów wynosi -40, co oznacza wyraźną przewagę dystrybucji kapitału. Na rynku opcji QQQ zmienność implikowana (IV) wynosi 20.79%, a stosunek Put/Call Volume Ratio kształtuje się na poziomie 0.93 przy wolumenie 9,726,629, co sugeruje neutralną postawę z lekkim nachyleniem w stronę zabezpieczeń spadkowych. Oczekiwany przez rynek zasięg ruchu dla QQQ to przedział 672.72 – 683.08.</li>
+<li><strong>Analiza techniczna i poziomy:</strong> NDX znajduje się obecnie przy szczycie swingu z 18.12 (27832.91). Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27770–27790 (0.7% wolumenu), natomiast opór (węzeł wolumenu) zlokalizowany jest powyżej, w strefie 27920–27940 (0.5% wolumenu). Bieżące cofnięcie ma charakter zwykłego cofnięcia w ramach trendu.</li>
+</ul>
+<p>Raport H-Log: 2026-12-21 02:07</p>
 <h3>📈 [2026-12-21 01:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
