@@ -1,6 +1,6 @@
 # M15: 2026-12-21
 
-Date: 2026-12-21 17:29
+Date: 2026-12-21 17:44
 URL: https://heniu.blog/en/t-log/tlog-2026-12-21/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.21 [EN]</h1>
+<h3>⏱️ [2026-12-21 17:44] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27720.01</strong> (-0.38%; since the previous entry -26.17 pts) · NQ <strong>28015.50</strong> (-0.37%; -28.50 pts) · QQQ <strong>673.80 USD</strong> (-0.60%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>118.48 M</strong> [euphoria] · CVD NQ <strong>-1.81 K</strong> [supply test] (since the previous entry -3.09 K) · CVD QQQ <strong>-227.88 K</strong> [supply test] · TICKQ <strong>-258</strong> [market breakdown] · SMA200 average <strong>-25.20</strong> [sell-off] (-2.68) · direction gauge <strong>45</strong> (±100 scale; -8)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>41.09 trillion USD</strong> (since the previous entry -0.13 trillion USD) · share of companies above 1 trillion USD <strong>66.8%</strong> (+0.0 pp) · average share price <strong>286.22 USD</strong> (-0.14 USD) · QQQ options: implied volatility <strong>20.62%</strong>, put/call <strong>0.87</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27680–27700</strong> (0.07% lower) · nearest above the price <strong>27770–27790</strong> (0.18% higher)</li>
+</ul>
+<p>The CVD flow for NQ decreased since the previous entry, which goes hand in hand with the decrease in the price of this index. The direction gauge also recorded a decrease.</p>
 <h3>⏱️ [2026-12-21 17:29] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27746.18</strong> (-0.29%; since the previous entry -35.87 pts) · NQ <strong>28044.00</strong> (-0.27%; -34.50 pts) · QQQ <strong>674.51 USD</strong> (-0.50%)</li>
