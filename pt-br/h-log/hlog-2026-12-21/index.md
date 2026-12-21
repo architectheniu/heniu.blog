@@ -1,6 +1,6 @@
 # H1: 2026-12-21
 
-Data: 2026-12-21 13:08
+Data: 2026-12-21 14:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.21 [PT-BR]</h1>
+<h3>📈 [2026-12-21 14:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado e contratos futuros:</strong> Atualmente, a sessão de futuros está em andamento. Os contratos NQ estão sendo negociados em 28266.75 (+0.53%) com o fluxo acumulado (CVD) em 7,66 K, o que indica um teste de demanda.</li>
+<li><strong>Análise de fluxo e sentimento:</strong> O indicador de direção agregado de fluxo é -20, o que significa uma predominância de distribuição de capital. Foi observada uma divergência significativa no mercado à vista (Spot): apesar do aumento do índice NDX de 1.53%, o fluxo acumulado (CVD) para NDX é de -342,97 M, o que demonstra uma forte pressão de venda.</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 20.79%, e a proporção Put/Call (PCR) está em 0.93 com um volume total de 9,726,629. Esses dados indicam uma estrutura de hedge neutra com uma leve predominância de posições compradas, com o intervalo de movimento de preço do QQQ esperado pelo mercado entre 672.72 e 683.08.</li>
+<li><strong>Níveis técnicos:</strong> O índice NDX encontra-se atualmente próximo ao pico do swing do dia 18.12 (27832.91). A zona de suporte mais próxima (nó de volume) está no intervalo de 27770–27790 (0.7% de volume). A resistência está localizada acima do preço, na zona de 27920–27940 (0.5% de volume). A correção atual é classificada como um recuo comum.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-21 14:07</p>
 <h3>📈 [2026-12-21 13:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>

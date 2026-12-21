@@ -1,6 +1,6 @@
 # H1: 2026-12-21
 
-Date: 2026-12-21 13:08
+Date: 2026-12-21 14:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-21/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.21 [EN]</h1>
+<h3>📈 [2026-12-21 14:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status and futures contracts:</strong> The futures session is currently underway. NQ contracts are trading at 28266.75 (+0.53%) with a cumulative flow (CVD) of 7.66 K, indicating a demand test.</li>
+<li><strong>Flow and sentiment analysis:</strong> The aggregate flow direction gauge is -20, signifying a dominance of capital distribution. A significant divergence was noted in the cash session: despite the NDX index rising by 1.53%, the cumulative flow (CVD) for NDX is -342.97 M, evidencing strong selling pressure.</li>
+<li><strong>QQQ options market:</strong> Implied volatility (IV) is 20.79%, and the Put/Call ratio (PCR) stands at 0.93 with a total volume of 9,726,629. This data indicates a neutral hedging structure with a slight edge toward long positions, with the market expecting a QQQ price movement range between 672.72 and 683.08.</li>
+<li><strong>Technical levels:</strong> The NDX index is currently near the swing high from 18.12 (27832.91). The nearest support zone (volume node) is in the 27770–27790 range (0.7% volume). Resistance is located above the price, in the 27920–27940 zone (0.5% volume). The current correction is classified as a standard pullback.</li>
+</ul>
+<p>H-Log Report: 2026-12-21 14:07</p>
 <h3>📈 [2026-12-21 13:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
