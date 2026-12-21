@@ -1,6 +1,6 @@
 # H1: 2026-12-21
 
-Data: 2026-12-21 18:07
+Data: 2026-12-21 19:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-21/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.21</h1>
+<h3>📈 [2026-12-21 19:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX znajduje się obecnie na poziomie 27800.44 (-0.09%), co stanowi cofnięcie od szczytu z dnia 18.12 (27832.91) o 32 punkty (-0.12%). Mimo spadku ceny, skumulowany przepływ (CVD) dla NDX wynosi 119,57 M, co wskazuje na silną presję kupującą na rynku kasowym. Kontrakty NQ (28098.25, -0.07%) oraz ETF QQQ (675.80, -0.31%) wykazują testowanie popytu przy niskich wartościach CVD (odpowiednio 4,96 K oraz 25,06 K). Wskaźnik kierunku przepływów wynosi 48, co oznacza umiarkowaną przewagę napływu kapitału.</li>
+<li><strong>Szeroki rynek i sentyment:</strong> Wskaźnik TICKQ wynosi -85.00, co przy średniej SMA200 na poziomie -18.38 wskazuje na silne, negatywne przesunięcie w strukturze szerokiego rynku Nasdaq.</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 20.09%, a stosunek Put/Call Volume to 0.87, co sugeruje lekką przewagę pozycji długich (call) w wolumenie opcyjnym (4,757,419). Oczekiwany przez rynek zasięg ruchu dla QQQ mieści się w przedziale 668.05 do 679.39.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27770–27790. Strefa oporu znajduje się powyżej, w przedziale 27820–27840. Bieżące cofnięcie jest klasyfikowane jako zwykłe cofnięcie, o charakterystyce płytszej niż historyczne korekty.</li>
+</ul>
+<p>Raport H-Log: 2026-12-21 19:07</p>
 <h3>📈 [2026-12-21 18:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
