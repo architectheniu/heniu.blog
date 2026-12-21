@@ -1,0 +1,18 @@
+# M15: 2026-12-22
+
+Date: 2026-12-22 00:29
+URL: https://heniu.blog/en/t-log/tlog-2026-12-22/
+Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+---
+
+
+<h1>T-LOG 2026.12.22 [EN]</h1>
+<h3>⏱️ [2026-12-22 00:29] · Futures (outside regular trading hours)</h3>
+<ul>
+<li><strong>NQ contract:</strong> <strong>28240.25</strong> (+0.22%; since the previous entry +68.00 pts, +0.24%) · share of the average daily range (ADR) used <strong>16.26%</strong></li>
+<li><strong>NQ flow:</strong> CVD <strong>2.29 K</strong> [demand test]</li>
+<li>NDX, QQQ, market breadth and the company basket return with the opening of the cash session at 15:30 Polish time.</li>
+</ul>
+<p>The NQ contract rose since the previous entry, and CVD flow indicates a demand test. A new volume zone appeared at a lower level, which provides support for the index.</p>
+

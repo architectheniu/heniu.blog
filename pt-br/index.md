@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [M15: 2026-12-22](https://heniu.blog/pt-br/t-log/tlog-2026-12-22/index.md) (2026-12-22)
 - [H1: 2026-12-22](https://heniu.blog/pt-br/h-log/hlog-2026-12-22/index.md) (2026-12-22)
 - [H1: 2026-12-21](https://heniu.blog/pt-br/h-log/hlog-2026-12-21/index.md) (2026-12-21)
 - [M15: 2026-12-21](https://heniu.blog/pt-br/t-log/tlog-2026-12-21/index.md) (2026-12-21)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [Fundamentos #0107: Relatórios de empresas: CoreWeave, Space Exploration Technologies, Tesla; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-08-0107/index.md) (2026-12-08)
 - [H1: 2026-12-07](https://heniu.blog/pt-br/h-log/hlog-2026-12-07/index.md) (2026-12-07)
 - [M15: 2026-12-07](https://heniu.blog/pt-br/t-log/tlog-2026-12-07/index.md) (2026-12-07)
-- [Log #0247: Resumo da sessão 2026-12-07: NDX 26453.67 (-1.64%)](https://heniu.blog/pt-br/posts/log-0247/index.md) (2026-12-07)
 

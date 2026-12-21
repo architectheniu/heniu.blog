@@ -1,0 +1,18 @@
+# M15: 2026-12-22
+
+Data: 2026-12-22 00:29
+Adres: https://heniu.blog/t-log/tlog-2026-12-22/
+Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+---
+
+
+<h1>T-LOG 2026.12.22</h1>
+<h3>⏱️ [2026-12-22 00:29] · Kontrakty terminowe (poza sesją regularną)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>28240.25</strong> (+0.22%; od poprzedniego wpisu +68.00 pkt, +0.24%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>16.26%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>2.29 K</strong> [test popytu]</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej o 15:30 czasu polskiego.</li>
+</ul>
+<p>Kontrakt NQ wzrósł w porównaniu do poprzedniego wpisu, a przepływ CVD wskazuje na testowanie popytu. Na niższym poziomie pojawił się nowy węzeł wolumenowy, który stanowi wsparcie dla indeksu.</p>
+
