@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [Fundamenty #0120: Zgłoszenia spółek: Micron Technology, KLA, Copart i inne; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-21-0120/index.md) (2026-12-21)
 - [H1: 2026-12-21](https://heniu.blog/h-log/hlog-2026-12-21/index.md) (2026-12-21)
 - [M15: 2026-12-21](https://heniu.blog/t-log/tlog-2026-12-21/index.md) (2026-12-21)
 - [Fundamenty #0119: Broadcom: wyniki za 4Q2026](https://heniu.blog/f-log/flog-2026-12-20-0119/index.md) (2026-12-20)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Log #0247: Podsumowanie sesji 2026-12-07: NDX 26453.67 (-1.64%)](https://heniu.blog/posts/log-0247/index.md) (2026-12-07)
 - [Fundamenty #0106: Zgłoszenia spółek: Space Exploration Technologies, Amazon.com, Tesla; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-07-0106/index.md) (2026-12-07)
 - [Log #0246: Redukcja Masy i Fluktuacja Gęstości Jądra](https://heniu.blog/posts/log-0246/index.md) (2026-12-06)
-- [H1: 2026-12-04](https://heniu.blog/h-log/hlog-2026-12-04/index.md) (2026-12-04)
 
