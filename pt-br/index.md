@@ -6,8 +6,8 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
-- [M15: 2026-12-22](https://heniu.blog/pt-br/t-log/tlog-2026-12-22/index.md) (2026-12-22)
 - [H1: 2026-12-22](https://heniu.blog/pt-br/h-log/hlog-2026-12-22/index.md) (2026-12-22)
+- [M15: 2026-12-22](https://heniu.blog/pt-br/t-log/tlog-2026-12-22/index.md) (2026-12-22)
 - [Fundamentos #0121: Notificação da empresa Amgen; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-22-0121/index.md) (2026-12-22)
 - [H1: 2026-12-21](https://heniu.blog/pt-br/h-log/hlog-2026-12-21/index.md) (2026-12-21)
 - [M15: 2026-12-21](https://heniu.blog/pt-br/t-log/tlog-2026-12-21/index.md) (2026-12-21)
