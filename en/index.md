@@ -6,6 +6,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [Fundamentals #0121: Amgen company filing; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-22-0121/index.md) (2026-12-22)
 - [H1: 2026-12-22](https://heniu.blog/en/h-log/hlog-2026-12-22/index.md) (2026-12-22)
 - [M15: 2026-12-22](https://heniu.blog/en/t-log/tlog-2026-12-22/index.md) (2026-12-22)
 - [H1: 2026-12-21](https://heniu.blog/en/h-log/hlog-2026-12-21/index.md) (2026-12-21)
@@ -55,5 +56,4 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 - [Log #0248: SESSION REPORT 2026-12-08: NDX 26693.75 (+0.90%)](https://heniu.blog/en/posts/log-0248/index.md) (2026-12-08)
 - [Fundamentals #0107: Company filings: CoreWeave, Space Exploration Technologies, Tesla; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-08-0107/index.md) (2026-12-08)
 - [H1: 2026-12-07](https://heniu.blog/en/h-log/hlog-2026-12-07/index.md) (2026-12-07)
-- [M15: 2026-12-07](https://heniu.blog/en/t-log/tlog-2026-12-07/index.md) (2026-12-07)
 
