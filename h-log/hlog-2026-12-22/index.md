@@ -1,6 +1,6 @@
 # H1: 2026-12-22
 
-Data: 2026-12-22 03:07
+Data: 2026-12-22 04:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-22/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.22</h1>
+<h3>📈 [2026-12-22 04:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li>Kontrakty NQ notowane są obecnie przy cenie 28157.25 (-0.08%) z przepływem CVD na poziomie 2,79 K, co wskazuje na test popytu w handlu poza sesją regularną.</li>
+<li>Indeks NDX oraz ETF QQQ stoją na poziomach zamknięcia sesji regularnej: NDX 27894.48 (+0.26%) przy CVD 1,95 M oraz QQQ 678.04 (+0.01%) przy CVD 37,75 K.</li>
+<li>Bieżące cofnięcie indeksu NDX od szczytu z dnia 21.12 (28035.08) wynosi -0.50% (-141 pkt), co klasyfikuje ten ruch jako zwykłe cofnięcie, o charakterze płytszym niż historyczne korekty.</li>
+<li>W analizie technicznej kluczowe węzły wolumenu znajdują się w strefie 27880–27900 (opór, 0.6% powyżej ceny) oraz 27800–27820 (wsparcie, 1.1% poniżej ceny).</li>
+<li>Rynek opcji QQQ wykazuje zmienność implikowaną na poziomie 19.76% przy wolumenie 7,815,274. Współczynnik Put/Call Ratio wynosi 0.91, co sugeruje umiarkowany sentyment i budowę zabezpieczeń w okolicach oczekiwanego zasięgu ruchu między 671.75 a 684.23.</li>
+</ul>
+<p>Raport H-Log: 2026-12-22 04:07</p>
 <h3>📈 [2026-12-22 03:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
