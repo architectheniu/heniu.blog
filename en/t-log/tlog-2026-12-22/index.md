@@ -1,6 +1,6 @@
 # M15: 2026-12-22
 
-Date: 2026-12-22 12:29
+Date: 2026-12-22 12:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-22/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.22 [EN]</h1>
+<h3>⏱️ [2026-12-22 12:59] · Futures (outside regular trading hours)</h3>
+<ul>
+<li><strong>NQ contract:</strong> <strong>27828.00</strong> (-1.24%; since the previous entry -19.00 pts, -0.07%) · share of the average daily range (ADR) used <strong>60.39%</strong></li>
+<li><strong>NQ flow:</strong> CVD <strong>-4.64 K</strong> [supply test] (since the previous entry -0.60 K)</li>
+<li>NDX, QQQ, market breadth and the company basket return with the opening of the cash session at 15:30 Polish time.</li>
+</ul>
+<p>The NQ contract price fell compared to the previous entry, with the recorded percentage decrease being greater than the recorded point change. The utilization of the average daily range was slightly over half.</p>
 <h3>⏱️ [2026-12-22 12:29] · Futures (outside regular trading hours)</h3>
 <ul>
 <li><strong>NQ contract:</strong> <strong>27847.00</strong> (-1.18%; since the previous entry -27.50 pts, -0.10%) · share of the average daily range (ADR) used <strong>59.46%</strong></li>
