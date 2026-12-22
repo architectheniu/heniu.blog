@@ -1,6 +1,6 @@
 # M15: 2026-12-22
 
-Data: 2026-12-22 15:29
+Data: 2026-12-22 15:44
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-22/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.22 [PT-BR]</h1>
+<h3>⏱️ [2026-12-22 15:44] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27451.61</strong> (-1.60%) · NQ <strong>27736.25</strong> (-1.57%; desde a entrada anterior -126.25 pts) · QQQ <strong>667.27 USD</strong> (-1.58%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>54.79 M</strong> [acumulação] · CVD NQ <strong>-22.01 K</strong> [sell-off] (desde a entrada anterior -18.48 K) · CVD QQQ <strong>-965.26 K</strong> [teste de oferta] · TICKQ <strong>-80</strong> [sell-off] · média SMA200 <strong>15.91</strong> [teste de demanda]</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>41.28 trilhões de USD</strong> · participação das empresas acima de 1 trilhão de USD <strong>66.7%</strong> · preço médio das ações <strong>282.63 USD</strong> · opções sobre QQQ: volatilidade implícita <strong>21.24%</strong>, put/call <strong>0.85</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> preço dentro da zona <strong>27440–27460</strong> · mais próxima abaixo do preço <strong>27380–27400</strong> (0.19% abaixo) · mais próxima acima do preço <strong>27510–27530</strong> (0.21% acima)</li>
+</ul>
+<p>O preço rompeu os níveis de HVN para cima, seguido pelo seu colapso e movimento para baixo. Nesse ínterim, foram registrados alertas de fluxos repentinos em ambas as direções.</p>
+<p><strong>Alarmes de fluxo desde a entrada anterior:</strong> 15:30 fluxo repentino de NQ para baixo; ignição de fluxo de NQ; 15:35 fluxo repentino de NQ para cima; ignição de fluxo de NQ.</p>
 <h3>⏱️ [2026-12-22 15:29] · Futuros (fora do pregão regular)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>27862.50</strong> (-1.12%; desde a entrada anterior +7.75 pts, +0.03%) · parcela da amplitude média diária (ADR) utilizada <strong>74.79%</strong></li>

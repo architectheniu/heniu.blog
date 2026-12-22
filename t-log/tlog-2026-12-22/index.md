@@ -1,6 +1,6 @@
 # M15: 2026-12-22
 
-Data: 2026-12-22 15:29
+Data: 2026-12-22 15:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-22/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.22</h1>
+<h3>⏱️ [2026-12-22 15:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27451.61</strong> (-1.60%) · NQ <strong>27736.25</strong> (-1.57%; od poprzedniego wpisu -126.25 pkt) · QQQ <strong>667.27 USD</strong> (-1.58%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>54.79 M</strong> [akumulacja] · CVD NQ <strong>-22.01 K</strong> [wyprzedaż] (od poprzedniego wpisu -18.48 K) · CVD QQQ <strong>-965.26 K</strong> [test podaży] · TICKQ <strong>-80</strong> [wyprzedaż] · średnia SMA200 <strong>15.91</strong> [test popytu]</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>41.28 bln USD</strong> · udział spółek powyżej 1 bln USD <strong>66.7%</strong> · średnia cena akcji <strong>282.63 USD</strong> · opcje QQQ: zmienność implikowana <strong>21.24%</strong>, put/call <strong>0.85</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>27440–27460</strong> · najbliższa poniżej ceny <strong>27380–27400</strong> (0.19% niżej) · najbliższa powyżej ceny <strong>27510–27530</strong> (0.21% wyżej)</li>
+</ul>
+<p>Cena przebiła w górę poziomy HVN, po czym nastąpiło ich obalenie i ruch w dół. W międzyczasie odnotowano alarmy nagłych przepływów w obu kierunkach.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 15:30 nagły przepływ NQ w dół; zapłon przepływu NQ; 15:35 nagły przepływ NQ w górę; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-22 15:29] · Kontrakty terminowe (poza sesją regularną)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>27862.50</strong> (-1.12%; od poprzedniego wpisu +7.75 pkt, +0.03%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>74.79%</strong></li>
