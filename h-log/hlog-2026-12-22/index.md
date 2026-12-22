@@ -1,6 +1,6 @@
 # H1: 2026-12-22
 
-Data: 2026-12-22 17:07
+Data: 2026-12-22 18:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-22/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.22</h1>
+<h3>📈 [2026-12-22 18:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Analiza instrumentów:</strong> Indeks NDX odnotował spadek o -2.02% (cena 27334.14), co stanowi cofnięcie o 701 pkt od szczytu z 21.12.2026 (28035.08). Mimo spadku ceny, na rynku kasowym występuje rozbieżność (divergence) – skumulowany przepływ CVD dla NDX wynosi 7,34 M, co wskazuje na testowanie popytu. Jednocześnie kontrakty NQ (-1.96%), ETF QQQ (-1.99%) oraz szeroki rynek TICKQ (-364.00 przy średniej SMA200 23.70) wykazują silną presję sprzedażową.</li>
+<li><strong>Rynek opcji:</strong> Wolumen opcji QQQ wyniósł 3,620,241 przy zmienności implikowanej (IV) na poziomie 21.17%. Put/Call Ratio wynosi 1.13, co sugeruje przewagę pozycji zabezpieczających (hedging) lub wzrost nastrojów niedźwiedzich. Oczekiwany zasięg ruchu mieści się w przedziale 659.60 do 671.12.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27300–27320. Najbliższa strefa oporu znajduje się w przedziale 27350–27370.</li>
+<li><strong>Kontekst korekty:</strong> Obecne cofnięcie jest płytsze niż 12 odnotowanych w pamięci korekt, w tym największej wynoszącej -12.85%.</li>
+</ul>
+<p>Raport H-Log: 2026-12-22 18:07</p>
 <h3>📈 [2026-12-22 17:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
