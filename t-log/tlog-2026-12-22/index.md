@@ -1,6 +1,6 @@
 # M15: 2026-12-22
 
-Data: 2026-12-22 18:44
+Data: 2026-12-22 18:59
 Adres: https://heniu.blog/t-log/tlog-2026-12-22/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.22</h1>
+<h3>⏱️ [2026-12-22 18:59] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27352.77</strong> (-1.95%; od poprzedniego wpisu +1.18 pkt) · NQ <strong>27646.25</strong> (-1.89%; +3.75 pkt) · QQQ <strong>664.97 USD</strong> (-1.92%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>6.56 M</strong> [test popytu] · CVD NQ <strong>-34.03 K</strong> [wyprzedaż] (od poprzedniego wpisu -0.61 K) · CVD QQQ <strong>-2.18 M</strong> [załamanie rynku] · TICKQ <strong>-10</strong> [test podaży] · średnia SMA200 <strong>19.21</strong> [test popytu] (-2.11)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>40.49 bln USD</strong> (od poprzedniego wpisu -0.01 bln USD) · udział spółek powyżej 1 bln USD <strong>66.8%</strong> (+0.0 pp) · średnia cena akcji <strong>281.08 USD</strong> (+0.15 USD) · opcje QQQ: zmienność implikowana <strong>21.58%</strong>, put/call <strong>1.13</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>27350–27370</strong> · najbliższa poniżej ceny <strong>27300–27320</strong> (0.12% niżej) · najbliższa powyżej ceny <strong>27380–27400</strong> (0.10% wyżej)</li>
+</ul>
+<p>Cena NQ najpierw przebiła barierę HVN ekosystemu US100 w górę, aby po chwili ją obalić i przemieścić się w stronę wsparcia. Wskaźnik CVD dla NQ odnotował niewielką poprawę względem poprzedniego wpisu, lecz nadal wskazuje na wyprzedaż.</p>
 <h3>⏱️ [2026-12-22 18:44] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27351.59</strong> (-1.96%; od poprzedniego wpisu +42.58 pkt) · NQ <strong>27642.50</strong> (-1.90%; +41.25 pkt) · QQQ <strong>664.91 USD</strong> (-1.93%)</li>
