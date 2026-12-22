@@ -1,6 +1,6 @@
 # H1: 2026-12-22
 
-Date: 2026-12-22 17:07
+Date: 2026-12-22 18:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-22/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.22 [EN]</h1>
+<h3>📈 [2026-12-22 18:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Instrument analysis:</strong> The NDX index recorded a decrease of -2.02% (price 27334.14), which represents a pullback of 701 pts from the peak on 21.12.2026 (28035.08). Despite the price drop, a divergence is occurring in the cash market – the cumulative flow (CVD) for NDX is 7.34 M, indicating a demand test. Simultaneously, NQ contracts (-1.96%), QQQ ETF (-1.99%), and market breadth (TICKQ) (-364.00 with a SMA200 average of 23.70) show strong selling pressure.</li>
+<li><strong>Options market:</strong> QQQ options volume was 3,620,241 with implied volatility (IV) at 21.17%. The Put/Call Ratio is 1.13, suggesting a prevalence of hedging positions or an increase in bearish sentiment. The expected range of movement lies between 659.60 and 671.12.</li>
+<li><strong>Technical levels:</strong> The nearest support zone (volume node) is in the 27300–27320 range. The nearest resistance zone is in the 27350–27370 range.</li>
+<li><strong>Correction context:</strong> The current pullback is shallower than the 12 recorded corrections in memory, including the largest amounting to -12.85%.</li>
+</ul>
+<p>H-Log Report: 2026-12-22 18:07</p>
 <h3>📈 [2026-12-22 17:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
