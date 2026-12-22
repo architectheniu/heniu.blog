@@ -1,6 +1,6 @@
 # H1: 2026-12-22
 
-Data: 2026-12-22 01:08
+Data: 2026-12-22 02:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-22/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.22 [PT-BR]</h1>
+<h3>📈 [2026-12-22 02:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> o pregão regular está encerrado. A negociação ativa ocorre nos contratos NQ, que estão sendo negociados a um preço de 28099.75 (-0.28%) com fluxo acumulado (CVD) negativo (CVD = -636), o que indica um teste de oferta na sessão noturna.</li>
+<li><strong>Análise de nível e correção:</strong> o Índice Nasdaq-100 (NDX) encontra-se em uma fase de recuo comum desde o pico de 21.12 (28035.08), resultando atualmente em -0.50% (-141 pts). Esta é uma correção mais rasa do que as 12 desvios anteriores registrados na memória. Níveis de suporte cruciais estão localizados na zona de 27800–27820 (1.1% de volume) e na zona de 27880–27900 (0.5% de volume). A resistência está localizada no intervalo de 27910–27930 (0.6% de volume).</li>
+<li><strong>Mercado de opções sobre QQQ:</strong> a volatilidade implícita (IV) é de 19.76% com volume de opções no nível de 7,815,274. O Put/Call Ratio é de 0.91, o que sugere uma aproximação de um sentimento neutro com uma leve vantagem de posições de compra de call. O alcance de movimento esperado pelo mercado para o ETF QQQ situa-se no intervalo de 671.75 a 684.23.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-22 02:07</p>
 <h3>📈 [2026-12-22 01:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
