@@ -1,6 +1,6 @@
 # M15: 2026-12-22
 
-Data: 2026-12-22 18:59
+Data: 2026-12-22 19:14
 Adres: https://heniu.blog/t-log/tlog-2026-12-22/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.22</h1>
+<h3>⏱️ [2026-12-22 19:14] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27371.71</strong> (-1.89%; od poprzedniego wpisu +18.94 pkt) · NQ <strong>27667.25</strong> (-1.81%; +21.00 pkt) · QQQ <strong>665.41 USD</strong> (-1.86%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>13.3 M</strong> [test popytu] · CVD NQ <strong>-32.99 K</strong> [wyprzedaż] (od poprzedniego wpisu +1.04 K) · CVD QQQ <strong>-2.11 M</strong> [załamanie rynku] · TICKQ <strong>-12</strong> [test podaży] · średnia SMA200 <strong>19.48</strong> [test popytu] (+0.27)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>40.56 bln USD</strong> (od poprzedniego wpisu +0.06 bln USD) · udział spółek powyżej 1 bln USD <strong>66.8%</strong> (+0.0 pp) · średnia cena akcji <strong>281.36 USD</strong> (+0.28 USD) · opcje QQQ: zmienność implikowana <strong>21.23%</strong>, put/call <strong>1.11</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27350–27370</strong> (0.01% niżej) · najbliższa powyżej ceny <strong>27380–27400</strong> (0.03% wyżej)</li>
+</ul>
+<p>Cena NQ po przebiciu bariery HVN ekosystemu US100 dokonała zwrotu i porusza się w stronę wsparcia. Wskaźnik CVD dla NQ odnotował niewielki wzrost względem poprzedniego wpisu, ale nadal wskazuje na wyprzedaż. Najbliższy opór znajduje się powyżej obecnej ceny, natomiast wsparcie jest zlokalizowane bezpośrednio pod nią.</p>
 <h3>⏱️ [2026-12-22 18:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27352.77</strong> (-1.95%; od poprzedniego wpisu +1.18 pkt) · NQ <strong>27646.25</strong> (-1.89%; +3.75 pkt) · QQQ <strong>664.97 USD</strong> (-1.92%)</li>
