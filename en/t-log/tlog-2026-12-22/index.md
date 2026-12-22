@@ -1,6 +1,6 @@
 # M15: 2026-12-22
 
-Date: 2026-12-22 21:59
+Date: 2026-12-22 22:29
 URL: https://heniu.blog/en/t-log/tlog-2026-12-22/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.22 [EN]</h1>
+<h3>⏱️ [2026-12-22 22:29] · Futures (outside regular trading hours)</h3>
+<ul>
+<li><strong>NQ contract:</strong> <strong>27856.25</strong> (-1.14%; since the previous entry +40.50 pts, +0.15%) · share of the average daily range (ADR) used <strong>92.74%</strong></li>
+<li><strong>NQ flow:</strong> CVD <strong>-11.17 K</strong> [sell-off] (since the previous entry +10.15 K)</li>
+<li>NDX, QQQ, market breadth and the company basket return with the opening of the cash session on Wednesday at 15:30 Polish time.</li>
+</ul>
+<p>Since the previous entry, the NQ contract price has increased, leading to an upward flare in flow and triggering an alarm. At the same time, the CVD value has improved, though it remains in the sell-off area.</p>
+<p><strong>Flow alarms since the previous Log:</strong> 22:00 sudden NQ flow upwards; NQ flow ignition.</p>
 <h3>⏱️ [2026-12-22 21:59] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27523.19</strong> (-1.34%; since the previous entry +33.11 pts) · NQ <strong>27815.75</strong> (-1.28%; +32.25 pts) · QQQ <strong>669.01 USD</strong> (-1.33%)</li>

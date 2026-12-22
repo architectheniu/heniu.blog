@@ -1,6 +1,6 @@
 # M15: 2026-12-22
 
-Data: 2026-12-22 21:59
+Data: 2026-12-22 22:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-22/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.22</h1>
+<h3>⏱️ [2026-12-22 22:29] · Kontrakty terminowe (poza sesją regularną)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>27856.25</strong> (-1.14%; od poprzedniego wpisu +40.50 pkt, +0.15%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>92.74%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>-11.17 K</strong> [wyprzedaż] (od poprzedniego wpisu +10.15 K)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej w środę o 15:30 czasu polskiego.</li>
+</ul>
+<p>Od ostatniego wpisu cena kontraktu NQ wzrosła, co doprowadziło do zapłonu przepływu w górę i uruchomienia alarmu. Jednocześnie wartość CVD poprawiła się, choć nadal utrzymuje się w obszarze wyprzedaży.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 22:00 nagły przepływ NQ w górę; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-22 21:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27523.19</strong> (-1.34%; od poprzedniego wpisu +33.11 pkt) · NQ <strong>27815.75</strong> (-1.28%; +32.25 pkt) · QQQ <strong>669.01 USD</strong> (-1.33%)</li>
