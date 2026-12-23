@@ -6,9 +6,9 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [H1: 2026-12-23](https://heniu.blog/en/h-log/hlog-2026-12-23/index.md) (2026-12-23)
 - [M15: 2026-12-23](https://heniu.blog/en/t-log/tlog-2026-12-23/index.md) (2026-12-23)
 - [Fundamentals #0122: Lumentum company filing; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-23-0122/index.md) (2026-12-23)
-- [H1: 2026-12-23](https://heniu.blog/en/h-log/hlog-2026-12-23/index.md) (2026-12-23)
 - [H1: 2026-12-22](https://heniu.blog/en/h-log/hlog-2026-12-22/index.md) (2026-12-22)
 - [M15: 2026-12-22](https://heniu.blog/en/t-log/tlog-2026-12-22/index.md) (2026-12-22)
 - [Log #0260: SESSION REPORT 2026-12-22: NDX 27520.67 (-1.33%)](https://heniu.blog/en/posts/log-0260/index.md) (2026-12-22)

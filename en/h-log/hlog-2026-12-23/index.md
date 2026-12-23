@@ -1,6 +1,6 @@
 # H1: 2026-12-23
 
-Date: 2026-12-23 10:08
+Date: 2026-12-23 11:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-23/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.23 [EN]</h1>
+<h3>📈 [2026-12-23 11:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li>Active trading is occurring on NQ contracts (27820.75, +0.02%), where a supply test was recorded with a cumulative CVD flow at -5.06 K.</li>
+<li><strong>Flow and correction analysis:</strong> The NDX index is in a phase of drawdown from the peak of 21.12 (28035.08) by -1.81% (-507 pts). This is a correction of a regular nature, shallower than the previous 12 recorded in memory, falling within the median ranges. Despite the index price decrease of -1.33%, the cumulative flow (CVD) on the NDX cash market is -141.73 M, indicating strong selling pressure at the close.</li>
+<li><strong>Technical levels:</strong> Key support is located in the 27440–27460 zone (1.4% volume), and the nearest resistance is in the 27600–27620 zone (0.6% volume). The current NDX price (27528.26) is located in the 27510–27530 volume node.</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 20.95%, and the Put/Call Ratio at 1.04 suggests a slight advantage of hedging positions or expectations of declines. The expected range of movement for QQQ is between 662.59 and 675.79 with an options volume of 8,284,571.</li>
+</ul>
+<p>H-Log Report: 2026-12-23 11:07</p>
 <h3>📈 [2026-12-23 10:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
