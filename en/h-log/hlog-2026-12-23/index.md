@@ -1,6 +1,6 @@
 # H1: 2026-12-23
 
-Date: 2026-12-23 06:07
+Date: 2026-12-23 07:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-23/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,18 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.23 [EN]</h1>
+<h3>📈 [2026-12-23 07:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li>The futures session is currently underway.</li>
+<li>NQ contracts are trading at 27693.25 (-0.44%) with a cumulative flow (CVD) of -6.11K, indicating a supply test in outside regular trading hours.</li>
+<li>Strong selling pressure was noted in the cash session; the cumulative flow (CVD) for NDX is -141.73M shares, which, with a price drop of -1.33%, confirms capital distribution.</li>
+<li>Analysis of QQQ options (volume 8,284,571, PCR 1.04) indicates a slight advantage in Put positions, suggesting hedging or anticipation of further downward pressure. Implied volatility (IV) is 20.95%, and the expected range of movement is between 662.59 and 675.79.</li>
+<li>The price is in a phase of drawdown from the peak of 21.12 (28035.08) by -1.81% (-507 pts). This is a standard correction; the depth of the decline is smaller than in historical examples.</li>
+<li>Key technical levels: the nearest support is located in the volume node zone 27440–27460 (1.4% volume), while resistance is located in the 27600–27620 zone (0.6% volume).</li>
+</ul>
+<p>H-Log Report: 2026-12-23 07:07</p>
 <h3>📈 [2026-12-23 06:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
