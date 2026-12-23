@@ -1,6 +1,6 @@
 # H1: 2026-12-23
 
-Data: 2026-12-23 07:07
+Data: 2026-12-23 08:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-23/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.23</h1>
+<h3>📈 [2026-12-23 08:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Trwa sesja terminowa. Aktywny handel odbywa się na kontraktach NQ (27738.25, -0.28%).</li>
+<li><strong>Analiza kontraktów i przepływów:</strong> Kontrakty NQ wykazują test podaży przy skumulowanym przepływie CVD na poziomie -6,5 K. Na rynku kasowym odnotowano silną presję sprzedażową (CVD NDX: -141,73 M).</li>
+<li><strong>Poziomy techniczne:</strong> Indeks NDX znajduje się w fazie cofnięcia od szczytu z dnia 21.12 (28035.08), wynoszącego obecnie -1.81% (-507 pkt). Najbliższe wsparcie (węzeł wolumenu) znajduje się w strefie 27440–27460 (1.4% wolumenu), natomiast opór w strefie 27600–27620 (0.6% wolumenu).</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 20.95%, a stosunek Put/Call Volume to 1.04, co wskazuje na lekką przewagę pozycji zabezpieczających (hedging) lub oczekiwanie na spadki. Oczekiwany przez rynek zasięg ruchu dla QQQ mieści się w przedziale 662.59 do 675.79.</li>
+<li><strong>Kontekst korekty:</strong> Bieżące cofnięcie jest klasyfikowane jako zwykłe cofnięcie, o charakterze płytszym niż poprzednie 12 korekt w analizowanym okresie.</li>
+</ul>
+<p>Raport H-Log: 2026-12-23 08:07</p>
 <h3>📈 [2026-12-23 07:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
