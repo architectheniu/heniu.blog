@@ -1,6 +1,6 @@
 # M15: 2026-12-23
 
-Data: 2026-12-23 18:59
+Data: 2026-12-23 19:14
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-23/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.23 [PT-BR]</h1>
+<h3>⏱️ [2026-12-23 19:14] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27736.67</strong> (+0.76%; desde a entrada anterior +22.43 pts) · NQ <strong>28023.75</strong> (+0.75%; +24.50 pts) · QQQ <strong>674.24 USD</strong> (+0.75%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>-18.8 M</strong> [teste de oferta] · CVD NQ <strong>2.98 K</strong> [teste de demanda] (desde a entrada anterior +3.62 K) · CVD QQQ <strong>273.1 K</strong> [teste de demanda] · TICKQ <strong>268</strong> [disparada do mercado] · média SMA200 <strong>44.45</strong> [acumulação] (+4.40)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>41.13 trilhões de USD</strong> (desde a entrada anterior +0.09 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>67.0%</strong> (+0.1 p.p.) · preço médio das ações <strong>283.08 USD</strong> (+0.10 USD) · opções sobre QQQ: volatilidade implícita <strong>19.19%</strong>, put/call <strong>0.85</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> preço dentro da zona <strong>27730–27750</strong> · mais próxima abaixo do preço <strong>27680–27700</strong> (0.13% abaixo) · mais próxima acima do preço <strong>27770–27790</strong> (0.12% acima)</li>
+</ul>
+<p>Após a última entrada, houve um fluxo repentino de capital para cima no mercado NQ, o que se traduziu em um aumento no preço deste instrumento. Simultaneamente, o indicador CVD para NQ mudou de direção e passou de negativo para positivo, o que significa uma transição de um teste de oferta para um teste de demanda. Atualmente, o preço encontra-se em uma zona de volume, e a resistência e o suporte mais próximos estão distantes dela em uma distância semelhante.</p>
+<p><strong>Alarmes de fluxo desde o Log anterior:</strong> 19:01 fluxo repentino de NQ para cima; ignição de fluxo NQ.</p>
 <h3>⏱️ [2026-12-23 18:59] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27714.24</strong> (+0.68%; desde a entrada anterior -12.52 pts) · NQ <strong>27999.25</strong> (+0.66%; -15.25 pts) · QQQ <strong>673.68 USD</strong> (+0.67%)</li>
