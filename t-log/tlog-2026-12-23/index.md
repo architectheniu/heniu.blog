@@ -1,6 +1,6 @@
 # M15: 2026-12-23
 
-Data: 2026-12-23 15:29
+Data: 2026-12-23 15:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-23/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.23</h1>
+<h3>⏱️ [2026-12-23 15:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27657.63</strong> (+0.49%) · NQ <strong>27950.25</strong> (+0.49%; od poprzedniego wpisu +170.50 pkt) · QQQ <strong>672.46 USD</strong> (+0.49%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-35.22 M</strong> [wyprzedaż] · CVD NQ <strong>3.86 K</strong> [test popytu] (od poprzedniego wpisu +9.02 K) · CVD QQQ <strong>365.75 K</strong> [test popytu] · TICKQ <strong>453</strong> [wystrzał rynku] · średnia SMA200 <strong>37.35</strong> [akumulacja]</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>40.76 bln USD</strong> · udział spółek powyżej 1 bln USD <strong>66.8%</strong> · średnia cena akcji <strong>282.90 USD</strong> · opcje QQQ: zmienność implikowana <strong>21.38%</strong>, put/call <strong>0.82</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27600–27620</strong> (0.14% niżej) · najbliższa powyżej ceny <strong>27680–27700</strong> (0.08% wyżej)</li>
+</ul>
+<p>Cena kontraktu NQ wzrosła, co nastąpiło po przebiciu w górę poziomu węzła wolumenowego oraz wystąpieniu nagłych przepływów w górę. Wartość CVD dla NQ uległa poprawie, co oznacza wzrost popytu w porównaniu do poprzedniego wpisu.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 15:30 nagły przepływ NQ w górę; zapłon przepływu NQ; 15:35 nagły przepływ NQ w górę; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-23 15:29] · Kontrakty terminowe (poza sesją regularną)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>27779.75</strong> (-0.12%; od poprzedniego wpisu +5.25 pkt, +0.02%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>44.90%</strong></li>
