@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [M15: 2026-12-24](https://heniu.blog/t-log/tlog-2026-12-24/index.md) (2026-12-24)
 - [H1: 2026-12-24](https://heniu.blog/h-log/hlog-2026-12-24/index.md) (2026-12-24)
 - [H1: 2026-12-23](https://heniu.blog/h-log/hlog-2026-12-23/index.md) (2026-12-23)
 - [M15: 2026-12-23](https://heniu.blog/t-log/tlog-2026-12-23/index.md) (2026-12-23)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Fundamenty #0109: Synopsys: wyniki za 4Q2026](https://heniu.blog/f-log/flog-2026-12-09-0109/index.md) (2026-12-10)
 - [H1: 2026-12-09](https://heniu.blog/h-log/hlog-2026-12-09/index.md) (2026-12-09)
 - [M15: 2026-12-09](https://heniu.blog/t-log/tlog-2026-12-09/index.md) (2026-12-09)
-- [Log #0249: Podsumowanie sesji 2026-12-09: NDX 26852.23 (+0.60%)](https://heniu.blog/posts/log-0249/index.md) (2026-12-09)
 
