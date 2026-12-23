@@ -1,6 +1,6 @@
 # M15: 2026-12-23
 
-Date: 2026-12-23 15:44
+Date: 2026-12-23 15:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-23/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.23 [EN]</h1>
+<h3>⏱️ [2026-12-23 15:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27672.58</strong> (+0.53%; since the previous entry +14.95 pts) · NQ <strong>27964.00</strong> (+0.54%; +13.75 pts) · QQQ <strong>672.77 USD</strong> (+0.54%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>-32.66 M</strong> [sell-off] · CVD NQ <strong>2.31 K</strong> [demand test] (since the previous entry -1.55 K) · CVD QQQ <strong>213.76 K</strong> [demand test] · TICKQ <strong>195</strong> [accumulation] · SMA200 average <strong>38.64</strong> [accumulation] (+1.29)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>40.76 trillion USD</strong> (since the previous entry +0.00 trillion USD) · share of companies above 1 trillion USD <strong>66.8%</strong> (+0.0 pp) · average share price <strong>282.54 USD</strong> (-0.36 USD) · QQQ options: implied volatility <strong>20.74%</strong>, put/call <strong>0.98</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27600–27620</strong> (0.19% lower) · nearest above the price <strong>27680–27700</strong> (0.03% higher)</li>
+</ul>
+<p>The NQ contract price increased, which occurred after an upside breakout through a volume node level and the occurrence of sudden upward flows. The CVD value for NQ improved, signifying an increase in demand compared to the previous entry.</p>
 <h3>⏱️ [2026-12-23 15:44] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27657.63</strong> (+0.49%) · NQ <strong>27950.25</strong> (+0.49%; since the previous entry +170.50 pts) · QQQ <strong>672.46 USD</strong> (+0.49%)</li>
