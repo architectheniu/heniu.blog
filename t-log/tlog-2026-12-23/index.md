@@ -1,6 +1,6 @@
 # M15: 2026-12-23
 
-Data: 2026-12-23 15:14
+Data: 2026-12-23 15:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-23/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.23</h1>
+<h3>⏱️ [2026-12-23 15:29] · Kontrakty terminowe (poza sesją regularną)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>27779.75</strong> (-0.12%; od poprzedniego wpisu +5.25 pkt, +0.02%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>44.90%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>-5.16 K</strong> [test podaży] (od poprzedniego wpisu +1.08 K)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej o 15:30 czasu polskiego.</li>
+</ul>
+<p>Cena kontraktu NQ nieznacznie wzrosła, mimo że nastąpiły wahania związane z przebiciem poziomu wsparcia i oporu w ekosystemie US100. Jednocześnie odnotowano wzrost wartości CVD, co wskazuje na zmniejszenie presji sprzedażowej względem poprzedniego odczytu.</p>
 <h3>⏱️ [2026-12-23 15:14] · Kontrakty terminowe (poza sesją regularną)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>27774.50</strong> (-0.14%; od poprzedniego wpisu +21.25 pkt, +0.08%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>44.90%</strong></li>
