@@ -1,6 +1,6 @@
 # H1: 2026-12-23
 
-Data: 2026-12-23 16:08
+Data: 2026-12-23 17:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-23/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.23 [PT-BR]</h1>
+<h3>📈 [2026-12-23 17:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação do mercado:</strong> O Índice NDX está subindo 0,40% para o nível 27637,96, no entanto, desde o pico de 21.12 (28035,08), foi registrado um Recuo desde o pico do Heniu de 1,42% (-397 pts). A correção atual é mais rasa do que as 12 anteriores no período analisado.</li>
+<li><strong>Fluxos de capital (CVD):</strong> Apesar da alta do preço do índice, ocorre pressão de venda no mercado à vista – o fluxo acumulado (CVD) para o NDX é de −39,57 M, o que, junto com um teste de oferta simultâneo nos contratos NQ (−7,01 K) e no ETF QQQ (−61,78 K), sugere distribuição durante as altas.</li>
+<li><strong>Amplitude de mercado:</strong> O indicador TICKQ é de 104,00, o que, com a média SMA200 no nível de 33,49, indica uma força relativa muito forte dos componentes do índice.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 20,11%, e a relação Put/Call Volume é de 0,87, o que, com um volume de 2 305 108, indica um sentimento moderado com uma leve vantagem de posições compradas. O alcance esperado do movimento situa-se no intervalo de 668,22 a 677,40.</li>
+<li><strong>Níveis técnicos:</strong> A zona de suporte mais próxima (zona de volume) encontra-se no intervalo 27600–27620. A resistência está localizada acima do preço atual, na zona 27680–27700.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-23 17:07</p>
 <h3>📈 [2026-12-23 16:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>

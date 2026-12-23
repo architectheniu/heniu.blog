@@ -1,6 +1,6 @@
 # H1: 2026-12-23
 
-Date: 2026-12-23 16:08
+Date: 2026-12-23 17:07
 URL: https://heniu.blog/en/h-log/hlog-2026-12-23/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.23 [EN]</h1>
+<h3>📈 [2026-12-23 17:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation:</strong> The NDX index is rising by 0.40% to the level of 27637.96, however, since the peak from 21.12 (28035.08), a drawdown of 1.42% (-397 pts) has been recorded. The current correction is shallower than the previous 12 in the analyzed period.</li>
+<li><strong>Capital flows (CVD):</strong> Despite the increase in the index price, selling pressure is occurring in the cash market – the cumulative flow (CVD) for NDX is −39.57 M, which, combined with a simultaneous supply test on NQ futures (−7.01 K) and the QQQ ETF (−61.78 K), suggests distribution during the uptrend.</li>
+<li><strong>Broad market:</strong> The TICKQ indicator is 104.00, which, with the SMA200 average at the level of 33.49, indicates very strong relative strength of the index components.</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 20.11%, and the Put/Call Volume ratio is 0.87, which, with a volume of 2 305 108, indicates moderate sentiment with a slight advantage of long positions. The expected range of movement is within the interval of 668.22 to 677.40.</li>
+<li><strong>Technical levels:</strong> The nearest support zone (volume node) is located in the 27600–27620 range. Resistance is located above the current price, in the 27680–27700 zone.</li>
+</ul>
+<p>H-Log Report: 2026-12-23 17:07</p>
 <h3>📈 [2026-12-23 16:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
