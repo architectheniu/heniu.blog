@@ -1,6 +1,6 @@
 # H1: 2026-12-23
 
-Data: 2026-12-23 19:07
+Data: 2026-12-23 20:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-23/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.23</h1>
+<h3>📈 [2026-12-23 20:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>Indeks NDX znajduje się obecnie w fazie cofnięcia od szczytu z dnia 21.12.2026 (28035.08), wynoszącego -0.97% (-272 pkt). Jest to korekta o charakterze zwykłym, płytsza niż 12 poprzednich odchyleń zarejestrowanych w pamięci systemu.</li>
+<li>Na rynku kasowym występuje rozbieżność przepływów: mimo wzrostu ceny NDX o +0.86% (27763.44), skumulowany przepływ CVD wynosi -17,53 M, co wskazuje na test podaży. Jednocześnie kontrakty NQ (+0.84%) oraz ETF QQQ (+0.85%) wykazują test popytu z dodatnim CVD (odpowiednio 4,54 K oraz 174,97 K).</li>
+<li>Szeroki rynek Nasdaq (TICKQ) wykazuje silną siłę relatywną na poziomie 138.00, co znacząco przewyższa średnią SMA200 wynoszącą 54.08.</li>
+<li>Rynek opcji na QQQ przy wolumenie 4,780,839 wskazuje na Put/Call Ratio na poziomie 0.84, co sugeruje umiarkowany sentyment wzrostowy. Zmienność implikowana (IV) wynosi 18.98%, a oczekiwany zakres ruchu dla QQQ mieści się w przedziale 670.55 do 677.67.</li>
+<li>Kluczowe poziomy techniczne: najbliższe wsparcie (węzeł wolumenu) znajduje się w strefie 27730–27750, natomiast opór znajduje się w strefie 27770–27790.</li>
+</ul>
+<p>Raport H-Log: 2026-12-23 20:07</p>
 <h3>📈 [2026-12-23 19:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
