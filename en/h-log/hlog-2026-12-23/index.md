@@ -1,6 +1,6 @@
 # H1: 2026-12-23
 
-Date: 2026-12-23 18:08
+Date: 2026-12-23 19:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-23/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.23 [EN]</h1>
+<h3>📈 [2026-12-23 19:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Index and flow analysis:</strong> The NDX index is rising by 0.71% to the level of 27722.94, with a strong sell-off noted in the cash market (CVD NDX: −23.85 M). Contrasting signals are the NQ futures contract (+0.70%; CVD: 1.66 K) and the QQQ ETF (+0.70%; CVD: 219.95 K), which show demand tests. Market breadth (TICKQ) is in a strong negative zone at -214.00, significantly deviating from the SMA200 average (42.03).</li>
+<li><strong>Correction context:</strong> The current drawdown from the peak on 21.12 (28035.08) is -1.11% (-312 pts). This is a shallow correction compared to 12 historical moves, representing only 0.5 of the average daily range (ATR 20: 645 pts).</li>
+<li><strong>Technical levels (Volume nodes):</strong> The nearest support zone is in the 27680–27700 range (0.7% volume), while the nearest resistance is the 27730–27750 zone (1.0% volume).</li>
+<li><strong>QQQ options market:</strong> Implied volatility (IV) is 19.14%, and the Put/Call Volume Ratio is 0.86, suggesting a moderate advantage for long positions. The expected range of movement based on a volume of 3,925,261 instruments is within the range of 668.42 to 676.46 points.</li>
+</ul>
+<p>H-Log Report: 2026-12-23 19:07</p>
 <h3>📈 [2026-12-23 18:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
