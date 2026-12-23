@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [Log #0261: Podsumowanie sesji 2026-12-23: NDX 27865.91 (+1.22%)](https://heniu.blog/posts/log-0261/index.md) (2026-12-23)
 - [M15: 2026-12-23](https://heniu.blog/t-log/tlog-2026-12-23/index.md) (2026-12-23)
 - [H1: 2026-12-23](https://heniu.blog/h-log/hlog-2026-12-23/index.md) (2026-12-23)
 - [Fundamenty #0122: Zgłoszenie spółki Lumentum; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-23-0122/index.md) (2026-12-23)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [M15: 2026-12-09](https://heniu.blog/t-log/tlog-2026-12-09/index.md) (2026-12-09)
 - [Log #0249: Podsumowanie sesji 2026-12-09: NDX 26852.23 (+0.60%)](https://heniu.blog/posts/log-0249/index.md) (2026-12-09)
 - [Fundamenty #0108: Zgłoszenia spółek: Meta Platforms, Advanced Micro Devices, T-Mobile US i inne; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-09-0108/index.md) (2026-12-09)
-- [H1: 2026-12-08](https://heniu.blog/h-log/hlog-2026-12-08/index.md) (2026-12-08)
 

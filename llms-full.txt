@@ -7,6 +7,84 @@ Sekcje: M15 (dawniej T-Log, /t-log/), H1 (dawniej H-Log, /h-log/), Fundamenty (d
 
 ---
 
+## Log #0261: Podsumowanie sesji 2026-12-23: NDX 27865.91 (+1.22%)
+
+Data: 2026-12-23 22:04
+Adres: https://heniu.blog/posts/log-0261/
+
+
+**Data sesji:** 2026-12-23
+
+> *Zamknięcie sesji 2026-12-23: NDX 27865.91 (+1.22%), NQ 28167.50 (+1.27%), QQQ 677.23 (+1.20%).*
+
+---
+
+### Przebieg sesji
+
+**Otwarcie i główny ruch dnia.** Sesja rozpoczęła się o 9:30 ET (15:30 PL) na poziomie NDX 27479.30. W pierwszych 30 minutach indeks NDX wzrósł o 190.99 pkt (+0.70%) do 27670.29. Minimum sesji odnotowano o 9:31 ET (15:31 PL) na poziomie 27423.04, a maksimum o 15:58 ET (21:58 PL) na poziomie 27875.77. Zamknięcie na poziomie 27865.91 leży 9.86 pkt poniżej maksimum i 442.87 pkt powyżej minimum.
+
+**Przepływy i szerokość rynku.** Kierunki przepływu skumulowanego (CVD) dla NDX, NQ i QQQ były rozbieżne, ponieważ NDX był ujemny, a NQ i QQQ dodatnie. Wskaźnik TICKQ na zamknięciu wyniósł 131.00, a jego średnia SMA200 wynosiła 51.70. Spółki powyżej 1 bln USD stanowiły 67.03% kapitalizacji koszyka.
+
+**Końcówka sesji, opcje i spółki.** W ostatniej godzinie sesji NDX wzrósł o 94.70 pkt (+0.34%) do zamknięcia. Anomalia na zamknięciu (MOC) wyniosła -25.09 M. Zmienność implikowana (IV) dla opcji na QQQ wyniosła 19.07%, a stosunek put/call wynosił 1.22. W spółce LITE nastąpiła fuzja lub przejęcie.
+
+**Bilans dnia.** Indeks Nasdaq-100 zamknął się z wynikiem +1.22% na poziomie 27865.91.
+
+---
+
+### Telemetria Zamknięcia
+
+* **Indeks Nasdaq-100 (NDX):** zamknięcie **27865.91 (+1.22%)**
+    * Przepływ skumulowany (CVD): **−70,7 M [załamanie rynku]**
+    * Anomalia na zamknięciu (MOC): **-25,09 M**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **86.97%**
+    * Zejście od najwyższego zamknięcia zapisanego przez Henia: **-10.76%** (najwyższe zamknięcie: **31226.82**, 2026-10-06)
+
+* **Kontrakt terminowy NQ:** zamknięcie **28167.50 (+1.27%)**
+    * Przepływ skumulowany (CVD): **13,31 K [akumulacja]**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **76.54%**
+
+* **ETF QQQ:** zamknięcie **677.23 (+1.20%)**
+    * Przepływ skumulowany (CVD): **1,01 M [akumulacja]**
+    * Wykorzystanie średniego dziennego zasięgu (ADR): **85.40%**
+
+* **Szerokość rynku (TICKQ):** odczyt na zamknięciu **131.00 [akumulacja]**
+    * Średnia 200 odczytów (SMA200): **51.70 [wystrzał rynku]**
+
+* **Opcje na QQQ:**
+    * Zmienność implikowana (IV): **19.07%**
+    * Stosunek put/call (otwarte pozycje, OI): **1.22**
+
+* **Koszyk Nasdaq-100:**
+    * Łączna kapitalizacja: **41.31 bln USD** (zmiana od poprzedniego zamknięcia: **+0.68 bln USD**)
+    * Udział spółek powyżej 1 bln USD w kapitalizacji koszyka: **67.03%** (zmiana: **+0.22 pkt proc.**)
+    * Średnia cena akcji w koszyku: **$284.87** (zmiana: **+$2.37**)
+    * Zmiany w grupie spółek powyżej 1 bln USD: **bez zmian**
+
+---
+
+[Zobacz ten dzień jako Kosmiczną opowieść →](/kosmiczna-opowiesc/opowiesc-0261/)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Podsumowanie sesji Nasdaq-100 2026-12-23",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
+}
+</script>
+
+
+---
+
 ## Fundamenty #0122: Zgłoszenie spółki Lumentum; transakcje insiderów
 
 Data: 2026-12-23 10:10
@@ -1377,83 +1455,5 @@ Zgłoszono też 4 innych transakcji.
 Space Exploration Technologies (SPCX): 8-K: 8.01 inne zdarzenia (Dokument: 8-K 8.01; Data złożenia (czas USA): 7.12; Treść 8-K 8.01 (inne zdarzenie): cytat (EN): „We previously disclosed that a special committee of our board of directors was evaluating a potential combination between SpaceX and Tesla.”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/0001628280-26-077534-index.htm).
 
 Tesla (TSLA): 8-K: 8.01 inne zdarzenia (Dokument: 8-K 8.01; Data złożenia (czas USA): 7.12; Treść 8-K 8.01 (inne zdarzenie): cytat (EN): „As previously disclosed, the Board of Directors of Tesla, Inc. (“Tesla”) had formed a special committee (the “Tesla Special Committee”) to explore deepening Tesla’s relationship with SpaceX, which could be through certain arrangements including without limitation a business combination.”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/0001628280-26-077532-index.htm).
-
-
----
-
-## Log #0247: Podsumowanie sesji 2026-12-07: NDX 26453.67 (-1.64%)
-
-Data: 2026-12-07 22:04
-Adres: https://heniu.blog/posts/log-0247/
-
-
-**Data sesji:** 2026-12-07
-
-> *Zamknięcie sesji 2026-12-07: NDX 26453.67 (-1.64%), NQ 26482.00 (-1.69%), QQQ 644.06 (-1.58%).*
-
----
-
-### Przebieg sesji
-
-**Otwarcie i główny ruch dnia.** Sesja rozpoczęła się o 9:30 ET (15:30 PL) na poziomie NDX 26532.71 i NQ 26624.25. W pierwszych 30 minutach do 10:00 ET (16:00 PL) NDX spadł o 36.59 pkt (-0.14%) do 26496.12, a NQ spadł o 91.25 pkt (-0.34%) do 26533.00. Maksimum sesji odnotowano o 10:11 ET (16:11 PL) na poziomie NDX 26635.73, a minimum o 13:01 ET (19:01 PL) na poziomie NDX 26343.27. Zamknięcie NDX na poziomie 26453.67 leży 182.06 pkt poniżej maksimum i 110.40 pkt powyżej minimum.
-
-**Przepływy i szerokość rynku.** Kierunek przepływu skumulowanego (CVD) na zamknięciu był ujemny dla NDX, NQ oraz QQQ, co oznacza zgodność kierunków na wszystkich trzech instrumentach. Wskaźnik TICKQ na zamknięciu wyniósł -548.00, przy średniej SMA200 w sesji wynoszącej 46.49. Udział spółek powyżej 1 bln USD w kapitalizacji koszyka wynosił 65.20%.
-
-**Końcówka sesji, opcje i spółki.** W ostatniej godzinie sesji od 15:00 ET (21:00 PL) do zamknięcia o 16:00 ET (22:00 PL) NDX wzrósł o 107.64 pkt (+0.41%) do 26453.67. Anomalia na zamknięciu (MOC) wyniosła -25,16 M. Zmienność implikowana (IV) dla opcji na QQQ wynosiła 29.00%, a stosunek put/call wyniósł 1.14.
-
-**Bilans dnia.** Indeks Nasdaq-100 zamknął się ze spadkiem o 1.64% na poziomie 26453.67.
-
----
-
-### Telemetria Zamknięcia
-
-* **Indeks Nasdaq-100 (NDX):** zamknięcie **26453.67 (-1.64%)**
-    * Przepływ skumulowany (CVD): **−350,33 M [panika]**
-    * Anomalia na zamknięciu (MOC): **-25,16 M**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **44.41%**
-    * Zejście od najwyższego zamknięcia zapisanego przez Henia: **-15.29%** (najwyższe zamknięcie: **31226.82**, 2026-10-06)
-
-* **Kontrakt terminowy NQ:** zamknięcie **26482.00 (-1.69%)**
-    * Przepływ skumulowany (CVD): **−60,16 K [panika]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **76.79%**
-
-* **ETF QQQ:** zamknięcie **644.06 (-1.58%)**
-    * Przepływ skumulowany (CVD): **−926,95 K [test podaży]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **44.35%**
-
-* **Szerokość rynku (TICKQ):** odczyt na zamknięciu **-548.00 [załamanie rynku]**
-    * Średnia 200 odczytów (SMA200): **46.49 [akumulacja]**
-
-* **Opcje na QQQ:**
-    * Zmienność implikowana (IV): **29.00%**
-    * Stosunek put/call (otwarte pozycje, OI): **1.14**
-
-* **Koszyk Nasdaq-100:**
-    * Łączna kapitalizacja: **37.08 bln USD** (zmiana od poprzedniego zamknięcia: **-0.52 bln USD**)
-    * Udział spółek powyżej 1 bln USD w kapitalizacji koszyka: **65.20%** (zmiana: **-2.34 pkt proc.**)
-    * Średnia cena akcji w koszyku: **$271.38** (zmiana: **$-3.79**)
-    * Zmiany w grupie spółek powyżej 1 bln USD: **poniżej 1 bln USD spadły: WMT**
-
----
-
-[Zobacz ten dzień jako Kosmiczną opowieść →](/kosmiczna-opowiesc/opowiesc-0247/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Podsumowanie sesji Nasdaq-100 2026-12-07",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 
