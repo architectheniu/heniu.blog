@@ -6,9 +6,9 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [M15: 2026-12-23](https://heniu.blog/t-log/tlog-2026-12-23/index.md) (2026-12-23)
 - [Fundamenty #0122: Zgłoszenie spółki Lumentum; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-23-0122/index.md) (2026-12-23)
 - [H1: 2026-12-23](https://heniu.blog/h-log/hlog-2026-12-23/index.md) (2026-12-23)
-- [M15: 2026-12-23](https://heniu.blog/t-log/tlog-2026-12-23/index.md) (2026-12-23)
 - [H1: 2026-12-22](https://heniu.blog/h-log/hlog-2026-12-22/index.md) (2026-12-22)
 - [M15: 2026-12-22](https://heniu.blog/t-log/tlog-2026-12-22/index.md) (2026-12-22)
 - [Log #0260: Podsumowanie sesji 2026-12-22: NDX 27520.67 (-1.33%)](https://heniu.blog/posts/log-0260/index.md) (2026-12-22)
