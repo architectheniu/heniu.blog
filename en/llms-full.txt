@@ -7,6 +7,27 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0122: Lumentum company filing; insider transactions
+
+Date: 2026-12-23 10:10
+URL: https://heniu.blog/en/f-log/flog-2026-12-23-0122/
+
+
+Lumentum (LITE) filed a prospectus-related form
+
+Insiders sold 11.3 million USD worth of shares on 22.12, including 10.4 million USD from 10b5-1 plans; market purchases were 0. The largest sales were reported by Applovin (APP) insiders: 7.7 million USD, and Seagate Technology (STX): 2.2 million USD.
+
+Maynard G. Webb Jr., a member of the board of directors of Applovin (APP), sold 15,380 shares valued at 7.7 million USD under a 10b5-1 plan.
+
+John Christopher Morris, Executive Vice President and Chief Technology Officer of Seagate Technology Holdings PLC (STX), sold 3,687 shares valued at 2.2 million USD under a 10b5-1 plan.
+
+3 other transactions were also reported.
+
+Lumentum (LITE): form DEFM14A (Document: DEFM14A; Filing date (US time): 22.12).
+
+
+---
+
 ## Log #0260: SESSION REPORT 2026-12-22: NDX 27520.67 (-1.33%)
 
 Date: 2026-12-22 22:04
@@ -1434,28 +1455,5 @@ URL: https://heniu.blog/en/posts/log-0247/
   "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
 }
 </script>
-
-
----
-
-## Fundamentals #0106: Company filings: Space Exploration Technologies, Amazon.com, Tesla; insider transactions
-
-Date: 2026-12-07 10:11
-URL: https://heniu.blog/en/f-log/flog-2026-12-07-0106/
-
-
-Space Exploration Technologies (SPCX) filed a report on financial commitment.
-
-Amazon.com (AMZN) filed a report on other events.
-
-Tesla (TSLA) filed a report on results of voting of the Annual Meeting of Shareholders.
-
-Insiders sold shares for 260.1 million USD, including 240.9 million USD from 10b5-1 plans; market purchases were 0. The largest sale was reported by Moderna (MRNA) insiders: 220.2 million USD, and the second largest sale concerned Datadog (DDOG): 22.7 million USD.
-
-Space Exploration Technologies (SPCX): 8-K: 2.03 financial commitment (Document: 8-K 2.03; Filing date (US time): 4.12; 8-K 2.03 content (new financial commitment): quote (EN): „As previously announced on October 26, 2026, Space Exploration Technologies Corp. (the "Company") entered into a binding commitment letter to enter into a master finance lease with an entity managed by an affiliate of Apollo Global Management, Inc. (the “Lessor”).”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/0001628280-26-077444-index.htm).
-
-Amazon.com (AMZN): 8-K: 8.01 other events (Document: 8-K 8.01,9.01; Filing date (US time): 4.12; 8-K 8.01 content (other event): quote (EN): „On December 4, 2026, Amazon.com, Inc. (the “Company”) completed its previously announced private unregistered offering of $13,000,000,000 aggregate principal amount of its 0.75% convertible senior notes due 2030 (the “Notes”).”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/0001104659-26-134848-index.htm).
-
-Tesla (TSLA): 8-K: 5.07 results of voting of the Annual Meeting (Document: 8-K 5.07; Filing date (US time): 4.12; 8-K 5.07 content (shareholder voting results): quote (EN): „At the Annual Meeting held on December 3, 2026, Tesla’s shareholders voted on the following three proposals, and Tesla’s inspector of election certified the vote tabulations indicated below . Proposal 1 The individuals listed below were elected as Class I directors at the Annual Meeting to serve on the Board for a…”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/0001628280-26-077324-index.htm).
 
 
