@@ -1,6 +1,6 @@
 # H1: 2026-12-23
 
-Data: 2026-12-23 14:07
+Data: 2026-12-23 15:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-23/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.23</h1>
+<h3>📈 [2026-12-23 15:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Analiza kontraktów NQ i rynku kasowego:</strong> Kontrakty NQ notowane są na poziomie 27780.75 (-0.12%), przy ujemnym przepływie skumulowanym (CVD) wynoszącym -6,06 K, co wskazuje na testowanie podaży w sesji terminowej. Dane z zamknięcia sesji regularnej dla NDX (27528.26, -1.33%) oraz QQQ (669.23, -1.30%) wykazują silną presję sprzedażową, przy czym CVD dla QQQ wyniosło -799,39 K.</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 21.32%, a wskaźnik Put/Call Ratio na poziomie 0.67 sugeruje umiarkowany sentyment wzrostowy lub budowę zabezpieczeń przy obecnych poziomach. Oczekiwany przez rynek zasięg ruchu kształtuje się w przedziale 662.59 do 675.79.</li>
+<li><strong>Kontekst techniczny i poziomy:</strong> Bieżące cofnięcie indeksu NDX od szczytu z 21.12 (28035.08) wynosi -1.81% (-507 pkt), co klasyfikuje ten ruch jako zwykłe cofnięcie, znacznie płytsze od historycznych korekt. Kluczowa strefa wsparcia znajduje się w przedziale 27440–27460 (wolumen 1.4%), natomiast najbliższy opór to strefa 27600–27620 (wolumen 0.6%).</li>
+</ul>
+<p>Raport H-Log: 2026-12-23 15:07</p>
 <h3>📈 [2026-12-23 14:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
