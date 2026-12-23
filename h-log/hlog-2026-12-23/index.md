@@ -1,6 +1,6 @@
 # H1: 2026-12-23
 
-Data: 2026-12-23 05:07
+Data: 2026-12-23 06:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-23/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.23</h1>
+<h3>📈 [2026-12-23 06:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li>Aktualny handel odbywa się na kontraktach NQ, które wyceniane są na poziomie 27717.00 (-0.35%), przy skumulowanym przepływie CVD na poziomie -5,06 K, co wskazuje na testowanie podaży.</li>
+<li>Dane indeksu NDX, ETF QQQ oraz wskaźnika TICKQ pochodzą z zamknięcia sesji regularnej. NDX zamknął się na poziomie 27528.26 (-1.33%) z wysoką presją sprzedażową w postaci CVD wynoszącego -141,73 M. QQQ zamknął się na poziomie 669.23 (-1.30%) z CVD -799,39 K.</li>
+<li>Bieżące cofnięcie indeksu NDX od szczytu z 21.12 (28035.08) wynosi -1.81% (-507 pkt), co przy średnim zakresie dnia (ATR 20) na poziomie 645 pkt stanowi standardową korektę o charakterze płytkim względem historycznych ruchów.</li>
+<li>Kluczowe poziomy techniczne: najbliższe wsparcie znajduje się w strefie 27440–27460 (wolumen 1.4%), natomiast opór zlokalizowany jest w strefie 27600–27620 (wolumen 0.6%).</li>
+<li>Rynek opcji na QQQ wykazuje Put/Call Ratio na poziomie 1.04 przy wolumenie 8,284,571, co sugeruje lekką przewagę pozycji zabezpieczających (hedging) lub nastawienie niedźwiedzie. Zmienność implikowana (IV) wynosi 20.95%, a oczekiwany zasięg ruchu mieści się w przedziale 662.59 – 675.79.</li>
+</ul>
+<p>Raport H-Log: 2026-12-23 06:07</p>
 <h3>📈 [2026-12-23 05:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
