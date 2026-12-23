@@ -1,6 +1,6 @@
 # H1: 2026-12-23
 
-Data: 2026-12-23 04:07
+Data: 2026-12-23 05:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-23/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.23</h1>
+<h3>📈 [2026-12-23 05:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Kontrakty NQ notowane są na poziomie 27675.75 (-0.50%) przy skumulowanym przepływie CVD wynoszącym -6,05 K, co wskazuje na testowanie podaży.</li>
+<li><strong>Analiza opcji QQQ:</strong> Przy wolumenie 8,284,571 i Put/Call Ratio na poziomie 1.04, rynek wykazuje lekką przewagę pozycji krótkich, co sugeruje budowę zabezpieczeń. Zmienność implikowana (IV) wynosi 20.95%, a oczekiwany zasięg ruchu mieści się w przedziale 662.59 do 675.79.</li>
+<li><strong>Kontekst korekty:</strong> Bieżące cofnięcie od szczytu z 21.12 (28035.08) wynosi -1.81% (-507 pkt). Jest to korekta o charakterze zwykłym, płytsza niż dotychczasowe 12 odnotowanych w pamięci procesów korygujących.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższe wsparcie w strefie węzłów wolumenu znajduje się w przedziale 27440–27460 (1.4% wolumenu). Opór znajduje się w strefie 27600–27620 (0.6% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-23 05:07</p>
 <h3>📈 [2026-12-23 04:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
