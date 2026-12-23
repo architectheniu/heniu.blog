@@ -1,6 +1,6 @@
 # M15: 2026-12-23
 
-Data: 2026-12-23 17:59
+Data: 2026-12-23 18:14
 Adres: https://heniu.blog/t-log/tlog-2026-12-23/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.23</h1>
+<h3>⏱️ [2026-12-23 18:14] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27669.30</strong> (+0.51%; od poprzedniego wpisu +35.64 pkt) · NQ <strong>27957.75</strong> (+0.52%; +41.50 pkt) · QQQ <strong>672.63 USD</strong> (+0.52%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-34.46 M</strong> [wyprzedaż] · CVD NQ <strong>-3.92 K</strong> [test podaży] (od poprzedniego wpisu +2.01 K) · CVD QQQ <strong>8.92 K</strong> [test popytu] · TICKQ <strong>223</strong> [wystrzał rynku] · średnia SMA200 <strong>33.53</strong> [akumulacja] (+1.01)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>41.00 bln USD</strong> (od poprzedniego wpisu +0.05 bln USD) · udział spółek powyżej 1 bln USD <strong>67.0%</strong> (+0.0 pp) · średnia cena akcji <strong>282.73 USD</strong> (+0.24 USD) · opcje QQQ: zmienność implikowana <strong>19.48%</strong>, put/call <strong>0.86</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27600–27620</strong> (0.18% niżej) · najbliższa powyżej ceny <strong>27680–27700</strong> (0.04% wyżej)</li>
+</ul>
+<p>Wszystkie trzy indeksy zanotowały wzrosty względem poprzedniego wpisu, przy czym dynamika wzrostu dla NQ i QQQ jest niemal identyczna, a NDX odnotował nieco mniejszą zmianę procentową. Od ostatniego raportu odnotowano wzrost wartości CVD dla NQ oraz zmianę charakteru przepływów dla QQQ. Cena NDX znajduje się obecnie bliżej oporu niż wsparcia.</p>
 <h3>⏱️ [2026-12-23 17:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27633.66</strong> (+0.38%; od poprzedniego wpisu -30.47 pkt) · NQ <strong>27916.25</strong> (+0.36%; -30.00 pkt) · QQQ <strong>671.66 USD</strong> (+0.37%)</li>
