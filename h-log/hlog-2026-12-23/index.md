@@ -1,6 +1,6 @@
 # H1: 2026-12-23
 
-Data: 2026-12-23 16:07
+Data: 2026-12-23 17:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-23/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.23</h1>
+<h3>📈 [2026-12-23 17:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Indeks NDX rośnie o 0,40% do poziomu 27637,96, jednak od szczytu z 21.12 (28035,08) odnotowano cofnięcie o 1,42% (-397 pkt). Obecna korekta jest płytsza niż 12 poprzednich w analizowanym okresie.</li>
+<li><strong>Przepływy kapitału (CVD):</strong> Mimo wzrostu ceny indeksu, na rynku kasowym występuje presja sprzedażowa – skumulowany przepływ (CVD) dla NDX wynosi −39,57 M, co przy jednoczesnym teście podaży na kontraktach NQ (−7,01 K) oraz ETF QQQ (−61,78 K) sugeruje dystrybucję w trakcie wzrostów.</li>
+<li><strong>Szeroki rynek:</strong> Wskaźnik TICKQ wynosi 104,00, co przy średniej SMA200 na poziomie 33,49 wskazuje na bardzo silną siłę relatywną komponentów indeksu.</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 20,11%, a stosunek Put/Call Volume to 0,87, co przy wolumenie 2 305 108 wskazuje na umiarkowany sentyment z lekką przewagą pozycji długich. Oczekiwany zasięg ruchu mieści się w przedziale 668,22 do 677,40.</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27600–27620. Opór zlokalizowany jest powyżej aktualnej ceny, w strefie 27680–27700.</li>
+</ul>
+<p>Raport H-Log: 2026-12-23 17:07</p>
 <h3>📈 [2026-12-23 16:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
