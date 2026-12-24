@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Data: 2026-12-24 00:08
+Data: 2026-12-24 01:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-24/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.24 [PT-BR]</h1>
+<h3>📈 [2026-12-24 01:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> o pregão regular está fechado.</li>
+<li><strong>Análise do contrato NQ:</strong> Os contratos futuros estão sendo negociados a um preço de 28191.00 (+0.17%), mostrando um teste de oferta com o fluxo acumulado (CVD) no nível de −446.</li>
+<li><strong>Níveis técnicos:</strong> o Índice Nasdaq-100 (NDX) encontra-se em uma fase de Recuo desde o pico do Heniu de 21.12 (28035.08), representando atualmente -0.60% (-169 pts). Nós de volume próximos servem como suporte na zona de 27800–27820 (1.2% de volume) e resistência na zona de 27910–27930 (0.5% de volume).</li>
+<li><strong>Mercado de opções sobre QQQ:</strong> Com um volume de 7,026,641 e volatilidade implícita (IV) no nível de 18.83%, o mercado precifica o alcance esperado do movimento no intervalo de 671.35 a 683.17. O Put/Call Volume Ratio é de 0.89, o que indica uma vantagem moderada de posições de compra em relação às proteções de queda.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-24 01:07</p>
 <h3>📈 [2026-12-24 00:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
