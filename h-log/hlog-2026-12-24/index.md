@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Data: 2026-12-24 15:07
+Data: 2026-12-24 16:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-24/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.24</h1>
+<h3>📈 [2026-12-24 16:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX osiągnął poziom 28084.14 (+0.79%), ustanawiając nowy szczyt swingu na dzień 24.12. Dane wskazują na test popytu we wszystkich instrumentach: NDX (CVD 9,6 M), NQ (CVD 8,69 K) oraz QQQ (CVD 886,46 K). Szeroki rynek Nasdaq (TICKQ) znajduje się na poziomie 662.00, co stanowi istotną wartość względem średniej SMA200 wynoszącej 66.19.</li>
+<li><strong>Charakterystyka korekty:</strong> Bieżące cofnięcie ma charakter zwykłego ruchu w ramach trendu; jest ono płytsze niż 12 poprzednich korekt odnotowanych w bazie danych (największa wynosiła -12.85%).</li>
+<li><strong>Poziomy techniczne:</strong> Najbliższy opór znajduje się w strefie węzła wolumenu 28170–28190 (0.9% wolumenu), oddalony od obecnej ceny o 0.31%. Najbliższe wsparcie zlokalizowane jest w strefie 27950–27970 (0.4% wolumenu), oddalone o 0.4% od obecnej ceny.</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 18.25%, a wolumen opcji to 667,381 kontraktów. Put/Call Volume Ratio na poziomie 0.47 wskazuje na dominację pozycji długich (call), co potwierdza optymistyczny sentyment. Oczekiwany przez rynek zasięg ruchu dla QQQ mieści się w przedziale 675.61 do 685.73.</li>
+</ul>
+<p>Raport H-Log: 2026-12-24 16:07</p>
 <h3>📈 [2026-12-24 15:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
