@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Date: 2026-12-24 16:08
+Date: 2026-12-24 17:07
 URL: https://heniu.blog/en/h-log/hlog-2026-12-24/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.24 [EN]</h1>
+<h3>📈 [2026-12-24 17:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li>The NDX index closed the session at 28087.54 (+0.80%), reaching the swing high from 24.12. Data indicates a demand test on all instruments: NDX (CVD 18,17 M), NQ (CVD 9,79 K) and QQQ (CVD 956,74 K). Market breadth (TICKQ) is in a strong uptrend at 287.00, significantly above the SMA200 average of 77.14.</li>
+<li>The current correction is a standard pullback, being shallower than the previous 12 corrections recorded in memory (the largest was -12.85%).</li>
+<li>QQQ options analysis with a volume of 2,197,370 indicates moderate sentiment with a predominance of long positions (Put/Call Ratio 0.58). Implied volatility (IV) is 17.97%, and the expected range of movement for QQQ is between 677.95 and 686.85.</li>
+<li>Key technical levels: the nearest resistance is located in the volume node zone 28170–28190 (0.9% volume), while the nearest support is the zone 27950–27970 (0.4% volume).</li>
+</ul>
+<p>H-Log Report: 2026-12-24 17:07</p>
 <h3>📈 [2026-12-24 16:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
