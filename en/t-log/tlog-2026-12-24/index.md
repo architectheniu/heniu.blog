@@ -1,6 +1,6 @@
 # M15: 2026-12-24
 
-Date: 2026-12-24 17:59
+Date: 2026-12-24 18:14
 URL: https://heniu.blog/en/t-log/tlog-2026-12-24/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.24 [EN]</h1>
+<h3>⏱️ [2026-12-24 18:14] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>28037.80</strong> (+0.62%; since the previous entry -27.24 pts) · NQ <strong>28308.50</strong> (+0.59%; -32.00 pts) · QQQ <strong>681.55 USD</strong> (+0.63%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>18.88 M</strong> [demand test] · CVD NQ <strong>9.15 K</strong> [demand test] (since the previous entry -1.57 K) · CVD QQQ <strong>1.08 M</strong> [accumulation] · TICKQ <strong>-51</strong> [sell-off] · SMA200 average <strong>90.78</strong> [market surge] (+1.59)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>41.75 trillion USD</strong> (since the previous entry +0.04 trillion USD) · share of companies above 1 trillion USD <strong>67.1%</strong> (+0.0 pp) · average share price <strong>286.47 USD</strong> (-0.22 USD) · QQQ options: implied volatility <strong>17.77%</strong>, put/call <strong>0.63</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27950–27970</strong> (0.24% lower) · nearest above the price <strong>28170–28190</strong> (0.47% higher)</li>
+</ul>
+<p>There is a divergence between the direction of the indices and the market breadth, as the TICKQ indicator indicates a sell-off despite rising quotes. The nearest support is located below the current price, and resistance is above it.</p>
 <h3>⏱️ [2026-12-24 17:59] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>28065.04</strong> (+0.73%; since the previous entry +6.10 pts) · NQ <strong>28340.50</strong> (+0.70%; +10.00 pts) · QQQ <strong>682.33 USD</strong> (+0.75%)</li>
