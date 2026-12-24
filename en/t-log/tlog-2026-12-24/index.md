@@ -1,6 +1,6 @@
 # M15: 2026-12-24
 
-Date: 2026-12-24 15:29
+Date: 2026-12-24 15:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-24/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.24 [EN]</h1>
+<h3>⏱️ [2026-12-24 15:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>28068.48</strong> (+0.73%) · NQ <strong>28343.25</strong> (+0.22%; since the previous entry +135.25 pts) · QQQ <strong>682.36 USD</strong> (+0.75%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>8.68 M</strong> [demand test] · CVD NQ <strong>7.89 K</strong> [demand test] (since the previous entry +9.40 K) · CVD QQQ <strong>826.35 K</strong> [demand test] · TICKQ <strong>475</strong> [market surge] · SMA200 average <strong>60.21</strong> [market surge]</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>41.34 trillion USD</strong> · share of companies above 1 trillion USD <strong>67.0%</strong> · average share price <strong>286.59 USD</strong> · QQQ options: implied volatility <strong>18.08%</strong>, put/call <strong>0.57</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27950–27970</strong> (0.35% lower) · nearest above the price <strong>28170–28190</strong> (0.36% higher)</li>
+</ul>
+<p>The NQ contract price rose, and the CVD value increased compared to the previous entry, indicating flow alignment with the direction of movement. Meanwhile, several sudden changes in flow were noted, including sell-offs and a subsequent rise. The nearest resistance is located above the current price, while support is located below.</p>
+<p><strong>Flow alarms since the previous Log:</strong> 15:30 sudden NQ flow down; NQ flow ignition; 15:45 sudden NQ flow down; NQ flow ignition; 15:53 sudden NQ flow up; NQ flow ignition.</p>
 <h3>⏱️ [2026-12-24 15:29] · Futures (outside regular trading hours)</h3>
 <ul>
 <li><strong>NQ contract:</strong> <strong>28208.00</strong> (+0.22%; since the previous entry -18.00 pts, -0.06%) · share of the average daily range (ADR) used <strong>28.06%</strong></li>
