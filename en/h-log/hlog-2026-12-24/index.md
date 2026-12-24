@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Date: 2026-12-24 17:07
+Date: 2026-12-24 18:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-24/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.24 [EN]</h1>
+<h3>📈 [2026-12-24 18:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li>The NDX index closed the session at 28074.86 (+0.75%), reaching the swing high from 24.12. Data indicates strong accumulation in the cash market: CVD for NDX is 23.38 M, CVD for NQ futures is 11.34 K, and for the QQQ ETF, 1.16 M was recorded. Nasdaq market breadth (TICKQ) is at 467.00, which is a value significantly above the SMA200 average (93.37).</li>
+<li>The current correction is shallow against 12 historical pullbacks and falls within the bounds of a normal retracement. The largest recorded correction in this cycle was -12.85% (during the period 11.11–20.11).</li>
+<li>Analysis of QQQ options with a volume of 3,107,755 indicates bullish sentiment, which is confirmed by the Put/Call Ratio at 0.63. Implied volatility (IV) is 17.76%, and the expected range of movement for QQQ is within the range of 678.74 to 687.26.</li>
+<li>Key technical levels: the nearest resistance (volume node) is located in the 28170–28190 zone (0.9% volume), while the nearest support is located in the 27950–27970 zone (0.4% volume).</li>
+</ul>
+<p>H-Log Report: 2026-12-24 18:07</p>
 <h3>📈 [2026-12-24 17:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>

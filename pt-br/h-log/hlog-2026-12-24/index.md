@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Data: 2026-12-24 17:08
+Data: 2026-12-24 18:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-24/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.24 [PT-BR]</h1>
+<h3>📈 [2026-12-24 18:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li>O Índice NDX fechou a sessão em 28074.86 (+0.75%), atingindo o pico do swing do dia 24.12. Os dados indicam uma forte acumulação no mercado à vista: o CVD para NDX é de 23,38 M, o CVD para os contratos NQ é de 11,34 K, e para o ETF QQQ foi registrado 1,16 M. A Amplitude de mercado (TICKQ) está em 467.00, o que representa um valor significativamente acima da média SMA200 (93.37).</li>
+<li>A correção atual é rasa em comparação com os 12 recuos históricos e está dentro dos limites de um recuo comum. A maior correção registrada neste ciclo foi de -12.85% (no período 11.11–20.11).</li>
+<li>A análise de opções sobre QQQ com volume de 3,107,755 indica um sentimento de alta, o que é confirmado pela Put/Call Ratio em 0.63. A volatilidade implícita (IV) é de 17.76%, e o alcance esperado de movimento para QQQ está na faixa de 678.74 a 687.26.</li>
+<li>Níveis técnicos cruciais: a resistência mais próxima (nó de volume) está na zona de 28170–28190 (0.9% de volume), enquanto o suporte mais próximo está localizado na zona de 27950–27970 (0.4% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-24 18:07</p>
 <h3>📈 [2026-12-24 17:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
