@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Data: 2026-12-24 17:07
+Data: 2026-12-24 18:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-24/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.24</h1>
+<h3>📈 [2026-12-24 18:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>Indeks NDX zamknął sesję na poziomie 28074.86 (+0.75%), osiągając szczyt swingu z dnia 24.12. Dane wskazują na silną akumulację na rynku kasowym: CVD dla NDX wynosi 23,38 M, CVD dla kontraktów NQ to 11,34 K, a dla ETF QQQ odnotowano 1,16 M. Szeroki rynek Nasdaq (TICKQ) znajduje się na poziomie 467.00, co stanowi wartość znacząco powyżej średniej SMA200 (93.37).</li>
+<li>Bieżąca korekta jest płytka na tle 12 historycznych wycofaniach i mieści się w granicach zwykłego cofnięcia. Największa odnotowana korekta w tym cyklu wyniosła -12.85% (w okresie 11.11–20.11).</li>
+<li>Analiza opcji QQQ przy wolumenie 3,107,755 wskazuje na sentyment wzrostowy, co potwierdza Put/Call Ratio na poziomie 0.63. Zmienność implikowana (IV) wynosi 17.76%, a oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 678.74 do 687.26.</li>
+<li>Kluczowe poziomy techniczne: najbliższy opór (węzeł wolumenu) znajduje się w strefie 28170–28190 (0.9% wolumenu), natomiast najbliższe wsparcie zlokalizowane jest w strefie 27950–27970 (0.4% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-24 18:07</p>
 <h3>📈 [2026-12-24 17:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
