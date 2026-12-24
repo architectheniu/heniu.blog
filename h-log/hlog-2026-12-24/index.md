@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Data: 2026-12-24 14:07
+Data: 2026-12-24 15:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-24/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.24</h1>
+<h3>📈 [2026-12-24 15:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja na kontraktach i indeksach:</strong> Kontrakty NQ notowane są na poziomie 28230.75 (+0.22%), przy skumulowanym przepływie CVD wynoszącym -468, co wskazuje na testowanie podaży. Dane dla NDX (27859.46, +1.22%), QQQ (677.23, +1.21%) oraz ich przepływów (CVD NDX: -70,7 M; CVD QQQ: 1,01 M) stanowią odczyty z zamknięcia sesji kasowej.</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 18.86%, a Put/Call Ratio na poziomie 0.65 sugeruje umiarkowany sentyment wzrostowy lub budowę zabezpieczeń pod dalsze ruchy. Oczekiwany przez rynek zasięg ruchu w ramach opcji mieści się w przedziale od 671.35 do 683.17 przy wolumenie 27,631.</li>
+<li><strong>Kontekst techniczny i poziomy:</strong> Obecne cofnięcie indeksu NDX od szczytu z 21.12 (28035.08) wynosi -0.63% (-176 pkt) w ciągu 3 sesji, co klasyfikuje ten ruch jako zwykłe cofnięcie, płytsze niż historyczne korekty.</li>
+<li><strong>Węzły wolumenu (Support/Resistance):</strong> Najbliższe wsparcie znajduje się w strefie 27800–27820 (1.2% wolumenu), natomiast opór zlokalizowany jest w strefie 27910–27930 (0.5% wolumenu). Bieżąca cena NDX znajduje się w strefie 27850–27870, gdzie odnotowano 0.7% wolumenu.</li>
+</ul>
+<p>Raport H-Log: 2026-12-24 15:07</p>
 <h3>📈 [2026-12-24 14:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
