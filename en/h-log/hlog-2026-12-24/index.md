@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Date: 2026-12-24 15:08
+Date: 2026-12-24 16:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-24/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.24 [EN]</h1>
+<h3>📈 [2026-12-24 16:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Price situation and flows:</strong> The NDX index reached 28084.14 (+0.79%), setting a new swing high for 24.12. Data indicates a demand test in all instruments: NDX (CVD 9,6 M), NQ (CVD 8,69 K), and QQQ (CVD 886,46 K). Nasdaq market breadth (TICKQ) is at 662.00, which represents a significant value compared to the SMA200 average of 66.19.</li>
+<li><strong>Correction characteristics:</strong> The current pullback is a regular move within the trend; it is shallower than the previous 12 corrections recorded in the database (the largest was -12.85%).</li>
+<li><strong>Technical levels:</strong> The nearest resistance is located in the volume zone 28170–28190 (0.9% volume), 0.31% away from the current price. The nearest support is located in the 27950–27970 zone (0.4% volume), 0.4% away from the current price.</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 18.25%, and options volume is 667,381 contracts. The Put/Call Volume Ratio at 0.47 indicates the dominance of long (call) positions, confirming optimistic sentiment. The market-expected range of movement for QQQ is between 675.61 and 685.73.</li>
+</ul>
+<p>H-Log Report: 2026-12-24 16:07</p>
 <h3>📈 [2026-12-24 15:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>

@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Data: 2026-12-24 15:08
+Data: 2026-12-24 16:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-24/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.24 [PT-BR]</h1>
+<h3>📈 [2026-12-24 16:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de preços e fluxos:</strong> O Índice NDX atingiu o nível 28084.14 (+0.79%), estabelecendo um novo topo de swing para o dia 24.12. Os dados indicam um teste de demanda em todos os instrumentos: NDX (CVD 9,6 M), NQ (CVD 8,69 K) e QQQ (CVD 886,46 K). A Amplitude de mercado (TICKQ) está no nível 662.00, o que representa um valor significativo em relação à média SMA200 de 66.19.</li>
+<li><strong>Características da correção:</strong> O recuo atual tem caráter de um movimento comum dentro da tendência; ele é mais raso do que as 12 correções anteriores registradas no banco de dados (a maior foi de -12.85%).</li>
+<li><strong>Níveis técnicos:</strong> A resistência mais próxima encontra-se na zona de volume 28170–28190 (0.9% de volume), afastada do preço atual em 0.31%. O suporte mais próximo está localizado na zona 27950–27970 (0.4% de volume), afastado em 0.4% do preço atual.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 18.25%, e o volume de opções é de 667,381 contratos. O Put/Call Volume Ratio no nível 0.47 indica a dominância de posições compradas (call), o que confirma o sentimento otimista. O alcance de movimento esperado pelo mercado para o QQQ está na faixa de 675.61 a 685.73.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-24 16:07</p>
 <h3>📈 [2026-12-24 15:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
