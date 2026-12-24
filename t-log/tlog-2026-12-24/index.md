@@ -1,6 +1,6 @@
 # M15: 2026-12-24
 
-Data: 2026-12-24 18:29
+Data: 2026-12-24 18:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-24/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.24</h1>
+<h3>⏱️ [2026-12-24 18:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27978.19</strong> (+0.41%; od poprzedniego wpisu -80.51 pkt) · NQ <strong>28250.75</strong> (+0.38%; -78.50 pkt) · QQQ <strong>680.16 USD</strong> (+0.43%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>15.64 M</strong> [test popytu] · CVD NQ <strong>8.51 K</strong> [test popytu] (od poprzedniego wpisu -2.71 K) · CVD QQQ <strong>1.01 M</strong> [akumulacja] · TICKQ <strong>-288</strong> [załamanie rynku] · średnia SMA200 <strong>97.38</strong> [wystrzał rynku] (-0.06)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>41.66 bln USD</strong> (od poprzedniego wpisu -0.04 bln USD) · udział spółek powyżej 1 bln USD <strong>67.1%</strong> (+0.0 pp) · średnia cena akcji <strong>285.87 USD</strong> (-0.72 USD) · opcje QQQ: zmienność implikowana <strong>17.79%</strong>, put/call <strong>0.64</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27950–27970</strong> (0.03% niżej) · najbliższa powyżej ceny <strong>28170–28190</strong> (0.69% wyżej)</li>
+</ul>
+<p>Wystąpił nagły przepływ kapitału w górę, co zostało odnotowane w alarmach. Najbliższy opór znajduje się powyżej obecnego poziomu, natomiast wsparcie jest położone niżej.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 18:43 nagły przepływ NQ w górę; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-24 18:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>28058.70</strong> (+0.69%; od poprzedniego wpisu +20.90 pkt) · NQ <strong>28329.25</strong> (+0.66%; +20.75 pkt) · QQQ <strong>682.01 USD</strong> (+0.70%)</li>
