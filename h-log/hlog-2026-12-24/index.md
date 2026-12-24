@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Data: 2026-12-24 09:07
+Data: 2026-12-24 10:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-24/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.24</h1>
+<h3>📈 [2026-12-24 10:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li>Kontrakty NQ notowane są obecnie na poziomie 28169.75 (+0.10%), przy skumulowanym przepływie CVD wynoszącym −1,18 K, co wskazuje na testowanie podaży.</li>
+<li>Dane dla indeksu NDX (27859.46, +1.22%) oraz ETF QQQ (677.23, +1.20%) stanowią odczyty z zamknięcia sesji regularnej. Mimo wzrostu ceny NDX, przepływ skumulowany (CVD) na rynku kasowym wyniósł −70,7 M akcji, co oznacza presję sprzedażową przy zamknięciu sesji.</li>
+<li>Na rynku opcji QQQ odnotowano wolumen 7,026,641 przy zmienności implikowanej (IV) na poziomie 18.83%. Put/Call Ratio wynosi 0.89, co sugeruje umiarkowaną przewagę pozycji długich. Oczekiwany zasięg ruchu instrumentu mieści się w przedziale od 671.35 do 683.17.</li>
+<li>Aktualne cofnięcie indeksu NDX od szczytu z dnia 21.12 (28035.08) wynosi -0.63% (-176 pkt). Jest to korekta o charakterze zwykłym, płytsza niż 12 poprzednich odchyleń.</li>
+<li>Kluczowe poziomy techniczne: najbliższe wsparcie w strefie węzła wolumenu znajduje się w przedziale 27800–27820 (1.2% wolumenu), natomiast opór w strefie 27910–27930 (0.5% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-24 10:07</p>
 <h3>📈 [2026-12-24 09:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
