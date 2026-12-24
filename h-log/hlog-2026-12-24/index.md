@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Data: 2026-12-24 07:07
+Data: 2026-12-24 08:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-24/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.24</h1>
+<h3>📈 [2026-12-24 08:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku i kontrakty NQ:</strong> Trwa sesja terminowa. Kontrakty NQ notowane są przy cenie 28137.00 (-0.02%), wykazując test podaży przy skumulowanym przepływie CVD na poziomie -1,46 K.</li>
+<li><strong>Analiza poziomu indeksu:</strong> Indeks NDX znajduje się w fazie zwykłego cofnięcia od szczytu z dnia 21.12 (28035.08), wynoszącego obecnie -0.63% (-176 pkt). Korekta jest płytsza niż dotychczasowe 12 odnotowanych w pamięci procesów. Najbliższy poziom wsparcia (węzeł wolumenu) znajduje się w strefie 27800–27820 (1.2% wolumenu), natomiast opór w strefie 27910–27930 (0.5% wolumenu).</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 18.83%. Przy wolumenie opcji 7,026,641 oraz współczynniku Put/Call Ratio na poziomie 0.89, rynek wykazuje umiarkowaną skłonność do zabezpieczeń (hedgingu). Oczekiwany przez rynek zasięg ruchu w najbliższym cyklu mieści się w przedziale 671.35 do 683.17.</li>
+</ul>
+<p>Raport H-Log: 2026-12-24 08:07</p>
 <h3>📈 [2026-12-24 07:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
