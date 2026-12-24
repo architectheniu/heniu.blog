@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Date: 2026-12-24 03:08
+Date: 2026-12-24 04:07
 URL: https://heniu.blog/en/h-log/hlog-2026-12-24/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.24 [EN]</h1>
+<h3>📈 [2026-12-24 04:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status:</strong> The regular session is closed. Active trading is occurring on NQ contracts, which at a price of 28136.75 are recording a slight decline (-0.02%) with cumulative flow (CVD) at -1,21 K, indicating a supply test.</li>
+<li><strong>Level and correction analysis:</strong> The NDX index is in a drawdown from the peak of 21.12 (28035.08), amounting to -0.63% (-176 pts). This is a correction of a regular nature, shallower than 12 cases recorded in memory. Key volume nodes: the nearest support is located in the 27800–27820 zone (1.2% volume), and resistance in the 27910–27930 zone (0.5% volume).</li>
+<li><strong>QQQ options market:</strong> Implied volatility (IV) is 18.83%, and the Put/Call Volume ratio is 0.89, suggesting moderate sentiment with a slight Call position bias. The expected range of movement based on options volume (7,026,641) falls within the range of 671.35 to 683.17.</li>
+<li><strong>Capital flows:</strong> At the close of the cash session (Spot), strong distribution was recorded on the NDX index (CVD -70,7 M), with simultaneous accumulation in the QQQ ETF (CVD +1,01 M).</li>
+</ul>
+<p>H-Log Report: 2026-12-24 04:07</p>
 <h3>📈 [2026-12-24 03:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
