@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Data: 2026-12-24 16:07
+Data: 2026-12-24 17:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-24/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.24</h1>
+<h3>📈 [2026-12-24 17:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>Indeks NDX zamknął sesję na poziomie 28087.54 (+0.80%), osiągając szczyt swingu z dnia 24.12. Dane wskazują na test popytu na wszystkich instrumentach: NDX (CVD 18,17 M), NQ (CVD 9,79 K) oraz QQQ (CVD 956,74 K). Szeroki rynek (TICKQ) znajduje się w silnym trendzie wzrostowym na poziomie 287.00, znacząco powyżej średniej SMA200 wynoszącej 77.14.</li>
+<li>Obecna korekta ma charakter zwykłego cofnięcia, będąc płytszą niż 12 poprzednich korekt odnotowanych w pamięci (największa wyniosła -12.85%).</li>
+<li>Analiza opcji QQQ przy wolumenie 2,197,370 wskazuje na umiarkowany sentyment z przewagą pozycji długich (Put/Call Ratio 0.58). Zmienność implikowana (IV) wynosi 17.97%, a oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 677.95 do 686.85.</li>
+<li>Kluczowe poziomy techniczne: najbliższy opór znajduje się w strefie węzła wolumenu 28170–28190 (0.9% wolumenu), natomiast najbliższe wsparcie to strefa 27950–27970 (0.4% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-24 17:07</p>
 <h3>📈 [2026-12-24 16:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
