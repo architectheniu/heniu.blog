@@ -1,6 +1,6 @@
 # H1: 2026-12-24
 
-Data: 2026-12-24 03:07
+Data: 2026-12-24 04:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-24/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.24</h1>
+<h3>📈 [2026-12-24 04:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Sesja regularna jest zamknięta. Aktywny handel odbywa się na kontraktach NQ, które przy cenie 28136.75 notują lekki spadek (-0.02%) przy skumulowanym przepływie CVD na poziomie -1,21 K, co wskazuje na testowanie podaży.</li>
+<li><strong>Analiza poziomu i korekty:</strong> Indeks NDX znajduje się w fazie cofnięcia od szczytu z 21.12 (28035.08), wynoszącego -0.63% (-176 pkt). Jest to korekta o charakterze zwykłym, płytsza niż 12 odnotowanych w pamięci przypadków. Kluczowe węzły wolumenu: najbliższe wsparcie znajduje się w strefie 27800–27820 (1.2% wolumenu), a opór w strefie 27910–27930 (0.5% wolumenu).</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 18.83%, a stosunek Put/Call Volume to 0.89, co sugeruje umiarkowany sentyment z lekką przewagą pozycji Call. Oczekiwany zasięg ruchu w oparciu o wolumen opcji (7,026,641) mieści się w przedziale 671.35 do 683.17.</li>
+<li><strong>Przepływy kapitału:</strong> Na zamknięciu sesji kasowej odnotowano silną dystrybucję na indeksie NDX (CVD -70,7 M), przy jednoczesnej akumulacji w ETF QQQ (CVD +1,01 M).</li>
+</ul>
+<p>Raport H-Log: 2026-12-24 04:07</p>
 <h3>📈 [2026-12-24 03:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
