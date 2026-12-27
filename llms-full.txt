@@ -7,6 +7,93 @@ Sekcje: M15 (dawniej T-Log, /t-log/), H1 (dawniej H-Log, /h-log/), Fundamenty (d
 
 ---
 
+## Log #0263: Ekspansja Trajektorii w Cieniu Przebudowy Jądra
+
+Data: 2026-12-27 09:00
+Adres: https://heniu.blog/posts/log-0263/
+
+
+**Stardate:** 2026.12.27\
+**Status Systemów:** Obserwacja Zewnętrzna\
+**Sektor:** Wewnętrzne Pasma Zmienności
+
+---
+
+### Telemetria Tygodnia: Bilans Otwarcia i Zamknięcia
+
+> *Mimo skumulowanej ujemnej energii przepływu na NDX, układ zakończył cykl w fazie ekspansji kursowej z dominacją akumulacji w sferze QQQ. Nastąpiła istotna rekonfiguracja masy obiektów wewnątrz Jądra.*
+
+* **Skaner Podprzestrzenny (Bilans Masy Tygodnia):**
+    * *T-Mass Układu (Zamknięcie czwartku):* **41.62 bln USD**
+    * *Gęstość Jądra (Heavy Nine):* **67.15%**
+    * *Średnia Akcja (Temperatura Peryferii):* **$285.56**
+    * *Zmiana składu indeksu:* W tym tygodniu zmienił się skład indeksu (weszły: ANT, GM, HLT, KMB, MDLN; wypadły: ALNY, CRWV, DXCM, MCHP, ODFL), dlatego nie podajemy tygodniowej zmiany koszyka.
+    * *Fluktuacja Składu Jądra (>1 bln USD):* **brak danych dla: poniedziałku; w pozostałych sesjach bez zmian**
+
+* **Gwiazda NDX (Słońce — Bilans 4 Sesji):**
+    * *Kurs (Zamknięcie poprzedniego piątku → Zamknięcie czwartku):* **27824.92 → 28010.84 (+185.92 pkt | +0.67%)**
+    * *Zakres Tygodniowy (Ekstrema):* **27309.01 — 28111.30 (Amplituda: 802.29 pkt)**
+    * *Skumulowany Przepływ Energii (CVD Tygodnia):* **−106.87 M [panika]**
+
+* **Sonda NQ (Merkury — Bilans 4 Sesji):**
+    * *Kurs (Zamknięcie poprzedniego piątku → Zamknięcie czwartku):* **28118.89 → 28273.25 (+154.36 pkt | +0.55%)**
+    * *Zakres Tygodniowy (Ekstrema):* **27601.25 — 28381.50 (Amplituda: 780.25 pkt)**
+    * *Skumulowany Przepływ Energii (CVD Tygodnia):* **+19.72 K [akumulacja]**
+
+* **Sfera Dyson’a (QQQ — Bilans 4 Sesji):**
+    * *Kurs (Zamknięcie poprzedniego piątku → Zamknięcie czwartku):* **677.90 → 680.77 (+2.87 USD | +0.42%)**
+    * *Zakres Tygodniowy (Ekstrema):* **663.90 — 683.30 (Amplituda: 19.40 USD)**
+    * *Skumulowany Przepływ Populacji (CVD Tygodnia):* **+2.36 M [wystrzał rynku]**
+
+* **Promieniowanie Tła (TICKQ — Szerokość Rynku w Tygodniu):**
+    * *Średnia Radiacja Tygodniowa (TICKQ SMA200):* **+26.71 [akumulacja]**
+    * *Zakres Radiacji w Tygodniu:* **Min -25.73 / Max +98.04**
+
+* **Struktura Grawitacyjna (Opcje — Sfera Dysona):**
+    * *Implied Volatility (IV):* **17.88%** (Średnia Tygodniowa: **19.99%** | Zmiana od poniedziałku: **-1.87 p.p.**)
+    * *Struktura Pozycji (Put/Call OI):* **1.21**
+
+---
+
+### Dziennik Pokładowy: Ekspansja Trajektorii w Cieniu Przebudowy Jądra
+
+**1. Trajektoria Tygodniowa i Zmienność Kursu (Przebieg Sesji Poniedziałek–Czwartek)**
+Układ przeszedł przez fazę znaczącej amplitudy wahań, przechodząc od kompresji do ekspansji. Gwiazda NDX ewoluowała od poziomu 27824.92 (zamknięcie poprzedniego piątku) do 28010.84, odnotowując tygodniowy zakres od ekstremum 27309.01 do 28111.30. Sonda NQ wykazała większą amplitudę wahań (780.25 pkt), kończąc cykl na poziomie 28273.25. Sfera Dysona QQQ stabilizowała układ, poruszając się w kanale od 663.90 do 683.30, kończąc tydzień na poziomie 680.77. Całość układu wykazuje tendencję wzrostową mimo wysokiej zmienności wewnątrz sesji.
+
+**2. Bilans Energii i Skumulowane Paliwo (Tygodniowy CVD i Wolumen)**
+Obserwuje się dywergencję sił wewnątrz układu. Gwiazda NDX wykazuje skumulowany deficyt energii (CVD: −106.87 M), co wskazuje na silną presję podaży w skali tygodnia. Średnie promieniowanie TICKQ SMA200 na poziomie +26.71 potwierdza dominację procesów akumulacyjnych w skali długoterminowej.
+
+**3. Ewolucja Masy, Zagęszczenie Jądra i Tarcze Opcyjne**
+T-Mass układu na zamknięciu cyklu wynosi 41.62 bln USD. W tym tygodniu nastąpiła rekonfiguracja składu indeksu (wejście: ANT, GM, HLT, KMB, MDLN; wyjście: ALNY, CRWV, DXCM, MCHP, ODFL). Fluktuacja składu Jądra (>1 bln USD) nie wykazała zmian w sesjach poza poniedziałkiem, który był dniem bez danych. Średnia akcja wynosi 285.56 USD. Dynamika zmienności implikowanej (IV) wykazuje trend spadkowy, z poziomu 19.99% (średnia tygodniowa) do 17.88% na zamknięciu, co przy Put/Call OI na poziomie 1.21 wskazuje na wyciszanie napięć w tarczach opcyjnych.
+
+**Werdykt Kwantowy:**
+Układ znajduje się w stanie ekspansji kursowej przy jednoczesnym ujemnym bilansie energii na głównym obiekcie Alfa. Dominacja przepływów w sferze QQQ oraz spadek IV sugerują przejście z fazy wysokiej turbulencji do fazu stabilnej akrecji masy.
+
+**Status:** ZEWNĘTRZNA OBSERWACJA. Tarcze aktywne.
+
+**Koniec zapisu.**
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Kwantowa Kosmologia Rynku: Dziennik Pokładowy",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Algorithmic Trading, Order Flow Cosmology, Market Microstructure, macro, weekly-report"
+}
+</script>
+
+
+---
+
 ## Log #0262: Podsumowanie sesji 2026-12-24: NDX 28010.84 (+0.50%)
 
 Data: 2026-12-24 19:04
@@ -169,7 +256,7 @@ Data: 2026-12-23 10:10
 Adres: https://heniu.blog/f-log/flog-2026-12-23-0122/
 
 
-Lumentum (LITE) złożyła formularz dotyczący prospekty
+Lumentum (LITE) złożyła dokumenty na głosowanie akcjonariuszy w sprawie przejęcia spółki przez Marvell (MRVL).
 
 Insiderzy 22.12 sprzedali akcje za 11,3 mln USD, w tym 10,4 mln USD z planów 10b5-1; zakupy na rynku wyniosły 0. Największą sprzedaż zgłosili insiderzy Applovin (APP): 7,7 mln USD, a drugą Seagate Technology (STX): 2,2 mln USD.
 
@@ -177,7 +264,7 @@ Maynard G. Webb Jr., członek rady dyrektorów spółki Applovin (APP), sprzeda�
 
 John Christopher Morris, wiceprezes wykonawczy i dyrektor technologiczny spółki Seagate Technology Holdings PLC (STX), sprzedał 3 687 akcji o wartości 2,2 mln USD w ramach planu 10b5-1.
 
-Zgłoszono też 3 innych transakcji.
+Zgłoszono też 3 inne transakcje.
 
 Lumentum (LITE): formularz DEFM14A (Dokument: DEFM14A; Data złożenia (czas USA): 22.12).
 
@@ -1426,83 +1513,5 @@ Insiderzy 8.12 sprzedali akcje za 30,1 mln USD, w tym 28,6 mln USD z planów 10b
 Advanced Micro Devices (AMD): 8-K: 5.02 zmiany w zarządzie/radzie (Dokument: 8-K 5.02; Data złożenia (czas USA): 8.12; Treść 8-K 5.02 (zmiana w zarządzie lub radzie): stanowisko: dyrektor ds. technologii (CTO); rodzaj zmiany: przejście na emeryturę; data: 16.09.2027; osoby: Mark Papermaster, Center Solutions Business Group; następca: nie wskazano; cytat (EN): „Appointment of Mark Papermaster as President and Chief Technology Officer On December 8, 2026, Advanced Micro Devices, Inc. (“AMD”) announced that Mark Papermaster has been appointed as President of AMD effective as of the same day.”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm).
 
 American Electric Power (AEP): 8-K: 5.02 zmiany w zarządzie/radzie, 7.01 Reg FD (Dokument: 8-K 5.02,7.01,9.01; Data złożenia (czas USA): 8.12; Treść 8-K 5.02 (zmiana w zarządzie lub radzie): stanowisko: prezes (President); rodzaj zmiany: odejście (rezygnacja); data: 9.12.2026; osoby: Kate Dixon, Mia L. DeMontigny; następca: wskazany w dokumencie; cytat (EN): „On December 8, 2026, the Board of Directors of American Electric Power Service Corporation, a wholly-owned service company subsidiary of American Electric Power Company, Inc. (the “Company” or “AEP”) elected Kate Dixon as Senior Vice President Finance, effective December 9, 2026.”; Treść 8-K 7.01 (komunikat (Reg FD)): cytat (EN): „On December 8, 2026, the Company issued a press release announcing (i) the election of Mia L. DeMontigny to serve as Senior Vice President, Chief Accounting Officer and Controller of the Company, effective December 9, 2026, and (ii) the resignation of Kate Dixon as AEP’s Senior Vice President, Chief Accounting…”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/0000004904-26-000074-index.htm).
-
-
----
-
-## Log #0248: Podsumowanie sesji 2026-12-08: NDX 26693.75 (+0.90%)
-
-Data: 2026-12-08 22:04
-Adres: https://heniu.blog/posts/log-0248/
-
-
-**Data sesji:** 2026-12-08
-
-> *Zamknięcie sesji 2026-12-08: NDX 26693.75 (+0.90%), NQ 26691.25 (+0.76%), QQQ 649.66 (+0.86%).*
-
----
-
-### Przebieg sesji
-
-**Otwarcie i główny ruch dnia.** Sesja rozpoczęła się o 9:30 ET (15:30 PL) od poziomu NDX 26544.37 i NQ 26610.00. W pierwszych 30 minutach NDX wzrósł o 66.33 pkt (+0.25%) do 26610.70, a NQ wzrósł o 25.50 pkt (+0.10%) do 26635.50. Maksimum sesji odnotowano o 9:50 ET (15:50 PL) na poziomie NDX 26785.72 i NQ 26813.25, natomiast minimum wystąpiło o 11:04 ET (17:04 PL) na poziomie NDX 26457.45 i NQ 26485.25. Zamknięcie NDX na poziomie 26693.75 znajduje się 91.97 pkt poniżej maksimum oraz 236.30 pkt powyżej minimum.
-
-**Przepływy i szerokość rynku.** Kierunki przepływu skumulowanego (CVD) na zamknięciu były rozbieżne: NDX odnotował ujemny wynik -217,41 M, NQ dodatni 2,27 K, a QQQ ujemny -836,8 K. Szerokość rynku TICKQ na zamknięciu wyniosła 47.00, przy średniej SMA200 na poziomie 9.13. Udział spółek powyżej 1 bln USD w kapitalizacji koszyka wyniósł 65.35%.
-
-**Końcówka sesji, opcje i spółki.** W ostatniej godzinie sesji NDX wzrósł o 21.12 pkt (+0.08%) do poziomu 26693.75. Anomalia na zamknięciu (MOC) wyniosła -30,17 M. Zmienność implikowana (IV) dla opcji na QQQ wynosiła 27.27%, a stosunek put/call wyniósł 1.13. Saldo transakcji insiderów z ostatnich 5 sesji wyniosło -2,04 mln USD dla spółek powyżej 1 bln USD oraz -506,10 mln USD dla całego Nasdaq-100.
-
-**Bilans dnia.** Indeks Nasdaq-100 zamknął się z wynikiem +0.90% na poziomie 26693.75.
-
----
-
-### Telemetria Zamknięcia
-
-* **Indeks Nasdaq-100 (NDX):** zamknięcie **26693.75 (+0.90%)**
-    * Przepływ skumulowany (CVD): **−217,41 M [panika]**
-    * Anomalia na zamknięciu (MOC): **-30,17 M**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **50.92%**
-    * Zejście od najwyższego zamknięcia zapisanego przez Henia: **-14.52%** (najwyższe zamknięcie: **31226.82**, 2026-10-06)
-
-* **Kontrakt terminowy NQ:** zamknięcie **26691.25 (+0.76%)**
-    * Przepływ skumulowany (CVD): **2,27 K [test popytu]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **43.09%**
-
-* **ETF QQQ:** zamknięcie **649.66 (+0.86%)**
-    * Przepływ skumulowany (CVD): **−836,8 K [test podaży]**
-    * Wykorzystanie średniego dziennego zasięgu (ADR): **50.28%**
-
-* **Szerokość rynku (TICKQ):** odczyt na zamknięciu **47.00 [test popytu]**
-    * Średnia 200 odczytów (SMA200): **9.13 [test popytu]**
-
-* **Opcje na QQQ:**
-    * Zmienność implikowana (IV): **27.27%**
-    * Stosunek put/call (otwarte pozycje, OI): **1.13**
-
-* **Koszyk Nasdaq-100:**
-    * Łączna kapitalizacja: **37.55 bln USD** (zmiana od poprzedniego zamknięcia: **+0.49 bln USD**)
-    * Udział spółek powyżej 1 bln USD w kapitalizacji koszyka: **65.35%** (zmiana: **+0.15 pkt proc.**)
-    * Średnia cena akcji w koszyku: **$273.55** (zmiana: **+$2.30**)
-    * Zmiany w grupie spółek powyżej 1 bln USD: **bez zmian**
-
----
-
-[Zobacz ten dzień jako Kosmiczną opowieść →](/kosmiczna-opowiesc/opowiesc-0248/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Podsumowanie sesji Nasdaq-100 2026-12-08",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 

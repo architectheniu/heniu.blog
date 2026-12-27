@@ -7,7 +7,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ---
 
 
-Lumentum (LITE) filed a prospectus-related form
+Lumentum (LITE) filed shareholder voting documents regarding the acquisition of the company by Marvell (MRVL).
 
 Insiders sold 11.3 million USD worth of shares on 22.12, including 10.4 million USD from 10b5-1 plans; market purchases were 0. The largest sales were reported by Applovin (APP) insiders: 7.7 million USD, and Seagate Technology (STX): 2.2 million USD.
 
