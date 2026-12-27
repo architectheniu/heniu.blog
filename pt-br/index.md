@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [H1: 2026-12-28](https://heniu.blog/pt-br/h-log/hlog-2026-12-28/index.md) (2026-12-28)
 - [Log #0263: Expansão da Trajetória na Sombra da Reconstrução do Núcleo](https://heniu.blog/pt-br/posts/log-0263/index.md) (2026-12-27)
 - [H1: 2026-12-24](https://heniu.blog/pt-br/h-log/hlog-2026-12-24/index.md) (2026-12-24)
 - [Log #0262: Resumo da sessão 2026-12-24: NDX 28010.84 (+0.50%)](https://heniu.blog/pt-br/posts/log-0262/index.md) (2026-12-24)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [Log #0250: Resumo da sessão 2026-12-10: NDX 25979.30 (-3.25%)](https://heniu.blog/pt-br/posts/log-0250/index.md) (2026-12-10)
 - [M15: 2026-12-10](https://heniu.blog/pt-br/t-log/tlog-2026-12-10/index.md) (2026-12-10)
 - [Fundamentos #0110: Notificações de empresas: Constellation Energy, NVIDIA, Microsoft; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-10-0110/index.md) (2026-12-10)
-- [Fundamentos #0109: Synopsys: resultados do 4Q2026](https://heniu.blog/pt-br/f-log/flog-2026-12-09-0109/index.md) (2026-12-10)
 
