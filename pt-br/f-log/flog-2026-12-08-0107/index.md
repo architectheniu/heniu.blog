@@ -7,11 +7,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 ---
 
 
+> ⚠️ **ERRATA (2026-12-27)**  
+> Adicionado o contexto ausente às citações truncadas sobre SpaceX e Tesla: ambos os relatórios de 7.12.2026 informaram que as empresas encerraram as conversas sobre a combinação por não chegarem a um acordo sobre preço e demais condições, e dissolveram seus comitês especiais.
+
 CoreWeave (CRWV) apresentou o registro de prateleira S-3ASR.
 
 Space Exploration Technologies (SPCX) apresentou um relatório de outros eventos.
 
 Tesla (TSLA) apresentou um relatório de outros eventos.
+
+As duas empresas informaram que encerraram as conversas sobre a combinação por não chegarem a um acordo sobre preço e demais condições, e dissolveram seus comitês especiais.
 
 Insiders venderam ações no valor de 0,1 mi USD, incluindo 0,1 mi USD de planos 10b5-1; compras no mercado foram 0. A maior venda foi reportada pelos insiders da Western Digital (WDC): 0,1 mi USD.
 

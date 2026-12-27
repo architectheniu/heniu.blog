@@ -7,7 +7,10 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 ---
 
 
-PayPal (PYPL): 8-K: 5.02 mudanças na diretoria/conselho, 7.01 Reg FD (Documento: 8-K 5.02,7.01,9.01; Data de submissão (horário EUA): 20.11; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: presidente (President); tipo de mudança: saída (renúncia); data: 3.02.2027; pessoas: Claire Bramley; sucessor: indicado no documento; citação (EN): „On November 20, 2026, PayPal Holdings, Inc. (the “ Company ”) announced that the Board of Directors (the “ Board ”) of the Company appointed Claire Bramley, age 49, as Executive Vice President, Chief Financial Officer of the Company, effective as of February 3, 2027.”; Conteúdo 8-K 7.01 (comunicado (Reg FD)): citação (EN): „On November 20, 2026, the Company issued a press release announcing the appointment of Ms. Bramley as Chief Financial Officer of the Company and the departure of Ms. Miller.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/0001193125-26-469335-index.htm).
+> ⚠️ **ERRATA (2026-12-27)**  
+> Corrigida a descrição incorreta do relatório da PayPal (PYPL): Claire Bramley não está saindo — foi nomeada diretora financeira a partir de 3.02.2027, e Jamie Miller está deixando o cargo.
+
+PayPal (PYPL): 8-K: 5.02 mudanças na diretoria/conselho, 7.01 Reg FD (Documento: 8-K 5.02,7.01,9.01; Data de submissão (horário EUA): 20.11; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: diretora financeira (CFO); tipo de mudança: nomeação (Claire Bramley nomeada CFO a partir de 3.02.2027; Jamie Miller sai); data: 3.02.2027; pessoas: Claire Bramley, Jamie Miller; sucessor: não aplicável; citação (EN): „On November 20, 2026, PayPal Holdings, Inc. (the “ Company ”) announced that the Board of Directors (the “ Board ”) of the Company appointed Claire Bramley, age 49, as Executive Vice President, Chief Financial Officer of the Company, effective as of February 3, 2027.”; Conteúdo 8-K 7.01 (comunicado (Reg FD)): citação (EN): „On November 20, 2026, the Company issued a press release announcing the appointment of Ms. Bramley as Chief Financial Officer of the Company and the departure of Ms. Miller.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1633917/000119312526469335/0001193125-26-469335-index.htm).
 
 PepsiCo (PEP) realizou registro shelf.
 

@@ -7,9 +7,12 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 ---
 
 
-Constellation Energy (CEG) apresentou um relatório de mudanças no conselho ou diretoria, no qual foi registrada a saída de Data Economy do cargo de diretor de operações (COO) com data de 1.01.2027.
+> ⚠️ **ERRATA (2026-12-27)**  
+> Corrigidas duas descrições falsas: na Constellation Energy (CEG), não houve saída de “Data Economy” — Daniel Eggers torna-se presidente (President) e COO a partir de 1.01.2027, e Joseph Dominguez permanece CEO; na NVIDIA (NVDA), nenhum membro do conselho saiu — o relatório tratava de pacote de remuneração (salário de 1 USD e prêmios de retenção).
 
-NVIDIA (NVDA) apresentou um relatório de mudanças no conselho ou diretoria referente à saída de um membro do conselho de administração com data de 7.12.2026.
+Constellation Energy (CEG) apresentou um relatório de mudanças na diretoria: Daniel Eggers torna-se presidente (President) e diretor de operações (COO) a partir de 1.01.2027, enquanto Joseph Dominguez permanece como CEO.
+
+NVIDIA (NVDA) apresentou um relatório sobre pacote de remuneração (salário de 1 USD e prêmios de retenção) com data de 7.12.2026; nenhum membro do conselho saiu.
 
 NVIDIA (NVDA) apresentou o relatório financeiro trimestral 10-Q.
 

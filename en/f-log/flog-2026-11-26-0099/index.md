@@ -7,7 +7,10 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ---
 
 
-Mondelez International (MDLZ): 8-K: 5.02 changes in management/board (Document: 8-K 5.02; Filing date (USA time): 25.11; 8-K 5.02 content (change in management or board): position: Chief Financial Officer (CFO); type of change: removal; date: 1.07.2026; persons: Amit Banati; successor: not specified; quote (EN): „Amendment to Chief Financial Officer Make Whole Award As previously reported in the Current Report on Form 8-K filed by Mondelēz International, Inc. (the “Company”) with the Securities and Exchange Commission on June 18, 2026, in connection with the appointment of Amit Banati as Executive Vice President and Chief…”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1103982/000162828026075952/0001628280-26-075952-index.htm).
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Corrected an erroneous description of Mondelez (MDLZ)'s filing: CFO Amit Banati was not removed on 1.07.2026 — he assumed office on that date, and the filing amended his make-whole award cap from 7.00 to 7.35 million USD.
+
+Mondelez International (MDLZ): 8-K: 5.02 changes in management/board (Document: 8-K 5.02; Filing date (USA time): 25.11; 8-K 5.02 content (change in management or board): position: Chief Financial Officer (CFO); type of change: compensation amendment (make-whole award cap raised from 7.00 to 7.35 million USD; Amit Banati took office as CFO on 1.07.2026 and was not removed); date: 1.07.2026; persons: Amit Banati; successor: not specified; quote (EN): „Amendment to Chief Financial Officer Make Whole Award As previously reported in the Current Report on Form 8-K filed by Mondelēz International, Inc. (the “Company”) with the Securities and Exchange Commission on June 18, 2026, in connection with the appointment of Amit Banati as Executive Vice President and Chief…”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1103982/000162828026075952/0001628280-26-075952-index.htm).
 
 NXP Semiconductors (NXPI) filed a report regarding the execution of a Material Definitive Agreement and a financial commitment.
 

@@ -7,6 +7,9 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 ---
 
 
+> ⚠️ **ERRATA (2026-12-27)**  
+> Corrigido o intervalo semanal subestimado do NDX nas sessões à vista: 28827.46 — 29928.31 (amplitude 1100.85 pts), em vez de 28932.94 — 29905.89 (972.95 pts).
+
 **Stardate:** 2026.10.25\
 **Status dos Sistemas:** Observação Externa\
 **Setor:** Bandas Internas de Volatilidade
@@ -26,7 +29,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 * **a Estrela NDX (Sol — Balanço de 5 Sessões):**
     * *Preço (Fechamento da sexta-feira anterior → Fechamento de sexta-feira):* **29194.44 → 28956.26 (-238.18 pts | -0.82%)**
-    * *Intervalo Semanal (Extremos):* **28932.94 — 29905.89 (Amplitude: 972.95 pts)**
+    * *Intervalo Semanal (Extremos):* **28827.46 — 29928.31 (Amplitude: 1100.85 pts)**
     * *Fluxo de Energia Acumulado (CVD da Semana):* **+476.19 M [euforia]**
 
 * **a Sonda NQ (Mercúrio — Balanço de 5 Sessões):**
@@ -52,7 +55,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 ### Diário de Bordo: Compressão de Massa e Expansibilidade de Volatilidade
 
 **1. Trajetória Semanal e Volatilidade de Preço (Visão Geral da Sessão Segunda–Sexta)**
-O sistema entrou em uma fase de expansão de amplitude com uma degradação simultânea dos níveis de preço. a Estrela NDX apresentou uma amplitude semanal de 972.95 pts, oscilando entre o extremo de 29905.89 e 28932.94, encerrando o ciclo com uma delta negativa de -0.82% em relação ao fechamento anterior. a Sonda NQ repetiu esse padrão, operando em uma faixa ampla de 986.00 pts (29104.75 — 30090.75) e registrando uma queda de -0.89%. a Esfera de Dyson (QQQ) encolheu -0.77% (de 709.83 para 704.39 USD), com uma amplitude semanal de 23.56 USD. Toda a trajetória indica uma transição da fase de órbitas altas para uma compressão em faixas de preços mais baixas.
+O sistema entrou em uma fase de expansão de amplitude com uma degradação simultânea dos níveis de preço. a Estrela NDX apresentou uma amplitude semanal de 1100.85 pts, oscilando entre o extremo de 29928.31 e 28827.46, encerrando o ciclo com uma delta negativa de -0.82% em relação ao fechamento anterior. a Sonda NQ repetiu esse padrão, operando em uma faixa ampla de 986.00 pts (29104.75 — 30090.75) e registrando uma queda de -0.89%. a Esfera de Dyson (QQQ) encolheu -0.77% (de 709.83 para 704.39 USD), com uma amplitude semanal de 23.56 USD. Toda a trajetória indica uma transição da fase de órbitas altas para uma compressão em faixas de preços mais baixas.
 
 **2. Balanço de Energia e Combustível Acumulado (CVD Semanal e Volume)**
 Ocorre uma anomalia crítica entre a direção do preço e o combustível acumulado de volume agressivo. Apesar da queda de preços, os indicadores de CVD mostraram forte euforia: NDX +476.19 M, NQ +86.03 K e QQQ +4.23 M. Este influxo acumulado de demanda agressiva não conseguiu conter a queda de massa, o que sugere que as forças de oferta ou rebalanceamento de massa superaram a energia de acreção no corte de 5 sessões.

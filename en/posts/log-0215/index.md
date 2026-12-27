@@ -7,6 +7,9 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Corrected an erroneous NDX session high on Oct 29: the previously reported 29707.82 at 10:40 ET came from a stale frame at 10:40:01 ET (before the frame filter went live on Nov 2). The true tape high was 29515.20 at 11:34 ET, placing the close (29407.05) 108.15 pts below the high.
+
 **Session date:** 2026-10-29
 
 > *Session close 2026-10-29: NDX 29407.05 (-1.38%), NQ 29324.25 (-2.17%), QQQ 715.33 (-1.42%).*
@@ -15,7 +18,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ### Session overview
 
-**Opening and main move of the day.** The session started at 9:30 ET (14:30 PL) at NDX 29419.15 and NQ 29619.25. During the first 30 minutes until 10:00 ET (15:00 PL), NDX fell by 26.32 pts (-0.09%) to 29392.83, and NQ fell by 70.75 pts (-0.24%) to 29548.50. First, a session low of NDX 29262.84 was recorded at 9:35 ET (14:35 PL), followed by a high of NDX 29707.82 at 10:40 ET (15:40 PL). The close at 29407.05 lies 300.77 pts below the high and 144.21 pts above the low.
+**Opening and main move of the day.** The session started at 9:30 ET (14:30 PL) at NDX 29419.15 and NQ 29619.25. During the first 30 minutes until 10:00 ET (15:00 PL), NDX fell by 26.32 pts (-0.09%) to 29392.83, and NQ fell by 70.75 pts (-0.24%) to 29548.50. First, a session low of NDX 29262.84 was recorded at 9:35 ET (14:35 PL), followed by a high of NDX 29515.20 at 11:34 ET (16:34 PL). The close at 29407.05 lies 108.15 pts below the high and 144.21 pts above the low.
 
 **Flows and market breadth.** Cumulative flow (CVD) for NDX, NQ, and QQQ was positive, indicating a consistent direction across all three instruments. The TICKQ indicator at close was 331.00, while the SMA200 average was 33.94. The share of companies above 1 trillion USD in the basket capitalization was 67.84%.
 

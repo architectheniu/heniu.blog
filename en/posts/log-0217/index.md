@@ -7,6 +7,9 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Corrected the understated NDX weekly cash-session range: 28095.10 — 29847.38 (amplitude 1752.28 pts), instead of 28173.99 — 29821.65 (1647.66 pts).
+
 **Stardate:** 2026.11.01\
 **Systems Status:** External Observation\
 **Sector:** Inner Volatility Bands
@@ -26,7 +29,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 * **the NDX Star (Sun — 5 Session Balance):**
     * *Price (Previous Friday Close → Friday Close):* **28956.83 → 28385.75 (-571.08 pts | -1.97%)**
-    * *Weekly Range (Extremes):* **28173.99 — 29821.65 (Amplitude: 1647.66 pts)**
+    * *Weekly Range (Extremes):* **28095.10 — 29847.38 (Amplitude: 1752.28 pts)**
     * *Cumulative Energy Flow (Weekly CVD):* **+318.26 M [euphoria]**
 
 * **the NQ Probe (Mercury — 5 Session Balance):**
@@ -52,7 +55,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ### Logbook: Gravitational Collapse and Volatility Expansion: Mass Shift Week
 
 **1. Weekly Trajectory and Price Volatility (Session overview Monday–Friday)**
-In the cycle 2026.10.26 — 2026.10.30, a rapid reconfiguration of all objects' trajectories occurred. the NDX Star moved from level 28956.83 to 28385.75, noting a drop of 571.08 pts (-1.97%) with high oscillation amplitude (1647.66 pts). the NQ Probe repeated this pattern, falling by 557.14 pts (-1.91%) within a wide movement range (1753.00 pts). the Dyson Sphere (QQQ) contracted by 13.77 USD (-1.96%). The entire system moved from an expansion phase to a strong compression phase, reaching weekly lows below opening levels, while simultaneously increasing oscillation amplitude compared to the previous cycle.
+In the cycle 2026.10.26 — 2026.10.30, a rapid reconfiguration of all objects' trajectories occurred. the NDX Star moved from level 28956.83 to 28385.75, noting a drop of 571.08 pts (-1.97%) with high oscillation amplitude (1752.28 pts). the NQ Probe repeated this pattern, falling by 557.14 pts (-1.91%) within a wide movement range (1753.00 pts). the Dyson Sphere (QQQ) contracted by 13.77 USD (-1.96%). The entire system moved from an expansion phase to a strong compression phase, reaching weekly lows below opening levels, while simultaneously increasing oscillation amplitude compared to the previous cycle.
 
 **2. Energy Balance and Cumulative Fuel (Weekly CVD and Volume)**
 Despite the price decline, aggressive volume flow telemetry shows an anomalous energy balance. Cumulative CVD for NDX amounted to +318.26 M, which in Ghostwheel logic classifies as buying euphoria within a declining trajectory. the NQ Probe showed accumulation at the level of +10.47 K, and the QQQ Sphere recorded a massive energy injection (+4.22 M). The divergence between the negative price change and positive CVD suggests that aggressive volume entries occurred in high absorption zones, building a foundation for future reconfiguration.

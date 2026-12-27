@@ -524,6 +524,9 @@ Data: 2026-12-20 09:00
 Endereço: https://heniu.blog/pt-br/posts/log-0258/
 
 
+> ⚠️ **ERRATA (2026-12-27)**  
+> A demanda não predominou durante toda a semana: na segunda, na terça e na quarta-feira o fluxo acumulado (CVD) do NDX, do NQ e do QQQ foi negativo, e o total positivo da semana vem de quinta e sexta-feira. A média TICKQ SMA200 era de −19.52 no fechamento de sexta-feira; −102.40 é a média de toda a semana. O nível mais alto do NDX nas sessões da semana foi 27832.91 (sexta-feira, 15:55 ET) e o mais baixo, 25729.49 (terça-feira, 15:59 ET).
+
 **Stardate:** 2026.12.20\
 **Status dos Sistemas:** Observação Externa\
 **Setor:** Bandas Internas de Volatilidade
@@ -532,7 +535,7 @@ Endereço: https://heniu.blog/pt-br/posts/log-0258/
 
 ### Telemetria da Semana: Balanço de Abertura e Fechamento
 
-> *O sistema passou por uma expansão abrupta, aumentando a massa T-Mass em 5.33% com um aumento simultâneo de energia na Esfera de Dyson e na Estrela Central. O balanço acumulado do CVD indica a dominância de demanda agressiva em todo o ciclo de cinco sessões.*
+> *O sistema passou por uma expansão abrupta, aumentando a massa T-Mass em 5.33% com um aumento simultâneo de energia na Esfera de Dyson e na Estrela Central. O balanço acumulado do CVD da semana é positivo, embora a demanda não tenha predominado durante toda a semana — segunda, terça e quarta-feira foram negativas, e o total positivo vem de quinta e sexta-feira.*
 
 * **Scanner Subespacial (Balanço de Massa da Semana):**
     * *T-Mass do Sistema (Abertura → Fechamento):* **36.89 tri USD → 38.86 tri USD**
@@ -543,7 +546,7 @@ Endereço: https://heniu.blog/pt-br/posts/log-0258/
 
 * **a Estrela NDX (Sol — Balanço de 5 Sessões):**
     * *Preço (Fechamento da sexta-feira anterior → Fechamento de sexta-feira):* **26311.48 → 27827.78 (+1516.30 pts | +5.76%)**
-    * *Alcance Semanal (Extremos):* **25729.53 — 27827.78 (Amplitude: 2098.25 pts)**
+    * *Alcance Semanal (Extremos):* **25729.49 — 27832.91 (Amplitude: 2103.42 pts)**
     * *Fluxo de Energia Acumulado (CVD da Semana):* **+213.38 M [euforia]**
 
 * **a Sonda NQ (Mercúrio — Balanço de 5 Sessões):**
@@ -568,13 +571,13 @@ Endereço: https://heniu.blog/pt-br/posts/log-0258/
 ### Diário de Bordo: Expansão Gravitacional e Acreção de Massa na Fase de Euforia
 
 **1. Trajetória Semanal e Volatilidade de Preço (Visão Geral da Sessão Segunda–Sexta)**
-Durante o último ciclo de 5 sessões, a Estrela Central NDX passou do estado 26311.48 para 27827.78, o que representa um aumento de 1516.30 pts (+5.76%). A trajetória caracterizou-se por uma alta amplitude de oscilação (2098.25 pts), oscilando no intervalo entre o extremo baixo de 25729.53 e o extremo alto de 27827.78. A Esfera de Dyson QQQ refletiu esse movimento, evoluindo do nível 640.45 para 677.80 (+5.83%), com uma amplitude semanal de 51.43 USD. Todo o sistema passou de uma fase de compressão para uma expansão térmica abrupta.
+Durante o último ciclo de 5 sessões, a Estrela Central NDX passou do estado 26311.48 para 27827.78, o que representa um aumento de 1516.30 pts (+5.76%). A trajetória caracterizou-se por uma alta amplitude de oscilação (2103.42 pts), oscilando no intervalo entre o extremo baixo de 25729.49 e o extremo alto de 27832.91. A Esfera de Dyson QQQ refletiu esse movimento, evoluindo do nível 640.45 para 677.80 (+5.83%), com uma amplitude semanal de 51.43 USD. Todo o sistema passou de uma fase de compressão para uma expansão térmica abrupta.
 
 **2. Balanço de Energia e Combustível Acumulado (CVD Semanal e Volume)**
-O fluxo acumulado de volume agressivo em todo o sistema indica um estado de euforia. O CVD para a Estrela NDX foi de +213.38M, para a Sonda NQ +141.31K, enquanto a Esfera de Dyson QQQ registrou um influxo de energia acumulado de +8.02M. Esses dados confirmam a dominância da demanda e uma forte acreção de combustível ao longo da trajetória de alta no corte transversal de toda a semana.
+O fluxo acumulado de volume agressivo em todo o sistema indica um estado de euforia. O CVD para a Estrela NDX foi de +213.38M, para a Sonda NQ +141.31K, enquanto a Esfera de Dyson QQQ registrou um influxo de energia acumulado de +8.02M. A demanda não predominou durante toda a semana: na segunda, na terça e na quarta-feira o fluxo acumulado (CVD) do NDX, do NQ e do QQQ foi negativo, e o total positivo da semana vem de quinta e sexta-feira.
 
 **3. Evolução de Massa, Densidade do Núcleo e Escudos de Opções**
-A massa total do sistema (T-Mass) sofreu um aumento de 36.89 tri USD para 38.86 tri USD (+5.33%). A densidade do Núcleo mostrou uma leve flutuação, caindo de 65.07% para 64.90% (-0.17 p.p.), sendo que a linha “Flutuação da composição do Núcleo” indica a ausência de mudanças na composição dos objetos da Classe 0 em nenhuma sessão da semana. A ação média subiu 5.78% ($285.72). Na área dos escudos de opções, foi registrada uma compressão significativa de volatilidade — a IV média semanal foi de 25.86%, porém, no momento do fechamento do ciclo, caiu para 20.17% (mudança de -7.61 p.p. desde segunda-feira). O indicador Put/Call OI estabilizou-se no nível 1.11. A radiação de fundo TICKQ (SMA200) permanece na zona de déficit profundo no nível de -102.40.
+A massa total do sistema (T-Mass) sofreu um aumento de 36.89 tri USD para 38.86 tri USD (+5.33%). A densidade do Núcleo mostrou uma leve flutuação, caindo de 65.07% para 64.90% (-0.17 p.p.), sendo que a linha “Flutuação da composição do Núcleo” indica a ausência de mudanças na composição dos objetos da Classe 0 em nenhuma sessão da semana. A ação média subiu 5.78% ($285.72). Na área dos escudos de opções, foi registrada uma compressão significativa de volatilidade — a IV média semanal foi de 25.86%, porém, no momento do fechamento do ciclo, caiu para 20.17% (mudança de -7.61 p.p. desde segunda-feira). O indicador Put/Call OI estabilizou-se no nível 1.11. A média TICKQ SMA200 era de −19.52 no fechamento de sexta-feira; −102.40 é a média de toda a semana.
 
 **Veredito Quântico:**
 O sistema encontra-se em um estado de forte acreção de massa e expansão de preço, impulsionado pelo volume agressivo acumulado. Apesar da baixa radiação TICKQ, a física do sistema é dominada pelo aumento de energia e pela compressão da volatilidade implícita.
@@ -610,6 +613,9 @@ Data: 2026-12-18 22:04
 Endereço: https://heniu.blog/pt-br/posts/log-0257/
 
 
+> ⚠️ **ERRATA (2026-12-27)**  
+> Corrigida a descrição da Micron (MU): a empresa não captou capital, mas apresentou um registro de valores mobiliários para uma possível emissão futura, o que por si só não envolve venda de papéis. Também foi removida a menção prematura a resultados e projeções de um assunto ainda não encerrado.
+
 **Data da sessão:** 2026-12-18
 
 > *Fechamento da sessão 2026-12-18: NDX 27827.78 (+1.56%), NQ 28128.75 (+1.67%), QQQ 677.80 (+1.55%).*
@@ -622,7 +628,7 @@ Endereço: https://heniu.blog/pt-br/posts/log-0257/
 
 **Fluxos e amplitude de mercado.** A direção do fluxo acumulado (CVD) para NDX, NQ e QQQ foi positiva e consistente em todos os três instrumentos. O indicador TICKQ no fechamento foi de -175.00, e a média SMA200 atingiu o nível de -19.52. Empresas acima de 1 tri USD representaram 64.90% da capitalização da cesta.
 
-**Final da sessão, opções e empresas.** Na última hora da sessão, o NDX subiu 26.97 pts para o nível 27827.78. A Anomalia MOC no fechamento foi de -35,96 M. A volatilidade implícita (IV) para as opções sobre QQQ foi de 20.17%, e a relação put/call foi de 1.11. A empresa MU apresentou resultados financeiros, orientações da diretoria e captou capital.
+**Final da sessão, opções e empresas.** Na última hora da sessão, o NDX subiu 26.97 pts para o nível 27827.78. A Anomalia MOC no fechamento foi de -35,96 M. A volatilidade implícita (IV) para as opções sobre QQQ foi de 20.17%, e a relação put/call foi de 1.11. A empresa MU apresentou um registro de valores mobiliários para uma possível emissão futura (o que por si só não significa venda de papéis nem captação de capital).
 
 **Balanço do dia.** O Índice Nasdaq-100 fechou com resultado de +1.56% no nível 27827.78.
 
@@ -985,7 +991,10 @@ Data: 2026-12-15 10:11
 Endereço: https://heniu.blog/pt-br/f-log/flog-2026-12-15-0114/
 
 
-Synopsys (SNPS) apresentou um relatório sobre mudanças na diretoria ou conselho referente à saída da diretora financeira (CFO), Shelagh Glaser, e de Sudhindra Kankanwadi.
+> ⚠️ **ERRATA (2026-12-27)**  
+> Corrigida a descrição incorreta do relatório da Synopsys (SNPS): a diretora financeira Shelagh Glaser não está saindo — apenas o diretor de contabilidade Sudhindra Kankanwadi está deixando o cargo, e Glaser permanece como CFO assumindo interinamente suas funções a partir de 4.01.2027.
+
+Synopsys (SNPS) apresentou um relatório sobre mudanças na diretoria referente à saída do diretor de contabilidade Sudhindra Kankanwadi a partir de 4.01.2027; a diretora financeira (CFO) Shelagh Glaser permanece no cargo e assume interinamente suas funções.
 
 DoorDash (DASH) apresentou um registro de ações para fusão.
 
@@ -993,7 +1002,7 @@ CoreWeave (CRWV) apresentou um relatório sobre a celebração de um contrato ma
 
 Insiders em 14.12 venderam ações por 5,9 mi USD, incluindo 5,9 mi USD de planos 10b5-1; as compras no mercado foram 0. A maior venda foi reportada por insiders da Analog Devices (ADI): 3,3 mi USD, a segunda venda referiu-se à Cisco Systems (CSCO): 2,2 mi USD.
 
-Synopsys (SNPS): 8-K: 5.02 mudanças na diretoria/conselho (Documento: 8-K 5.02; Data de submissão (hora EUA): 14.12; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: diretora financeira (CFO); tipo de mudança: saída (renúncia); data: 4.01.2027; pessoas: Shelagh Glaser, Sudhindra Kankanwadi; sucessor: indicado no documento; citação (EN): „On December 9, 2026, Sudhindra Kankanwadi informed Synopsys, Inc. (“ Synopsys ”) that he will no longer serve as Synopsys’ Chief Accounting Officer and Deputy Chief Financial Officer, effective as of January 4, 2027 (the “ Transition Date ”).”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm).
+Synopsys (SNPS): 8-K: 5.02 mudanças na diretoria/conselho (Documento: 8-K 5.02; Data de submissão (hora EUA): 14.12; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: diretor de contabilidade (saída de Sudhindra Kankanwadi); a CFO Shelagh Glaser permanece e assume interinamente suas funções; tipo de mudança: saída; data: 4.01.2027; pessoas: Sudhindra Kankanwadi, Shelagh Glaser; sucessor: indicado no documento; citação (EN): „On December 9, 2026, Sudhindra Kankanwadi informed Synopsys, Inc. (“ Synopsys ”) that he will no longer serve as Synopsys’ Chief Accounting Officer and Deputy Chief Financial Officer, effective as of January 4, 2027 (the “ Transition Date ”).”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm).
 
 DoorDash (DASH): registro de ações para fusão (S-4) (Documento: S-4; Data de submissão (hora EUA): 14.12).
 
@@ -1101,6 +1110,9 @@ Data: 2026-12-13 09:00
 Endereço: https://heniu.blog/pt-br/posts/log-0252/
 
 
+> ⚠️ **ERRATA (2026-12-27)**  
+> Corrigido o intervalo semanal subestimado do NDX nas sessões à vista: 25948.70 — 26988.64 (amplitude 1039.94 pts), em vez de 25968.49 — 26919.76 (951.27 pts).
+
 **Stardate:** 2026.12.13\
 **Status dos Sistemas:** Observação Externa\
 **Setor:** Bandas Internas de Volatilidade
@@ -1120,7 +1132,7 @@ Endereço: https://heniu.blog/pt-br/posts/log-0252/
 
 * **a Estrela NDX (Sol — Balanço de 5 Sessões):**
     * *Preço (Fechamento da sexta-feira anterior → Fechamento de sexta-feira):* **26894.74 → 26312.78 (-581.96 pts | -2.16%)**
-    * *Intervalo Semanal (Extremos):* **25968.49 — 26919.76 (Amplitude: 951.27 pts)**
+    * *Intervalo Semanal (Extremos):* **25948.70 — 26988.64 (Amplitude: 1039.94 pts)**
     * *Fluxo de Energia Acumulado (CVD da Semana):* **−266.19 M [pânico]**
 
 * **a Sonda NQ (Mercúrio — Balanço de 5 Sessões):**
@@ -1146,7 +1158,7 @@ Endereço: https://heniu.blog/pt-br/posts/log-0252/
 ### Diário de Bordo: Degradação de Massa e Colapso Gravitacional do Sistema
 
 **1. Trajetória Semanal e Volatilidade de Preço (Visão geral da sessão de Segunda–Sexta)**
-No ciclo analisado, ocorreu uma compressão abrupta dos preços de todos os objetos fundamentais. a Estrela NDX evoluiu do nível 26894.74 para 26312.78, o que representa uma queda de 581.96 pts (-2.16%), com uma amplitude semanal de oscilação de 951.27 pts (extremos: 25968.49 — 26919.76). a Sonda NQ exibiu maior instabilidade, movendo-se em um amplo intervalo de 1392.75 pts (25684.25 — 27077.00) e encerrando o ciclo no nível 26319.25 (-2.29%). a Esfera de Dyson QQQ registrou uma queda de 14.01 USD (-2.14%), fechando a semana no nível 640.39 com amplitude de 23.18 USD. Todo o sistema passou de uma fase de expansão para uma fase de rápida degradação de preços.
+No ciclo analisado, ocorreu uma compressão abrupta dos preços de todos os objetos fundamentais. a Estrela NDX evoluiu do nível 26894.74 para 26312.78, o que representa uma queda de 581.96 pts (-2.16%), com uma amplitude semanal de oscilação de 1039.94 pts (extremos: 25948.70 — 26988.64). a Sonda NQ exibiu maior instabilidade, movendo-se em um amplo intervalo de 1392.75 pts (25684.25 — 27077.00) e encerrando o ciclo no nível 26319.25 (-2.29%). a Esfera de Dyson QQQ registrou uma queda de 14.01 USD (-2.14%), fechando a semana no nível 640.39 com amplitude de 23.18 USD. Todo o sistema passou de uma fase de expansão para uma fase de rápida degradação de preços.
 
 **2. Balanço de Energia e Combustível Acumulado (CVD Semanal e Volume)**
 O balanço energético indica uma forte assimetria de forças. O CVD acumulado para a Estrela NDX foi de −266.19 M, o que sinaliza pânico nos fluxos. a Sonda NQ confirmou essa tendência com um resultado de −32.44 K (sell-off). A exceção é a Esfera de Dyson QQQ, onde foi registrado um CVD acumulado positivo de +3.65 M, o que indica uma entrada agressiva de capital dentro das estruturas de ETF, apesar da queda do preço base. A radiação média TICKQ SMA200 foi de -9.73, o que na escala semanal (de -112.14 a +85.01) confirma o teste de zonas profundas de oferta.
@@ -1285,6 +1297,9 @@ Data: 2026-12-11 10:11
 Endereço: https://heniu.blog/pt-br/f-log/flog-2026-12-11-0111/
 
 
+> ⚠️ **ERRATA (2026-12-27)**  
+> Corrigida a descrição incorreta do relatório da PACCAR (PCAR): Kevin D. Baney não está se aposentando — torna-se CEO a partir de 1.03.2027, enquanto Preston Feight se aposenta.
+
 Palo Alto Networks (PANW) apresentou um relatório sobre mudanças na diretoria/conselho e um relatório sobre os resultados das votações da assembleia geral de acionistas.
 
 PACCAR (PCAR) apresentou um relatório sobre mudanças na diretoria/conselho e um relatório sobre a divulgação de informações relevantes.
@@ -1293,7 +1308,7 @@ Insiders venderam ações em 10.12 por 6,3 mi USD, incluindo 6,3 mi USD de plano
 
 Palo Alto Networks (PANW): 8-K: 5.02 mudanças na diretoria/conselho, 5.07 resultados de votações da AGA (Documento: 8-K 5.02,5.07,9.01; Data de submissão (hora EUA): 10.12; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: não informado; tipo de mudança: não informado; data: 8.12.2026; sucessor: não indicado; citação (EN): „On December 8, 2026, Palo Alto Networks, Inc. (the “ Company ”) held its 2026 Annual Meeting of Shareholders (the “ Annual Meeting ”).”; Conteúdo 8-K 5.07 (resultados de votação dos acionistas): citação (EN): „At the Annual Meeting, the Company’s shareholders voted on the following six proposals and cast their votes as described below. 1.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm).
 
-PACCAR (PCAR): 8-K: 5.02 mudanças na diretoria/conselho, 7.01 Reg FD (Documento: 8-K 5.02,7.01,9.01; Data de submissão (hora EUA): 10.12; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: CEO; tipo de mudança: aposentadoria; data: 1.03.2027; pessoas: Kevin D. Baney; sucessor: não indicado; citação (EN): „The PACCAR Board of Directors has elected Kevin D. Baney, age 56, as chief executive officer (CEO) effective March 1, 2027.”; Conteúdo 8-K 7.01 (comunicado (Reg FD)): citação (EN): „PACCAR is issuing a press release announcing the appointment of Mr. Baney and the retirement of Mr. Feight attached as Exhibit 99.1 to this report.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/0001193125-26-492836-index.htm).
+PACCAR (PCAR): 8-K: 5.02 mudanças na diretoria/conselho, 7.01 Reg FD (Documento: 8-K 5.02,7.01,9.01; Data de submissão (hora EUA): 10.12; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: CEO; tipo de mudança: nomeação (Kevin D. Baney torna-se CEO a partir de 1.03.2027; Preston Feight se aposenta); data: 1.03.2027; pessoas: Kevin D. Baney, Preston Feight; sucessor: não aplicável; citação (EN): „The PACCAR Board of Directors has elected Kevin D. Baney, age 56, as chief executive officer (CEO) effective March 1, 2027.”; Conteúdo 8-K 7.01 (comunicado (Reg FD)): citação (EN): „PACCAR is issuing a press release announcing the appointment of Mr. Baney and the retirement of Mr. Feight attached as Exhibit 99.1 to this report.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/0001193125-26-492836-index.htm).
 
 
 ---
@@ -1378,9 +1393,12 @@ Data: 2026-12-10 10:10
 Endereço: https://heniu.blog/pt-br/f-log/flog-2026-12-10-0110/
 
 
-Constellation Energy (CEG) apresentou um relatório de mudanças no conselho ou diretoria, no qual foi registrada a saída de Data Economy do cargo de diretor de operações (COO) com data de 1.01.2027.
+> ⚠️ **ERRATA (2026-12-27)**  
+> Corrigidas duas descrições falsas: na Constellation Energy (CEG), não houve saída de “Data Economy” — Daniel Eggers torna-se presidente (President) e COO a partir de 1.01.2027, e Joseph Dominguez permanece CEO; na NVIDIA (NVDA), nenhum membro do conselho saiu — o relatório tratava de pacote de remuneração (salário de 1 USD e prêmios de retenção).
 
-NVIDIA (NVDA) apresentou um relatório de mudanças no conselho ou diretoria referente à saída de um membro do conselho de administração com data de 7.12.2026.
+Constellation Energy (CEG) apresentou um relatório de mudanças na diretoria: Daniel Eggers torna-se presidente (President) e diretor de operações (COO) a partir de 1.01.2027, enquanto Joseph Dominguez permanece como CEO.
+
+NVIDIA (NVDA) apresentou um relatório sobre pacote de remuneração (salário de 1 USD e prêmios de retenção) com data de 7.12.2026; nenhum membro do conselho saiu.
 
 NVIDIA (NVDA) apresentou o relatório financeiro trimestral 10-Q.
 
@@ -1500,9 +1518,12 @@ Data: 2026-12-09 10:11
 Endereço: https://heniu.blog/pt-br/f-log/flog-2026-12-09-0108/
 
 
+> ⚠️ **ERRATA (2026-12-27)**  
+> Corrigidas duas descrições incorretas: na AMD, Mark Papermaster não está se aposentando — foi nomeado presidente (President) e permanece como CTO, enquanto Forrest Norrod se aposenta em 16.09.2027; na American Electric Power (AEP), o presidente não está saindo — Kate Dixon assumiu vice-presidência de finanças na subsidiária de serviços e Mia L. DeMontigny a substituiu como diretora de contabilidade e controladoria.
+
 Meta Platforms (META) apresentou um relatório sobre mudanças na diretoria ou no conselho referente ao cargo de Chief Technology Officer (CTO) com data de 3.12.2026.
 
-Advanced Micro Devices (AMD) apresentou um relatório sobre mudanças na diretoria ou no conselho referente à aposentadoria de Mark Papermaster do cargo de Chief Technology Officer (CTO) no Center Solutions Business Group com data de 16.09.2027.
+Advanced Micro Devices (AMD) apresentou um relatório sobre mudanças na diretoria ou no conselho: Mark Papermaster foi nomeado presidente (President) e permanece como CTO, enquanto Forrest Norrod se aposenta em 16.09.2027.
 
 T-Mobile US (TMUS) apresentou um relatório sobre mudanças na diretoria ou no conselho referente à nomeação de Jan Hofmeyra como membro do conselho de administração com data de 3.12.2026.
 
@@ -1510,8 +1531,8 @@ American Electric Power (AEP) apresentou um relatório sobre mudanças na direto
 
 Insiders venderam ações em 8.12 por 30,1 mi USD, incluindo 28,6 mi USD de planos 10b5-1; compras no mercado foram 0. A maior venda foi reportada pelos insiders da Workday (WDAY): 23,4 mi USD.
 
-Advanced Micro Devices (AMD): 8-K: 5.02 mudanças na diretoria/conselho (Documento: 8-K 5.02; Data de submissão (horário EUA): 8.12; Conteúdo 8-K 5.02 (mudança na diretoria ou no conselho): cargo: Chief Technology Officer (CTO); tipo de mudança: aposentadoria; data: 16.09.2027; pessoas: Mark Papermaster, Center Solutions Business Group; sucessor: não indicado; citação (EN): „Appointment of Mark Papermaster as President and Chief Technology Officer On December 8, 2026, Advanced Micro Devices, Inc. (“AMD”) announced that Mark Papermaster has been appointed as President of AMD effective as of the same day.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm).
+Advanced Micro Devices (AMD): 8-K: 5.02 mudanças na diretoria/conselho (Documento: 8-K 5.02; Data de submissão (horário EUA): 8.12; Conteúdo 8-K 5.02 (mudança na diretoria ou no conselho): cargo: Presidente (President) e CTO (Mark Papermaster — nomeação); Forrest Norrod — aposentadoria em 16.09.2027; tipo de mudança: nomeação e aposentadoria; data: 8.12.2026 / 16.09.2027; pessoas: Mark Papermaster, Forrest Norrod; sucessor: não indicado; citação (EN): „Appointment of Mark Papermaster as President and Chief Technology Officer On December 8, 2026, Advanced Micro Devices, Inc. (“AMD”) announced that Mark Papermaster has been appointed as President of AMD effective as of the same day.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm).
 
-American Electric Power (AEP): 8-K: 5.02 mudanças na diretoria/conselho, 7.01 Reg FD (Documento: 8-K 5.02,7.01,9.01; Data de submissão (horário EUA): 8.12; Conteúdo 8-K 5.02 (mudança na diretoria ou no conselho): cargo: Presidente (President); tipo de mudança: saída (renúncia); data: 9.12.2026; pessoas: Kate Dixon, Mia L. DeMontigny; sucessor: indicado no documento; citação (EN): „On December 8, 2026, the Board of Directors of American Electric Power Service Corporation, a wholly-owned service company subsidiary of American Electric Power Company, Inc. (the “Company” or “AEP”) elected Kate Dixon as Senior Vice President Finance, effective December 9, 2026.”; Conteúdo 8-K 7.01 (comunicado (Reg FD)): citação (EN): „On December 8, 2026, the Company issued a press release announcing (i) the election of Mia L. DeMontigny to serve as Senior Vice President, Chief Accounting Officer and Controller of the Company, effective December 9, 2026, and (ii) the resignation of Kate Dixon as AEP’s Senior Vice President, Chief Accounting…”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/0000004904-26-000074-index.htm).
+American Electric Power (AEP): 8-K: 5.02 mudanças na diretoria/conselho, 7.01 Reg FD (Documento: 8-K 5.02,7.01,9.01; Data de submissão (horário EUA): 8.12; Conteúdo 8-K 5.02 (mudança na diretoria ou no conselho): cargo: diretora de contabilidade e controladoria (o Presidente não está saindo); tipo de mudança: mudança de função (Kate Dixon passou a vice-presidente de finanças na subsidiária de serviços e Mia L. DeMontigny assumiu como diretora de contabilidade e controladoria); data: 9.12.2026; pessoas: Kate Dixon, Mia L. DeMontigny; sucessor: indicado no documento; citação (EN): „On December 8, 2026, the Board of Directors of American Electric Power Service Corporation, a wholly-owned service company subsidiary of American Electric Power Company, Inc. (the “Company” or “AEP”) elected Kate Dixon as Senior Vice President Finance, effective December 9, 2026.”; Conteúdo 8-K 7.01 (comunicado (Reg FD)): citação (EN): „On December 8, 2026, the Company issued a press release announcing (i) the election of Mia L. DeMontigny to serve as Senior Vice President, Chief Accounting Officer and Controller of the Company, effective December 9, 2026, and (ii) the resignation of Kate Dixon as AEP’s Senior Vice President, Chief Accounting…”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/0000004904-26-000074-index.htm).
 
 

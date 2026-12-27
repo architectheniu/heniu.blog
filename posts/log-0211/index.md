@@ -7,6 +7,9 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Poprawiono zaniżony zakres tygodniowy NDX z sesji kasowych: 28827.46 — 29928.31 (amplituda 1100.85 pkt), zamiast 28932.94 — 29905.89 (972.95 pkt).
+
 **Stardate:** 2026.10.25\
 **Status Systemów:** Obserwacja Zewnętrzna\
 **Sektor:** Wewnętrzne Pasma Zmienności
@@ -26,7 +29,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 * **Gwiazda NDX (Słońce — Bilans 5 Sesji):**
     * *Kurs (Zamknięcie poprzedniego piątku → Zamknięcie piątku):* **29194.44 → 28956.26 (-238.18 pkt | -0.82%)**
-    * *Zakres Tygodniowy (Ekstrema):* **28932.94 — 29905.89 (Amplituda: 972.95 pkt)**
+    * *Zakres Tygodniowy (Ekstrema):* **28827.46 — 29928.31 (Amplituda: 1100.85 pkt)**
     * *Skumulowany Przepływ Energii (CVD Tygodnia):* **+476.19 M [euforia]**
 
 * **Sonda NQ (Merkury — Bilans 5 Sesji):**
@@ -52,7 +55,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ### Dziennik Pokładowy: Kompresja Masy i Rozszerzalność Zmienności
 
 **1. Trajektoria Tygodniowa i Zmienność Kursu (Przebieg Sesji Poniedziałek–Piątek)**
-Układ przeszedł w fazę ekspansji amplitudowej przy jednoczesnej degradacji poziomów cenowych. Gwiazda NDX wykazała amplitudę tygodniową na poziomie 972.95 pkt, oscylując między ekstremum 29905.89 a 28932.94, kończąc cykl z ujemną deltą -0.82% względem poprzedniego zamknięcia. Sonda NQ powtórzyła ten wzorzec, operując w szerokim pasmie 986.00 pkt (29104.75 — 30090.75) i odnotowując spadek o -0.89%. Sfera Dysona QQQ skurczyła się o -0.77% (z 709.83 do 704.39 USD), przy tygodniowej amplitudzie 23.56 USD. Całość trajektorii wskazuje na przejście z fazy wysokich orbit w stronę kompresji w niższych zakresach cenowych.
+Układ przeszedł w fazę ekspansji amplitudowej przy jednoczesnej degradacji poziomów cenowych. Gwiazda NDX wykazała amplitudę tygodniową na poziomie 1100.85 pkt, oscylując między ekstremum 29928.31 a 28827.46, kończąc cykl z ujemną deltą -0.82% względem poprzedniego zamknięcia. Sonda NQ powtórzyła ten wzorzec, operując w szerokim pasmie 986.00 pkt (29104.75 — 30090.75) i odnotowując spadek o -0.89%. Sfera Dysona QQQ skurczyła się o -0.77% (z 709.83 do 704.39 USD), przy tygodniowej amplitudzie 23.56 USD. Całość trajektorii wskazuje na przejście z fazy wysokich orbit w stronę kompresji w niższych zakresach cenowych.
 
 **2. Bilans Energii i Skumulowane Paliwo (Tygodniowy CVD i Wolumen)**
 Występuje krytyczna anomalia między kierunkiem kursu a skumulowanym paliwem agresywnego wolumenu. Mimo spadku cen, wskaźniki CVD wykazały silną euforię: NDX +476.19 M, NQ +86.03 K oraz QQQ +4.23 M. Ten skumulowany napływ agresywnego popytu nie zdołał powstrzymać spadku masowego, co sugeruje, że siły podaży lub rebalansowania mas przewyższyły energię akrecji w przekroju 5 sesji.

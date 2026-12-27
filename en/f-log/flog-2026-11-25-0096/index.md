@@ -7,7 +7,10 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ---
 
 
-QUALCOMM (QCOM): 8-K: 5.02 changes in management/board (Document: 8-K 5.02,9.01; Filing date (US time): 24.11; 8-K 5.02 content (change in management or board): position: Chief Executive Officer (CEO); type of change: compensation terms; date: 20.11.2026; persons: Palkhiwala. Each Award; successor: not applicable; quote (EN): „On November 20, 2026 (the “Grant Date”), the Board of Directors (the “Board”) of QUALCOMM Incorporated (the “Company”) approved the grant of special long-term equity incentive awards (the “Value Creation Awards” or the “Awards”) to Cristiano Amon, the Company’s President and Chief Executive Officer, and Akash…”; Source (SEC): https://www.sec.gov/Archives/edgar/data/804328/000080432826000138/0000804328-26-000138-index.htm).
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Corrected the garbled name field in QUALCOMM (QCOM)'s filing: awards were granted to President and CEO Cristiano Amon and CFO Akash Palkhiwala.
+
+QUALCOMM (QCOM): 8-K: 5.02 changes in management/board (Document: 8-K 5.02,9.01; Filing date (US time): 24.11; 8-K 5.02 content (change in management or board): position: Chief Executive Officer (CEO); type of change: compensation terms; date: 20.11.2026; persons: Cristiano Amon (President and CEO), Akash Palkhiwala (CFO); successor: not applicable; quote (EN): „On November 20, 2026 (the “Grant Date”), the Board of Directors (the “Board”) of QUALCOMM Incorporated (the “Company”) approved the grant of special long-term equity incentive awards (the “Value Creation Awards” or the “Awards”) to Cristiano Amon, the Company’s President and Chief Executive Officer, and Akash…”; Source (SEC): https://www.sec.gov/Archives/edgar/data/804328/000080432826000138/0000804328-26-000138-index.htm).
 
 Alphabet (GOOGL) filed a report on other events.
 

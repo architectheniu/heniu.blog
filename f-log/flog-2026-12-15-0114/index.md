@@ -7,7 +7,10 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ---
 
 
-Synopsys (SNPS) złożyła raport o zmianach w zarządzie lub radzie dotyczący odejścia dyrektora finansowego (CFO), Shelagh Glaser oraz Sudhindra Kankanwadi.
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Poprawiono błędny opis zgłoszenia Synopsys (SNPS): dyrektor finansowa Shelagh Glaser nie odchodzi — odchodzi wyłącznie główny księgowy Sudhindra Kankanwadi, a Glaser pozostaje na stanowisku CFO i tymczasowo przejmuje jego obowiązki od 4.01.2027.
+
+Synopsys (SNPS) złożyła raport o zmianach w zarządzie dotyczący odejścia głównego księgowego Sudhindry Kankanwadiego od 4.01.2027; dyrektor finansowa (CFO) Shelagh Glaser pozostaje na stanowisku i tymczasowo przejmuje jego obowiązki.
 
 DoorDash (DASH) złożyła dokument rejestracji akcji do fuzji.
 
@@ -15,7 +18,7 @@ CoreWeave (CRWV) złożyła raport o zawarciu istotnej umowy, zobowiązaniu fina
 
 Insiderzy 14.12 sprzedali akcje za 5,9 mln USD, w tym 5,9 mln USD z planów 10b5-1; zakupy na rynku wyniosły 0. Największą sprzedaż zgłosili insiderzy Analog Devices (ADI): 3,3 mln USD, druga sprzedaż dotyczyła Cisco Systems (CSCO): 2,2 mln USD.
 
-Synopsys (SNPS): 8-K: 5.02 zmiany w zarządzie/radzie (Dokument: 8-K 5.02; Data złożenia (czas USA): 14.12; Treść 8-K 5.02 (zmiana w zarządzie lub radzie): stanowisko: dyrektor finansowy (CFO); rodzaj zmiany: odejście (rezygnacja); data: 4.01.2027; osoby: Shelagh Glaser, Sudhindra Kankanwadi; następca: wskazany w dokumencie; cytat (EN): „On December 9, 2026, Sudhindra Kankanwadi informed Synopsys, Inc. (“ Synopsys ”) that he will no longer serve as Synopsys’ Chief Accounting Officer and Deputy Chief Financial Officer, effective as of January 4, 2027 (the “ Transition Date ”).”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm).
+Synopsys (SNPS): 8-K: 5.02 zmiany w zarządzie/radzie (Dokument: 8-K 5.02; Data złożenia (czas USA): 14.12; Treść 8-K 5.02 (zmiana w zarządzie lub radzie): stanowisko: główny księgowy (odchodzi Sudhindra Kankanwadi); CFO Shelagh Glaser pozostaje i tymczasowo przejmuje jego obowiązki; rodzaj zmiany: odejście; data: 4.01.2027; osoby: Sudhindra Kankanwadi, Shelagh Glaser; następca: wskazany w dokumencie; cytat (EN): „On December 9, 2026, Sudhindra Kankanwadi informed Synopsys, Inc. (“ Synopsys ”) that he will no longer serve as Synopsys’ Chief Accounting Officer and Deputy Chief Financial Officer, effective as of January 4, 2027 (the “ Transition Date ”).”; Źródło (SEC): https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm).
 
 DoorDash (DASH): rejestracja akcji do fuzji (S-4) (Dokument: S-4; Data złożenia (czas USA): 14.12).
 

@@ -7,6 +7,9 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Poprawiono opis Micron (MU): spółka nie pozyskała kapitału, lecz złożyła rejestrację papierów wartościowych pod możliwą przyszłą emisję, która sama w sobie nie sprzedaje papierów. Usunięto także wzmiankę o wynikach i prognozie spółki ze sprawy, która nie była jeszcze zamknięta.
+
 **Data sesji:** 2026-12-18
 
 > *Zamknięcie sesji 2026-12-18: NDX 27827.78 (+1.56%), NQ 28128.75 (+1.67%), QQQ 677.80 (+1.55%).*
@@ -19,7 +22,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 **Przepływy i szerokość rynku.** Kierunek przepływu skumulowanego (CVD) dla NDX, NQ oraz QQQ był dodatni i zgodny na wszystkich trzech instrumentach. Wskaźnik TICKQ na zamknięciu wyniósł -175.00, a średnia SMA200 osiągnęła poziom -19.52. Spółki powyżej 1 bln USD stanowiły 64.90% kapitalizacji koszyka.
 
-**Końcówka sesji, opcje i spółki.** W ostatniej godzinie sesji NDX wzrósł o 26.97 pkt do poziomu 27827.78. Anomalia na zamknięciu (MOC) wyniosła -35,96 M. Zmienność implikowana (IV) dla opcji na QQQ wynosiła 20.17%, a stosunek put/call wyniósł 1.11. Spółka MU przedstawiła wyniki finansowe, wytyczne zarządu oraz pozyskała kapitał.
+**Końcówka sesji, opcje i spółki.** W ostatniej godzinie sesji NDX wzrósł o 26.97 pkt do poziomu 27827.78. Anomalia na zamknięciu (MOC) wyniosła -35,96 M. Zmienność implikowana (IV) dla opcji na QQQ wynosiła 20.17%, a stosunek put/call wyniósł 1.11. Spółka MU złożyła rejestrację papierów wartościowych pod możliwą przyszłą emisję (co samo w sobie nie oznacza sprzedaży papierów ani pozyskania kapitału).
 
 **Bilans dnia.** Indeks Nasdaq-100 zamknął się z wynikiem +1.56% na poziomie 27827.78.
 

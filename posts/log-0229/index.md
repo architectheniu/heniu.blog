@@ -7,6 +7,9 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Poprawiono zaniżony zakres tygodniowy NDX z sesji kasowych: 27233.70 — 28593.00 (amplituda 1359.30 pkt), zamiast 27465.64 — 28585.29 (1119.65 pkt).
+
 **Stardate:** 2026.11.15\
 **Status Systemów:** Obserwacja Zewnętrzna\
 **Sektor:** Wewnętrzne Pasma Zmienności
@@ -26,7 +29,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 * **Gwiazda NDX (Słońce — Bilans 5 Sesji):**
     * *Kurs (Zamknięcie poprzedniego piątku → Zamknięcie piątku):* **26987.87 → 27943.35 (+955.48 pkt | +3.54%)**
-    * *Zakres Tygodniowy (Ekstrema):* **27465.64 — 28585.29 (Amplituda: 1119.65 pkt)**
+    * *Zakres Tygodniowy (Ekstrema):* **27233.70 — 28593.00 (Amplituda: 1359.30 pkt)**
     * *Skumulowany Przepływ Energii (CVD Tygodnia):* **+64.53 M [wystrzał rynku]**
 
 * **Sonda NQ (Merkury — Bilans 5 Sesji):**
@@ -52,7 +55,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ### Dziennik Pokładowy: Ekspansja Masy i Akrecja w Polu Wysokiej Energii
 
 **1. Trajektoria Tygodniowa i Zmienność Kursu (Przebieg Sesji Poniedziałek–Piątek)**
-Układ przeszedł przez cykl silnej ekspansji. Gwiazda Centralna NDX ewoluowała z poziomu 26987.87 do 27943.35, notując wzrost o 955.48 pkt (+3.54%) przy tygodniowej amplitudzie wahań wynoszącej 1119.65 pkt (ekstrema: 27465.64 — 28585.29). Sonda NQ wykazała większą amplitudę ruchu (1886.25 pkt), oscylując w zakresie 26800.25 — 28686.50, kończąc cykl na poziomie 27917.25 (+3.08%). Sfera Dysona QQQ utrzymała spójność z ruchem NDX, rosnąc o 3.61% (z 656.20 do 679.90 USD) przy amplitudzie 27.25 USD. Całość układu wykazała charakter ruchu ekspansywnego, dążącego do nowych poziomów grawitacyjnych.
+Układ przeszedł przez cykl silnej ekspansji. Gwiazda Centralna NDX ewoluowała z poziomu 26987.87 do 27943.35, notując wzrost o 955.48 pkt (+3.54%) przy tygodniowej amplitudzie wahań wynoszącej 1359.30 pkt (ekstrema: 27233.70 — 28593.00). Sonda NQ wykazała większą amplitudę ruchu (1886.25 pkt), oscylując w zakresie 26800.25 — 28686.50, kończąc cykl na poziomie 27917.25 (+3.08%). Sfera Dysona QQQ utrzymała spójność z ruchem NDX, rosnąc o 3.61% (z 656.20 do 679.90 USD) przy amplitudzie 27.25 USD. Całość układu wykazała charakter ruchu ekspansywnego, dążącego do nowych poziomów grawitacyjnych.
 
 **2. Bilans Energii i Skumulowane Paliwo (Tygodniowy CVD i Wolumen)**
 Bilans energetyczny wskazuje na dominację agresywnego popytu. Najsilniejszy sygnał pochodzi z Gwiazdy Centralnej (NDX), gdzie skumulowany CVD wyniósł +64.53M, co definiuje stan jako "wystrzał rynku". Sonda NQ oraz Sfera QQQ wykazały profil akumulacji, z odpowiednio +10.75K oraz +1.25M w skumulowanym przepływie. Promieniowanie tła (TICKQ SMA200) na poziomie +30.74 potwierdza trwałość procesów akumulacyjnych w całym cyklu 5 sesji.

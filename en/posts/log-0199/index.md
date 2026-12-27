@@ -7,6 +7,9 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Corrected the understated NDX weekly cash-session range: 30556.56 — 31360.85 (amplitude 804.29 pts), instead of 30668.49 — 31280.46 (611.97 pts).
+
 > ⚠️ **ERRATUM (2026-10-18)**  
 > **The price label in the weekly balance was wrong.**
 >
@@ -39,7 +42,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 * **the NDX Star (Sun — 5 Session Balance):**
     * *Price (Previous Friday Close → Friday Close):* **30818.86 → 30881.86 (+63.00 pts | +0.20%)**
-    * *Weekly Range (Extremes):* **30668.49 — 31280.46 (Amplitude: 611.97 pts)**
+    * *Weekly Range (Extremes):* **30556.56 — 31360.85 (Amplitude: 804.29 pts)**
     * *Cumulative Energy Flow (Weekly CVD):* **−363.48 M [panic]**
 
 * **the NQ Probe (Mercury — 5 Session Balance):**
@@ -65,7 +68,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ### Logbook: Aggregation Paradox: Mass Expansion with Negative Energy Flow
 
 **1. Weekly Trajectory and Price Volatility (Monday–Friday Session Progress)**
-The system passed through a phase of extreme oscillation amplitude. the NDX Star showed a movement range from 30668.49 to 31280.46 (611.97 pts), while the NQ Probe operated in a wide band of 30906.50 — 31524.75 (618.25 pts). Despite initial expansion and testing of the upper orbital limits, both objects ended the cycle near their opening points (NDX: +0.20%, NQ: +0.18%), indicating strong price compression at the end of the week. the Dyson Sphere (QQQ) maintained relative stability within a wide range of 745.99 — 760.82, ending with slight expansion (+0.23%).
+The system passed through a phase of extreme oscillation amplitude. the NDX Star showed a movement range from 30556.56 to 31360.85 (804.29 pts), while the NQ Probe operated in a wide band of 30906.50 — 31524.75 (618.25 pts). Despite initial expansion and testing of the upper orbital limits, both objects ended the cycle near their opening points (NDX: +0.20%, NQ: +0.18%), indicating strong price compression at the end of the week. the Dyson Sphere (QQQ) maintained relative stability within a wide range of 745.99 — 760.82, ending with slight expansion (+0.23%).
 
 **2. Energy Balance and Cumulative Fuel (Weekly CVD and Volume)**
 A critical divergence is observed between the price trajectory and the fuel flow. The cumulative balance of aggressive volume (CVD) is deeply negative for all key objects: NDX (-363.48 M), NQ (-14.07 K), and QQQ (-1.45 M). The physics of the system indicates a dominance of supply over the 5-session cross-section (panic/sell-off), which was not balanced by aggressive demand, suggesting that nominal increases were the result of a lack of liquidity or absorption rather than active accretion.

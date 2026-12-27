@@ -7,6 +7,9 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Corrected the description of Walmart (WMT)'s filing: the company did not raise capital, it filed a securities registration for a possible future offering, which does not by itself sell securities.
+
 **Session date:** 2026-12-01
 
 > *Session close 2026-12-01: NDX 27524.84 (+1.69%), NQ 27576.00 (+1.75%), QQQ 670.01 (+1.82%).*
@@ -19,7 +22,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 **Flows and market breadth.** Cumulative flow (CVD) directions were divergent: for NDX it was negative panic, while for NQ and QQQ it was positive accumulation. Market breadth TICKQ at close was -302.00 market collapse, with a SMA200 average at -17.98 supply test. The share of companies above 1 trillion USD in the basket capitalization was 68.65%.
 
-**End of session, options, and companies.** In the last hour of the session, NDX rose by 9.83 pts to the close. At the close, a MOC Anomaly of +29.99 M occurred. Implied volatility (IV) for options on QQQ was 24.15%, and the put/call ratio was 1.15. In HON companies, there was a change in management, and WMT acquired capital.
+**End of session, options, and companies.** In the last hour of the session, NDX rose by 9.83 pts to the close. At the close, a MOC Anomaly of +29.99 M occurred. Implied volatility (IV) for options on QQQ was 24.15%, and the put/call ratio was 1.15. At HON there was a change in management, and WMT filed a securities registration for a possible future offering (which does not by itself mean shares were sold or capital was raised).
 
 **Day's balance.** The Nasdaq-100 index closed with a result of +1.69% at 27524.84.
 

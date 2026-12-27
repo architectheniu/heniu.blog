@@ -15,6 +15,9 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 >
 > The weekly ranges and CVD in this entry do not include the November 27 session. NDX CVD "+0" means there were no NDX CVD readings in the sessions this entry covers, not zero flow. The rest of the entry stays the same.
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Corrected the understated NDX weekly cash-session range: 24979.59 — 27018.88 (amplitude 2039.29 pts), instead of 25002.37 — 26650.81 (1648.44 pts) (high from daily report #0236 on Nov 23; Nov 27 session remains as noted in the Nov 30 erratum).
+
 **Stardate:** 2026.11.29\
 **Systems Status:** External Observation\
 **Sector:** Inner Volatility Bands
@@ -34,7 +37,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 * **the NDX Star (Sun — 4 Session Balance):**
     * *Price (Monday Close → Friday Close):* **[NO DATA] → [NO DATA] ([NO DATA] pts | [NO DATA])**
-    * *Weekly Range (Extremes):* **25002.37 — 26650.81 (Amplitude: 1648.44 pts)**
+    * *Weekly Range (Extremes):* **24979.59 — 27018.88 (Amplitude: 2039.29 pts)**
     * *Cumulative Energy Flow (Weekly CVD):* **+0 [demand test]**
 
 * **the NQ Probe (Mercury — 4 Session Balance):**
@@ -60,7 +63,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ### Logbook: Mass Expansion with Negative Breadth Radiation
 
 **1. Weekly Trajectory and Price Volatility (Session overview Monday–Friday)**
-In the studied cycle, the NDX Star operated within a wide amplitude band from 25002.37 to 26650.81 pts. NDX opening and closing data for Monday and Friday are incomplete [NO DATA]. The NQ Probe showed high oscillation amplitude (1850.00 pts), oscillating in the range 25077.75 — 26927.75. The QQQ Dyson Sphere showed stable expansion in the 608.93 — 648.77 USD channel. The entire system shifted toward higher orbits, despite the lack of full telemetry for the contact points of the beginning and end of the week.
+In the studied cycle, the NDX Star operated within a wide amplitude band from 24979.59 to 27018.88 pts. NDX opening and closing data for Monday and Friday are incomplete [NO DATA]. The NQ Probe showed high oscillation amplitude (1850.00 pts), oscillating in the range 25077.75 — 26927.75. The QQQ Dyson Sphere showed stable expansion in the 608.93 — 648.77 USD channel. The entire system shifted toward higher orbits, despite the lack of full telemetry for the contact points of the beginning and end of the week.
 
 **2. Energy Balance and Cumulative Fuel (Weekly CVD and Volume)**
 In the cross-section of 4 sessions, a strong divergence of flows was observed. The QQQ Dyson Sphere showed strong accumulation with a total CVD at the level of +1.14M. Opposing forces were observed on the NQ Probe, where a sell-off was recorded (CVD: -38.03K). The NDX Star shows a neutral demand test balance (CVD: +0). The entire system operates under conditions of extremely negative market breadth, as confirmed by the TICKQ SMA200 average radiation at the level of -173.72 (weekly range: -210.24 to -104.09), indicating a concentration of energy in a narrow band of objects.

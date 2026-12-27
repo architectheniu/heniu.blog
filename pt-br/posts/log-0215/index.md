@@ -7,6 +7,9 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 ---
 
 
+> ⚠️ **ERRATA (2026-12-27)**  
+> Corrigida a máxima incorreta do NDX na sessão de 29/10: o valor anterior de 29707.82 às 10:40 ET veio de um quadro desatualizado às 10:40:01 ET (antes da ativação do filtro de quadros em 2/11). A máxima real na fita foi 29515.20 às 11:34 ET, deixando o fechamento (29407.05) 108.15 pts abaixo da máxima.
+
 **Data da sessão:** 2026-10-29
 
 > *Fechamento da sessão 2026-10-29: NDX 29407.05 (-1.38%), NQ 29324.25 (-2.17%), QQQ 715.33 (-1.42%).*
@@ -15,7 +18,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ### Visão geral da sessão
 
-**Abertura e movimento principal do dia.** A sessão começou às 9:30 ET (14:30 PL) no nível NDX 29419.15 e NQ 29619.25. Nos primeiros 30 minutos até 10:00 ET (15:00 PL), o NDX caiu 26.32 pts (-0.09%) para 29392.83, e o NQ caiu 70.75 pts (-0.24%) para 29548.50. Primeiro foi registrado a mínima da sessão NDX 29262.84 às 9:35 ET (14:35 PL), e em seguida a máxima NDX 29707.82 às 10:40 ET (15:40 PL). O fechamento no nível 29407.05 está 300.77 pts abaixo da máxima e 144.21 pts acima da mínima.
+**Abertura e movimento principal do dia.** A sessão começou às 9:30 ET (14:30 PL) no nível NDX 29419.15 e NQ 29619.25. Nos primeiros 30 minutos até 10:00 ET (15:00 PL), o NDX caiu 26.32 pts (-0.09%) para 29392.83, e o NQ caiu 70.75 pts (-0.24%) para 29548.50. Primeiro foi registrado a mínima da sessão NDX 29262.84 às 9:35 ET (14:35 PL), e em seguida a máxima NDX 29515.20 às 11:34 ET (16:34 PL). O fechamento no nível 29407.05 está 108.15 pts abaixo da máxima e 144.21 pts acima da mínima.
 
 **Fluxos e amplitude de mercado.** O fluxo acumulado (CVD) para NDX, NQ e QQQ foi positivo, o que significa uma direção consistente em todos os três instrumentos. O indicador TICKQ no fechamento foi de 331.00, enquanto a média SMA200 era de 33.94. A participação de empresas acima de 1 trilhão de USD na capitalização da cesta foi de 67.84%.
 

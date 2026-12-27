@@ -7,6 +7,9 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Corrected the understated NDX weekly cash-session range: 26608.26 — 28829.66 (amplitude 2221.40 pts), instead of 26625.50 — 28801.48 (2175.98 pts).
+
 **Stardate:** 2026.11.08\
 **Systems Status:** External Observation\
 **Sector:** Inner Volatility Bands
@@ -26,7 +29,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 * **the NDX Star (Sun — 5 Session Balance):**
     * *Price (Previous Friday Close → Friday Close):* **28389.61 → 26979.68 (-1409.93 pts | -4.97%)**
-    * *Weekly Range (Extremes):* **26625.50 — 28801.48 (Amplitude: 2175.98 pts)**
+    * *Weekly Range (Extremes):* **26608.26 — 28829.66 (Amplitude: 2221.40 pts)**
     * *Cumulative Energy Flow (Weekly CVD):* **−23.47 M [sell-off]**
 
 * **the NQ Probe (Mercury — 5 Session Balance):**
@@ -52,7 +55,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ### Logbook: Gravitational Collapse and Dyson Sphere Disintegration
 
 **1. Weekly Trajectory and Price Volatility (Session overview Monday–Friday)**
-In the studied cycle, a rapid change in object trajectories occurred. the NDX Star transitioned from the 28389.61 level to 26979.68, representing a drop of 1409.93 pts (-4.97%). The amplitude of fluctuations on a weekly scale (2175.98 pts) indicates extreme orbital instability. the NQ Probe showed a higher movement amplitude (2342.00 pts), ending the cycle at 27102.75 (-5.02%). the Dyson Sphere (QQQ) correlated with the central movement, losing 4.98% of its value (from 690.59 to 656.19 USD). The entire system transitioned from a phase of testing upper extremes (High: NDX 28801.48) to deep compression towards local lows (Low: NDX 26625.50).
+In the studied cycle, a rapid change in object trajectories occurred. the NDX Star transitioned from the 28389.61 level to 26979.68, representing a drop of 1409.93 pts (-4.97%). The amplitude of fluctuations on a weekly scale (2221.40 pts) indicates extreme orbital instability. the NQ Probe showed a higher movement amplitude (2342.00 pts), ending the cycle at 27102.75 (-5.02%). the Dyson Sphere (QQQ) correlated with the central movement, losing 4.98% of its value (from 690.59 to 656.19 USD). The entire system transitioned from a phase of testing upper extremes (High: NDX 28829.66) to deep compression towards local lows (Low: NDX 26608.26).
 
 **2. Energy Balance and Cumulative Fuel (Weekly CVD and Volume)**
 The energy balance indicates total dominance of selling forces. Cumulative CVD for NDX amounted to -23.47M, signifying massive liquidity extraction. In the case of the NQ Probe, a state of panic was recorded (CVD: -143.76K), and the QQQ Sphere showed a cumulative flow of aggressive supply at the level of -10.57M. The total fuel balance in this cycle is strongly negative, which prevented the maintenance of previous support levels and led to a rapid outflow of energy from the system.

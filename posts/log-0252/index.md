@@ -7,6 +7,9 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Poprawiono zaniżony zakres tygodniowy NDX z sesji kasowych: 25948.70 — 26988.64 (amplituda 1039.94 pkt), zamiast 25968.49 — 26919.76 (951.27 pkt).
+
 **Stardate:** 2026.12.13\
 **Status Systemów:** Obserwacja Zewnętrzna\
 **Sektor:** Wewnętrzne Pasma Zmienności
@@ -26,7 +29,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 * **Gwiazda NDX (Słońce — Bilans 5 Sesji):**
     * *Kurs (Zamknięcie poprzedniego piątku → Zamknięcie piątku):* **26894.74 → 26312.78 (-581.96 pkt | -2.16%)**
-    * *Zakres Tygodniowy (Ekstrema):* **25968.49 — 26919.76 (Amplituda: 951.27 pkt)**
+    * *Zakres Tygodniowy (Ekstrema):* **25948.70 — 26988.64 (Amplituda: 1039.94 pkt)**
     * *Skumulowany Przepływ Energii (CVD Tygodnia):* **−266.19 M [panika]**
 
 * **Sonda NQ (Merkury — Bilans 5 Sesji):**
@@ -52,7 +55,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ### Dziennik Pokładowy: Degradacja Masy i Kolaps Grawitacyjny Układu
 
 **1. Trajektoria Tygodniowa i Zmienność Kursu (Przebieg Sesji Poniedziałek–Piątek)**
-W badanym cyklu nastąpiła gwałtowna kompresja kursów wszystkich kluczowych obiektów. Gwiazda NDX ewoluowała z poziomu 26894.74 do 26312.78, co stanowi spadek o 581.96 pkt (-2.16%), przy tygodniowej amplitudzie wahań wynoszącej 951.27 pkt (ekstrema: 25968.49 — 26919.76). Sonda NQ wykazała wyższą niestabilność, poruszając się w szerokim zakresie 1392.75 pkt (25684.25 — 27077.00) i kończąc cykl na poziomie 26319.25 (-2.29%). Sfera Dysona QQQ odnotowała spadek o 14.01 USD (-2.14%), zamykając tydzień na poziomie 640.39 przy amplitudzie 23.18 USD. Całość układu przeszła z fazy ekspansji w fazę gwałtownej degradacji kursowej.
+W badanym cyklu nastąpiła gwałtowna kompresja kursów wszystkich kluczowych obiektów. Gwiazda NDX ewoluowała z poziomu 26894.74 do 26312.78, co stanowi spadek o 581.96 pkt (-2.16%), przy tygodniowej amplitudzie wahań wynoszącej 1039.94 pkt (ekstrema: 25948.70 — 26988.64). Sonda NQ wykazała wyższą niestabilność, poruszając się w szerokim zakresie 1392.75 pkt (25684.25 — 27077.00) i kończąc cykl na poziomie 26319.25 (-2.29%). Sfera Dysona QQQ odnotowała spadek o 14.01 USD (-2.14%), zamykając tydzień na poziomie 640.39 przy amplitudzie 23.18 USD. Całość układu przeszła z fazy ekspansji w fazę gwałtownej degradacji kursowej.
 
 **2. Bilans Energii i Skumulowane Paliwo (Tygodniowy CVD i Wolumen)**
 Bilans energetyczny wskazuje na silną asymetrię sił. Skumulowany CVD dla Gwiazdy NDX wyniósł −266.19 M, co sygnalizuje panikę w przepływach. Sonda NQ potwierdziła ten trend z wynikiem −32.44 K (wyprzedaż). Wyjątek stanowi Sfera Dysona QQQ, gdzie odnotowano dodatni skumulowany CVD na poziomie +3.65 M, co wskazuje na agresywny napływ kapitału wewnątrz struktur ETF, mimo spadku ceny bazowej. Średnia radiacja TICKQ SMA200 wyniosła -9.73, co w skali tygodnia (od -112.14 do +85.01) potwierdza testowanie głębokich stref podaży.

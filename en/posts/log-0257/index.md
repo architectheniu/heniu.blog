@@ -7,6 +7,9 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Corrected the description of Micron (MU): the company did not raise capital, it filed a securities registration for a possible future offering, which does not by itself sell securities. Also removed the premature mention of earnings and guidance from an item not yet closed.
+
 **Session Date:** 2026-12-18
 
 > *Session close 2026-12-18: NDX 27827.78 (+1.56%), NQ 28128.75 (+1.67%), QQQ 677.80 (+1.55%).*
@@ -19,7 +22,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 **Flows and market breadth.** The cumulative flow (CVD) direction for NDX, NQ, and QQQ was positive and aligned across all three instruments. The TICKQ indicator at close was -175.00, and the SMA200 average reached -19.52. Companies above 1 trillion USD accounted for 64.90% of the basket capitalization.
 
-**End of session, options and companies.** In the last hour of the session, NDX rose by 26.97 pts to the level of 27827.78. The MOC Anomaly at close was -35.96 M. Implied volatility (IV) for options on QQQ was 20.17%, and the put/call ratio was 1.11. MU reported financial results, management guidance, and raised capital.
+**End of session, options and companies.** In the last hour of the session, NDX rose by 26.97 pts to the level of 27827.78. The MOC Anomaly at close was -35.96 M. Implied volatility (IV) for options on QQQ was 20.17%, and the put/call ratio was 1.11. MU filed a securities registration for a possible future offering (which does not by itself mean shares were sold or capital was raised).
 
 **Day's balance.** The Nasdaq-100 index closed with a result of +1.56% at level 27827.78.
 

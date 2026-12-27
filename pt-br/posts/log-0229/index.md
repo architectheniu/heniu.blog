@@ -7,6 +7,9 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 ---
 
 
+> ⚠️ **ERRATA (2026-12-27)**  
+> Corrigido o intervalo semanal subestimado do NDX nas sessões à vista: 27233.70 — 28593.00 (amplitude 1359.30 pts), em vez de 27465.64 — 28585.29 (1119.65 pts).
+
 **Stardate:** 2026.11.15\
 **Status dos Sistemas:** Observação Externa\
 **Setor:** Bandas Internas de Volatilidade
@@ -26,7 +29,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 * **a Estrela NDX (Sol — Balanço de 5 Sessões):**
     * *Preço (Fechamento da sexta-feira anterior → Fechamento de sexta-feira):* **26987.87 → 27943.35 (+955.48 pts | +3.54%)**
-    * *Intervalo Semanal (Extremos):* **27465.64 — 28585.29 (Amplitude: 1119.65 pts)**
+    * *Intervalo Semanal (Extremos):* **27233.70 — 28593.00 (Amplitude: 1359.30 pts)**
     * *Fluxo de Energia Acumulado (CVD Semanal):* **+64.53 M [disparo do mercado]**
 
 * **a Sonda NQ (Mercúrio — Balanço de 5 Sessões):**
@@ -52,7 +55,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 ### Diário de Bordo: Expansão de Massa e Acreção em Campo de Alta Energia
 
 **1. Trajetória Semanal e Volatilidade de Preço (Visão Geral da Sessão Segunda–Sexta)**
-O sistema passou por um ciclo de forte expansão. a Estrela Central NDX evoluiu do nível 26987.87 para 27943.35, registrando um aumento de 955.48 pts (+3.54%) com uma amplitude semanal de oscilação de 1119.65 pts (extremos: 27465.64 — 28585.29). a Sonda NQ exibiu uma amplitude de movimento maior (1886.25 pts), oscilando no intervalo de 26800.25 — 28686.50, encerrando o ciclo no nível 27917.25 (+3.08%). a Esfera de Dyson QQQ manteve consistência com o movimento de NDX, subindo 3.61% (de 656.20 para 679.90 USD) com uma amplitude de 27.25 USD. O sistema como um todo exibiu um caráter de movimento expansivo, buscando novos níveis gravitacionais.
+O sistema passou por um ciclo de forte expansão. a Estrela Central NDX evoluiu do nível 26987.87 para 27943.35, registrando um aumento de 955.48 pts (+3.54%) com uma amplitude semanal de oscilação de 1359.30 pts (extremos: 27233.70 — 28593.00). a Sonda NQ exibiu uma amplitude de movimento maior (1886.25 pts), oscilando no intervalo de 26800.25 — 28686.50, encerrando o ciclo no nível 27917.25 (+3.08%). a Esfera de Dyson QQQ manteve consistência com o movimento de NDX, subindo 3.61% (de 656.20 para 679.90 USD) com uma amplitude de 27.25 USD. O sistema como um todo exibiu um caráter de movimento expansivo, buscando novos níveis gravitacionais.
 
 **2. Balanço de Energia e Combustível Acumulado (CVD Semanal e Volume)**
 O balanço energético indica a dominância de uma demanda agressiva. O sinal mais forte vem da Estrela Central (NDX), onde o CVD acumulado foi de +64.53M, o que define o estado como "disparo do mercado". a Sonda NQ e a Esfera QQQ exibiram um perfil de acumulação, com +10.75K e +1.25M, respectivamente, no fluxo acumulado. a Radiação de Fundo (TICKQ SMA200) no nível de +30.74 confirma a durabilidade dos processos de acumulação em todo o ciclo de 5 sessões.

@@ -7,7 +7,10 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 ---
 
 
-NVIDIA (NVDA) filed a report of changes in management or principal officers regarding the position of President dated 22.11.2026.
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Completed an omitted key fact in NVIDIA (NVDA)'s filing: the board reinstated Jen-Hsun Huang as CEO, President, and a board member effective 22.11.2026 (filing 0001045810-26-000090).
+
+NVIDIA (NVDA) filed a report of changes in management or board of directors disclosing that the board reinstated Jen-Hsun Huang as Chief Executive Officer (CEO), President, and a member of the board effective 22.11.2026 (filing 0001045810-26-000090).
 
 CrowdStrike (CRWD) filed a report of entry into a material definitive agreement and a report of regulation fair disclosure.
 

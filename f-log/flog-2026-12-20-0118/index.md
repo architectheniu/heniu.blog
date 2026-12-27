@@ -7,6 +7,9 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Uzupełniono brakujące słowo „mld” przy górnej granicy prognozy przychodów Adobe na I kwartał roku obrotowego 2027 (7,30 mld USD – 7,35 mld USD).
+
 Przychody Adobe (ADBE) wzrosły w kwartale o 10,8% r/r do 6,87 mld USD, a zysk na akcję wzrósł o 7,9% r/r do 4,80 USD.
 
 ### Wyniki kwartału
@@ -15,7 +18,7 @@ Zysk operacyjny wyniósł 2,42 mld USD wobec 2,26 mld USD rok wcześniej (+6,9% 
 
 ### Prognoza spółki
 
-Spółka spodziewa się przychodów w I kwartale roku obrotowego 2027 na poziomie 7,30 mld USD – 7,35 USD oraz w całym roku obrotowym 2027 w przedziale 27,90 mld USD – 28,10 mld USD. Spółka prognozuje skorygowany zysk na akcję w I kwartale roku obrotowego 2027 na poziomie 7,30–7,35 USD oraz w całym roku obrotowym 2027 w przedziale 28,00–28,20 USD.
+Spółka spodziewa się przychodów w I kwartale roku obrotowego 2027 na poziomie 7,30 mld USD – 7,35 mld USD oraz w całym roku obrotowym 2027 w przedziale 27,90 mld USD – 28,10 mld USD. Spółka prognozuje skorygowany zysk na akcję w I kwartale roku obrotowego 2027 na poziomie 7,30–7,35 USD oraz w całym roku obrotowym 2027 w przedziale 28,00–28,20 USD.
 
 ### Co mówi zarząd
 

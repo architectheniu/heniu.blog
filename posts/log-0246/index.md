@@ -7,6 +7,9 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ---
 
 
+> ⚠️ **ERRATUM (2026-12-27)**  
+> Poprawiono zaniżony zakres tygodniowy NDX z sesji kasowych: 26792.07 — 27745.91 (amplituda 953.84 pkt), zamiast 26830.71 — 27694.24 (863.53 pkt) (uwaga: 30.11 od 13:26 ET brak zapisu sesji).
+
 **Stardate:** 2026.12.06\
 **Status Systemów:** Obserwacja Zewnętrzna\
 **Sektor:** Wewnętrzne Pasma Zmienności
@@ -26,7 +29,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 * **Gwiazda NDX (Słońce — Bilans 5 Sesji):**
     * *Kurs (Zamknięcie poniedziałku → Zamknięcie piątku):* **27067.40 → 26895.92 (-171.48 pkt | -0.63%)**
-    * *Zakres Tygodniowy (Ekstrema):* **26830.71 — 27694.24 (Amplituda: 863.53 pkt)**
+    * *Zakres Tygodniowy (Ekstrema):* **26792.07 — 27745.91 (Amplituda: 953.84 pkt)**
     * *Skumulowany Przepływ Energii (CVD Tygodnia):* **−3.28 M [test podaży]**
 
 * **Sonda NQ (Merkury — Bilans 5 Sesji):**
@@ -52,7 +55,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 ### Dziennik Pokładowy: Redukcja Masy i Fluktuacja Gęstości Jądra
 
 **1. Trajektoria Tygodniowa i Zmienność Kursu (Przebieg Sesji Poniedziałek–Piątek)**
-Układ przeszedł w fazę kompresji i osłabienia. Gwiazda NDX zanotowała spadek o 171.48 pkt (-0.63%), poruszając się w szerokim pasie amplitudy 863.53 pkt (od minimum 26830.71 do maksimum 27694.24). Sonda NQ wykazała większą degradację trajektorii, tracąc 204.22 pkt (-0.75%) przy amplitudzie 870.75 pkt. Sfera Dysona QQQ skorelowana z centrum masy, zamknęła cykl z deficytem 3.47 USD (-0.53%), operując w zakresie 653.26 — 674.19 USD. Całość układu wykazuje tendencję spadkową z wysoką amplitudą wahań wewnątrz cyklu.
+Układ przeszedł w fazę kompresji i osłabienia. Gwiazda NDX zanotowała spadek o 171.48 pkt (-0.63%), poruszając się w szerokim pasie amplitudy 953.84 pkt (od minimum 26792.07 do maksimum 27745.91). Sonda NQ wykazała większą degradację trajektorii, tracąc 204.22 pkt (-0.75%) przy amplitudzie 870.75 pkt. Sfera Dysona QQQ skorelowana z centrum masy, zamknęła cykl z deficytem 3.47 USD (-0.53%), operując w zakresie 653.26 — 674.19 USD. Całość układu wykazuje tendencję spadkową z wysoką amplitudą wahań wewnątrz cyklu.
 
 **2. Bilans Energii i Skumulowane Paliwo (Tygodniowy CVD i Wolumen)**
 Obserwuje się silną dywergencję w przepływach energii. Gwiazda NDX wykazuje ujemny bilans CVD na poziomie -3.28 M, co stanowi test podaży. Jednocześnie Sonda NQ (+40.50 K) oraz Sfera Dysona QQQ (+4.26 M) zarejestrowały dodatnie sygnały typu „wystrzał rynku”, co wskazuje na niespójność między agresywnym wolumenem na kontraktach/ETF a finalną trajektorią ceny głównego obiektu Alfa. Średnia radiacja TICKQ SMA200 wyniosła +21.53, sugerując procesy akumulacji w tle szumu zmienności.
