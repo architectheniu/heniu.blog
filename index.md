@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [M15: 2026-12-28](https://heniu.blog/t-log/tlog-2026-12-28/index.md) (2026-12-28)
 - [H1: 2026-12-28](https://heniu.blog/h-log/hlog-2026-12-28/index.md) (2026-12-28)
 - [Log #0263: Ekspansja Trajektorii w Cieniu Przebudowy Jądra](https://heniu.blog/posts/log-0263/index.md) (2026-12-27)
 - [H1: 2026-12-24](https://heniu.blog/h-log/hlog-2026-12-24/index.md) (2026-12-24)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [H1: 2026-12-10](https://heniu.blog/h-log/hlog-2026-12-10/index.md) (2026-12-10)
 - [Log #0250: Podsumowanie sesji 2026-12-10: NDX 25979.30 (-3.25%)](https://heniu.blog/posts/log-0250/index.md) (2026-12-10)
 - [M15: 2026-12-10](https://heniu.blog/t-log/tlog-2026-12-10/index.md) (2026-12-10)
-- [Fundamenty #0110: Zgłoszenia spółek: Constellation Energy, NVIDIA, Microsoft; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-10-0110/index.md) (2026-12-10)
 
