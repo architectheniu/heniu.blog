@@ -6,8 +6,8 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
-- [M15: 2026-12-28](https://heniu.blog/t-log/tlog-2026-12-28/index.md) (2026-12-28)
 - [H1: 2026-12-28](https://heniu.blog/h-log/hlog-2026-12-28/index.md) (2026-12-28)
+- [M15: 2026-12-28](https://heniu.blog/t-log/tlog-2026-12-28/index.md) (2026-12-28)
 - [Log #0263: Ekspansja Trajektorii w Cieniu Przebudowy Jądra](https://heniu.blog/posts/log-0263/index.md) (2026-12-27)
 - [H1: 2026-12-24](https://heniu.blog/h-log/hlog-2026-12-24/index.md) (2026-12-24)
 - [Log #0262: Podsumowanie sesji 2026-12-24: NDX 28010.84 (+0.50%)](https://heniu.blog/posts/log-0262/index.md) (2026-12-24)
