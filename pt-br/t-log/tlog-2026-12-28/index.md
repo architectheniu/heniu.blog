@@ -1,6 +1,6 @@
 # M15: 2026-12-28
 
-Data: 2026-12-28 15:29
+Data: 2026-12-28 15:44
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.28 [PT-BR]</h1>
+<h3>⏱️ [2026-12-28 15:44] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27669.67</strong> (-1.19%) · NQ <strong>27939.75</strong> (-1.16%; desde a entrada anterior -144.50 pts) · QQQ <strong>672.80 USD</strong> (-1.18%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>-78.72 M</strong> [colapso do mercado] · CVD NQ <strong>-3.91 K</strong> [teste de oferta] (desde a entrada anterior -6.52 K) · CVD QQQ <strong>-657.63 K</strong> [teste de oferta] · TICKQ <strong>-76</strong> [sell-off] · média SMA200 <strong>103.29</strong> [disparada do mercado]</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>41.61 trilhões de USD</strong> · participação das empresas acima de 1 trilhão de USD <strong>67.1%</strong> · preço médio das ações <strong>283.35 USD</strong> · opções sobre QQQ: volatilidade implícita <strong>20.38%</strong>, put/call <strong>0.78</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> preço dentro da zona <strong>27660–27680</strong> · mais próxima abaixo do preço <strong>27600–27620</strong> (0.18% abaixo) · mais próxima acima do preço <strong>27750–27770</strong> (0.29% acima)</li>
+</ul>
+<p>O preço do NQ caiu, o que foi resultado do rompimento de um suporte de alto volume e da ocorrência de fluxos repentinos para baixo. O valor do CVD para os índices também diminuiu em comparação com a entrada anterior. A resistência mais próxima encontra-se acima do preço atual, enquanto o suporte está posicionado abaixo.</p>
+<p><strong>Alarmes de fluxo desde a entrada anterior:</strong> 15:30 fluxo repentino de NQ para baixo; ignição de fluxo NQ; 15:40 fluxo repentino de NQ para cima; ignição de fluxo NQ.</p>
 <h3>⏱️ [2026-12-28 15:29] · Futuros (fora do pregão regular)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>28084.25</strong> (-0.67%; desde a entrada anterior -17.50 pts, -0.06%) · parcela da amplitude média diária (ADR) utilizada <strong>57.89%</strong></li>
