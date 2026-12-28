@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Date: 2026-12-28 11:08
+Date: 2026-12-28 12:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-28/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.28 [EN]</h1>
+<h3>📈 [2026-12-28 12:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status:</strong> The futures session is currently underway. The main trading instrument is currently the NQ contract, which is priced at 28021.00 (-0.89%) with a cumulative CVD flow of -1.16 K, indicating a supply test.</li>
+<li><strong>Technical analysis and levels:</strong> The NDX index is in a phase of drawdown from the peak of 24.12 (28116.65) by 0.40% (-113 pts). This is a regular correction, significantly shallower than the 12 recorded corrections to date. The nearest resistance is located in the volume zone 28060–28080 (1.0% volume), while support is located in the 27980–28000 zone (0.6% volume).</li>
+<li><strong>QQQ options market:</strong> Implied volatility (IV) is 17.90%, with options volume at 4,718,609. The Put/Call Ratio is 0.68, suggesting moderate bullish sentiment or the building of hedge positions. The market-expected movement range is between 676.85 and 684.83.</li>
+</ul>
+<p>H-Log Report: 2026-12-28 12:07</p>
 <h3>📈 [2026-12-28 11:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
