@@ -1,6 +1,6 @@
 # M15: 2026-12-28
 
-Data: 2026-12-28 21:14
+Data: 2026-12-28 21:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.28</h1>
+<h3>⏱️ [2026-12-28 21:29] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27902.04</strong> (-0.36%; od poprzedniego wpisu -4.65 pkt) · NQ <strong>28169.50</strong> (-0.36%; -7.25 pkt) · QQQ <strong>678.24 USD</strong> (-0.38%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-30.45 M</strong> [wyprzedaż] · CVD NQ <strong>20.69 K</strong> [akumulacja] (od poprzedniego wpisu -0.75 K) · CVD QQQ <strong>588.04 K</strong> [test popytu] · TICKQ <strong>101</strong> [akumulacja] · średnia SMA200 <strong>128.75</strong> [wystrzał rynku] (+0.80)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>41.42 bln USD</strong> (od poprzedniego wpisu +0.00 bln USD) · udział spółek powyżej 1 bln USD <strong>67.1%</strong> (+0.0 pp) · średnia cena akcji <strong>285.16 USD</strong> (+0.02 USD) · opcje QQQ: zmienność implikowana <strong>18.85%</strong>, put/call <strong>0.95</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27850–27870</strong> (0.11% niżej) · najbliższa powyżej ceny <strong>27910–27930</strong> (0.03% wyżej)</li>
+</ul>
+<p>Indeks NDX zanotował spadek, podczas gdy wskaźnik TICKQ wskazuje na akumulację. Odnotowano rozbieżność między spadkowym kierunkiem głównego indeksu a dodatnim odczytem szerokości rynku. Opór znajduje się nieznacznie powyżej obecnej ceny, a wsparcie jest położone nieco niżej.</p>
 <h3>⏱️ [2026-12-28 21:14] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27906.69</strong> (-0.35%; od poprzedniego wpisu +32.21 pkt) · NQ <strong>28176.75</strong> (-0.34%; +32.75 pkt) · QQQ <strong>678.39 USD</strong> (-0.36%)</li>
