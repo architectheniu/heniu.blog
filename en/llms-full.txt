@@ -7,6 +7,84 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Log #0264: SESSION REPORT 2026-12-28: NDX 27927.92 (-0.28%)
+
+Date: 2026-12-28 22:04
+URL: https://heniu.blog/en/posts/log-0264/
+
+
+**Session date:** 2026-12-28
+
+> *Session close 2026-12-28: NDX 27927.92 (-0.28%), NQ 28206.25 (-0.24%), QQQ 678.72 (-0.31%).*
+
+---
+
+### Session overview
+
+**Opening and main move of the day.** The session began at 9:30 ET (15:30 PL) at NDX levels 27818.07 and NQ 28073.75. In the first 30 minutes, NDX fell by 56.64 pts (-0.20%) to 27761.43, and NQ fell by 47.75 pts (-0.17%) to 28026.00. The session minimum was recorded at 9:44 ET (15:44 PL) at NDX 27653.65 and NQ 27921.25, and the maximum occurred at 15:56 ET (21:56 PL) at NDX 27949.28 and NQ 28214.00. The NDX close at 27927.92 lies 21.36 pts below the maximum and 274.27 pts above the minimum.
+
+**Flows and market breadth.** Cumulative flow directions at the close were divergent: NDX was negative (-158,73 M), while NQ was positive (15,64 K) and QQQ was positive (584,46 K). Market breadth TICKQ was -330.00 at the close, while the 200 readings SMA200 average was 126.15. The share of companies above 1 trillion USD in the basket capitalization was 67.05%.
+
+**End of session, options, and companies.** In the last hour of the session, NDX rose by 54.35 pts (+0.19%) towards the close. The MOC Anomaly at the close was -20,83 M. Implied volatility IV for options on QQQ was 18.74%, and the put/call ratio was 1.22. Insider transaction balance for companies above 1 trillion USD was -50,91 million USD.
+
+**Day's balance.** The Nasdaq-100 index closed with a decrease of 0.28%.
+
+---
+
+### Closing Telemetry
+
+* **Nasdaq-100 index (NDX):** close **27927.92 (-0.28%)**
+    * Cumulative flow (CVD): **−158,73 M [panic]**
+    * MOC Anomaly: **-20,83 M**
+    * Average Daily Range (ADR) utilization: **58.02%**
+    * Drawdown from Heniu's peak / highest close: **-10.56%** (highest close: **31226.82**, 2026-10-06)
+
+* **NQ futures contract:** close **28206.25 (-0.24%)**
+    * Cumulative flow (CVD): **15,64 K [accumulation]**
+    * Average Daily Range (ADR) utilization: **57.89%**
+
+* **QQQ ETF:** close **678.72 (-0.31%)**
+    * Cumulative flow (CVD): **584,46 K [demand test]**
+    * Average Daily Range (ADR) utilization: **56.44%**
+
+* **Market breadth (TICKQ):** reading at close **-330.00 [market collapse]**
+    * 200 readings average (SMA200): **126.15 [market flare]**
+
+* **Options on QQQ:**
+    * Implied volatility (IV): **18.74%**
+    * Put/call ratio (open interest, OI): **1.22**
+
+* **Nasdaq-100 basket:**
+    * Total capitalization: **41.42 trillion USD** (change from previous close: **-0.20 trillion USD**)
+    * Share of companies above 1 trillion USD in basket capitalization: **67.05%** (change: **-0.10 pp**)
+    * Average stock price in the basket: **$285.58** (change: **$-0.05**)
+    * Changes in the group of companies above 1 trillion USD: **unchanged**
+
+---
+
+[See this day as a Cosmic Tale →](/en/kosmiczna-opowiesc/opowiesc-0264/)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Nasdaq-100 session summary 2026-12-28",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
+}
+</script>
+
+
+---
+
 ## Log #0263: Trajectory Expansion in the Shadow of the Core Reconstruction
 
 Date: 2026-12-27 09:00
@@ -1511,31 +1589,5 @@ URL: https://heniu.blog/en/posts/log-0249/
   "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
 }
 </script>
-
-
----
-
-## Fundamentals #0108: Company filings: Meta Platforms, Advanced Micro Devices, T-Mobile US and others; insider transactions
-
-Date: 2026-12-09 10:10
-URL: https://heniu.blog/en/f-log/flog-2026-12-09-0108/
-
-
-> ⚠️ **ERRATUM (2026-12-27)**  
-> Corrected two erroneous descriptions: at AMD, Mark Papermaster is not retiring — he was appointed President and remains CTO, while Forrest Norrod retires on 16.09.2027; at American Electric Power (AEP), the President is not departing — Kate Dixon moved to SVP Finance at the service company subsidiary and Mia L. DeMontigny succeeded her as Chief Accounting Officer and Controller.
-
-Meta Platforms (META) filed a report of changes in management or board regarding the Chief Technology Officer (CTO) position dated 3.12.2026.
-
-Advanced Micro Devices (AMD) filed a report of changes in management or board: Mark Papermaster was appointed President while remaining CTO, and Forrest Norrod will retire on 16.09.2027.
-
-T-Mobile US (TMUS) filed a report of changes in management or board regarding the appointment of Jan Hofmeyr as a member of the board of directors dated 3.12.2026.
-
-American Electric Power (AEP) filed a report of changes in management or board and a report regarding the disclosure of material information.
-
-Insiders on 8.12 sold shares for 30.1 million USD, including 28.6 million USD from 10b5-1 plans; market purchases were 0. The largest sale was reported by Workday (WDAY) insiders: 23.4 million USD.
-
-Advanced Micro Devices (AMD): 8-K: 5.02 changes in management/board (Document: 8-K 5.02; Filing date (US time): 8.12; 8-K 5.02 content (change in management or board): position: President and CTO (Mark Papermaster — appointment); Forrest Norrod — retirement on 16.09.2027; type of change: appointment and retirement; date: 8.12.2026 / 16.09.2027; persons: Mark Papermaster, Forrest Norrod; successor: not indicated; quote (EN): „Appointment of Mark Papermaster as President and Chief Technology Officer On December 8, 2026, Advanced Micro Devices, Inc. (“AMD”) announced that Mark Papermaster has been appointed as President of AMD effective as of the same day.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm).
-
-American Electric Power (AEP): 8-K: 5.02 changes in management/board, 7.01 Reg FD (Document: 8-K 5.02,7.01,9.01; Filing date (US time): 8.12; 8-K 5.02 content (change in management or board): position: Chief Accounting Officer and Controller (the President is not departing); type of change: role transition (Kate Dixon moved to SVP Finance at the service subsidiary and Mia L. DeMontigny succeeded her as CAO and Controller); date: 9.12.2026; persons: Kate Dixon, Mia L. DeMontigny; successor: indicated in the document; quote (EN): „On December 8, 2026, the Board of Directors of American Electric Power Service Corporation, a wholly-owned service company subsidiary of American Electric Power Company, Inc. (the “Company” or “AEP”) elected Kate Dixon as Senior Vice President Finance, effective December 9, 2026.”; 8-K 7.01 content (announcement (Reg FD)): quote (EN): „On December 8, 2026, the Company issued a press release announcing (i) the election of Mia L. DeMontigny to serve as Senior Vice President, Chief Accounting Officer and Controller of the Company, effective December 9, 2026, and (ii) the resignation of Kate Dixon as AEP’s Senior Vice President, Chief Accounting…”; Source (SEC): https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/0000004904-26-000074-index.htm).
 
 
