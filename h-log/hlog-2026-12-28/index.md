@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Data: 2026-12-28 19:07
+Data: 2026-12-28 20:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.28</h1>
+<h3>📈 [2026-12-28 20:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Indeks NDX odnotowuje cofnięcie o -0.93% (-260 pkt) od szczytu z dnia 24.12 (28116.65), co stanowi 0.5 średniego zakresu dnia (ATR 20: 578 pkt). Obecna korekta jest płytsza niż 12 poprzednich w analizowanym okresie.</li>
+<li><strong>Przepływy kapitałowe:</strong> Na rynku kasowym występuje rozbieżność między instrumentami; NDX wykazuje wyprzedaż z CVD na poziomie -31,05 M, podczas gdy kontrakty NQ wykazują akumulację (CVD 18,09 K), a ETF QQQ testuje popyt (CVD 461,88 K). Wskaźnik TICKQ wynosi 118.00, co odpowiada wartości średniej SMA200.</li>
+<li><strong>Analiza opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 18.80% przy wolumenie 4,563,807. Put/Call Volume Ratio na poziomie 0.98 wskazuje na zbliżoną równowagę między popytem na opcje kupna i sprzedaży, co przy oczekiwanym zasięgu ruchu w przedziale 672.02 do 680.02 sugeruje stabilizację nastrojów.</li>
+<li><strong>Poziomy techniczne:</strong> Bliska strefa wsparcia znajduje się w przedziale 27800–27820 (1.2% wolumenu), natomiast najbliższy opór to strefa 27910–27930 (0.6% wolumenu). Bieżąca cena NDX (27856.19) znajduje się w strefie o niskim wolumenie (27850–27870, 0.7%).</li>
+</ul>
+<p>Raport H-Log: 2026-12-28 20:07</p>
 <h3>📈 [2026-12-28 19:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
