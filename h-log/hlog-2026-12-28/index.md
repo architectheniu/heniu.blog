@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Data: 2026-12-28 07:07
+Data: 2026-12-28 08:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.28</h1>
+<h3>📈 [2026-12-28 08:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Rynek znajduje się w sesji terminowej. Aktywny handel odbywa się na kontraktach NQ, których cena wynosi 28059.25 (-0.76%) przy skumulowanym przepływie CVD na poziomie 76, co wskazuje na testowanie popytu.</li>
+<li><strong>Analiza techniczna i poziomy:</strong> Bieżące cofnięcie indeksu NDX od szczytu z 24.12 (28116.65) wynosi -0.40% (-113 pkt), co stanowi płytką korektę w porównaniu do historycznych ruchów (największa: -12.85%). Najbliższa strefa wsparcia znajduje się w przedziale 27980–28000, natomiast opór zlokalizowany jest w strefie 28060–28080.</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 17.90%, a stosunek wolumenu Put/Call to 0.68, co sugeruje dominację pozycji długich lub budowanie zabezpieczeń pod wzrosty. Oczekiwany zasięg ruchu instrumentu QQQ mieści się w przedziale 676.85 do 684.83 przy całkowitym wolumenie opcji 4,718,609.</li>
+<li><strong>Przepływy kapitału:</strong> Na zamknięciu sesji kasowej odnotowano wysoki napływ kapitału na rynku kasowym (CVD NDX: 84.28M oraz CVD QQQ: 2.11M), co wspierało wzrosty indeksu przed zamknięciem.</li>
+</ul>
+<p>Raport H-Log: 2026-12-28 08:07</p>
 <h3>📈 [2026-12-28 07:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
