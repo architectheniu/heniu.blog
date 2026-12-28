@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Data: 2026-12-28 17:07
+Data: 2026-12-28 18:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.28</h1>
+<h3>📈 [2026-12-28 18:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>Indeks NDX znajduje się w fazie cofnięcia od szczytu z dnia 24.12.2026 (28116.65), wynoszącego obecnie -1.08% (-303 pkt). Jest to korekta o charakterze zwykłym, o głębokości mniejszej niż 12 dotychczasowych korekt w bieżącym cyklu.</li>
+<li>Na rynku kasowym odnotowano dystrybucję: NDX spadł o 0.68% przy skumulowanym przepływie CVD na poziomie -38,28 M akcji, podczas gdy kontrakty NQ wykazują lekką akumulację (CVD 11,34 K). ETF QQQ notowany jest o 0.70% niżej z lekkim testem popytu (CVD 6,08 K). Szeroki rynek (TICKQ) pozostaje w trendzie wzrostowym (161.00 względem SMA200 107.03).</li>
+<li>Rynek opcji QQQ przy wolumenie 3,024,696 wskazuje na przewagę pozycji krótkich (Put/Call Ratio 1.09), co sugeruje budowę zabezpieczeń lub zwiększone oczekiwania na spadki. Zmienność implikowana (IV) wynosi 19.40%, a oczekiwany zasięg ruchu w granicach 670.31 do 678.75.</li>
+<li>Kluczowe poziomy techniczne: najbliższe wsparcie znajduje się w strefie węzła wolumenu 27750–27770 (1.2% wolumenu), natomiast opór zlokalizowany jest w strefie 27850–27870 (0.7% wolumenu). Obecna cena NDX (27813.46) znajduje się wewnątrz strefy wolumenu 27800–27820.</li>
+</ul>
+<p>Raport H-Log: 2026-12-28 18:07</p>
 <h3>📈 [2026-12-28 17:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
