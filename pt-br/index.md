@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [H1: 2026-12-29](https://heniu.blog/pt-br/h-log/hlog-2026-12-29/index.md) (2026-12-29)
 - [H1: 2026-12-28](https://heniu.blog/pt-br/h-log/hlog-2026-12-28/index.md) (2026-12-28)
 - [M15: 2026-12-28](https://heniu.blog/pt-br/t-log/tlog-2026-12-28/index.md) (2026-12-28)
 - [Log #0264: Resumo da sessão 2026-12-28: NDX 27927.92 (-0.28%)](https://heniu.blog/pt-br/posts/log-0264/index.md) (2026-12-28)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [Fundamentos #0112: Costco Wholesale: resultados do 1Q2027](https://heniu.blog/pt-br/f-log/flog-2026-12-11-0112/index.md) (2026-12-11)
 - [Fundamentos #0111: Relatórios de empresas: Palo Alto Networks, PACCAR; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-11-0111/index.md) (2026-12-11)
 - [H1: 2026-12-10](https://heniu.blog/pt-br/h-log/hlog-2026-12-10/index.md) (2026-12-10)
-- [Log #0250: Resumo da sessão 2026-12-10: NDX 25979.30 (-3.25%)](https://heniu.blog/pt-br/posts/log-0250/index.md) (2026-12-10)
 
