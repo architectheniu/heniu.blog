@@ -1,6 +1,6 @@
 # M15: 2026-12-28
 
-Data: 2026-12-28 17:59
+Data: 2026-12-28 18:14
 Adres: https://heniu.blog/t-log/tlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.28</h1>
+<h3>⏱️ [2026-12-28 18:14] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27816.45</strong> (-0.67%; od poprzedniego wpisu -3.55 pkt) · NQ <strong>28087.00</strong> (-0.66%; -2.50 pkt) · QQQ <strong>676.22 USD</strong> (-0.68%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-39.73 M</strong> [wyprzedaż] · CVD NQ <strong>11.74 K</strong> [akumulacja] (od poprzedniego wpisu -0.69 K) · CVD QQQ <strong>97.83 K</strong> [test popytu] · TICKQ <strong>219</strong> [wystrzał rynku] · średnia SMA200 <strong>107.27</strong> [wystrzał rynku] (+0.56)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>41.33 bln USD</strong> (od poprzedniego wpisu +0.11 bln USD) · udział spółek powyżej 1 bln USD <strong>67.1%</strong> (+0.0 pp) · średnia cena akcji <strong>284.36 USD</strong> (-0.19 USD) · opcje QQQ: zmienność implikowana <strong>19.33%</strong>, put/call <strong>1.08</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>27800–27820</strong> · najbliższa poniżej ceny <strong>27750–27770</strong> (0.17% niżej) · najbliższa powyżej ceny <strong>27850–27870</strong> (0.12% wyżej)</li>
+</ul>
+<p>Cena indeksu NQ spadła poniżej wsparcia wysokiego wolumenu ekosystemu US100. Od ostatniego wpisu odnotowano wyprzedaż w przepływach CVD dla indeksu NDX, podczas gdy w przypadku NQ nastąpiło przejście w stronę akumulacji.</p>
 <h3>⏱️ [2026-12-28 17:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27820.00</strong> (-0.66%; od poprzedniego wpisu +40.13 pkt) · NQ <strong>28089.50</strong> (-0.65%; +42.25 pkt) · QQQ <strong>676.27 USD</strong> (-0.67%)</li>
