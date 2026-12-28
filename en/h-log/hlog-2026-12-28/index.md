@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Date: 2026-12-28 08:07
+Date: 2026-12-28 09:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-28/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.28 [EN]</h1>
+<h3>📈 [2026-12-28 09:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li>NQ contracts are trading at 27936.00 (-1.19%), which, with cumulative CVD flow at -2.69 K, indicates a supply test in outside regular trading hours.</li>
+<li>The NDX index and QQQ ETF are standing at the regular session closing levels: NDX 28003.51 (+0.50%, CVD 84.28 M) and QQQ 680.77 (+0.53%, CVD 2.11 M).</li>
+<li>The current drawdown from Heniu's peak on 24.12 (28116.65) is -0.40% (-113 pts), which, with an ATR of 578 pts, constitutes a shallow correction of 0.2 of the average daily range.</li>
+<li>Analysis of QQQ options with a volume of 4,718,609 and a Put/Call ratio of 0.68 indicates a dominance of long positions, which, with an implied volatility of 17.90%, suggests stabilization of sentiment and building of hedges within a wide range of 676.85 to 684.83.</li>
+<li>Key technical levels: the nearest support (volume zone) is located in the 27980–28000 range, while resistance (volume zone) is located in the 28060–28080 range.</li>
+</ul>
+<p>H-Log Report: 2026-12-28 09:07</p>
 <h3>📈 [2026-12-28 08:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
