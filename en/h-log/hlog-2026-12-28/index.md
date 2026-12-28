@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Date: 2026-12-28 19:08
+Date: 2026-12-28 20:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-28/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.28 [EN]</h1>
+<h3>📈 [2026-12-28 20:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation:</strong> The NDX index is recording a drawdown of -0.93% (-260 pts) from the peak on 24.12 (28116.65), which represents 0.5 of the average daily range (ATR 20: 578 pts). The current correction is shallower than the previous 12 in the analyzed period.</li>
+<li><strong>Capital flows:</strong> There is a divergence between instruments in the cash market; NDX shows a sell-off with CVD at -31,05 M, while NQ futures show accumulation (CVD 18,09 K), and the QQQ ETF is testing demand (CVD 461,88 K). The TICKQ indicator is 118.00, which corresponds to the SMA200 average value.</li>
+<li><strong>QQQ options analysis:</strong> Implied volatility (IV) is 18.80% with a volume of 4,563,807. A Put/Call Volume Ratio at 0.98 indicates a near equilibrium between demand for call and put options, which, with an expected move range between 672.02 and 680.02, suggests a stabilization of sentiment.</li>
+<li><strong>Technical levels:</strong> The nearby support zone is in the 27800–27820 range (1.2% volume), while the closest resistance is the 27910–27930 zone (0.6% volume). The current NDX price (27856.19) is in a low volume zone (27850–27870, 0.7%).</li>
+</ul>
+<p>H-Log Report: 2026-12-28 20:07</p>
 <h3>📈 [2026-12-28 19:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
