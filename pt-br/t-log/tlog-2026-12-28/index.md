@@ -1,6 +1,6 @@
 # M15: 2026-12-28
 
-Data: 2026-12-28 20:44
+Data: 2026-12-28 20:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.28 [PT-BR]</h1>
+<h3>⏱️ [2026-12-28 20:59] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27874.48</strong> (-0.46%; desde a entrada anterior -25.28 pts) · NQ <strong>28144.00</strong> (-0.46%; -25.25 pts) · QQQ <strong>677.60 USD</strong> (-0.48%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>-38.76 M</strong> [sell-off] · CVD NQ <strong>18.08 K</strong> [acumulação] (desde a entrada anterior -3.65 K) · CVD QQQ <strong>427.37 K</strong> [teste de demanda] · TICKQ <strong>75</strong> [acumulação] · média SMA200 <strong>126.58</strong> [disparada do mercado] (+1.06)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>41.42 trilhões de USD</strong> (desde a entrada anterior +0.05 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>67.1%</strong> (+0.0 p.p.) · preço médio das ações <strong>284.81 USD</strong> (-0.34 USD) · opções sobre QQQ: volatilidade implícita <strong>18.86%</strong>, put/call <strong>0.95</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>27850–27870</strong> (0.02% abaixo) · mais próxima acima do preço <strong>27910–27930</strong> (0.13% acima)</li>
+</ul>
+<p>Os índices registraram quedas em relação à entrada anterior, e o preço encontra-se entre suporte e resistência.</p>
 <h3>⏱️ [2026-12-28 20:44] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27899.76</strong> (-0.37%; desde a entrada anterior +5.13 pts) · NQ <strong>28169.25</strong> (-0.37%; +2.75 pts) · QQQ <strong>678.20 USD</strong> (-0.39%)</li>
