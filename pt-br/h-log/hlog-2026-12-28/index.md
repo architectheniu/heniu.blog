@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Data: 2026-12-28 13:08
+Data: 2026-12-28 14:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.28 [PT-BR]</h1>
+<h3>📈 [2026-12-28 14:07]</h3>
+<p><strong>a sessão de futuros</strong></p>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<ul>
+<li>O mercado encontra-se em uma fase de recuo desde o pico do dia 24.12 (28116.65), totalizando atualmente -0.40% (-113 pkt). Trata-se de uma correção de caráter comum, com volatilidade significativamente inferior aos mínimos históricos (ATR 20 sessões: 578 pkt).</li>
+<li>Os contratos NQ mostram pressão de oferta ao preço de 27987.50 (-1.01%), o que confirma o fluxo acumulado (CVD) negativo no nível de -436.</li>
+<li>Os dados do fechamento do pregão regular indicam uma forte acumulação no mercado à vista (NDX: 28003.51, CVD: 84,28 M; QQQ: 680.77, CVD: 2,11 M), o que cria uma divergência em relação à dinâmica de queda dos contratos futuros.</li>
+<li>Os nós de volume definem as zonas de suporte mais próximas no intervalo de 27980–28000 e de resistência no intervalo de 28060–28080.</li>
+<li>O mercado de opções QQQ, com volume de 4,718,609 e razão Put/Call de 0.68, indica uma predominância de posições compradas (call), com a volatilidade implícita (IV) no nível de 17.90%. O alcance esperado do movimento situa-se no intervalo de 676.85 a 684.83.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-28 14:07</p>
 <h3>📈 [2026-12-28 13:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
