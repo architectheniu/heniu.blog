@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Data: 2026-12-28 07:08
+Data: 2026-12-28 08:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.28 [PT-BR]</h1>
+<h3>📈 [2026-12-28 08:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> O mercado encontra-se na sessão de futuros. A negociação ativa ocorre nos contratos NQ, cujo preço é 28059.25 (-0.76%) com o fluxo acumulado CVD no nível de 76, o que indica um teste de demanda.</li>
+<li><strong>Análise técnica e níveis:</strong> O recuo atual do índice NDX desde o pico de 24.12 (28116.65) é de -0.40% (-113 pts), o que representa uma correção rasa em comparação com movimentos históricos (maior: -12.85%). A zona de suporte mais próxima encontra-se no intervalo 27980–28000, enquanto a resistência está localizada na zona 28060–28080.</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 17.90%, e a relação de volume Put/Call é de 0.68, o que sugere a dominância de posições compradas ou a construção de proteções para altas. O alcance esperado de movimento do instrumento QQQ situa-se no intervalo de 676.85 a 684.83 com um volume total de opções de 4,718,609.</li>
+<li><strong>Fluxos de capital:</strong> No fechamento da sessão à vista (Spot), foi observado um alto influxo de capital no mercado à vista (CVD NDX: 84.28M e CVD QQQ: 2.11M), o que sustentou as altas do índice antes do fechamento.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-28 08:07</p>
 <h3>📈 [2026-12-28 07:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
