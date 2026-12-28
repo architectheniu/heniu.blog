@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Data: 2026-12-28 13:07
+Data: 2026-12-28 14:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.28</h1>
+<h3>📈 [2026-12-28 14:07]</h3>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<ul>
+<li>Rynek znajduje się w fazie cofnięcia od szczytu z dnia 24.12 (28116.65), wynoszącego obecnie -0.40% (-113 pkt). Jest to korekta o charakterze zwykłym, o zmienności znacznie niższej niż historyczne minima (ATR 20 sesji: 578 pkt).</li>
+<li>Kontrakty NQ wykazują presję podaży przy cenie 27987.50 (-1.01%), co potwierdza ujemny przepływ skumulowany (CVD) na poziomie -436.</li>
+<li>Dane z zamknięcia sesji regularnej wskazują na silną akumulację na rynku kasowym (NDX: 28003.51, CVD: 84,28 M; QQQ: 680.77, CVD: 2,11 M), co tworzy dywergencję względem spadkowej dynamiki kontraktów terminowych.</li>
+<li>Węzły wolumenu określają najbliższe strefy wsparcia w przedziale 27980–28000 oraz oporu w przedziale 28060–28080.</li>
+<li>Rynek opcji QQQ przy wolumenie 4,718,609 i współczynniku Put/Call 0.68 wskazuje na przewagę pozycji długich (call), przy zmienności implikowanej (IV) na poziomie 17.90%. Oczekiwany zasięg ruchu mieści się w przedziale 676.85 do 684.83.</li>
+</ul>
+<p>Raport H-Log: 2026-12-28 14:07</p>
 <h3>📈 [2026-12-28 13:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
