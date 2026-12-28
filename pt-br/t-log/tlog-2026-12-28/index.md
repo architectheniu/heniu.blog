@@ -1,6 +1,6 @@
 # M15: 2026-12-28
 
-Data: 2026-12-28 18:44
+Data: 2026-12-28 18:59
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.28 [PT-BR]</h1>
+<h3>⏱️ [2026-12-28 18:59] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27782.20</strong> (-0.79%; desde a entrada anterior -11.22 pts) · NQ <strong>28052.00</strong> (-0.78%; -8.50 pts) · QQQ <strong>675.37 USD</strong> (-0.80%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>-48.25 M</strong> [sell-off] · CVD NQ <strong>10.12 K</strong> [acumulação] (desde a entrada anterior -0.84 K) · CVD QQQ <strong>-315</strong> [teste de oferta] · TICKQ <strong>-132</strong> [sell-off] · média SMA200 <strong>105.44</strong> [disparada do mercado] (-0.64)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>41.33 trilhões de USD</strong> (desde a entrada anterior +0.02 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>67.1%</strong> (+0.0 p.p.) · preço médio das ações <strong>283.95 USD</strong> (-0.27 USD) · opções sobre QQQ: volatilidade implícita <strong>19.15%</strong>, put/call <strong>1.03</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>27750–27770</strong> (0.04% abaixo) · mais próxima acima do preço <strong>27800–27820</strong> (0.06% acima)</li>
+</ul>
+<p>Todos os três principais índices registraram quedas, com o QQQ sendo o que mais perdeu. Atualmente, o suporte está abaixo do preço atual, e a resistência está acima dele.</p>
 <h3>⏱️ [2026-12-28 18:44] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27793.42</strong> (-0.75%; desde a entrada anterior -5.84 pts) · NQ <strong>28060.50</strong> (-0.75%; -7.50 pts) · QQQ <strong>675.59 USD</strong> (-0.77%)</li>
