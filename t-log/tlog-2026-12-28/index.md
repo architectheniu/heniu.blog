@@ -1,6 +1,6 @@
 # M15: 2026-12-28
 
-Data: 2026-12-28 18:29
+Data: 2026-12-28 18:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.28</h1>
+<h3>⏱️ [2026-12-28 18:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27793.42</strong> (-0.75%; od poprzedniego wpisu -5.84 pkt) · NQ <strong>28060.50</strong> (-0.75%; -7.50 pkt) · QQQ <strong>675.59 USD</strong> (-0.77%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-45.5 M</strong> [wyprzedaż] · CVD NQ <strong>10.96 K</strong> [akumulacja] (od poprzedniego wpisu -0.22 K) · CVD QQQ <strong>31.61 K</strong> [test popytu] · TICKQ <strong>-201</strong> [załamanie rynku] · średnia SMA200 <strong>106.08</strong> [wystrzał rynku] (-1.84)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>41.32 bln USD</strong> (od poprzedniego wpisu +0.00 bln USD) · udział spółek powyżej 1 bln USD <strong>67.1%</strong> (+0.0 pp) · średnia cena akcji <strong>284.21 USD</strong> (-0.06 USD) · opcje QQQ: zmienność implikowana <strong>19.19%</strong>, put/call <strong>1.02</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27750–27770</strong> (0.08% niżej) · najbliższa powyżej ceny <strong>27800–27820</strong> (0.02% wyżej)</li>
+</ul>
+<p>Indeksy NDX, NQ oraz QQQ odnotowały spadki, przy czym spadki QQQ okazały się największe. W przepływach CVD dla NQ nastąpił spadek akumulacji względem poprzedniego wpisu, podczas gdy w przypadku NDX utrzymuje się wyprzedaż. Obecny opór znajduje się powyżej ceny, a wsparcie poniżej niej.</p>
 <h3>⏱️ [2026-12-28 18:29] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27799.26</strong> (-0.73%; od poprzedniego wpisu -17.19 pkt) · NQ <strong>28068.00</strong> (-0.73%; -19.00 pkt) · QQQ <strong>675.77 USD</strong> (-0.75%)</li>
