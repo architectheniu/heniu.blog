@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Data: 2026-12-28 12:07
+Data: 2026-12-28 13:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.28</h1>
+<h3>📈 [2026-12-28 13:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Analiza kontraktów NQ:</strong> Kontrakty terminowe NQ notowane są przy cenie 27959.50 (-1.11%), co przy skumulowanym przepływie CVD na poziomie -1,08 K wskazuje na testowanie podaży w bieżącym handlu poza sesją regularną.</li>
+<li><strong>Odniesienie do sesji kasowej:</strong> Indeks NDX zamknął sesję na poziomie 28003.51 (+0.50%) z wysokim napływem kapitału (CVD 84,28 M), natomiast ETF QQQ zamknął się na poziomie 680.77 (+0.53%) przy CVD 2,11 M.</li>
+<li><strong>Poziomy techniczne:</strong> Obecna cena znajduje się w trakcie cofnięcia od szczytu z dnia 24.12 (28116.65), wynoszącego -0.40% (-113 pkt). Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27980–28000, natomiast opór w przedziale 28060–28080.</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 17.90%, a wskaźnik Put/Call Ratio na poziomie 0.68 sugeruje umiarkowany sentyment wzrostowy lub budowę pozycji zabezpieczających. Oczekiwany zasięg ruchu dla QQQ mieści się w granicach 676.85 do 684.83 przy wolumenie opcji 4,718,609.</li>
+</ul>
+<p>Raport H-Log: 2026-12-28 13:07</p>
 <h3>📈 [2026-12-28 12:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
