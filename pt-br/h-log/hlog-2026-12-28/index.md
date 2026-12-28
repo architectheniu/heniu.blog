@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Data: 2026-12-28 16:08
+Data: 2026-12-28 17:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.28 [PT-BR]</h1>
+<h3>📈 [2026-12-28 17:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Mercado à vista e derivativos:</strong> O Índice NDX cai -0.95% para o nível 27737.09, com um fluxo acumulado (CVD) de -52,94 mi de ações, o que confirma a pressão de venda. Os contratos NQ mostram uma leve divergência com CVD positivo no nível 7,91 K (teste de demanda), enquanto o ETF QQQ registra uma queda de -0.96% com CVD de -261,71 K (teste de oferta). O indicador TICKQ é de -305.00, o que, com a média SMA200 no nível 103.42, indica uma forte dominância de venda na amplitude de mercado.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 19.34%, e a relação Put/Call (PCR) no nível 1.13 sugere uma predominância de posições de hedge ou um sentimento de baixa. O alcance de movimento esperado pelo mercado situa-se no intervalo de 671.71 a 680.95 com um volume total de opções de 2,173,833.</li>
+<li><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico do Heniu do índice NDX desde 24.12 (28116.65) é de -1.35% (-380 pts), o que classifica este movimento como um recuo comum, mais raso do que 12 correções históricas. A resistência mais próxima (nó de volume) encontra-se na zona 27750–27770, enquanto o suporte mais próximo encontra-se abaixo do preço atual no intervalo 27660–27680.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-28 17:07</p>
 <h3>📈 [2026-12-28 16:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
