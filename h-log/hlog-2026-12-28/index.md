@@ -1,6 +1,6 @@
 # H1: 2026-12-28
 
-Data: 2026-12-28 02:07
+Data: 2026-12-28 03:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-28/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.28</h1>
+<h3>📈 [2026-12-28 03:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Sesja regularna jest zamknięta. Obecnie aktywny jest handel kontraktami terminowymi NQ, które notowane są po kursie 28054.75 (-0.77%) przy ujemnym przepływie skumulowanym (CVD) na poziomie -1,02 K, co wskazuje na testowanie podaży.</li>
+<li><strong>Analiza poziomu i trendu:</strong> Indeks NDX znajduje się w fazie cofnięcia od szczytu z dnia 24.12 (28116.65) o 0.40% (-113 pkt). Jest to korekta o charakterze zwykłym, znacznie płytsza niż dotychczasowe 12 odnotowanych korekt. Najbliższy opór (węzeł wolumenu) znajduje się w strefie 28060–28080 (1.0% wolumenu), natomiast wsparcie w strefie 27980–28000 (0.6% wolumenu).</li>
+<li><strong>Rynek opcji:</strong> Implikowana zmienność (IV) wynosi 17.90% przy wolumenie opcji na poziomie 4,718,609. Wskaźnik Put/Call Ratio wynosi 0.68, co sugeruje umiarkowany sentyment wzrostowy lub budowanie zabezpieczeń. Oczekiwany przez rynek zasięg ruchu mieści się w przedziale 676.85 do 684.83.</li>
+</ul>
+<p>Raport H-Log: 2026-12-28 03:07</p>
 <h3>📈 [2026-12-28 02:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
