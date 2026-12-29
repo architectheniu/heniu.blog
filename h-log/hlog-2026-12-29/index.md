@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 14:07
+Data: 2026-12-29 15:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,17 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.29</h1>
+<h3>📈 [2026-12-29 15:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li>Kontrakty NQ wykazują lekką presję sprzedażową przy cenie 28138.50 (-0.17%), jednak skumulowany przepływ (CVD) na poziomie 569 wskazuje na testowanie popytu w bieżącym handlu.</li>
+<li>Dane z zamknięcia sesji regularnej wskazują na spadek indeksu NDX o (-0.28%) do poziomu 27927.92, przy silnym odpływie kapitału (CVD NDX = −158,89 M). ETF QQQ zamknął się na poziomie 678.72 (-0.32%) z lekkim testem popytu (CVD 585,4 K).</li>
+<li>Obecne cofnięcie od szczytu z 24.12 (28116.65) wynosi -0.67% (-189 pkt), co przy ATR wynoszącym 560 pkt klasyfikuje ruch jako zwykłe cofnięcie, o charakterze płytszym niż historyczne korekty.</li>
+<li>Kluczowe poziomy techniczne: najbliższe wsparcie znajduje się w strefie węzła wolumenu 27850–27870 (1.0% wolumenu), natomiast opór zlokalizowany jest w strefie 27980–28000 (0.6% wolumenu).</li>
+<li>Rynek opcji QQQ przy zmienności implikowanej 19.29% i stosunku Put/Call 0.58 sugeruje umiarkowany sentyment wzrostowy lub ograniczony hedging, przy oczekiwanym zasięgu ruchu w przedziale 673.16 do 684.18.</li>
+</ul>
+<p>Raport H-Log: 2026-12-29 15:07</p>
 <h3>📈 [2026-12-29 14:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
