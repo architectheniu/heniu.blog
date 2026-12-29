@@ -1,6 +1,6 @@
 # M15: 2026-12-29
 
-Data: 2026-12-29 21:59
+Data: 2026-12-29 22:29
 Adres: https://heniu.blog/t-log/tlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.29</h1>
+<h3>⏱️ [2026-12-29 22:29] · Kontrakty terminowe (poza sesją regularną)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>27996.75</strong> (-0.67%; od poprzedniego wpisu -24.50 pkt, -0.09%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>42.44%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>-5 K</strong> [test podaży] (od poprzedniego wpisu -6.83 K)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej w środę o 15:30 czasu polskiego.</li>
+</ul>
+<p>Cena kontraktu NQ spadła, co nastąpiło po przebiciu w górę bariery wolumenowej i utworzeniu nowych węzłów, które następnie zostały przełamane w dół. Od ostatniego wpisu odnotowano pogłębienie ujemnego przepływu wskaźnika CVD, co potwierdziło testowanie podaży. Obecnie notowania znajdują się w obszarze wolumenu, gdzie opór znajduje się powyżej aktualnej ceny, a wsparcie poniżej niej.</p>
 <h3>⏱️ [2026-12-29 21:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27758.94</strong> (-0.59%; od poprzedniego wpisu +9.25 pkt) · NQ <strong>28021.25</strong> (-0.58%; +3.75 pkt) · QQQ <strong>674.75 USD</strong> (-0.58%)</li>
