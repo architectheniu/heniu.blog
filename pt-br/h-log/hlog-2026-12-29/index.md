@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 12:08
+Data: 2026-12-29 13:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.29 [PT-BR]</h1>
+<h3>📈 [2026-12-29 13:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Análise de contratos NQ:</strong> O contrato futuro NQ está sendo negociado ao preço de 28081.75 (-0.37%), o que indica um teste de oferta com o fluxo acumulado CVD no nível de -158.</li>
+<li><strong>Níveis do mercado à vista (Spot):</strong> O índice NDX fechou a sessão no nível de 27927.92 (-0.28%) com um fluxo CVD negativo de -158,89 M. O suporte mais próximo está na zona de 27850–27870 (1.0% de volume), enquanto a resistência está na zona de 27980–28000 (0.6% de volume). O recuo atual desde o pico de 24.12 (28116.65) é de -0.67% (-189 pts), o que classifica o movimento como um recuo comum, com caráter mais raso do que as correções anteriores.</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 18.56%, e a relação Put/Call Volume Ratio está em 0.94 com um volume de 6,746,410. Esses dados indicam um equilíbrio próximo entre proteções e posições de alta, com o alcance esperado do movimento no intervalo de 673.16 a 684.18.</li>
+<li><strong>Contexto técnico:</strong> O preço está na zona de nó de volume 27910–27930 (0.7% de volume). Ausência de atividade do indicador TICKQ devido à sessão de futuros em andamento.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-29 13:07</p>
 <h3>📈 [2026-12-29 12:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>

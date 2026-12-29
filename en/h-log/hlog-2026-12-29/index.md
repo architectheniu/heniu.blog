@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Date: 2026-12-29 12:08
+Date: 2026-12-29 13:07
 URL: https://heniu.blog/en/h-log/hlog-2026-12-29/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.29 [EN]</h1>
+<h3>📈 [2026-12-29 13:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>NQ contract analysis:</strong> NQ futures contracts are trading at 28081.75 (-0.37%), indicating a supply test with cumulative CVD flow at -158.</li>
+<li><strong>the cash session (Spot) levels:</strong> The NDX index closed the session at 27927.92 (-0.28%) with negative CVD flow of -158.89 M. The nearest support is in the 27850–27870 zone (1.0% volume), while resistance is in the 27980–28000 zone (0.6% volume). The current drawdown from the peak on 24.12 (28116.65) is -0.67% (-189 pts), classifying the move as a standard pullback, shallower in nature than previous corrections.</li>
+<li><strong>QQQ options market:</strong> Implied volatility (IV) is 18.56%, and the Put/Call Volume Ratio stands at 0.94 with a volume of 6,746,410. These data indicate a near equilibrium between hedges and long positions, with an expected move range between 673.16 and 684.18.</li>
+<li><strong>Technical context:</strong> Price is in the 27910–27930 volume node zone (0.7% volume). No activity in the TICKQ indicator due to the ongoing futures session.</li>
+</ul>
+<p>H-Log Report: 2026-12-29 13:07</p>
 <h3>📈 [2026-12-29 12:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
