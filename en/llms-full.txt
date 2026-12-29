@@ -7,6 +7,23 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0123: Insider trades
+
+Date: 2026-12-29 10:10
+URL: https://heniu.blog/en/f-log/flog-2026-12-29-0123/
+
+
+Insiders sold shares for 8.7 million USD, including 8.7 million USD from 10b5-1 plans; market purchases amounted to 0. The largest sale was reported by CrowdStrike (CRWD) insiders: 6.7 million USD, and the second largest sale concerned Intuit (INTU): 2.0 million USD.
+
+George Kurtz, President and CEO of CrowdStrike (CRWD), sold 20,000 shares worth 5.2 million USD under a 10b5-1 plan.
+
+Sandeep Aujla, Executive Vice President and CFO of Intuit (INTU), sold 6,986 shares worth 2.0 million USD under a 10b5-1 plan.
+
+Anurag Saha, Chief Accounting Officer of CrowdStrike (CRWD), sold 6,098 shares worth 1.5 million USD under a 10b5-1 plan.
+
+
+---
+
 ## Log #0264: SESSION REPORT 2026-12-28: NDX 27927.92 (-0.28%)
 
 Date: 2026-12-28 22:04
@@ -1511,83 +1528,5 @@ The company expects revenue growth in the first quarter of fiscal year 2027 of a
 ### Management commentary
 
 Management emphasized that the results reflect the strength of the expanded portfolio and sustained customer demand. According to management, growth in design automation is accelerating, and design IP has returned to growth. Management also emphasized that AI is changing engineering and driving unprecedented demand for computing power and system complexity. According to management, the company's proven design tools remain essential regardless of the AI implementation path chosen by customers. Management emphasized that the Synopsys GPT model will expand the scope of design problems the company can solve. According to management, the increasing number of companies building their own specialized chips makes the company's IP crucial to their success.
-
-
----
-
-## Log #0249: SESSION REPORT 2026-12-09: NDX 26852.23 (+0.60%)
-
-Date: 2026-12-09 22:04
-URL: https://heniu.blog/en/posts/log-0249/
-
-
-**Session date:** 2026-12-09
-
-> *Session close 2026-12-09: NDX 26852.23 (+0.60%), NQ 26954.50 (+0.90%), QQQ 653.84 (+0.61%).*
-
----
-
-### Session overview
-
-**Opening and main move of the day.** The session started at 9:30 ET (15:30 PL) at NDX values of 26575.23 and NQ 26621.50. In the first 30 minutes until 10:00 ET (16:00 PL), the NDX index rose by 253.07 pts (+0.95%) to 26828.30, and NQ rose by 243.50 pts (+0.91%) to 26865.00. The session maximum was recorded at 10:09 ET (16:09 PL) at NDX 26909.41, while the minimum occurred later, at 15:21 ET (21:21 PL) at NDX 26366.39. The NDX close at 26852.23 lies 57.18 pts below the maximum and 485.84 pts above the minimum.
-
-**Flows and market breadth.** The direction of cumulative flow (CVD) was positive for NDX, NQ, and QQQ, indicating alignment of directions across these three instruments. The TICKQ reading at close was -309.00 market breakdown, and the SMA200 average was -10.35 supply test. Companies above 1 trillion USD accounted for 64.95% of the basket capitalization.
-
-**End of session, options, and companies.** In the last hour of the session from 15:00 ET (21:00 PL) to the close at 16:00 ET (22:00 PL), the NDX index rose by 167.04 pts (+0.63%) to 26852.23. The MOC Anomaly at close was +37,21 M. Implied volatility (IV) for options on QQQ was 27.95%, and the put/call ratio (OI) was 1.14.
-
-**Day's balance.** The Nasdaq-100 index closed with a result of +0.60%.
-
----
-
-### Closing Telemetry
-
-* **Nasdaq-100 index (NDX):** close **26852.23 (+0.60%)**
-    * Cumulative flow (CVD): **326,46 M [euphoria]**
-    * Closing anomaly (MOC): **+37,21 M**
-    * Average Daily Range (ADR) utilization: **90.31%**
-    * Drawdown from Heniu's peak / highest close: **-14.01%** (highest close: **31226.82**, 2026-10-06)
-
-* **NQ futures contract:** close **26954.50 (+0.90%)**
-    * Cumulative flow (CVD): **26,69 K [accumulation]**
-    * Average Daily Range (ADR) utilization: **68.41%**
-
-* **QQQ ETF:** close **653.84 (+0.61%)**
-    * Cumulative flow (CVD): **2,97 M [market flare]**
-    * Average Daily Range (ADR) utilization: **88.99%**
-
-* **Market breadth (TICKQ):** reading at close **-309.00 [market breakdown]**
-    * 200-reading average (SMA200): **-10.35 [supply test]**
-
-* **Options on QQQ:**
-    * Implied volatility (IV): **27.95%**
-    * Put/call ratio (open interest, OI): **1.14**
-
-* **Nasdaq-100 basket:**
-    * Total capitalization: **37.32 trillion USD** (change from previous close: **-0.21 trillion USD**)
-    * Share of companies above 1 trillion USD in basket capitalization: **64.95%** (change: **-0.43 pp**)
-    * Average share price in the basket: **$276.98** (change: **+$3.35**)
-    * Changes in the group of companies above 1 trillion USD: **unchanged**
-
----
-
-[See this day as a Cosmic Tale →](/en/kosmiczna-opowiesc/opowiesc-0249/)
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Nasdaq-100 session summary 2026-12-09",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 
