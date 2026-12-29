@@ -1,6 +1,6 @@
 # M15: 2026-12-29
 
-Data: 2026-12-29 18:59
+Data: 2026-12-29 19:14
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.29 [PT-BR]</h1>
+<h3>⏱️ [2026-12-29 19:14] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27791.47</strong> (-0.48%; desde a entrada anterior -32.37 pts) · NQ <strong>28054.75</strong> (-0.46%; -34.75 pts) · QQQ <strong>675.56 USD</strong> (-0.46%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>49.12 M</strong> [acumulação] · CVD NQ <strong>-607</strong> [teste de oferta] (desde a entrada anterior -697.00) · CVD QQQ <strong>233.52 K</strong> [teste de demanda] · TICKQ <strong>-310</strong> [colapso do mercado] · média SMA200 <strong>107.61</strong> [disparada do mercado] (-2.64)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>41.30 trilhões de USD</strong> (desde a entrada anterior -0.01 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>67.0%</strong> (+0.0 p.p.) · preço médio das ações <strong>283.86 USD</strong> (-0.25 USD) · opções sobre QQQ: volatilidade implícita <strong>18.87%</strong>, put/call <strong>0.85</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> mais próxima abaixo do preço <strong>27750–27770</strong> (0.08% abaixo) · mais próxima acima do preço <strong>27800–27820</strong> (0.03% acima)</li>
+</ul>
+<p>O preço do NQ caiu abaixo do nível de suporte, o que confirmou o rompimento do nó de volume do ecossistema US100. Nos fluxos CVD, ocorreu uma transição de um teste de demanda para um teste de oferta, concomitante com a queda das cotações dos índices.</p>
 <h3>⏱️ [2026-12-29 18:59] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27823.84</strong> (-0.36%; desde a entrada anterior +14.59 pts) · NQ <strong>28089.50</strong> (-0.34%; +17.00 pts) · QQQ <strong>676.43 USD</strong> (-0.33%)</li>
