@@ -1,6 +1,6 @@
 # M15: 2026-12-29
 
-Data: 2026-12-29 15:29
+Data: 2026-12-29 15:44
 Adres: https://heniu.blog/t-log/tlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.29</h1>
+<h3>⏱️ [2026-12-29 15:44] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27911.15</strong> (-0.05%) · NQ <strong>28176.25</strong> (-0.03%; od poprzedniego wpisu +88.75 pkt) · QQQ <strong>678.49 USD</strong> (-0.03%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>46.24 M</strong> [akumulacja] · CVD NQ <strong>6.53 K</strong> [test popytu] (od poprzedniego wpisu +7.25 K) · CVD QQQ <strong>306.62 K</strong> [test popytu] · TICKQ <strong>132</strong> [akumulacja] · średnia SMA200 <strong>125.00</strong> [wystrzał rynku]</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>41.45 bln USD</strong> · udział spółek powyżej 1 bln USD <strong>67.0%</strong> · średnia cena akcji <strong>284.84 USD</strong> · opcje QQQ: zmienność implikowana <strong>19.09%</strong>, put/call <strong>0.54</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> cena w strefie <strong>27910–27930</strong> · najbliższa poniżej ceny <strong>27850–27870</strong> (0.15% niżej) · najbliższa powyżej ceny <strong>27980–28000</strong> (0.25% wyżej)</li>
+</ul>
+<p>Cena kontraktu NQ przebiła w górę poziom wysokiego wolumenu, który wcześniej stanowił wsparcie, a następnie nastąpiły gwałtowne przepływy w obu kierunkach. Wskaźnik CVD dla NQ wzrósł, co wskazuje na test popytu. Najbliższe wsparcie znajduje się poniżej obecnej ceny, natomiast opór znajduje się powyżej.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 15:30 nagły przepływ NQ w górę; zapłon przepływu NQ; 15:35 nagły przepływ NQ w dół; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-29 15:29] · Kontrakty terminowe (poza sesją regularną)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>28087.50</strong> (-0.34%; od poprzedniego wpisu -54.50 pkt, -0.19%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>28.02%</strong></li>
