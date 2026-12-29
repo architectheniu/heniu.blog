@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 11:08
+Data: 2026-12-29 12:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.29 [PT-BR]</h1>
+<h3>📈 [2026-12-29 12:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação nos contratos NQ:</strong> O preço dos contratos é 28100.00 (-0.30%), com o fluxo acumulado CVD em 299, o que indica um teste de demanda na sessão atual.</li>
+<li><strong>Contexto da sessão à vista (Spot):</strong> O índice NDX fechou em 27927.92 (-0.28%) com um fluxo acumulado (CVD) extremamente negativo de -158,89 M, o que demonstra uma forte pressão de venda no mercado à vista. O ETF QQQ fechou em 678.72 (-0.32%) com CVD em 585,4 K, sugerindo um teste de demanda no nível do fundo.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 18.56%, e o Put/Call Volume Ratio em 0.94 indica um equilíbrio próximo entre compradores e aqueles que protegem posições. O alcance esperado do movimento está na faixa de 673.16 a 684.18 com volume de opções de 6,746,410.</li>
+<li><strong>Níveis técnicos:</strong> O recuo atual desde o pico de 24.12 (28116.65) é de -0.67% (-189 pts), o que, com um ATR de 560 pts, representa uma correção rasa. Nós de volume cruciais: o suporte mais próximo está na zona de 27850–27870 (1.0% de volume), enquanto a resistência está na zona de 27980–28000 (0.6% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-29 12:07</p>
 <h3>📈 [2026-12-29 11:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
