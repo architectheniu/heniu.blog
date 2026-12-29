@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 21:08
+Data: 2026-12-29 23:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,10 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.29 [PT-BR]</h1>
+<h3>📈 [2026-12-29 fechamento]</h3>
+<p><strong>H-LOG: Resumo da sessão à vista (Spot)</strong></p>
+<p>Este é o resumo da sessão à vista (Spot) de 2026-12-29. O índice NDX fechou em 27755.99, o que representa uma mudança de -0.60%, com CVD em -74,58 M e consumo de alcance ADR de 47.88%. O contrato NQ registrou fechamento em 28016.75 (-0.60%) com CVD em -3,19 K e ADR em 42.44%. O ETF QQQ encerrou a sessão em 674.69 (-0.59%), com CVD de 45,48 K e consumo de alcance de 47.45%. O indicador TICKQ fechou no valor de -54.00, enquanto o TICKQ SMA200 era 73.31, e a Anomalia MOC foi de -17,16 M.</p>
+<p>Relatório H-Log: resumo da sessão 2026-12-29</p>
 <h3>📈 [2026-12-29 21:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
