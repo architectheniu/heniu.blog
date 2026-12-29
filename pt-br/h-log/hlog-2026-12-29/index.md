@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 19:08
+Data: 2026-12-29 20:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.29 [PT-BR]</h1>
+<h3>📈 [2026-12-29 20:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado:</strong> O Índice NDX encontra-se em uma fase de recuo desde o pico do dia 24.12.2026 (28116.65), perdendo atualmente 0.65% (27743.25). A queda de 373 pts em 2 sessões representa 0.7 da amplitude diária média (ATR 20: 560 pts) e é classificada como um recuo comum, de caráter mais raso do que as correções anteriores.</li>
+<li><strong>Fluxos de capital:</strong> No mercado à vista, ocorre uma divergência entre preço e volume; apesar da queda do NDX de -0.65%, o fluxo acumulado (CVD) para o índice é de 47,68 M [acumulação]. Simultaneamente, os contratos NQ mostram um teste de oferta (CVD: -3,56 K), e o ETF QQQ registra um teste de demanda (CVD: 122,79 K). A amplitude de mercado (TICKQ) encontra-se em uma forte tendência de baixa no nível de -170.00, significativamente abaixo da média SMA200 de 93.16.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 19.22%, com volume de opções no nível de 4,746,645. O Put/Call Volume Ratio no nível de 0.88 sugere um sentimento moderado com predominância de posições compradas, e o alcance esperado de movimento para o QQQ está na faixa de 671.12 a 679.92.</li>
+<li><strong>Níveis técnicos:</strong> A resistência importante mais próxima (nó de volume) encontra-se na zona de 27750–27770 (1.5% de volume), enquanto o suporte mais próximo encontra-se na zona de 27660–27680 (0.9% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-29 20:07</p>
 <h3>📈 [2026-12-29 19:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
