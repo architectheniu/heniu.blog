@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 18:07
+Data: 2026-12-29 19:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.29</h1>
+<h3>📈 [2026-12-29 19:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja cenowa i przepływy:</strong> Indeks NDX odnotowuje spadek o -0.44% (cena 27802.51), jednak na rynku kasowym widoczna jest akumulacja z skumulowanym przepływem CVD na poziomie 49,67 M. Kontrakty NQ spadają o -0.40% (28071.25) przy ujemnym CVD (-336), co sugeruje test podaży, natomiast ETF QQQ wykazuje test popytu (CVD 244,53 K) przy spadku ceny o -0.41% (675.89).</li>
+<li><strong>Szeroki rynek i zmienność:</strong> Wskaźnik TICKQ wynosi 96.00, co znajduje się poniżej średniej SMA200 (109.64). Zmienność implikowana (IV) dla opcji QQQ wynosi 18.92%, przy wolumenie 3,684,843. Put/Call Ratio na poziomie 0.85 wskazuje na umiarkowany sentyment, a oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 671.63 – 680.13.</li>
+<li><strong>Analiza techniczna i poziomy:</strong> Bieżące cofnięcie od szczytu z 24.12 (28116.65) wynosi -1.12% (-314 pkt), co przy ATR 20 sesji wynoszącym 560 pkt klasyfikuje ten ruch jako zwykłe cofnięcie, głębsze niż mediana historycznych korekt. Najbliższy węzeł wolumenu (wsparcie) znajduje się w strefie 27750–27770 (1.5% wolumenu), natomiast opór w strefie 27850–27870 (1.0% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-29 19:07</p>
 <h3>📈 [2026-12-29 18:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
