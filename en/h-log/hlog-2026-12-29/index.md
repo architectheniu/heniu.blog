@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Date: 2026-12-29 06:07
+Date: 2026-12-29 07:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-29/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.29 [EN]</h1>
+<h3>📈 [2026-12-29 07:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status:</strong> the futures session is currently in progress. Active trading is occurring on the NQ contracts, priced at 28223.00 (+0.14%) with a cumulative CVD flow at the level of 1,92 K [demand test].</li>
+<li><strong>Flow and sentiment analysis:</strong> Strong selling pressure was noted in the cash session – the cumulative CVD flow for NDX is -158,89 M [panic]. QQQ options data (volume 6,746,410, PCR 0.94) indicates a near equilibrium between call and put demand, with implied volatility (IV) at 18.56% and an expected price range between 673.16 and 684.18.</li>
+<li><strong>Technical context and levels:</strong> The current drawdown of the NDX index from the peak on 24.12 (28116.65) is -0.67% (-189 pts), which, with an ATR of 560 pts, constitutes a normal drawdown, shallower than previous corrections in the current cycle.</li>
+<li><strong>Volume nodes (Support/Resistance):</strong><ul>
+<li><strong>Support:</strong> The nearest support zone is in the 27850–27870 range (1.0% volume), 0.21% below the current price.</li>
+<li><strong>Resistance:</strong> The nearest resistance zone is the 27980–28000 range (0.6% volume), located 0.19% above the current price.</li>
+<li>The current index price (27927.92) is located in the 27910–27930 volume zone (0.7%).</li>
+</ul>
+</li>
+</ul>
+<p>H-Log Report: 2026-12-29 07:07</p>
 <h3>📈 [2026-12-29 06:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>

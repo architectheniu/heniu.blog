@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 06:08
+Data: 2026-12-29 07:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.29 [PT-BR]</h1>
+<h3>📈 [2026-12-29 07:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> Atualmente a sessão de futuros está em andamento. O trading ativo ocorre nos contratos NQ, cujo preço é 28223.00 (+0.14%) com o fluxo acumulado CVD no nível de 1,92 K [teste de demanda].</li>
+<li><strong>Análise de fluxo e sentimento:</strong> Na a sessão à vista (Spot) foi observada uma forte pressão de venda – o fluxo acumulado CVD para a NDX é de -158,89 M [pânico]. Os dados de opções sobre QQQ (volume 6,746,410, PCR 0.94) indicam um equilíbrio próximo entre a demanda por opções de compra e venda, com a volatilidade implícita (IV) no nível de 18.56% e o alcance esperado de movimento no intervalo de 673.16 a 684.18.</li>
+<li><strong>Contexto técnico e níveis:</strong> O Recuo desde o pico do Heniu atual do índice NDX de 24.12 (28116.65) é de -0.67% (-189 pts), o que, com um ATR de 560 pts, constitui um recuo comum, mais raso do que as correções anteriores no ciclo atual.</li>
+<li><strong>Zonas de volume (Suporte/Resistência):</strong><ul>
+<li><strong>Suporte:</strong> A zona de suporte mais próxima está no intervalo 27850–27870 (1.0% de volume), 0.21% abaixo do preço atual.</li>
+<li><strong>Resistência:</strong> A zona de resistência mais próxima é o intervalo 27980–28000 (0.6% de volume), situada 0.19% acima do preço atual.</li>
+<li>O preço atual do índice (27927.92) encontra-se na zona de volume 27910–27930 (0.7%).</li>
+</ul>
+</li>
+</ul>
+<p>Relatório H-Log: 2026-12-29 07:07</p>
 <h3>📈 [2026-12-29 06:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
