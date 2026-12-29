@@ -1,6 +1,6 @@
 # M15: 2026-12-29
 
-Date: 2026-12-29 15:44
+Date: 2026-12-29 15:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-29/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.29 [EN]</h1>
+<h3>⏱️ [2026-12-29 15:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27914.43</strong> (-0.04%; since the previous entry +3.28 pts) · NQ <strong>28181.75</strong> (-0.01%; +5.50 pts) · QQQ <strong>678.57 USD</strong> (-0.01%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>55.07 M</strong> [accumulation] · CVD NQ <strong>7.63 K</strong> [demand test] (since the previous entry +1.10 K) · CVD QQQ <strong>476.95 K</strong> [demand test] · TICKQ <strong>334</strong> [market surge] · SMA200 average <strong>124.29</strong> [market surge] (-0.71)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>41.45 trillion USD</strong> (since the previous entry +0.00 trillion USD) · share of companies above 1 trillion USD <strong>67.0%</strong> (+0.0 pp) · average share price <strong>284.79 USD</strong> (-0.04 USD) · QQQ options: implied volatility <strong>18.59%</strong>, put/call <strong>0.52</strong></li>
+<li><strong>Volume zones from session profiles:</strong> price inside the zone <strong>27910–27930</strong> · nearest below the price <strong>27850–27870</strong> (0.16% lower) · nearest above the price <strong>27980–28000</strong> (0.23% higher)</li>
+</ul>
+<p>Support at the volume node level was broken downwards. The CVD indicator for the NQ contract increased, indicating a demand test during a simultaneous price decline. The nearest support is below the current valuation, and resistance is above.</p>
 <h3>⏱️ [2026-12-29 15:44] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27911.15</strong> (-0.05%) · NQ <strong>28176.25</strong> (-0.03%; since the previous entry +88.75 pts) · QQQ <strong>678.49 USD</strong> (-0.03%)</li>
