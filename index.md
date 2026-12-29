@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 ## Najnowsze wpisy
 
+- [M15: 2026-12-30](https://heniu.blog/t-log/tlog-2026-12-30/index.md) (2026-12-30)
 - [H1: 2026-12-30](https://heniu.blog/h-log/hlog-2026-12-30/index.md) (2026-12-30)
 - [H1: 2026-12-29](https://heniu.blog/h-log/hlog-2026-12-29/index.md) (2026-12-29)
 - [M15: 2026-12-29](https://heniu.blog/t-log/tlog-2026-12-29/index.md) (2026-12-29)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 - [Fundamenty #0113: Zgłoszenie spółki NXP Semiconductors; transakcje insiderów](https://heniu.blog/f-log/flog-2026-12-14-0113/index.md) (2026-12-14)
 - [Log #0252: Degradacja Masy i Kolaps Grawitacyjny Układu](https://heniu.blog/posts/log-0252/index.md) (2026-12-13)
 - [H1: 2026-12-11](https://heniu.blog/h-log/hlog-2026-12-11/index.md) (2026-12-11)
-- [M15: 2026-12-11](https://heniu.blog/t-log/tlog-2026-12-11/index.md) (2026-12-11)
 
