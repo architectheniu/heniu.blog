@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 00:07
+Data: 2026-12-29 01:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.29</h1>
+<h3>📈 [2026-12-29 01:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Sesja regularna jest zamknięta. Obecnie aktywny jest handel kontraktami terminowymi NQ, które notowane są na poziomie 28211.00 (+0.10%) z dodatnim przepływem CVD (517).</li>
+<li><strong>Analiza przepływów i sentymentu:</strong> Na zamknięciu sesji kasowej odnotowano silną presję sprzedażową na rynku akcji (CVD NDX: -158,73 M), co przy spadku indeksu o -0.28% wskazuje na realizację zleceń sprzedaży. Rynek opcji QQQ przy wolumenie 6,746,410 i współczynniku Put/Call 0.94 sugeruje zbliżoną równowagę między zabezpieczeniami a pozycjami wzrostowymi, przy zmienności implikowanej (IV) na poziomie 18.56% i oczekiwanym zasięgu ruchu w przedziale 673.16 do 684.18.</li>
+<li><strong>Kontekst techniczny:</strong> Bieżące cofnięcie od szczytu z 24.12 (28116.65) wynosi -0.67% (-189 pkt), co przy ATR wynoszącym 560 pkt klasyfikuje ruch jako zwykłe cofnięcie, o charakterze płytszym niż dotychczasowe korekty.</li>
+<li><strong>Kluczowe poziomy:</strong> Bliskie wsparcie znajduje się w strefie węzła wolumenu 27910–27930 (obecna cena NDX: 27927.92) oraz niżej, w strefie 27850–27870. Opór zlokalizowany jest w strefie 27980–28000.</li>
+</ul>
+<p>Raport H-Log: 2026-12-29 01:07</p>
 <h3>📈 [2026-12-29 00:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
