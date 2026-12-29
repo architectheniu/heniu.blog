@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 08:08
+Data: 2026-12-29 09:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.29 [PT-BR]</h1>
+<h3>📈 [2026-12-29 09:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Situação nos contratos NQ:</strong> O contrato futuro NQ está sendo negociado atualmente no nível 28217.25 (+0.11%), com um fluxo acumulado (CVD) positivo de 3,12 K, o que indica um teste de demanda no comércio atual fora do pregão regular.</li>
+<li><strong>Contexto da sessão à vista (fechamento):</strong> O índice NDX fechou o pregão regular no nível 27927.92 (-0.28%), exibindo um fluxo acumulado (CVD) negativo de -158,89 M. O ETF QQQ fechou no nível 678.72 (-0.32%) com um CVD positivo de 585,4 K.</li>
+<li><strong>Níveis técnicos:</strong> O recuo atual desde o pico de 24.12 (28116.65) é de -0.67% (-189 pts), o que, com um ATR de 20 sessões de 560 pts, classifica este movimento como um recuo comum, com caráter mais raso do que correções históricas. Os nós de volume mais próximos são suporte na zona 27850–27870 e resistência na zona 27980–28000.</li>
+<li><strong>Análise de opções QQQ:</strong> A volatilidade implícita (IV) é de 18.56%, e a relação Put/Call Volume Ratio é de 0.94 com um volume de 6,746,410. Esses dados sugerem um equilíbrio próximo entre proteções e posições de alta, com o intervalo de movimento esperado pelo mercado entre 673.16 e 684.18.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-29 09:07</p>
 <h3>📈 [2026-12-29 08:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
