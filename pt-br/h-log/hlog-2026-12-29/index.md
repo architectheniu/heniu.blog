@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 04:08
+Data: 2026-12-29 05:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.29 [PT-BR]</h1>
+<h3>📈 [2026-12-29 05:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> O contrato NQ está sendo negociado atualmente em 28227.50 (+0.15%), mostrando um teste de demanda com o fluxo acumulado (CVD) em 1,87 K.</li>
+<li><strong>Análise de nível de preço:</strong> O recuo atual do índice NDX desde o pico de 24.12 (28116.65) é de -0.67% (-189 pts), o que, com o ATR em 560 pts, representa um recuo comum de baixa amplitude. Os nós de volume cruciais para o NDX estão na zona de suporte 27910–27930 (perto do preço atual) e mais abaixo, no intervalo 27850–27870. A resistência está localizada na zona 27980–28000.</li>
+<li><strong>Mercado de opções QQQ:</strong> A volatilidade implícita (IV) é de 18.56%, e a relação Put/Call Volume Ratio está em 0.94, indicando um equilíbrio próximo entre proteções e posições de alta. O alcance esperado de movimento para o QQQ está no intervalo de 673.16 a 684.18 com volume de opções de 6,746,410.</li>
+<li><strong>Fluxos de capital:</strong> No fechamento da sessão à vista (Spot) foi registrada uma forte pressão de venda no mercado NDX (CVD: −158,89 bi), enquanto o contrato NQ e o ETF QQQ mostraram sinais de teste de demanda durante a sessão.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-29 05:07</p>
 <h3>📈 [2026-12-29 04:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
