@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 12:07
+Data: 2026-12-29 13:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.29</h1>
+<h3>📈 [2026-12-29 13:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Analiza kontraktów NQ:</strong> Kontrakty terminowe NQ notowane są po cenie 28081.75 (-0.37%), co wskazuje na testowanie podaży przy skumulowanym przepływie CVD na poziomie -158.</li>
+<li><strong>Poziomy rynku kasowego:</strong> Indeks NDX zamknął sesję na poziomie 27927.92 (-0.28%) z ujemnym przepływem CVD wynoszącym -158,89 M. Najbliższe wsparcie znajduje się w strefie 27850–27870 (1.0% wolumenu), natomiast opór w strefie 27980–28000 (0.6% wolumenu). Obecne cofnięcie od szczytu z 24.12 (28116.65) wynosi -0.67% (-189 pkt), co klasyfikuje ruch jako zwykłe cofnięcie, o charakterze płytszym niż dotychczasowe korekty.</li>
+<li><strong>Rynek opcji QQQ:</strong> Zmienność implikowana (IV) wynosi 18.56%, a współczynnik Put/Call Volume Ratio kształtuje się na poziomie 0.94 przy wolumenie 6,746,410. Dane te wskazują na zbliżoną równowagę między zabezpieczeniami a pozycjami wzrostowymi, przy oczekiwanym zasięgu ruchu w przedziale 673.16 do 684.18.</li>
+<li><strong>Kontekst techniczny:</strong> Cena znajduje się w strefie węzła wolumenu 27910–27930 (0.7% wolumenu). Brak aktywności wskaźnika TICKQ ze względu na trwającą sesję terminową.</li>
+</ul>
+<p>Raport H-Log: 2026-12-29 13:07</p>
 <h3>📈 [2026-12-29 12:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
