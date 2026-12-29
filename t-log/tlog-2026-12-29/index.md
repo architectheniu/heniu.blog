@@ -1,6 +1,6 @@
 # M15: 2026-12-29
 
-Data: 2026-12-29 12:29
+Data: 2026-12-29 12:59
 Adres: https://heniu.blog/t-log/tlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.29</h1>
+<h3>⏱️ [2026-12-29 12:59] · Kontrakty terminowe (poza sesją regularną)</h3>
+<ul>
+<li><strong>Kontrakt NQ:</strong> <strong>28082.75</strong> (-0.36%; od poprzedniego wpisu -6.25 pkt, -0.02%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>26.18%</strong></li>
+<li><strong>Przepływ NQ:</strong> CVD <strong>20</strong> [test popytu] (od poprzedniego wpisu -133.00)</li>
+<li>NDX, QQQ, szerokość rynku i koszyk spółek wracają z otwarciem sesji kasowej o 15:30 czasu polskiego.</li>
+</ul>
+<p>Wartość kontraktu NQ uległa obniżeniu względem poprzedniego odczytu, przy czym ruch ten nie wykorzystał jeszcze znaczącej części dziennego zasięgu. Przepływ CVD zmienił kierunek i wskazuje na testowanie popytu, co stoi w sprzeczności z kierunkiem spadkowym ceny.</p>
 <h3>⏱️ [2026-12-29 12:29] · Kontrakty terminowe (poza sesją regularną)</h3>
 <ul>
 <li><strong>Kontrakt NQ:</strong> <strong>28089.00</strong> (-0.34%; od poprzedniego wpisu -39.75 pkt, -0.14%) · wykorzystanie średniego zasięgu dnia (ADR) <strong>25.82%</strong></li>
