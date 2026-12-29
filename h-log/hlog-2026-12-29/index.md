@@ -1,6 +1,6 @@
 # H1: 2026-12-29
 
-Data: 2026-12-29 06:07
+Data: 2026-12-29 07:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,21 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.29</h1>
+<h3>📈 [2026-12-29 07:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Obecnie trwa sesja terminowa. Aktywny handel odbywa się na kontraktach NQ, których cena wynosi 28223.00 (+0.14%) przy skumulowanym przepływie CVD na poziomie 1,92 K [test popytu].</li>
+<li><strong>Analiza przepływów i sentymentu:</strong> Na rynku kasowym odnotowano silną presję sprzedażową – skumulowany przepływ CVD dla NDX wynosi -158,89 M [panika]. Dane opcyjne na QQQ (wolumen 6,746,410, PCR 0.94) wskazują na zbliżoną równowagę między popytem na opcje kupna i sprzedaży, przy zmienności implikowanej (IV) na poziomie 18.56% i oczekiwanym zasięgu ruchu w przedziale 673.16 do 684.18.</li>
+<li><strong>Kontekst techniczny i poziomy:</strong> Bieżące cofnięcie indeksu NDX od szczytu z 24.12 (28116.65) wynosi -0.67% (-189 pkt), co przy ATR wynoszącym 560 pkt stanowi zwykłe cofnięcie, płytsze niż dotychczasowe korekty w bieżącym cyklu.</li>
+<li><strong>Węzły wolumenu (Support/Resistance):</strong><ul>
+<li><strong>Wsparcie:</strong> Najbliższa strefa wsparcia znajduje się w przedziale 27850–27870 (1.0% wolumenu), 0.21% poniżej obecnej ceny.</li>
+<li><strong>Opór:</strong> Najbliższa strefa oporu to przedział 27980–28000 (0.6% wolumenu), znajdująca się 0.19% powyżej obecnej ceny.</li>
+<li>Obecna cena indeksu (27927.92) znajduje się w strefie wolumenu 27910–27930 (0.7%).</li>
+</ul>
+</li>
+</ul>
+<p>Raport H-Log: 2026-12-29 07:07</p>
 <h3>📈 [2026-12-29 06:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
