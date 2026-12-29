@@ -1,6 +1,6 @@
 # M15: 2026-12-29
 
-Data: 2026-12-29 12:59
+Data: 2026-12-29 13:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-29/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,13 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.29 [PT-BR]</h1>
+<h3>⏱️ [2026-12-29 13:29] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>28108.25</strong> (-0.29%; desde a entrada anterior +25.50 pts, +0.09%) · parcela da amplitude média diária (ADR) utilizada <strong>28.02%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>520</strong> [teste de demanda] (desde a entrada anterior +500.00)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
+</ul>
+<p>Nesse ínterim, ocorreu o rompimento duplo dos níveis de suporte e resistência no ecossistema US100, o que foi registrado em torno do nível 28076.</p>
 <h3>⏱️ [2026-12-29 12:59] · Futuros (fora do pregão regular)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>28082.75</strong> (-0.36%; desde a entrada anterior -6.25 pts, -0.02%) · parcela da amplitude média diária (ADR) utilizada <strong>26.18%</strong></li>
