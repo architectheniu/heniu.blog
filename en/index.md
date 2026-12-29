@@ -6,6 +6,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [Log #0265: SESSION REPORT 2026-12-29: NDX 27755.99 (-0.60%)](https://heniu.blog/en/posts/log-0265/index.md) (2026-12-29)
 - [M15: 2026-12-29](https://heniu.blog/en/t-log/tlog-2026-12-29/index.md) (2026-12-29)
 - [H1: 2026-12-29](https://heniu.blog/en/h-log/hlog-2026-12-29/index.md) (2026-12-29)
 - [Fundamentals #0123: Insider trades](https://heniu.blog/en/f-log/flog-2026-12-29-0123/index.md) (2026-12-29)
@@ -55,5 +56,4 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 - [H1: 2026-12-11](https://heniu.blog/en/h-log/hlog-2026-12-11/index.md) (2026-12-11)
 - [M15: 2026-12-11](https://heniu.blog/en/t-log/tlog-2026-12-11/index.md) (2026-12-11)
 - [Log #0251: SESSION REPORT 2026-12-11: NDX 26312.78 (+1.25%)](https://heniu.blog/en/posts/log-0251/index.md) (2026-12-11)
-- [Fundamentals #0112: Costco Wholesale: 1Q2027 results](https://heniu.blog/en/f-log/flog-2026-12-11-0112/index.md) (2026-12-11)
 
