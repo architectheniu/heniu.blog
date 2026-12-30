@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Date: 2026-12-30 12:08
+Date: 2026-12-30 13:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.30 [EN]</h1>
+<h3>📈 [2026-12-30 13:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market situation:</strong> NQ futures contracts are currently trading at 28157.75 (+0.48%) with a positive cumulative flow (CVD) of 4.79 K, indicating a demand test in the futures session. Data for NDX (27756.57, -0.60%) and QQQ (674.69, -0.58%) reflect the regular session close, during which a market breakdown was recorded in the NDX index (CVD: -74.71 M).</li>
+<li><strong>Retracement analysis:</strong> The current drawdown of the NDX index from the peak on 24.12 (28116.65) is -1.28% (-360 pts). This is a standard retracement, classified as shallower than the previous 12 corrections, remaining within the statistical median.</li>
+<li><strong>Technical levels:</strong> Price is located in a volume node in the 27740–27760 zone (2.1% volume). The nearest support is in the 27660–27680 zone (0.9% volume), while resistance is in the 27800–27820 zone (1.7% volume).</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 19.12%, and the Put/Call Volume Ratio stands at 0.87. With an options volume of 6,987,306, the expected range of movement lies between 668.67 and 680.77 points, suggesting a stabilization of expectations regarding the volatility range.</li>
+</ul>
+<p>H-Log Report: 2026-12-30 13:07</p>
 <h3>📈 [2026-12-30 12:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
