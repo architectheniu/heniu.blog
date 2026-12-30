@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 14:07
+Data: 2026-12-30 15:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.30</h1>
+<h3>📈 [2026-12-30 15:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li>Aktywny handel odbywa się na kontraktach NQ (28162.25, +0.50%), gdzie odnotowano test popytu przy skumulowanym przepływie CVD na poziomie 4,09 K.</li>
+<li><strong>Analiza techniczna i poziomy:</strong> Bieżące cofnięcie indeksu NDX od szczytu z 24.12 (28116.65) wynosi -1.28% (-360 pkt), co klasyfikuje ruch jako zwykłe cofnięcie o charakterze płytszym niż historyczna mediana korekt. Kluczowe strefy wolumenu: najbliższe wsparcie znajduje się w przedziale 27660–27680 (0.9% wolumenu), natomiast opór w strefie 27800–27820 (1.7% wolumenu).</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 18.98% przy wolumenie 24,358 kontraktów. Put/Call Volume Ratio na poziomie 0.63 wskazuje na przewagę pozycji długich na callach, co sugeruje umiarkowany optymizm lub budowę zabezpieczeń pod strony wzrostowe. Oczekiwany zasięg ruchu mieści się w przedziale 668.67 do 680.77 punktów.</li>
+<li><strong>Przepływy (CVD):</strong> Na rynku kasowym odnotowano ujemny przepływ skumulowany dla NDX na poziomie -74,71 M, co potwierdza presję sprzedażową w trakcie sesji regularnej.</li>
+</ul>
+<p>Raport H-Log: 2026-12-30 15:07</p>
 <h3>📈 [2026-12-30 14:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
