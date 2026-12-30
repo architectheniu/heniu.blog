@@ -1,6 +1,6 @@
 # M15: 2026-12-30
 
-Date: 2026-12-30 16:44
+Date: 2026-12-30 16:59
 URL: https://heniu.blog/en/t-log/tlog-2026-12-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.30 [EN]</h1>
+<h3>⏱️ [2026-12-30 16:59] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27661.70</strong> (-0.34%; since the previous entry +8.55 pts) · NQ <strong>27920.75</strong> (-0.36%; +12.75 pts) · QQQ <strong>672.44 USD</strong> (-0.34%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>34.97 M</strong> [accumulation] · CVD NQ <strong>8.12 K</strong> [demand test] (since the previous entry +5.38 K) · CVD QQQ <strong>380.55 K</strong> [demand test] · TICKQ <strong>-76</strong> [sell-off] · SMA200 average <strong>59.22</strong> [market surge] (-0.36)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>41.20 trillion USD</strong> (since the previous entry +0.02 trillion USD) · share of companies above 1 trillion USD <strong>66.8%</strong> (+0.0 pp) · average share price <strong>283.19 USD</strong> (+0.21 USD) · QQQ options: implied volatility <strong>19.62%</strong>, put/call <strong>0.98</strong></li>
+<li><strong>Volume zones from session profiles:</strong> price inside the zone <strong>27660–27680</strong> · nearest below the price <strong>27600–27620</strong> (0.15% lower) · nearest above the price <strong>27740–27760</strong> (0.28% higher)</li>
+</ul>
+<p>There is a divergence between the index direction and market breadth, as TICKQ indicates a sell-off. The current price is in a volume zone, with support below and resistance above.</p>
 <h3>⏱️ [2026-12-30 16:44] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27653.15</strong> (-0.37%; since the previous entry -134.27 pts) · NQ <strong>27908.00</strong> (-0.40%; -139.50 pts) · QQQ <strong>672.15 USD</strong> (-0.38%)</li>
