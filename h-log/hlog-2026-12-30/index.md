@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 16:07
+Data: 2026-12-30 17:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.30</h1>
+<h3>📈 [2026-12-30 17:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>Indeks NDX odnotował spadek o (-0.35%) do poziomu 27657.87, przy czym skumulowany przepływ (CVD) na rynku kasowym wskazuje na akumulację na poziomie 31,91 M. Kontrakty NQ (-0.37%) oraz ETF QQQ (-0.36%) wykazują test popytu (CVD odpowiednio: 7,81 K oraz 373,96 K). Szeroki rynek Nasdaq (TICKQ) znajduje się w silnej strefie podaży z wartością -369.00, przy średniej SMA200 wynoszącej 56.08.</li>
+<li>Obecne cofnięcie od szczytu z dnia 24.12 (28116.65) wynosi -1.63% (-459 pkt). Na tle 12 zarejestrowanych korekt, obecny ruch jest płytszy niż poprzednie, co klasyfikuje go jako zwykłe cofnięcie.</li>
+<li>Kluczowe poziomy techniczne: najbliższy opór znajduje się w strefie węzła wolumenu 27660–27680 (0.9% wolumenu), natomiast najbliższe wsparcie to strefa 27600–27620 (0.8% wolumenu).</li>
+<li>Rynek opcji QQQ przy wolumenie 1,982,548 wskazuje na neutralny sentyment (Put/Call Ratio = 1.00). Zmienność implikowana (IV) wynosi 19.84%, a oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 670.54 do 681.58.</li>
+</ul>
+<p>Raport H-Log: 2026-12-30 17:07</p>
 <h3>📈 [2026-12-30 16:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
