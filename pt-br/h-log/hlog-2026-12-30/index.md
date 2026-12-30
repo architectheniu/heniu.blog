@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 01:08
+Data: 2026-12-30 02:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.30 [PT-BR]</h1>
+<h3>📈 [2026-12-30 02:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado e contratos NQ</strong>: Atualmente, a sessão de futuros está em andamento. Os contratos NQ estão sendo negociados a um preço de 28023.75 (+0.01%), com o fluxo acumulado CVD em -509, o que indica um teste de oferta.</li>
+<li><strong>Análise de nível de preço e estrutura</strong>: O Índice Nasdaq-100 (NDX) encontra-se em uma fase de recuo comum desde o pico de 24.12 (28116.65), totalizando atualmente -1.28% (-360 pts). Esta é uma correção mais rasa do que as 12 anteriores, situando-se dentro da mediana das correções históricas. Os nós de volume mais próximos são o suporte na zona de 27660–27680 (0.9% de volume) e a resistência na zona de 27800–27820 (1.7% de volume).</li>
+<li><strong>Fluxos de capital (CVD)</strong>: No fechamento do pregão regular, foi registrado um colapso do mercado no índice NDX com CVD no nível de -74,71 M. No caso do ETF QQQ, foi visível um teste de demanda com CVD de 45,48 K.</li>
+<li><strong>Mercado de opções QQQ</strong>: A volatilidade implícita (IV) é de 19.12%, com o volume de opções em 6,987,306. O Put/Call Ratio é de 0.87, o que sugere uma vantagem moderada de posições de compra em relação às de venda. O alcance de movimento esperado pelo mercado situa-se no intervalo de 668.67 a 680.77 pontos.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-30 02:07</p>
 <h3>📈 [2026-12-30 01:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
