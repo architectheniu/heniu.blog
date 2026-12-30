@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Date: 2026-12-30 14:08
+Date: 2026-12-30 15:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.30 [EN]</h1>
+<h3>📈 [2026-12-30 15:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li>Active trading is occurring on NQ contracts (28162.25, +0.50%), where a demand test was recorded with cumulative flow (CVD) at the level of 4.09 K.</li>
+<li><strong>Technical analysis and levels:</strong> The current drawdown from the NDX peak on 24.12 (28116.65) is -1.28% (-360 pts), which classifies the move as a standard pullback shallower than the historical median correction. Key volume zones: the nearest support is located in the 27660–27680 range (0.9% volume), while resistance is in the 27800–27820 zone (1.7% volume).</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 18.98% with a volume of 24,358 contracts. The Put/Call Volume Ratio at 0.63 indicates a dominance of long call positions, suggesting moderate optimism or the building of hedges for the upside. The expected range of movement lies between 668.67 and 680.77 points.</li>
+<li><strong>Flows (CVD):</strong> On the cash session, a negative cumulative flow (CVD) for NDX was recorded at -74.71 M, confirming selling pressure during the regular session.</li>
+</ul>
+<p>H-Log Report: 2026-12-30 15:07</p>
 <h3>📈 [2026-12-30 14:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>

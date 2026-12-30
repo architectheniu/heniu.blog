@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 14:09
+Data: 2026-12-30 15:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.30 [PT-BR]</h1>
+<h3>📈 [2026-12-30 15:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li>A negociação ativa ocorre nos contratos NQ (28162.25, +0.50%), onde foi registrado um teste de demanda com o fluxo acumulado (CVD) no nível de 4,09 K.</li>
+<li><strong>Análise técnica e níveis:</strong> O Recuo desde o pico do Heniu atual do índice NDX de 24.12 (28116.65) é de -1.28% (-360 pts), o que classifica o movimento como um recuo comum, com caráter mais raso do que a mediana histórica de correções. Zonas de volume cruciais: o suporte mais próximo encontra-se no intervalo 27660–27680 (0.9% de volume), enquanto a resistência está na zona 27800–27820 (1.7% de volume).</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 18.98% com um volume de 24,358 contratos. O Put/Call Volume Ratio no nível de 0.63 indica uma vantagem de posições compradas em calls, o que sugere otimismo moderado ou a construção de proteções para o lado de alta. O alcance esperado do movimento situa-se no intervalo de 668.67 a 680.77 pontos.</li>
+<li><strong>Fluxos (CVD):</strong> No mercado à vista (Spot), foi registrado um fluxo acumulado (CVD) negativo para o NDX no nível de -74,71 M, o que confirma a pressão de venda durante o pregão regular.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-30 15:07</p>
 <h3>📈 [2026-12-30 14:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
