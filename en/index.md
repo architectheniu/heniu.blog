@@ -6,8 +6,8 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
-- [M15: 2026-12-30](https://heniu.blog/en/t-log/tlog-2026-12-30/index.md) (2026-12-30)
 - [H1: 2026-12-30](https://heniu.blog/en/h-log/hlog-2026-12-30/index.md) (2026-12-30)
+- [M15: 2026-12-30](https://heniu.blog/en/t-log/tlog-2026-12-30/index.md) (2026-12-30)
 - [Fundamentals #0124: Company filings: Alphabet, Axon Enterprise; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-30-0124/index.md) (2026-12-30)
 - [H1: 2026-12-29](https://heniu.blog/en/h-log/hlog-2026-12-29/index.md) (2026-12-29)
 - [M15: 2026-12-29](https://heniu.blog/en/t-log/tlog-2026-12-29/index.md) (2026-12-29)
