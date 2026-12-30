@@ -1,6 +1,6 @@
 # M15: 2026-12-30
 
-Data: 2026-12-30 19:59
+Data: 2026-12-30 20:14
 Adres: https://heniu.blog/t-log/tlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.30</h1>
+<h3>⏱️ [2026-12-30 20:14] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27462.35</strong> (-1.06%; od poprzedniego wpisu -12.16 pkt) · NQ <strong>27718.50</strong> (-1.08%; -21.75 pkt) · QQQ <strong>667.50 USD</strong> (-1.06%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-23.5 M</strong> [wyprzedaż] · CVD NQ <strong>-8.35 K</strong> [test podaży] (od poprzedniego wpisu -3.13 K) · CVD QQQ <strong>57.53 K</strong> [test popytu] · TICKQ <strong>-356</strong> [załamanie rynku] · średnia SMA200 <strong>29.84</strong> [akumulacja] (-1.95)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>40.69 bln USD</strong> (od poprzedniego wpisu +0.01 bln USD) · udział spółek powyżej 1 bln USD <strong>66.8%</strong> (+0.0 pp) · średnia cena akcji <strong>281.29 USD</strong> (-0.22 USD) · opcje QQQ: zmienność implikowana <strong>20.48%</strong>, put/call <strong>1.03</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27440–27460</strong> (0.01% niżej) · najbliższa powyżej ceny <strong>27510–27530</strong> (0.17% wyżej)</li>
+</ul>
+<p>Cena NQ spadła, a przepływ CVD dla tego indeksu uległ pogorszeniu względem poprzedniego wpisu. Najbliższe wsparcie znajduje się poniżej obecnego poziomu, a opór powyżej.</p>
+<p><strong>Alarmy przepływu od poprzedniego Logu:</strong> 20:01 nagły przepływ NQ w górę; zapłon przepływu NQ.</p>
 <h3>⏱️ [2026-12-30 19:59] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27474.51</strong> (-1.01%; od poprzedniego wpisu -47.11 pkt) · NQ <strong>27740.25</strong> (-1.00%; -40.00 pkt) · QQQ <strong>667.96 USD</strong> (-1.00%)</li>
