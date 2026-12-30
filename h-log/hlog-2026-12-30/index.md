@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 19:07
+Data: 2026-12-30 20:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.30</h1>
+<h3>📈 [2026-12-30 20:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Indeks NDX znajduje się w fazie cofnięcia od szczytu z 24.12.2026 (28116.65), tracąc obecnie 2.22% (-625 pkt). Spadek ten jest o 1.1 średniego zakresu dnia (ATR 20 sesji: 551 pkt) i pozostaje w granicach zwykłego cofnięcia, będąc płytszym od wszystkich 12 odnotowanych w pamięci korekt.</li>
+<li><strong>Przepływy kapitału i analiza instrumentów:</strong> Cena NDX wynosi 27491.19 (-0.95%) przy skumulowanym przepływie CVD na poziomie −17,22 M, co wskazuje na test podaży. Kontrakty NQ notowane są na poziomie 27749.75 (-0.97%) z CVD −6,66 K (test podaży), natomiast ETF QQQ wykazuje odchylenie z dodatnim CVD na poziomie 170,53 K (test popytu). Szeroki rynek (TICKQ) znajduje się w trendzie spadkowym przy wartości -5.00 (średnia SMA200: 31.59).</li>
+<li><strong>Rynek opcji:</strong> Wolumen opcji QQQ wyniósł 4,977,523 przy zmienności implikowanej (IV) na poziomie 20.33%. Put/Call Volume Ratio wynosi 1.03, co sugeruje lekką przewagę pozycji zabezpieczających (hedging) lub oczekiwanie na wyprzedaż. Oczekiwany przez rynek zasięg ruchu dla QQQ mieści się w przedziale 662.59 do 673.64.</li>
+<li><strong>Kluczowe poziomy:</strong> Najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27440–27460 (1.3% wolumenu). Najbliższa strefa oporu znajduje się powyżej obecnej ceny w przedziale 27510–27530 (0.8% wolumenu).</li>
+</ul>
+<p>Raport H-Log: 2026-12-30 20:07</p>
 <h3>📈 [2026-12-30 19:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
