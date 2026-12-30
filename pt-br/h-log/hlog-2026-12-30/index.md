@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 21:10
+Data: 2026-12-30 23:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,10 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.30 [PT-BR]</h1>
+<h3>📈 [2026-12-30 fechamento]</h3>
+<p><strong>H-LOG: Resumo da sessão à vista (Spot)</strong></p>
+<p>Este é o resumo da sessão à vista (Spot) de 2026-12-30. O Índice Nasdaq-100 (NDX) fechou em 27551.95, o que representa uma mudança de -0.72%, com CVD em 111,77 M e consumo de amplitude ADR de 101.20%. O contrato NQ encerrou a sessão em 27797.75 (-0.80%) com CVD de 423 e ADR de 80.96%, enquanto o ETF QQQ atingiu 669.50 (-0.77%) com CVD de 299,62 K e ADR de 99.44%. A amplitude de mercado (TICKQ) no fechamento foi de -251.00, enquanto sua SMA200 era de 10.74. Foi registrada uma Anomalia MOC de +22,72 M, volatilidade implícita QQQ (IV) em 20.45% e Put/Call OI de 1.21.</p>
+<p>Relatório H-Log: resumo da sessão 2026-12-30</p>
 <h3>📈 [2026-12-30 21:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
