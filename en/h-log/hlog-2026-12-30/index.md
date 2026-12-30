@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Date: 2026-12-30 16:08
+Date: 2026-12-30 17:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.30 [EN]</h1>
+<h3>📈 [2026-12-30 17:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li>The NDX index recorded a decrease of (-0.35%) to the level 27657.87, with cumulative flow (CVD) on the cash market indicating accumulation at the level of 31.91 M. NQ futures contracts (-0.37%) and the QQQ ETF (-0.36%) show a demand test (CVD: 7.81 K and 373.96 K respectively). Nasdaq market breadth (TICKQ) is in a strong supply zone with a value of -369.00, with an SMA200 average of 56.08.</li>
+<li>The current drawdown from the peak of 24.12 (28116.65) is -1.63% (-459 pts). Against the backdrop of 12 recorded corrections, the current movement is shallower than previous ones, which classifies it as a normal drawdown.</li>
+<li>Key technical levels: the nearest resistance is located in the volume node zone 27660–27680 (0.9% volume), while the nearest support is the zone 27600–27620 (0.8% volume).</li>
+<li>The QQQ options market with a volume of 1,982,548 indicates a neutral sentiment (Put/Call Ratio = 1.00). Implied volatility (IV) is 19.84%, and the expected range of movement for QQQ is within the range of 670.54 to 681.58.</li>
+</ul>
+<p>H-Log Report: 2026-12-30 17:07</p>
 <h3>📈 [2026-12-30 16:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
