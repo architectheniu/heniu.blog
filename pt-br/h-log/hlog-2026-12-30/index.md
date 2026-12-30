@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 20:09
+Data: 2026-12-30 21:10
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.30 [PT-BR]</h1>
+<h3>📈 [2026-12-30 21:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Análise de fluxo e preço:</strong> O Índice NDX registrou uma queda de -1.18% (preço 27427.48), com um sell-off simultâneo no mercado à vista (CVD NDX = -31,79 M). Uma tendência semelhante é observada nos contratos NQ (-1.19%, CVD -12,64 K) e no ETF QQQ (-1.19%, CVD -132,41 K), onde foi registrado um teste de oferta. A Amplitude de mercado (TICKQ) indica forte pressão de venda com o valor de -482.00.</li>
+<li><strong>Contexto de correção:</strong> O Recuo desde o pico de 24.12 (28116.65) atual é de -2.45% (-689 pts). Esta é uma correção comum que, com um ATR médio (551 pts), dura 3 sessões e é mais rasa que as 12 correções anteriores registradas na memória.</li>
+<li><strong>Níveis técnicos:</strong> A zona de suporte mais próxima (nó de volume) está na faixa de 27380–27400, e a zona de resistência acima do preço atual é 27440–27460.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 20.83%, e a proporção Put/Call Volume é de 1.06, o que sugere uma leve predominância de posições de proteção contra quedas. O alcance esperado de movimento para o QQQ está na faixa de 660.49 a 672.45 com volume de opções de 6,224,389.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-30 21:07</p>
 <h3>📈 [2026-12-30 20:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
