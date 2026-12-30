@@ -7,6 +7,84 @@ Seções: M15 (antes T-Log, /t-log/), H1 (antes H-Log, /h-log/), Fundamentos (an
 
 ---
 
+## Log #0266: Resumo da sessão 2026-12-30: NDX 27551.95 (-0.72%)
+
+Data: 2026-12-30 22:04
+Endereço: https://heniu.blog/pt-br/posts/log-0266/
+
+
+**Data da sessão:** 2026-12-30
+
+> *Fechamento da sessão 2026-12-30: NDX 27551.95 (-0.72%), NQ 27797.75 (-0.80%), QQQ 669.50 (-0.77%).*
+
+---
+
+### Visão geral da sessão
+
+**Abertura e movimento principal do dia.** A sessão começou às 9:30 ET (15:30 PL) no nível NDX 27852.65 e NQ 28088.00. Nos primeiros 30 minutos até as 10:00 ET (16:00 PL), o índice NDX caiu 1.03 pts para 27851.62, enquanto o NQ subiu 22.25 pts para 28110.25. A máxima da sessão foi registrada às 9:48 ET (15:48 PL) no nível NDX 27885.51, e a mínima às 14:42 ET (20:42 PL) no nível NDX 27375.20. O fechamento no nível 27551.95 está 333.56 pts abaixo da máxima e 176.75 pts acima da mínima.
+
+**Fluxos e amplitude de mercado.** As direções do fluxo acumulado (CVD) para NDX, NQ e QQQ foram positivas e consistentes. A amplitude de mercado TICKQ no fechamento foi de -251.00, o que significa um colapso do mercado, enquanto a média SMA200 das leituras TICKQ foi de 10.74, o que representa um teste de demanda. Empresas acima de 1 tri de USD representaram 66.88% da capitalização da cesta.
+
+**Final da sessão, opções e empresas.** Na última hora da sessão, de 15:00 ET (21:00 PL) até o fechamento às 16:00 ET (22:00 PL), o índice NDX subiu 86.41 pts (+0.31%) para 27551.95. A Anomalia MOC no fechamento foi de +22,72 M. A volatilidade implícita (IV) para opções sobre QQQ foi de 20.45%, e a razão put/call foi de 1.21.
+
+**Balanço do dia.** O Índice Nasdaq-100 fechou com uma queda de 0.72%.
+
+---
+
+### Telemetria de Fechamento
+
+* **Índice Nasdaq-100 (NDX):** fechamento **27551.95 (-0.72%)**
+    * Fluxo acumulado (CVD): **111,77 M [euforia]**
+    * Anomalia MOC: **+22,72 M**
+    * Uso da amplitude diária média (ADR): **101.20%**
+    * Recuo desde o maior fechamento registrado pelo Heniu: **-11.77%** (maior fechamento: **31226.82**, 2026-10-06)
+
+* **Contrato futuro NQ:** fechamento **27797.75 (-0.80%)**
+    * Fluxo acumulado (CVD): **423 [teste de demanda]**
+    * Uso da amplitude diária média (ADR): **80.96%**
+
+* **ETF QQQ:** fechamento **669.50 (-0.77%)**
+    * Fluxo acumulado (CVD): **299,62 K [teste de demanda]**
+    * Uso da amplitude diária média (ADR): **99.44%**
+
+* **Amplitude de mercado (TICKQ):** leitura no fechamento **-251.00 [colapso do mercado]**
+    * Média de 200 leituras (SMA200): **10.74 [teste de demanda]**
+
+* **Opções sobre QQQ:**
+    * Volatilidade implícita (IV): **20.45%**
+    * Razão put/call (posições abertas, OI): **1.21**
+
+* **Cesta Nasdaq-100:**
+    * Capitalização total: **40.82 tri de USD** (mudança desde o fechamento anterior: **-0.34 tri de USD**)
+    * Participação de empresas acima de 1 tri de USD na capitalização da cesta: **66.88%** (mudança: **-0.09 p.p.**)
+    * Preço médio das ações na cesta: **$281.70** (mudança: **$-2.19**)
+    * Mudanças no grupo de empresas acima de 1 tri de USD: **sem mudanças**
+
+---
+
+[Veja este dia como um Conto Cósmico →](/pt-br/kosmiczna-opowiesc/opowiesc-0266/)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Resumo da sessão Nasdaq-100 2026-12-30",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
+}
+</script>
+
+
+---
+
 ## Fundamentos #0124: Relatórios de empresas: Alphabet, Axon Enterprise; transações de insiders
 
 Data: 2026-12-30 10:11
@@ -1506,79 +1584,5 @@ Insiders venderam ações em 10.12 por 6,3 mi USD, incluindo 6,3 mi USD de plano
 Palo Alto Networks (PANW): 8-K: 5.02 mudanças na diretoria/conselho, 5.07 resultados de votações da AGA (Documento: 8-K 5.02,5.07,9.01; Data de submissão (hora EUA): 10.12; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: não informado; tipo de mudança: não informado; data: 8.12.2026; sucessor: não indicado; citação (EN): „On December 8, 2026, Palo Alto Networks, Inc. (the “ Company ”) held its 2026 Annual Meeting of Shareholders (the “ Annual Meeting ”).”; Conteúdo 8-K 5.07 (resultados de votação dos acionistas): citação (EN): „At the Annual Meeting, the Company’s shareholders voted on the following six proposals and cast their votes as described below. 1.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm).
 
 PACCAR (PCAR): 8-K: 5.02 mudanças na diretoria/conselho, 7.01 Reg FD (Documento: 8-K 5.02,7.01,9.01; Data de submissão (hora EUA): 10.12; Conteúdo 8-K 5.02 (mudança na diretoria ou conselho): cargo: CEO; tipo de mudança: nomeação (Kevin D. Baney torna-se CEO a partir de 1.03.2027; Preston Feight se aposenta); data: 1.03.2027; pessoas: Kevin D. Baney, Preston Feight; sucessor: não aplicável; citação (EN): „The PACCAR Board of Directors has elected Kevin D. Baney, age 56, as chief executive officer (CEO) effective March 1, 2027.”; Conteúdo 8-K 7.01 (comunicado (Reg FD)): citação (EN): „PACCAR is issuing a press release announcing the appointment of Mr. Baney and the retirement of Mr. Feight attached as Exhibit 99.1 to this report.”; Fonte (SEC): https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/0001193125-26-492836-index.htm).
-
-
----
-
-## Log #0250: Resumo da sessão 2026-12-10: NDX 25979.30 (-3.25%)
-
-Data: 2026-12-10 22:16
-Endereço: https://heniu.blog/pt-br/posts/log-0250/
-
-
-**Data da sessão:** 2026-12-10
-
-> *Fechamento da sessão 2026-12-10: NDX 25979.30 (-3.25%), NQ 25991.75 (-3.32%), QQQ 632.42 (-3.23%).*
-
----
-
-### Visão geral da sessão
-
-**Abertura e movimento principal do dia.** A sessão começou às 9:30 ET (15:30 PL) no nível NDX 26593.73. Nos primeiros 30 minutos até 10:00 ET (16:00 PL), o índice NDX subiu 285.02 pontos (+1.07%) para 26878.75. O máximo da sessão foi registrado às 9:42 ET (15:42 PL) no nível NDX 26988.64, e o mínimo às 15:59 ET (21:59 PL) no nível NDX 25948.70. O fechamento no nível 25979.30 foi 1009.34 pontos abaixo do máximo e 30.60 pontos acima do mínimo.
-
-**Fluxos e amplitude de mercado.** As direções do fluxo acumulado (CVD) foram divergentes: NDX e QQQ registraram valores positivos, enquanto NQ registrou valor negativo. A amplitude de mercado TICKQ no fechamento foi de -445.00, e a média SMA200 foi de -80.53. A participação de empresas acima de 1 trilhão de USD na capitalização da cesta foi de 65.00%.
-
-**Final da sessão, opções e empresas.** Na última hora da sessão, das 15:00 ET (21:00 PL) até o fechamento, o índice NDX caiu 86.36 pontos (-0.33%). A Anomalia MOC no fechamento foi de +40,68 M. A volatilidade implícita (IV) para opções sobre QQQ foi de 30.40%, e a relação put/call foi de 1.15. Nas empresas AVGO, ADBE, CEG e NVDA, ocorreram mudanças nos resultados financeiros, diretrizes da administração ou composição do conselho.
-
-**Balanço do dia.** O Índice Nasdaq-100 fechou com uma queda de 3.25% no nível 25979.30.
-
----
-
-### Telemetria de Fechamento
-
-* **Índice Nasdaq-100 (NDX):** fechamento **25979.30 (-3.25%)**
-    * Fluxo acumulado (CVD): **260,65 M [euforia]**
-    * Anomalia MOC: **+40,68 M**
-    * Utilização da amplitude média diária (ADR): **165.16%**
-    * Recuo desde o maior fechamento registrado pelo Heniu: **-16.80%** (maior fechamento: **31226.82**, 2026-10-06)
-
-* **Contrato futuro NQ:** fechamento **25991.75 (-3.32%)**
-    * Fluxo acumulado (CVD): **−19,83 K [sell-off]**
-    * Utilização da amplitude média diária (ADR): **119.94%**
-
-* **ETF QQQ:** fechamento **632.42 (-3.23%)**
-    * Fluxo acumulado (CVD): **1,17 M [acumulação]**
-    * Utilização da amplitude média diária (ADR): **160.76%**
-
-* **Amplitude de mercado (TICKQ):** leitura no fechamento **-445.00 [colapso do mercado]**
-    * Média de 200 leituras (SMA200): **-80.53 [colapso do mercado]**
-
-* **Opções sobre QQQ:**
-    * Volatilidade implícita (IV): **30.40%**
-    * Relação put/call (posições abertas, OI): **1.15**
-
-* **Cesta Nasdaq-100:**
-    * Capitalização total: **36.51 tri USD** (mudança desde o fechamento anterior: **-0.77 tri USD**)
-    * Participação de empresas acima de 1 trilhão de USD na capitalização da cesta: **65.00%** (mudança: **+0.03 p.p.**)
-    * Preço médio das ações na cesta: **$266.47** (mudança: **$-9.64**)
-    * Mudanças no grupo de empresas acima de 1 trilhão de USD: **sem mudanças**
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Podsumowanie sesji Nasdaq-100 2026-12-10",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 

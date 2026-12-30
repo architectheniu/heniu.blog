@@ -6,6 +6,7 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 ## Latest entries
 
+- [Log #0266: SESSION REPORT 2026-12-30: NDX 27551.95 (-0.72%)](https://heniu.blog/en/posts/log-0266/index.md) (2026-12-30)
 - [M15: 2026-12-30](https://heniu.blog/en/t-log/tlog-2026-12-30/index.md) (2026-12-30)
 - [H1: 2026-12-30](https://heniu.blog/en/h-log/hlog-2026-12-30/index.md) (2026-12-30)
 - [Fundamentals #0124: Company filings: Alphabet, Axon Enterprise; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-30-0124/index.md) (2026-12-30)
@@ -55,5 +56,4 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 - [M15: 2026-12-14](https://heniu.blog/en/t-log/tlog-2026-12-14/index.md) (2026-12-14)
 - [Log #0253: SESSION REPORT 2026-12-14: NDX 25951.01 (-1.37%)](https://heniu.blog/en/posts/log-0253/index.md) (2026-12-14)
 - [Fundamentals #0113: NXP Semiconductors company filing; insider transactions](https://heniu.blog/en/f-log/flog-2026-12-14-0113/index.md) (2026-12-14)
-- [Log #0252: Mass Degradation and Gravitational Collapse of the System](https://heniu.blog/en/posts/log-0252/index.md) (2026-12-13)
 

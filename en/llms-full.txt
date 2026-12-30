@@ -7,6 +7,84 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Log #0266: SESSION REPORT 2026-12-30: NDX 27551.95 (-0.72%)
+
+Date: 2026-12-30 22:04
+URL: https://heniu.blog/en/posts/log-0266/
+
+
+**Session date:** 2026-12-30
+
+> *Session close 2026-12-30: NDX 27551.95 (-0.72%), NQ 27797.75 (-0.80%), QQQ 669.50 (-0.77%).*
+
+---
+
+### Session overview
+
+**Opening and main move of the day.** The session began at 9:30 ET (15:30 PL) at NDX 27852.65 and NQ 28088.00. In the first 30 minutes until 10:00 ET (16:00 PL), the NDX index fell by 1.03 pts to 27851.62, while NQ rose by 22.25 pts to 28110.25. The session maximum was recorded at 9:48 ET (15:48 PL) at NDX 27885.51, and the minimum at 14:42 ET (20:42 PL) at NDX 27375.20. The close at 27551.95 lies 333.56 pts below the maximum and 176.75 pts above the minimum.
+
+**Flows and market breadth.** Cumulative flow (CVD) directions for NDX, NQ, and QQQ were positive and aligned. Market breadth (TICKQ) at the close was -251.00, signifying a market breakdown, while the SMA200 average of TICKQ readings was 10.74, representing a demand test. Companies above 1 trillion USD accounted for 66.88% of the basket capitalization.
+
+**End of session, options and companies.** In the last hour of the session from 15:00 ET (21:00 PL) to the close at 16:00 ET (22:00 PL), the NDX index rose by 86.41 pts (+0.31%) to 27551.95. The MOC Anomaly at the close was +22.72 M. Implied volatility (IV) for options on QQQ was 20.45%, and the put/call ratio was 1.21.
+
+**Day's balance.** The Nasdaq-100 index closed down 0.72%.
+
+---
+
+### Closing Telemetry
+
+* **Nasdaq-100 index (NDX):** close **27551.95 (-0.72%)**
+    * Cumulative flow (CVD): **111.77 M [euphoria]**
+    * MOC Anomaly: **+22.72 M**
+    * Average daily range (ADR) utilization: **101.20%**
+    * Drawdown from Heniu's highest close: **-11.77%** (highest close: **31226.82**, 2026-10-06)
+
+* **NQ futures contract:** close **27797.75 (-0.80%)**
+    * Cumulative flow (CVD): **423 [demand test]**
+    * Average daily range (ADR) utilization: **80.96%**
+
+* **QQQ ETF:** close **669.50 (-0.77%)**
+    * Cumulative flow (CVD): **299.62 K [demand test]**
+    * Average daily range (ADR) utilization: **99.44%**
+
+* **Market breadth (TICKQ):** reading at close **-251.00 [market breakdown]**
+    * 200 reading average (SMA200): **10.74 [demand test]**
+
+* **Options on QQQ:**
+    * Implied volatility (IV): **20.45%**
+    * Put/call ratio (open interest, OI): **1.21**
+
+* **Nasdaq-100 basket:**
+    * Total capitalization: **40.82 trillion USD** (change from previous close: **-0.34 trillion USD**)
+    * Share of companies above 1 trillion USD in basket capitalization: **66.88%** (change: **-0.09 pp**)
+    * Average share price in the basket: **$281.70** (change: **$-2.19**)
+    * Changes in the group of companies above 1 trillion USD: **unchanged**
+
+---
+
+[See this day as a Cosmic Tale →](/en/kosmiczna-opowiesc/opowiesc-0266/)
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Nasdaq-100 session summary 2026-12-30",
+  "author": {
+    "@type": "Person",
+    "name": "Marcin Marek Lewandowski",
+    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Heniu.blog"
+  },
+  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
+}
+</script>
+
+
+---
+
 ## Fundamentals #0124: Company filings: Alphabet, Axon Enterprise; insider transactions
 
 Date: 2026-12-30 10:10
@@ -1506,79 +1584,5 @@ Insiders on 10.12 sold shares for 6.3 million USD, including 6.3 million USD fro
 Palo Alto Networks (PANW): 8-K: 5.02 changes in management/board, 5.07 shareholder voting results (Document: 8-K 5.02,5.07,9.01; Filing date (US time): 10.12; 8-K 5.02 content (change in management or board): position: not provided; type of change: not provided; date: 8.12.2026; successor: not specified; quote (EN): „On December 8, 2026, Palo Alto Networks, Inc. (the “ Company ”) held its 2026 Annual Meeting of Shareholders (the “ Annual Meeting ”).”; 8-K 5.07 content (shareholder voting results): quote (EN): „At the Annual Meeting, the Company’s shareholders voted on the following six proposals and cast their votes as described below. 1.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm).
 
 PACCAR (PCAR): 8-K: 5.02 changes in management/board, 7.01 Reg FD (Document: 8-K 5.02,7.01,9.01; Filing date (US time): 10.12; 8-K 5.02 content (change in management or board): position: CEO; type of change: appointment (Kevin D. Baney becomes CEO effective 1.03.2027; Preston Feight is retiring); date: 1.03.2027; persons: Kevin D. Baney, Preston Feight; successor: not applicable; quote (EN): „The PACCAR Board of Directors has elected Kevin D. Baney, age 56, as chief executive officer (CEO) effective March 1, 2027.”; 8-K 7.01 content (announcement (Reg FD)): quote (EN): „PACCAR is issuing a press release announcing the appointment of Mr. Baney and the retirement of Mr. Feight attached as Exhibit 99.1 to this report.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/0001193125-26-492836-index.htm).
-
-
----
-
-## Log #0250: Session summary 2026-12-10: NDX 25979.30 (-3.25%)
-
-Date: 2026-12-10 22:16
-URL: https://heniu.blog/en/posts/log-0250/
-
-
-**Session date:** 2026-12-10
-
-> *Session close 2026-12-10: NDX 25979.30 (-3.25%), NQ 25991.75 (-3.32%), QQQ 632.42 (-3.23%).*
-
----
-
-### Session overview
-
-**Opening and main move of the day.** The session started at 9:30 ET (15:30 PL) at NDX level 26593.73. In the first 30 minutes until 10:00 ET (16:00 PL), the NDX index rose by 285.02 pts (+1.07%) to 26878.75. The session maximum was recorded at 9:42 ET (15:42 PL) at NDX level 26988.64, and the minimum at 15:59 ET (21:59 PL) at NDX level 25948.70. The close at level 25979.30 was 1009.34 pts below the maximum and 30.60 pts above the minimum.
-
-**Flows and market breadth.** Cumulative flow directions were divergent: NDX and QQQ recorded positive values, while NQ recorded a negative value. Market breadth TICKQ at close was -445.00, and the SMA200 average was -80.53. The share of companies above 1 trillion USD in the basket capitalization was 65.00%.
-
-**End of session, options, and companies.** In the last hour of the session from 15:00 ET (21:00 PL) until the close, the NDX index fell by 86.36 pts (-0.33%). The MOC Anomaly at close was +40.68 M. Implied volatility (IV) for options on QQQ was 30.40%, and the put/call ratio was 1.15. In companies AVGO, ADBE, CEG, and NVDA, there were changes in financial results, management guidance, or management composition.
-
-**Day's balance.** The Nasdaq-100 index closed with a 3.25% decrease at level 25979.30.
-
----
-
-### Closing Telemetry
-
-* **Nasdaq-100 index (NDX):** close **25979.30 (-3.25%)**
-    * Cumulative flow (CVD): **260,65 M [euphoria]**
-    * MOC Anomaly: **+40,68 M**
-    * Average Daily Range (ADR) utilization: **165.16%**
-    * Drawdown from Heniu's peak / highest close: **-16.80%** (highest close: **31226.82**, 2026-10-06)
-
-* **NQ futures contract:** close **25991.75 (-3.32%)**
-    * Cumulative flow (CVD): **−19,83 K [sell-off]**
-    * Average Daily Range (ADR) utilization: **119.94%**
-
-* **QQQ ETF:** close **632.42 (-3.23%)**
-    * Cumulative flow (CVD): **1,17 M [accumulation]**
-    * Average Daily Range (ADR) utilization: **160.76%**
-
-* **Market breadth (TICKQ):** reading at close **-445.00 [market collapse]**
-    * 200 readings average (SMA200): **-80.53 [market collapse]**
-
-* **Options on QQQ:**
-    * Implied volatility (IV): **30.40%**
-    * Put/call ratio (open interest, OI): **1.15**
-
-* **Nasdaq-100 basket:**
-    * Total capitalization: **36.51 trillion USD** (change from previous close: **-0.77 trillion USD**)
-    * Share of companies above 1 trillion USD in the basket capitalization: **65.00%** (change: **+0.03 pp**)
-    * Average share price in the basket: **$266.47** (change: **$-9.64**)
-    * Changes in the group of companies above 1 trillion USD: **no change**
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TechArticle",
-  "headline": "Nasdaq-100 session summary 2026-12-10",
-  "author": {
-    "@type": "Person",
-    "name": "Marcin Marek Lewandowski",
-    "url": "https://www.linkedin.com/in/marcinmareklewandowski"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Heniu.blog"
-  },
-  "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
-}
-</script>
 
 
