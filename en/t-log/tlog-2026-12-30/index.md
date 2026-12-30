@@ -1,6 +1,6 @@
 # M15: 2026-12-30
 
-Date: 2026-12-30 20:14
+Date: 2026-12-30 20:29
 URL: https://heniu.blog/en/t-log/tlog-2026-12-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.30 [EN]</h1>
+<h3>⏱️ [2026-12-30 20:29] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27401.47</strong> (-1.28%; since the previous entry -60.88 pts) · NQ <strong>27660.25</strong> (-1.29%; -58.25 pts) · QQQ <strong>666.10 USD</strong> (-1.28%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>-32.51 M</strong> [sell-off] · CVD NQ <strong>-14.15 K</strong> [sell-off] (since the previous entry -5.80 K) · CVD QQQ <strong>-442.67 K</strong> [supply test] · TICKQ <strong>-419</strong> [market breakdown] · SMA200 average <strong>27.63</strong> [accumulation] (-2.21)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>40.65 trillion USD</strong> (since the previous entry -0.04 trillion USD) · share of companies above 1 trillion USD <strong>66.8%</strong> (+0.0 pp) · average share price <strong>280.63 USD</strong> (-0.66 USD) · QQQ options: implied volatility <strong>20.59%</strong>, put/call <strong>1.04</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27380–27400</strong> (0.01% lower) · nearest above the price <strong>27440–27460</strong> (0.14% higher)</li>
+</ul>
+<p>The decline in the NQ index is confirmed by deteriorating CVD flow, indicating increased selling pressure. The TICKQ indicator recorded a breakdown, with the nearest support located below the current level, while resistance occurs above.</p>
 <h3>⏱️ [2026-12-30 20:14] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27462.35</strong> (-1.06%; since the previous entry -12.16 pts) · NQ <strong>27718.50</strong> (-1.08%; -21.75 pts) · QQQ <strong>667.50 USD</strong> (-1.06%)</li>
