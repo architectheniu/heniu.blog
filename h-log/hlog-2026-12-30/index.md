@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 18:07
+Data: 2026-12-30 19:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.30</h1>
+<h3>📈 [2026-12-30 19:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>Indeks NDX znajduje się w fazie cofnięcia od szczytu z 24.12.2026 (28116.65), tracąc obecnie 2.05% (-576 pkt). Mimo spadku ceny o (-0.77%), na rynku kasowym odnotowano napływ kapitału (CVD NDX = 7,73 M), co sugeruje pasywną absorpcję popytu. Kontrakty NQ oraz ETF QQQ wykazują większą presję sprzedażową (-0.78%), a wskaźnik TICKQ na poziomie -109.00 (przy średniej SMA200 = 35.14) potwierdza negatywny sentyment szerokiego rynku.</li>
+<li>Najbliższe strefy techniczne: wsparcie znajduje się w przedziale 27510–27530 (0.8% wolumenu), natomiast opór w przedziale 27600–27620 (0.8% wolumenu).</li>
+<li>Rynek opcji QQQ przy wolumenie 3,855,249 wskazuje na umiarkowane zabezpieczanie pozycji; współczynnik Put/Call Ratio na poziomie 1.03 sugeruje lekką przewagę pozycji krótkich. Zmienność implikowana (IV) wynosi 20.02%, a oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 665.75 do 676.57.</li>
+<li>Bieżące cofnięcie jest klasyfikowane jako zwykłe, o charakterze płytszym niż historyczne korekty odnotowane w pamięci systemu.</li>
+</ul>
+<p>Raport H-Log: 2026-12-30 19:07</p>
 <h3>📈 [2026-12-30 18:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
