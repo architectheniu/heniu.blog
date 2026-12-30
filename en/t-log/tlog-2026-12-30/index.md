@@ -1,6 +1,6 @@
 # M15: 2026-12-30
 
-Date: 2026-12-30 15:29
+Date: 2026-12-30 15:44
 URL: https://heniu.blog/en/t-log/tlog-2026-12-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,15 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.30 [EN]</h1>
+<h3>⏱️ [2026-12-30 15:44] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27826.87</strong> (+0.25%) · NQ <strong>28084.50</strong> (+0.23%; since the previous entry +1.50 pts) · QQQ <strong>676.39 USD</strong> (+0.25%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>58.61 M</strong> [accumulation] · CVD NQ <strong>5.56 K</strong> [demand test] (since the previous entry +3.86 K) · CVD QQQ <strong>307.61 K</strong> [demand test] · TICKQ <strong>-101</strong> [sell-off] · SMA200 average <strong>68.70</strong> [market surge]</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>41.17 trillion USD</strong> · share of companies above 1 trillion USD <strong>67.0%</strong> · average share price <strong>284.66 USD</strong> · QQQ options: implied volatility <strong>19.08%</strong>, put/call <strong>0.65</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27800–27820</strong> (0.02% lower) · nearest above the price <strong>27870–27890</strong> (0.15% higher)</li>
+</ul>
+<p>After a previous support break and decline, the NQ price reversed direction and broke through the volume node barrier upwards. Sudden capital inflows and an increase in CVD value for NQ contracts were recorded. Currently, the nearest resistance is located above the current price level, and support is located below.</p>
+<p><strong>Flow alarms since the previous Log:</strong> 15:30 sudden NQ flow up; NQ flow ignition; 15:38 sudden NQ flow up; NQ flow ignition.</p>
 <h3>⏱️ [2026-12-30 15:29] · Futures (outside regular trading hours)</h3>
 <ul>
 <li><strong>NQ contract:</strong> <strong>28083.00</strong> (+0.23%; since the previous entry -72.00 pts, -0.26%) · share of the average daily range (ADR) used <strong>31.88%</strong></li>
