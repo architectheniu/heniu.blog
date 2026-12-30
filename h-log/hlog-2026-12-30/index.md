@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 12:07
+Data: 2026-12-30 13:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.30</h1>
+<h3>📈 [2026-12-30 13:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Sytuacja rynkowa:</strong> Kontrakty NQ notowane są obecnie na poziomie 28157.75 (+0.48%) przy dodatnim przepływie skumulowanym (CVD) wynoszącym 4,79 K, co wskazuje na test popytu w sesji terminowej. Dane dla NDX (27756.57, -0.60%) oraz QQQ (674.69, -0.58%) odzwierciedlają zamknięcie sesji regularnej, na którym odnotowano załamanie rynku w indeksie NDX (CVD: -74,71 M).</li>
+<li><strong>Analiza cofnięcia:</strong> Obecny spadek indeksu NDX od szczytu z 24.12 (28116.65) wynosi -1.28% (-360 pkt). Jest to zwykłe cofnięcie, klasyfikowane jako płytsze niż poprzednie 12 korekt, utrzymujące się w granicach mediany statystycznej.</li>
+<li><strong>Poziomy techniczne:</strong> Cena znajduje się w węźle wolumenu w strefie 27740–27760 (2.1% wolumenu). Najbliższe wsparcie znajduje się w strefie 27660–27680 (0.9% wolumenu), natomiast opór w strefie 27800–27820 (1.7% wolumenu).</li>
+<li><strong>Rynek opcji:</strong> Zmienność implikowana (IV) wynosi 19.12%, a stosunek Put/Call Volume Ratio kształtuje się na poziomie 0.87. Przy wolumenie opcji 6,987,306, oczekiwany zasięg ruchu mieści się w przedziale 668.67 do 680.77 punktów, co sugeruje stabilizację oczekiwań co do zakresu zmienności.</li>
+</ul>
+<p>Raport H-Log: 2026-12-30 13:07</p>
 <h3>📈 [2026-12-30 12:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
