@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Date: 2026-12-30 03:08
+Date: 2026-12-30 04:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.30 [EN]</h1>
+<h3>📈 [2026-12-30 04:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status:</strong> The regular session is closed. Active trading is occurring on NQ contracts, which are trading at a higher price of 28080.75 (+0.21%) with positive CVD flow (1,99 K), indicating a demand test in the overnight session.</li>
+<li><strong>Technical analysis and levels:</strong> The NDX index is in a phase of a standard drawdown from the peak of 24.12 (28116.65), currently amounting to -1.28% (-360 pts). This is a shallower correction than all 12 recorded in memory, falling within the median of historical movements. Key volume nodes: nearest support is located in the 27660–27680 zone (0.9% volume), while resistance is in the 27800–27820 zone (1.7% volume). The current NDX price (27756.57) is in a high volume zone (27740–27760).</li>
+<li><strong>QQQ options market:</strong> With a volume of 6,987,306, the Put/Call Ratio is 0.87, suggesting moderate sentiment. Implied volatility (IV) at 19.12% and the expected range of movement between 668.67 and 680.77 define the current framework of hedges and market expectations.</li>
+<li><strong>Flows (CVD):</strong> At the close of the cash session (Spot), strong distribution was recorded on the NDX market (CVD: -74,71 M), while NQ contracts and the QQQ ETF show attempts at testing demand in the futures session.</li>
+</ul>
+<p>H-Log Report: 2026-12-30 04:07</p>
 <h3>📈 [2026-12-30 03:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>

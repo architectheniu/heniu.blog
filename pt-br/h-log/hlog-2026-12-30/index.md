@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 03:08
+Data: 2026-12-30 04:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.30 [PT-BR]</h1>
+<h3>📈 [2026-12-30 04:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> O pregão regular está fechado. A negociação ativa ocorre nos contratos NQ, que estão sendo negociados a um preço mais alto de 28080.75 (+0.21%) com fluxo CVD positivo (1,99 K), o que indica um teste de demanda na sessão noturna.</li>
+<li><strong>Análise técnica e níveis:</strong> O índice NDX está em uma fase de recuo comum desde o pico de 24.12 (28116.65), situando-se atualmente em -1.28% (-360 pts). Esta é uma correção mais rasa do que todos os 12 registrados na memória, encaixando-se na mediana dos movimentos históricos. Nós de volume cruciais: o suporte mais próximo está na zona de 27660–27680 (0.9% de volume), enquanto a resistência está na zona de 27800–27820 (1.7% de volume). O preço atual do NDX (27756.57) encontra-se na zona de alto volume (27740–27760).</li>
+<li><strong>Mercado de opções QQQ:</strong> Com um volume de 6,987,306, a relação Put/Call é de 0.87, o que sugere um sentimento moderado. A volatilidade implícita (IV) no nível de 19.12% e o alcance esperado de movimento na faixa de 668.67 a 680.77 definem as atuais margens de proteção e expectativas de mercado.</li>
+<li><strong>Fluxos (CVD):</strong> No fechamento da sessão à vista (Spot), foi observada uma forte distribuição no mercado NDX (CVD: -74,71 M), enquanto os contratos NQ e o ETF QQQ mostram tentativas de teste de demanda na sessão de futuros.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-30 04:07</p>
 <h3>📈 [2026-12-30 03:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
