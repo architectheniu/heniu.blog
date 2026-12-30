@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 00:07
+Data: 2026-12-30 01:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.30</h1>
+<h3>📈 [2026-12-30 01:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li>Aktywny handel odbywa się na kontraktach NQ, które notowane są po cenie 27986.75 (-0.12%) przy skumulowanym przepływie CVD na poziomie -605, co wskazuje na test podaży.</li>
+<li><strong>Analiza opcji QQQ:</strong> Przy wolumenie 6,987,306, zmienność implikowana (IV) wynosi 19.12%, a współczynnik Put/Call Ratio kształtuje się na poziomie 0.87. Oczekiwany zasięg ruchu w przedziale 668.67 do 680.77 sugeruje rynkową wycenę zakresu zmienności w najbliższym cyklu.</li>
+<li><strong>Kontekst techniczny i poziomy:</strong> Bieżące cofnięcie od szczytu z 24.12 (28116.65) wynosi -1.28% (-361 pkt), co przy ATR na poziomie 551 pkt klasyfikuje ruch jako zwykłe cofnięcie, głębsze niż mediana historycznych korekt. Najbliższe węzły wolumenu to wsparcie w strefie 27660–27680 (0.9% wolumenu) oraz opór w strefie 27800–27820 (1.7% wolumenu).</li>
+<li><strong>Przepływy kapitału:</strong> Na zamknięciu sesji kasowej odnotowano wyraźne załamanie rynku w indeksie NDX z ujemnym przepływem CVD wynoszącym -74,71 M, podczas gdy QQQ wykazało test popytu z CVD na poziomie 45,48 K.</li>
+</ul>
+<p>Raport H-Log: 2026-12-30 01:07</p>
 <h3>📈 [2026-12-30 00:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
