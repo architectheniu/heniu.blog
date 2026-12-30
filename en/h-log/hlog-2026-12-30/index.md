@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Date: 2026-12-30 06:07
+Date: 2026-12-30 07:07
 URL: https://heniu.blog/en/h-log/hlog-2026-12-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.30 [EN]</h1>
+<h3>📈 [2026-12-30 07:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status:</strong> The regular session is closed. The Nasdaq-100 index (NDX) (27756.57, -0.60%) and the QQQ ETF (674.69, -0.58%) are trading at the closing levels of the cash session. NQ futures contracts show a slight appreciation (+0.46%) at a price of 28150.00 with a positive CVD flow of 4.82 K, indicating a demand test in after-hours trading.</li>
+<li><strong>Retracement analysis:</strong> The current drawdown from Heniu's peak on 24.12 (28116.65) is -1.28% (-360 pts). This is a standard retracement, characterized by less depth than previous corrections in the studied period (the largest was -12.85%).</li>
+<li><strong>Technical levels:</strong> A key support zone (volume node) is located in the 27660–27680 range (0.9% volume), which represents a level 0.28% below the current price. Nearby resistance was identified in the 27800–27820 zone (1.7% volume), located 0.16% above the current price.</li>
+<li><strong>Options market:</strong> Implied volatility (IV) is 19.12% with a volume of 6,987,306 contracts. The Put/Call Ratio at 0.87 suggests moderate sentiment with a call option bias. The market-expected range of movement lies between 668.67 and 680.77.</li>
+</ul>
+<p>H-Log Report: 2026-12-30 07:07</p>
 <h3>📈 [2026-12-30 06:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
