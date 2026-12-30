@@ -7,6 +7,27 @@ Sections: M15 (formerly T-Log, /t-log/), H1 (formerly H-Log, /h-log/), Fundament
 
 ---
 
+## Fundamentals #0124: Company filings: Alphabet, Axon Enterprise; insider transactions
+
+Date: 2026-12-30 10:10
+URL: https://heniu.blog/en/f-log/flog-2026-12-30-0124/
+
+
+Alphabet (GOOGL) filed a report on a cyber incident.
+
+Axon Enterprise (AXON) filed a report on the acquisition or disposal of assets valued at 914.9 million USD.
+
+Insiders sold shares for 13.4 million USD, including 13.4 million USD from 10b5-1 plans; market purchases amounted to 0. The largest sale was reported by Datadog (DDOG) insiders: 9.7 million USD.
+
+Alexis Le-Quoc, Chief Technology Officer of Datadog (DDOG), sold 49,961 shares valued at 9.7 million USD under a 10b5-1 plan.
+
+Dipak Golechha, Executive Vice President and Chief Financial Officer of Palo Alto Networks (PANW), sold 7,500 shares valued at 3.7 million USD under a 10b5-1 plan.
+
+Alphabet (GOOGL): 8-K: 1.05 cyber incident (Document: 8-K 1.05; Filing date (USA time): 29.12; 8-K 1.05 content (position): quote (EN): „On December 24 and 25, 2026, Google LLC (“Google”), a subsidiary of Alphabet Inc. (Alphabet”), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/0001652044-26-000091-index.htm).
+
+
+---
+
 ## Log #0265: SESSION REPORT 2026-12-29: NDX 27755.99 (-0.60%)
 
 Date: 2026-12-29 22:04
@@ -1559,29 +1580,5 @@ URL: https://heniu.blog/en/posts/log-0250/
   "about": "Nasdaq-100, NDX, NQ, QQQ, Order Flow, Market Breadth, Market Microstructure, macro"
 }
 </script>
-
-
----
-
-## Fundamentals #0110: Company filings: Constellation Energy, NVIDIA, Microsoft; insider transactions
-
-Date: 2026-12-10 10:10
-URL: https://heniu.blog/en/f-log/flog-2026-12-10-0110/
-
-
-> ⚠️ **ERRATUM (2026-12-27)**  
-> Corrected two false descriptions: at Constellation Energy (CEG), there was no departure of “Data Economy” — Daniel Eggers becomes President and COO effective 1.01.2027 while Joseph Dominguez remains CEO; at NVIDIA (NVDA), no board member departed — the filing covered compensation arrangements ($1 salary and retention awards).
-
-Constellation Energy (CEG) filed a report of management changes: Daniel Eggers becomes President and Chief Operating Officer (COO) effective 1.01.2027, while Joseph Dominguez remains Chief Executive Officer (CEO).
-
-NVIDIA (NVDA) filed a report regarding executive compensation arrangements ($1 base salary and retention awards) dated 7.12.2026; no board member departed.
-
-NVIDIA (NVDA) filed a quarterly financial report 10-Q.
-
-Microsoft (MSFT) filed a report on the results of votes at the annual meeting of shareholders.
-
-Insiders on 9.12 sold shares for 2.3 million USD, including 2.3 million USD from 10b5-1 plans; market purchases amounted to 40 thousand USD. The largest sale was reported by Meta Platforms (META) insiders: 0.9 million USD; the second: DoorDash (DASH): 0.9 million USD.
-
-Microsoft (MSFT): 8-K: 5.07 results of AGM voting (Document: 8-K 5.07; Filing date (US time): 9.12; 8-K 5.07 content (shareholder voting results): quote (EN): „There were 7,426,426,719 shares of common stock entitled to be voted at the Annual Meeting, of which 6,294,324,822 were present or represented by proxy.”; Source (SEC): https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/0001193125-26-492053-index.htm).
 
 
