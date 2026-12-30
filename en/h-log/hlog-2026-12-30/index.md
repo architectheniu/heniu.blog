@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Date: 2026-12-30 07:07
+Date: 2026-12-30 08:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-30/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.30 [EN]</h1>
+<h3>📈 [2026-12-30 08:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the futures session</strong></p>
+<ul>
+<li><strong>Market status:</strong> The futures session is currently in progress. Data for the Nasdaq-100 index (NDX), QQQ ETF, and the TICKQ indicator reflect the close of the regular session. NQ futures contracts are currently showing a slight upward trend (+0.24%) at a price of 28087.00 with a positive cumulative flow (CVD) at 3.29 K.</li>
+<li><strong>Index analysis and levels:</strong> NDX closed at 27756.57 (-0.60%), representing a pullback of 360 pts (-1.28%) from the peak on 24.12 (28116.65). This is a standard pullback, shallower than previous corrections. Key volume nodes are located in the 27740–27760 zone (close to the current price) and support in the 27660–27680 range. Resistance is located in the 27800–27820 zone.</li>
+<li><strong>QQQ options market:</strong> Options volume was 6,987,306 with implied volatility (IV) at 19.12%. The Put/Call Volume Ratio is 0.87, indicating moderate sentiment with a slight Call position bias. The expected price range for QQQ is between 668.67 and 680.77.</li>
+<li><strong>Flows (CVD):</strong> In the cash session (Spot) market, a cumulative negative flow for NDX of -74.71 M was recorded, indicating selling pressure during the regular session, while NQ contracts in the futures session are currently testing demand.</li>
+</ul>
+<p>H-Log Report: 2026-12-30 08:07</p>
 <h3>📈 [2026-12-30 07:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the futures session</strong></p>
