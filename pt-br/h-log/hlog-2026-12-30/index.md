@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 19:08
+Data: 2026-12-30 20:09
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.30 [PT-BR]</h1>
+<h3>📈 [2026-12-30 20:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação do mercado:</strong> O Índice NDX encontra-se em uma fase de Recuo desde o pico de 24.12.2026 (28116.65), perdendo atualmente 2.22% (-625 pts). Esta queda é de 1.1 da amplitude média do dia (ATR 20 sessões: 551 pts) e permanece dentro dos limites de um recuo comum, sendo mais rasa do que todas as 12 correções registradas na memória.</li>
+<li><strong>Fluxos de capital e análise de instrumentos:</strong> O preço do NDX é 27491.19 (-0.95%) com o fluxo acumulado (CVD) no nível de −17,22 M, o que indica um teste de oferta. Os contratos NQ estão sendo negociados no nível de 27749.75 (-0.97%) com CVD de −6,66 K (teste de oferta), enquanto o ETF QQQ mostra um desvio com CVD positivo no nível de 170,53 K (teste de demanda). A Amplitude de mercado (TICKQ) encontra-se em tendência de queda com o valor de -5.00 (média SMA200: 31.59).</li>
+<li><strong>Mercado de opções:</strong> O volume de opções sobre QQQ foi de 4,977,523 com a volatilidade implícita (IV) no nível de 20.33%. O Put/Call Volume Ratio é de 1.03, o que sugere uma leve vantagem de posições de proteção (hedging) ou expectativa de um sell-off. O alcance de movimento esperado pelo mercado para o QQQ está entre 662.59 e 673.64.</li>
+<li><strong>Níveis cruciais:</strong> A zona de suporte mais próxima (nó de volume) encontra-se no intervalo 27440–27460 (1.3% de volume). A zona de resistência mais próxima encontra-se acima do preço atual no intervalo 27510–27530 (0.8% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-30 20:07</p>
 <h3>📈 [2026-12-30 19:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
