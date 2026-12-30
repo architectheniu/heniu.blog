@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 07:07
+Data: 2026-12-30 08:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.30</h1>
+<h3>📈 [2026-12-30 08:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Obecnie trwa sesja terminowa. Dane dla indeksu NDX, ETF QQQ oraz wskaźnika TICKQ odzwierciedlają zamknięcie sesji regularnej. Kontrakty NQ wykazują obecnie lekką tendencję wzrostową (+0.24%) przy cenie 28087.00 i dodatnim przepływie CVD na poziomie 3,29 K.</li>
+<li><strong>Analiza indeksu i poziomów:</strong> NDX zamknął się na poziomie 27756.57 (-0.60%), co stanowi cofnięcie o 360 pkt (-1.28%) od szczytu z 24.12 (28116.65). Jest to zwykłe cofnięcie, płytsze niż dotychczasowe korekty. Kluczowe węzły wolumenu znajdują się w strefie 27740–27760 (blisko aktualnej ceny) oraz wsparcie w przedziale 27660–27680. Opór znajduje się w strefie 27800–27820.</li>
+<li><strong>Rynek opcji QQQ:</strong> Wolumen opcji wyniósł 6,987,306 przy zmienności implikowanej (IV) na poziomie 19.12%. Put/Call Volume Ratio wynosi 0.87, co wskazuje na umiarkowany sentyment z lekką przewagą pozycji Call. Oczekiwany zasięg ruchu dla QQQ mieści się w przedziale 668.67 do 680.77.</li>
+<li><strong>Przepływy (CVD):</strong> Na rynku kasowym odnotowano skumulowany ujemny przepływ dla NDX na poziomie -74,71 M, co wskazuje na presję sprzedażową w trakcie sesji regularnej, podczas gdy kontrakty NQ w sesji futures testują obecnie popyt.</li>
+</ul>
+<p>Raport H-Log: 2026-12-30 08:07</p>
 <h3>📈 [2026-12-30 07:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
