@@ -1,6 +1,6 @@
 # H1: 2026-12-30
 
-Data: 2026-12-30 08:07
+Data: 2026-12-30 09:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-30/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.30</h1>
+<h3>📈 [2026-12-30 09:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja terminowa (Futures)</strong></p>
+<ul>
+<li><strong>Status rynku:</strong> Obecnie trwa sesja terminowa. Aktywny handel odbywa się na kontraktach NQ, które notowane są po poziomie 28060.25 (+0.14%) przy skumulowanym przepływie CVD na poziomie 2,65 K (test popytu).</li>
+<li><strong>Analiza cofnięcia:</strong> Indeks NDX znajduje się w fazie cofnięcia od szczytu z dnia 24.12 (28116.65), wynoszącego obecnie -1.28% (-360 pkt). Na tle 12 historycznych korekt, obecny ruch jest płytszy niż poprzednie. Zgodnie z profilami wolumenu, najbliższe wsparcie znajduje się w strefie 27660–27680 (0.9% wolumenu), natomiast opór w strefie 27800–27820 (1.7% wolumenu).</li>
+<li><strong>Rynek opcji:</strong> Na rynku opcji QQQ odnotowano wolumen 6,987,306 przy zmienności implikowanej (IV) na poziomie 19.12%. Put/Call Volume Ratio wynosi 0.87, co wskazuje na umiarkowaną równowagę z lekkim przesunięciem w stronę opcji kupna. Oczekiwany przez rynek zasięg ruchu mieści się w przedziale 668.67 do 680.77 punktów.</li>
+<li><strong>Przepływy kapitałowe:</strong> Mimo spadku ceny NDX o -0.60% na zamknięciu sesji kasowej, skumulowany przepływ (CVD) wyniósł -74,71 M, co wskazuje na presję sprzedażową w sektorze kasowym. Jednocześnie kontrakty NQ wykazują słaby test popytu (CVD +2,65 K), co sugeruje próbę stabilizacji w sesji terminowej.</li>
+</ul>
+<p>Raport H-Log: 2026-12-30 09:07</p>
 <h3>📈 [2026-12-30 08:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja terminowa (Futures)</strong></p>
