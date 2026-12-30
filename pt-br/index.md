@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [H1: 2026-12-31](https://heniu.blog/pt-br/h-log/hlog-2026-12-31/index.md) (2026-12-31)
 - [H1: 2026-12-30](https://heniu.blog/pt-br/h-log/hlog-2026-12-30/index.md) (2026-12-30)
 - [M15: 2026-12-30](https://heniu.blog/pt-br/t-log/tlog-2026-12-30/index.md) (2026-12-30)
 - [Log #0266: Resumo da sessão 2026-12-30: NDX 27551.95 (-0.72%)](https://heniu.blog/pt-br/posts/log-0266/index.md) (2026-12-30)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [H1: 2026-12-14](https://heniu.blog/pt-br/h-log/hlog-2026-12-14/index.md) (2026-12-14)
 - [M15: 2026-12-14](https://heniu.blog/pt-br/t-log/tlog-2026-12-14/index.md) (2026-12-14)
 - [Log #0253: Resumo da sessão 2026-12-14: NDX 25951.01 (-1.37%)](https://heniu.blog/pt-br/posts/log-0253/index.md) (2026-12-14)
-- [Fundamentos #0113: Notificação da empresa NXP Semiconductors; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-14-0113/index.md) (2026-12-14)
 
