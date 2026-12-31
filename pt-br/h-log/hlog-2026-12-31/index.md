@@ -1,6 +1,6 @@
 # H1: 2026-12-31
 
-Data: 2026-12-31 03:08
+Data: 2026-12-31 04:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-31/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.31 [PT-BR]</h1>
+<h3>📈 [2026-12-31 04:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão de futuros</strong></p>
+<ul>
+<li><strong>Status do mercado:</strong> o pregão regular está encerrado. A negociação ativa ocorre nos contratos NQ, que estão sendo negociados com alta de +0.13% ao preço de 27855.25 e fluxo acumulado (CVD) negativo no nível de -173, o que indica um teste de oferta.</li>
+<li><strong>Análise de opções sobre QQQ:</strong> Com volume de 7,975,620 e volatilidade implícita (IV) no nível de 20.44%, o mercado precifica o alcance esperado do movimento no intervalo de 661.77 a 677.49. O Put/Call Volume Ratio de 1.02 sugere uma leve vantagem de posições de hedge ou expectativa de pressão de venda.</li>
+<li><strong>Contexto técnico e níveis:</strong> o Recuo desde o pico do Heniu do índice NDX de 24.12 (28116.65) é de -2.04% (-573 pts), o que, com um ATR médio de 20 sessões de 551 pts, significa um movimento de valor de 1.0 do alcance do dia. Esta é uma correção de caráter comum, mais rasa do que as desvios anteriores.</li>
+<li><strong>Zonas de volume:</strong> o suporte mais próximo encontra-se na zona de 27510–27530 (1.1% de volume), enquanto a resistência está localizada no intervalo de 27600–27620 (0.9% de volume).</li>
+</ul>
+<p>Relatório H-Log: 2026-12-31 04:07</p>
 <h3>📈 [2026-12-31 03:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão de futuros</strong></p>
