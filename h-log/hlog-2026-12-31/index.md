@@ -1,6 +1,6 @@
 # H1: 2026-12-31
 
-Data: 2026-12-31 18:07
+Data: 2026-12-31 19:07
 Adres: https://heniu.blog/h-log/hlog-2026-12-31/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>H-LOG 2026.12.31</h1>
+<h3>📈 [2026-12-31 19:07]</h3>
+<p><strong>H-LOG: Raport Profesjonalistów</strong></p>
+<p><strong>Sesja kasowa (Spot)</strong></p>
+<ul>
+<li>Rynek znajduje się w silnej fazie wyprzedaży. Indeks NDX spadł o 1.68% do poziomu 27092.58, przy czym skumulowany przepływ (CVD) na rynku kasowym wynosi -150,18 M, co wskazuje na intensywną presję podażową. Kontrakty NQ oraz ETF QQQ wykazują zbliżoną dynamikę spadkową (-1.75% i -1.66% odpowiednio) przy ujemnym przepływie kapitału. Szeroki rynek Nasdaq (TICKQ) odnotowuje wartość -383.00, co przy średniej SMA200 wynoszącej -33.78 potwierdza silną dominację sprzedaży.</li>
+<li>Analiza opcji na QQQ przy wolumenie 4,376,833 wskazuje na wzrost oczekiwań na zmienność (IV: 22.49%). Put/Call Ratio na poziomie 1.14 sugeruje przewagę pozycji zabezpieczających (hedging) lub spekulacyjnych na spadki. Oczekiwany zasięg ruchu instrumentu mieści się w przedziale 651.85 do 667.09.</li>
+<li>Obecne cofnięcie od szczytu z dnia 24.12 (28116.65) wynosi 3.64% (-1024 pkt). Statystycznie jest to zwykłe cofnięcie, mieszczące się w zakresach historycznych korekt.</li>
+<li>Kluczowe poziomy techniczne: najbliższa strefa wsparcia (węzeł wolumenu) znajduje się w przedziale 27050–27070. Pierwszy istotny opór zlokalizowany jest powyżej ceny w przedziale 27120–27140.</li>
+</ul>
+<p>Raport H-Log: 2026-12-31 19:07</p>
 <h3>📈 [2026-12-31 18:07]</h3>
 <p><strong>H-LOG: Raport Profesjonalistów</strong></p>
 <p><strong>Sesja kasowa (Spot)</strong></p>
