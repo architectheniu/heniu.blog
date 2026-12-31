@@ -1,6 +1,6 @@
 # M15: 2026-12-31
 
-Data: 2026-12-31 15:14
+Data: 2026-12-31 15:29
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-31/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.31 [PT-BR]</h1>
+<h3>⏱️ [2026-12-31 15:29] · Futuros (fora do pregão regular)</h3>
+<ul>
+<li><strong>Contrato NQ:</strong> <strong>27731.75</strong> (-0.31%; desde a entrada anterior +25.25 pts, +0.09%) · parcela da amplitude média diária (ADR) utilizada <strong>43.73%</strong></li>
+<li><strong>Fluxo NQ:</strong> CVD <strong>-1.31 K</strong> [teste de oferta] (desde a entrada anterior +1.62 K)</li>
+<li>NDX, QQQ, amplitude de mercado e a cesta de empresas voltam com a abertura da sessão à vista às 15:30 (horário da Polônia).</li>
+</ul>
+<p>Ocorreu um aumento súbito no fluxo NQ, o que foi registrado como ignição de fluxo.</p>
+<p><strong>Alarmes de fluxo desde a entrada anterior:</strong> 15:19 fluxo repentino de NQ para cima; ignição de fluxo NQ.</p>
 <h3>⏱️ [2026-12-31 15:14] · Futuros (fora do pregão regular)</h3>
 <ul>
 <li><strong>Contrato NQ:</strong> <strong>27706.50</strong> (-0.40%; desde a entrada anterior +14.75 pts, +0.05%) · parcela da amplitude média diária (ADR) utilizada <strong>43.73%</strong></li>
