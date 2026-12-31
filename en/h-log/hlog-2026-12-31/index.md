@@ -1,6 +1,6 @@
 # H1: 2026-12-31
 
-Date: 2026-12-31 18:08
+Date: 2026-12-31 19:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-31/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.31 [EN]</h1>
+<h3>📈 [2026-12-31 19:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li>The market is in a strong sell-off phase. The NDX index fell by 1.68% to the level of 27092.58, with the cumulative flow (CVD) in the cash market being -150.18 M, indicating intense supply pressure. The NQ futures contract and the QQQ ETF show similar downward dynamics (-1.75% and -1.66% respectively) with negative capital flow. The Nasdaq market breadth (TICKQ) records a value of -383.00, which, with an SMA200 average of -33.78, confirms strong selling dominance.</li>
+<li>Analysis of Options on QQQ with a volume of 4,376,833 indicates an increase in volatility expectations (IV: 22.49%). The Put/Call Ratio at 1.14 suggests a prevalence of hedging positions or speculative bets on declines. The expected range of instrument movement is within the 651.85 to 667.09 interval.</li>
+<li>The current drawdown from the peak of 24.12 (28116.65) is 3.64% (-1024 pts). Statistically, this is a standard pullback, falling within historical correction ranges.</li>
+<li>Key technical levels: the nearest support zone (volume zone) is located in the 27050–27070 range. The first significant resistance is located above the price in the 27120–27140 range.</li>
+</ul>
+<p>H-Log Report: 2026-12-31 19:07</p>
 <h3>📈 [2026-12-31 18:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
