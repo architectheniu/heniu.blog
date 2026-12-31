@@ -1,6 +1,6 @@
 # M15: 2026-12-31
 
-Data: 2026-12-31 20:44
+Data: 2026-12-31 20:59
 Adres: https://heniu.blog/t-log/tlog-2026-12-31/
 Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licencja tekstu: CC BY 4.0 (https://creativecommons.o
 
 
 <h1>T-LOG 2026.12.31</h1>
+<h3>⏱️ [2026-12-31 20:59] · Sesja kasowa</h3>
+<ul>
+<li><strong>Rynek:</strong> NDX <strong>27198.17</strong> (-1.29%; od poprzedniego wpisu +43.05 pkt) · NQ <strong>27439.75</strong> (-1.36%; +44.50 pkt) · QQQ <strong>661.14 USD</strong> (-1.27%)</li>
+<li><strong>Przepływy i szerokość rynku:</strong> CVD NDX <strong>-138.41 M</strong> [panika] · CVD NQ <strong>-31.98 K</strong> [wyprzedaż] (od poprzedniego wpisu +2.28 K) · CVD QQQ <strong>-1.65 M</strong> [wyprzedaż] · TICKQ <strong>-59</strong> [wyprzedaż] · średnia SMA200 <strong>-42.81</strong> [wyprzedaż] (-2.31)</li>
+<li><strong>Koszyk i opcje:</strong> łączna kapitalizacja <strong>40.25 bln USD</strong> (od poprzedniego wpisu +0.01 bln USD) · udział spółek powyżej 1 bln USD <strong>66.9%</strong> (+0.0 pp) · średnia cena akcji <strong>278.15 USD</strong> (+0.55 USD) · opcje QQQ: zmienność implikowana <strong>21.76%</strong>, put/call <strong>1.19</strong></li>
+<li><strong>Strefy wolumenu z profili sesji:</strong> najbliższa poniżej ceny <strong>27160–27180</strong> (0.07% niżej) · najbliższa powyżej ceny <strong>27320–27340</strong> (0.45% wyżej)</li>
+</ul>
+<p>Indeksy NDX i NQ odnotowały wzrosty względem ostatniego raportu, mimo że ich ogólne wartości spadły. Występuje rozbieżność między kierunkiem zmian indeksu NDX a wskaźnikiem TICKQ, który wskazuje na wyprzedaż. Cena znajduje się obecnie powyżej najbliższego wsparcia i poniżej oporu.</p>
 <h3>⏱️ [2026-12-31 20:44] · Sesja kasowa</h3>
 <ul>
 <li><strong>Rynek:</strong> NDX <strong>27155.12</strong> (-1.45%; od poprzedniego wpisu +5.70 pkt) · NQ <strong>27395.25</strong> (-1.52%; +0.25 pkt) · QQQ <strong>660.05 USD</strong> (-1.43%)</li>
