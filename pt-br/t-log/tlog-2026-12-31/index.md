@@ -1,6 +1,6 @@
 # M15: 2026-12-31
 
-Data: 2026-12-31 18:59
+Data: 2026-12-31 19:14
 Endereço: https://heniu.blog/pt-br/t-log/tlog-2026-12-31/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>T-LOG 2026.12.31 [PT-BR]</h1>
+<h3>⏱️ [2026-12-31 19:14] · Sessão à vista</h3>
+<ul>
+<li><strong>Mercado:</strong> NDX <strong>27065.92</strong> (-1.78%; desde a entrada anterior -14.25 pts) · NQ <strong>27303.75</strong> (-1.84%; -21.25 pts) · QQQ <strong>657.85 USD</strong> (-1.76%)</li>
+<li><strong>Fluxos e amplitude de mercado:</strong> CVD NDX <strong>-154.24 M</strong> [pânico] · CVD NQ <strong>-43.38 K</strong> [colapso do mercado] (desde a entrada anterior -2.91 K) · CVD QQQ <strong>-2.13 M</strong> [colapso do mercado] · TICKQ <strong>-508</strong> [colapso do mercado] · média SMA200 <strong>-34.41</strong> [sell-off] (-0.45)</li>
+<li><strong>Cesta e opções:</strong> capitalização de mercado total <strong>40.16 trilhões de USD</strong> (desde a entrada anterior +0.00 trilhões de USD) · participação das empresas acima de 1 trilhão de USD <strong>66.9%</strong> (+0.0 p.p.) · preço médio das ações <strong>276.98 USD</strong> (-0.12 USD) · opções sobre QQQ: volatilidade implícita <strong>22.33%</strong>, put/call <strong>1.31</strong></li>
+<li><strong>Zonas de volume dos perfis de sessão:</strong> preço dentro da zona <strong>27050–27070</strong> · mais próxima abaixo do preço <strong>27020–27040</strong> (0.10% abaixo) · mais próxima acima do preço <strong>27120–27140</strong> (0.20% acima)</li>
+</ul>
+<p>Os indicadores CVD para os índices NDX e NQ registraram uma queda em comparação com a entrada anterior, o que está relacionado à contínua pressão de venda. No mercado de opções QQQ, a volatilidade implícita é de vinte e dois e trinta e três centésimos por cento, e a razão entre o número de opções de venda e compra é de um e trinta e um centésimos. O preço do índice NDX encontra-se atualmente em uma zona de volume, com o suporte mais próximo localizado um pouco abaixo e a resistência situada um pouco acima.</p>
 <h3>⏱️ [2026-12-31 18:59] · Sessão à vista</h3>
 <ul>
 <li><strong>Mercado:</strong> NDX <strong>27080.17</strong> (-1.72%; desde a entrada anterior +49.52 pts) · NQ <strong>27325.00</strong> (-1.78%; +53.50 pts) · QQQ <strong>658.36 USD</strong> (-1.68%)</li>
