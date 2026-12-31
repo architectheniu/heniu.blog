@@ -1,6 +1,6 @@
 # H1: 2026-12-31
 
-Data: 2026-12-31 20:08
+Data: 2026-12-31 21:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-31/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.31 [PT-BR]</h1>
+<h3>📈 [2026-12-31 21:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Situação de mercado:</strong> O Índice NDX registra uma queda de -1.27% (preço 27203.97), o que representa um Recuo desde o pico do Heniu de 3.25% (-913 pts) desde o pico do dia 24.12.2026 (28116.65). Na sessão à vista, há uma forte pressão de venda: o fluxo acumulado (CVD) para NDX é de -141,07 M, e para QQQ é de -1,67 M. Os contratos NQ caem -1.34% (27446.50) com o CVD em -32,54 K. A Amplitude de mercado (TICKQ) encontra-se em uma zona de forte dominância de oferta com o valor de -59.00 (abaixo da média SMA200 de -43.19).</li>
+<li><strong>Análise de opções:</strong> O mercado de opções QQQ mostra um sentimento defensivo. O Put/Call Volume Ratio em 1.18 indica uma predominância de posições de hedge ou especulativas para quedas. A volatilidade implícita (IV) é de 21.67%, e com um volume de 6,496,139 contratos, o alcance esperado do movimento está na faixa de 652.78 a 666.55 pontos.</li>
+<li><strong>Níveis técnicos:</strong> A zona de suporte mais próxima (nó de volume) está na faixa de 27160–27180 (0.8% de volume), o que representa um nível crucial para a correção atual. A resistência está acima, na zona de 27320–27340 (0.9% de volume).</li>
+<li><strong>Características do movimento:</strong> A correção atual tem o caráter de um recuo comum, situando-se dentro das normas estatísticas para os ciclos observados.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-31 21:07</p>
 <h3>📈 [2026-12-31 20:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>

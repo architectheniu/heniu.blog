@@ -1,6 +1,6 @@
 # H1: 2026-12-31
 
-Date: 2026-12-31 20:08
+Date: 2026-12-31 21:08
 URL: https://heniu.blog/en/h-log/hlog-2026-12-31/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>H-LOG 2026.12.31 [EN]</h1>
+<h3>📈 [2026-12-31 21:07]</h3>
+<p><strong>H-LOG: Professionals Report</strong></p>
+<p><strong>the cash session (Spot)</strong></p>
+<ul>
+<li><strong>Market situation:</strong> The NDX index is recording a decrease of -1.27% (price 27203.97), representing a drawdown of 3.25% (-913 pts) from the peak on 24.12.2026 (28116.65). In the cash market, there is strong selling pressure: the cumulative flow (CVD) for NDX is -141,07 M, and for QQQ -1,67 M. NQ futures contracts are falling by -1.34% (27446.50) with CVD at -32,54 K. Market breadth (TICKQ) is in a zone of strong supply dominance at a value of -59.00 (below the SMA200 average of -43.19).</li>
+<li><strong>Options analysis:</strong> The QQQ options market shows a defensive sentiment. The Put/Call Volume Ratio at 1.18 indicates a prevalence of hedging positions or speculative bets on declines. Implied volatility (IV) is 21.67%, and with a volume of 6,496,139 contracts, the expected range of movement is between 652.78 and 666.55 points.</li>
+<li><strong>Technical levels:</strong> The nearest support zone (volume node) is in the 27160–27180 range (0.8% volume), which constitutes a key level for the current correction. Resistance is located above, in the 27320–27340 zone (0.9% volume).</li>
+<li><strong>Movement characteristics:</strong> The current correction is a standard pullback, falling within statistical norms for the observed cycles.</li>
+</ul>
+<p>H-Log Report: 2026-12-31 21:07</p>
 <h3>📈 [2026-12-31 20:07]</h3>
 <p><strong>H-LOG: Professionals Report</strong></p>
 <p><strong>the cash session (Spot)</strong></p>
