@@ -1,6 +1,6 @@
 # H1: 2026-12-31
 
-Data: 2026-12-31 16:08
+Data: 2026-12-31 17:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-31/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.31 [PT-BR]</h1>
+<h3>📈 [2026-12-31 17:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li>O mercado encontra-se em uma fase de forte sell-off. O Índice Nasdaq-100 (NDX) caiu 1,33% para o nível 27189,92, com o fluxo acumulado (CVD) em -109,01 M, o que indica pânico no setor à vista. Isso é confirmado pelas quedas nos contratos NQ (-1,39% para 27432,75) e no ETF QQQ (-1,29% para 660,99). A amplitude de mercado Nasdaq (TICKQ) mostra forte pressão de venda no nível de -327,00, o que diverge significativamente da média SMA200 de -13,19.</li>
+<li>A análise de opções sobre QQQ com volume de 2 072 775 indica um aumento de hedge ou um aumento de sentimentos de baixa, conforme evidenciado pelo Put/Call Ratio no nível de 1,28. A volatilidade implícita (IV) é de 21,61%, e o alcance esperado de movimento para o QQQ está na faixa de 658,57 – 673,61.</li>
+<li>O Recuo desde o pico de 24.12 (28116,65) é de 3,30% (-927 pts). Este é um recuo clássico de caráter comum, não ultrapassando os limites extremos em comparação com as correções históricas.</li>
+<li>Níveis técnicos cruciais: a zona de suporte mais próxima encontra-se na faixa de 27160–27180 (0,8% de volume), onde o preço esteve pela última vez em 17.12. A resistência encontra-se acima, na zona de 27320–27340 (0,9% de volume), que o preço atingiu pela última vez em 22.12.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-31 17:07</p>
 <h3>📈 [2026-12-31 16:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
