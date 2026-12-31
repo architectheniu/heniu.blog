@@ -1,6 +1,6 @@
 # H1: 2026-12-31
 
-Data: 2026-12-31 17:08
+Data: 2026-12-31 18:08
 Endereço: https://heniu.blog/pt-br/h-log/hlog-2026-12-31/
 Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,16 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 
 <h1>H-LOG 2026.12.31 [PT-BR]</h1>
+<h3>📈 [2026-12-31 18:07]</h3>
+<p><strong>H-LOG: Relatório de Profissionais</strong></p>
+<p><strong>a sessão à vista (Spot)</strong></p>
+<ul>
+<li><strong>Análise de fluxos e preços:</strong> O mercado está em uma fase de forte sell-off. O Índice Nasdaq-100 (NDX) caiu 1.48% para o nível 27146.04, com o fluxo acumulado (CVD) em −128,39 mi de ações. Observamos uma pressão de venda semelhante nos contratos NQ (preço 27391.50, queda 1.54%, CVD −32,18 K) e no ETF QQQ (preço 659.97, queda 1.45%, CVD −1,41 mi). A Amplitude de mercado (TICKQ) apresenta uma forte dinâmica negativa no nível -282.00, o que diverge significativamente da média SMA200 de -26.05.</li>
+<li><strong>Mercado de opções:</strong> A volatilidade implícita (IV) é de 21.89%, e a proporção Put/Call Volume é de 1.22, o que indica a dominância de posições de proteção contra quedas e um aumento no interesse por opções de venda. Com um volume de 3,268,291, o intervalo de movimento esperado pelo mercado para o QQQ situa-se entre 653.07 e 667.61.</li>
+<li><strong>Contexto técnico:</strong> O Recuo desde o pico de 24.12 (28116.65) é de 3.45% (-971 pts). Trata-se de um recuo comum, classificado dentro da mediana das correções históricas.</li>
+<li><strong>Níveis de suporte e resistência:</strong> A zona de suporte mais próxima (nó de volume) está no intervalo 27120–27140, e a zona de resistência acima do preço está no intervalo 27160–27180.</li>
+</ul>
+<p>Relatório H-Log: 2026-12-31 18:07</p>
 <h3>📈 [2026-12-31 17:07]</h3>
 <p><strong>H-LOG: Relatório de Profissionais</strong></p>
 <p><strong>a sessão à vista (Spot)</strong></p>
