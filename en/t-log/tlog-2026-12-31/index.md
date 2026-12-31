@@ -1,6 +1,6 @@
 # M15: 2026-12-31
 
-Date: 2026-12-31 19:14
+Date: 2026-12-31 19:29
 URL: https://heniu.blog/en/t-log/tlog-2026-12-31/
 Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
@@ -8,6 +8,14 @@ Author: Heniu (heniu.blog). Text license: CC BY 4.0 (https://creativecommons.org
 
 
 <h1>T-LOG 2026.12.31 [EN]</h1>
+<h3>⏱️ [2026-12-31 19:29] · Cash session</h3>
+<ul>
+<li><strong>Market:</strong> NDX <strong>27093.32</strong> (-1.67%; since the previous entry +27.40 pts) · NQ <strong>27335.50</strong> (-1.74%; +31.75 pts) · QQQ <strong>658.63 USD</strong> (-1.64%)</li>
+<li><strong>Flows and market breadth:</strong> CVD NDX <strong>-149.52 M</strong> [panic] · CVD NQ <strong>-41.03 K</strong> [market breakdown] (since the previous entry +2.35 K) · CVD QQQ <strong>-2.06 M</strong> [market breakdown] · TICKQ <strong>-145</strong> [sell-off] · SMA200 average <strong>-33.48</strong> [sell-off] (+0.93)</li>
+<li><strong>Basket and options:</strong> total market capitalization <strong>40.16 trillion USD</strong> (since the previous entry +0.00 trillion USD) · share of companies above 1 trillion USD <strong>66.9%</strong> (+0.0 pp) · average share price <strong>277.12 USD</strong> (+0.14 USD) · QQQ options: implied volatility <strong>22.27%</strong>, put/call <strong>1.27</strong></li>
+<li><strong>Volume zones from session profiles:</strong> nearest below the price <strong>27050–27070</strong> (0.09% lower) · nearest above the price <strong>27120–27140</strong> (0.10% higher)</li>
+</ul>
+<p>The value of NDX and QQQ increased slightly compared to the previous entry, while NQ also recorded a small increase in value. The nearest support is located below the current price, and resistance is positioned above.</p>
 <h3>⏱️ [2026-12-31 19:14] · Cash session</h3>
 <ul>
 <li><strong>Market:</strong> NDX <strong>27065.92</strong> (-1.78%; since the previous entry -14.25 pts) · NQ <strong>27303.75</strong> (-1.84%; -21.25 pts) · QQQ <strong>657.85 USD</strong> (-1.76%)</li>
