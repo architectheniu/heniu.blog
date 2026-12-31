@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [Log #0267: Resumo da sessão 2026-12-31: NDX 27270.07 (-1.06%)](https://heniu.blog/pt-br/posts/log-0267/index.md) (2026-12-31)
 - [M15: 2026-12-31](https://heniu.blog/pt-br/t-log/tlog-2026-12-31/index.md) (2026-12-31)
 - [H1: 2026-12-31](https://heniu.blog/pt-br/h-log/hlog-2026-12-31/index.md) (2026-12-31)
 - [Fundamentos #0125: Transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-31-0125/index.md) (2026-12-31)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [M15: 2026-12-15](https://heniu.blog/pt-br/t-log/tlog-2026-12-15/index.md) (2026-12-15)
 - [Log #0254: Resumo da sessão 2026-12-15: NDX 25729.53 (-0.86%)](https://heniu.blog/pt-br/posts/log-0254/index.md) (2026-12-15)
 - [Fundamentos #0114: Relatórios de empresas: Synopsys, DoorDash, CoreWeave; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-15-0114/index.md) (2026-12-15)
-- [H1: 2026-12-14](https://heniu.blog/pt-br/h-log/hlog-2026-12-14/index.md) (2026-12-14)
 
