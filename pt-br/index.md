@@ -6,6 +6,7 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 
 ## Entradas mais recentes
 
+- [Fundamentos #0126: Notificação da empresa Intel; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2027-01-01-0126/index.md) (2027-01-01)
 - [H1: 2026-12-31](https://heniu.blog/pt-br/h-log/hlog-2026-12-31/index.md) (2026-12-31)
 - [M15: 2026-12-31](https://heniu.blog/pt-br/t-log/tlog-2026-12-31/index.md) (2026-12-31)
 - [Log #0267: Resumo da sessão 2026-12-31: NDX 27270.07 (-1.06%)](https://heniu.blog/pt-br/posts/log-0267/index.md) (2026-12-31)
@@ -55,5 +56,4 @@ Autor: Heniu (heniu.blog). Licença do texto: CC BY 4.0 (https://creativecommons
 - [H1: 2026-12-15](https://heniu.blog/pt-br/h-log/hlog-2026-12-15/index.md) (2026-12-15)
 - [M15: 2026-12-15](https://heniu.blog/pt-br/t-log/tlog-2026-12-15/index.md) (2026-12-15)
 - [Log #0254: Resumo da sessão 2026-12-15: NDX 25729.53 (-0.86%)](https://heniu.blog/pt-br/posts/log-0254/index.md) (2026-12-15)
-- [Fundamentos #0114: Relatórios de empresas: Synopsys, DoorDash, CoreWeave; transações de insiders](https://heniu.blog/pt-br/f-log/flog-2026-12-15-0114/index.md) (2026-12-15)
 
